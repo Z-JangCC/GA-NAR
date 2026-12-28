@@ -61,14 +61,14 @@ Response-weighted directional moments determine a global projector. Local intens
 | Tables 12, 13 | [Local guidance](evidence/guidance.csv). Use the replication bank for the original systems and first low-intensity confirmation subset for controlled implicit. | `guidance` |
 | Tables 14, 15 | [Matched supervision](evidence/supervision.csv). Each pair holds the predictor, architecture, labels and optimization budget fixed. Controlled results average two banks within each seed. | `supervision` |
 | Table 16 | [Resolution](evidence/resolution.csv). The 90% reference ranks are 10, 3, 5. The separate 80% ranks are 4, 1, 3. | `resolution` |
-| Table 17 | [Operator records](evidence/operators.csv). The summary checks archived replay reports and aggregates 81 seed rows for DeepONet, FNO and PINN. | `operators` |
+| Table 17 | [Operator records](evidence/operators.csv). The replay checks checkpoint hashes, recalculates standardized errors against held-out labels and averages saved residuals for 81 seed rows for DeepONet, FNO and PINN. | `operators` |
 
 ### Figures
 
 * [Figure 1](paper/figures/fig2.pdf) shows the forward and training paths. The source filename follows the LaTeX project.
 * Figures 2–7 use `descriptor/results/ga_nrl_five_geometry_updated` for the full-matrix spectra and `descriptor/results/ga_nrl_five/budget_sweeps` for budget comparisons. Use `python replay.py geometry` for these and Figures 8–14.
 * Figures 8–14 use the seven computed sections in [the physical examples](Rebuttal/ga_nar_rebuttal/outputs/paper_case_systems_v7_genuine). Each folder contains point coordinates and metadata. The activation archive adds the computed arrays. The renderer checks their hashes. At fixed fourth input the synthetic fourth state still varies through implicit coupling.
-* [Figure 15](paper/figures/response_quintiles_verified.pdf) uses [100 quintile means](evidence/quintiles.csv). [The extraction record](Rebuttal/ga_nar_rebuttal/audits/appendix_c_quintile_lineage.csv) links each point to three job IDs. The factorial data include pointwise errors.
+* [Figure 15](paper/figures/response_quintiles_verified.pdf) uses [100 quintile means](evidence/quintiles.csv). [The extraction record](Rebuttal/ga_nar_rebuttal/audits/appendix_c_quintile_lineage.csv) links each point to three job IDs. The factorial data include pointwise errors. The operators replay also compares the 100 PDF coordinates with 300 source rows.
 * Figures 16–19 use `python replay.py activations`. Install Times New Roman in the location documented by [the renderer](Rebuttal/ga_nar_rebuttal/outputs/latex_packages/ganr_activation_appendix/build_figures.py). Blue hexagons count signed changes at validation gate positions. The red curve is the RMS change within preactivation bins. The SwiGLU difference includes its value factor. Output PDFs are under the renderer's `figures/` directory.
 
 The [paper directory](paper/) contains the typeset original and supporting LaTeX sources. To rebuild a separate copy with a TeX distribution and latexmk, use `(cd paper && latexmk -pdf ganar_iclr2027_submission.tex)`. The supplied PDF remains the reference for pagination and rounding.
@@ -107,7 +107,7 @@ python replay.py resolution --offline
 python replay.py all --offline --device cuda:0
 ```
 
-Run `python check_predictions.py` after fetching `weights paired-models predictions` for a faster Table 3 check. It compares predictions and MSE for all 108 checkpoints. For the full residual calculation, `paired` evaluates governing equations sample by sample. Other stages can take minutes to hours. The wrapper stops on errors. Rerun the individual group after resolving missing dependencies or data. Keep each checkout for one run because repeated replays write to the same paths.
+Run `python check_predictions.py` after fetching `weights paired-models predictions` for a faster Table 3 check. It compares predictions and MSE for all 108 checkpoints. For the full residual calculation, `paired` evaluates governing equations sample by sample. Other stages can take minutes to hours. The wrapper stops on errors. Rerun the individual group after resolving missing dependencies or data. Repeated runs use a new results directory when the previous directory contains files. The activation renderer writes PDFs beside its source.
 
 ## Training
 

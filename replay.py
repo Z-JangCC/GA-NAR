@@ -20,7 +20,7 @@ GROUPS = {
     "guidance": "activation local-response supervision",
     "supervision": "activation supervision",
     "resolution": "activation resolution reference-banks",
-    "operators": "operators",
+    "operators": "operators activation",
     "geometry": "spectra activation",
     "activations": "activation",
 }
@@ -50,6 +50,10 @@ def main():
     for study in selected:
         print("Running", study, flush=True)
         dest = OUT / study
+        if dest.exists() and any(dest.iterdir()):
+            from tempfile import mkdtemp
+            dest = Path(mkdtemp(prefix=study + "-", dir=OUT))
+        print(f"Results directory: {dest}", flush=True)
         dest.mkdir(exist_ok=True)
         if study == "descriptors":
             module("replay_table1", "--systems", "all", "--out", dest)
@@ -81,6 +85,7 @@ def main():
             module("verify_lrkz_other_systems_gate_v50", "--workspace", ".", "--root", BASE,
                    "--out", dest / "other.json")
         elif study == "operators":
+            run("check_evidence.py")
             module("build_gypj_revision_stats_v73", "--json", dest / "summary.json",
                    "--csv", dest / "seeds.csv", "--markdown", dest / "results.md")
         elif study == "geometry":
