@@ -17,7 +17,7 @@ A power grid can operate at two points with nearly identical voltage magnitudes 
   <a href="docs/figures/architecture.png"><img src="docs/figures/architecture.png" width="960" alt="NRGD supplies a projector and training targets to GANR, which shifts the preactivations of the residual backbone."></a>
 </p>
 
-**Figure 1. GA-NAR architecture.** Dashed arrows show the physical measurements used during training. Solid arrows trace the prediction path, including the fixed projector and the learned controller.
+**GA-NAR architecture.** Dashed arrows show the physical measurements used during training. Solid arrows trace the prediction path, including the fixed projector and the learned controller.
 
 ## Method
 
@@ -61,7 +61,7 @@ The projector is shared across inputs. Two local targets describe what changes w
   <a href="docs/figures/response-geometry.png"><img src="docs/figures/response-geometry.png" width="720" alt="Six panels show a coupled state surface, directional probes, Jacobian variation, local intensity, subspace allocation and responses at three operating points."></a>
 </p>
 
-**Figure 8. Response geometry of a synthetic implicit system.** The fourth state varies even with the fourth input fixed at zero. Compare panels (d) and (e). The bands of high intensity have a different spatial pattern from the regions where the dominant subspace accounts for most of the response.
+**Response geometry of a synthetic implicit system.** The fourth state varies even with the fourth input fixed at zero. The bands of high intensity have a different spatial pattern from the regions where the dominant subspace accounts for most of the response.
 
 ### Layer-wise modulation
 
@@ -95,7 +95,7 @@ d_\ell=\left[\mathrm{SiLU}(u_\ell+\delta_\ell)-\mathrm{SiLU}(u_\ell)\right]\odot
   <a href="docs/figures/swiglu.png"><img src="docs/figures/swiglu.png" width="850" alt="Four IEEE-118 residual blocks with signed SwiGLU output changes in blue and RMS magnitudes in red."></a>
 </p>
 
-**Figure 19. SwiGLU on IEEE-118.** Each blue hexagon counts validation samples and gate coordinates with similar preactivations and signed changes. The red curve shows the RMS change within each preactivation bin. In block 3, the curve rises sharply near zero, where the blue distribution spreads in both directions. The vertical scales differ across blocks.
+**SwiGLU on IEEE-118.** Each blue hexagon counts validation samples and gate coordinates with similar preactivations and signed changes. The red curve shows the RMS change within each preactivation bin. In block 3, the curve rises sharply near zero, where the blue distribution spreads in both directions. The vertical scales differ across blocks.
 
 ### Training objective
 
@@ -110,48 +110,66 @@ d_\ell=\left[\mathrm{SiLU}(u_\ell+\delta_\ell)-\mathrm{SiLU}(u_\ell)\right]\odot
 
 ## Benchmark results
 
-**Table 3. Paired end-to-end results** (mean ± SD over three seeds). MSE reduction is relative to the activation-matched baseline. All 18 reductions are positive. Lower MSE and residual values indicate better performance.
+### Activation benchmarks
 
-| System | Activation | Baseline MSE<br>(×10⁻⁴) | GA-NAR MSE<br>(×10⁻⁴) | MSE reduction ↑<br>(%) | Baseline residual<br>(×10⁻³) | GA-NAR residual<br>(×10⁻³) |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| **IEEE-118 AC power flow** | ReLU | 0.0259±0.0021 | 0.0238±0.0018 | 8.1 | 8.0308±0.5511 | 6.9492±0.3613 |
-|  | GELU | 0.0399±0.0007 | 0.0353±0.0007 | 11.5 | 10.6149±0.1277 | 9.2665±0.1581 |
-|  | SiLU | 0.0435±0.0012 | 0.0381±0.0014 | 12.4 | 11.3935±0.2659 | 9.7841±0.4621 |
-|  | Mish | 0.0381±0.0013 | 0.0337±0.0012 | 11.5 | 10.5189±0.2380 | 8.9520±0.3089 |
-|  | Softplus | 0.0471±0.0023 | 0.0449±0.0024 | 4.7 | 9.8486±0.0706 | 9.5740±0.1361 |
-|  | SwiGLU | 0.0182±0.0008 | 0.0144±0.0006 | 20.9 | 8.5458±0.0817 | 6.2811±0.2028 |
-| **Kuramoto-64** | ReLU | 186.7747±2.5028 | 10.6688±1.4531 | 94.3 | 39.1765±2.2247 | 27.9715±2.8399 |
-|  | GELU | 3.2497±0.4064 | 3.1903±0.4001 | 1.8 | 12.0207±0.0825 | 11.9496±0.0643 |
-|  | SiLU | 2.2618±0.0834 | 2.2146±0.0736 | 2.1 | 11.6913±0.1073 | 11.6352±0.0895 |
-|  | Mish | 2.4429±0.0922 | 2.3912±0.0883 | 2.1 | 11.9841±0.0239 | 11.8982±0.0326 |
-|  | Softplus | 3.8716±0.0707 | 3.8198±0.0695 | 1.3 | 12.4950±0.0709 | 12.4272±0.0590 |
-|  | SwiGLU | 236.0363±7.0771 | 47.0842±0.8463 | 80.1 | 68.2155±5.7656 | 64.4192±5.2922 |
-| **Nonlinear heat FEM** | ReLU | 0.0239±0.0007 | 0.0234±0.0007 | 2.1 | 0.0401±0.0011 | 0.0402±0.0011 |
-|  | GELU | 0.0448±0.0008 | 0.0436±0.0009 | 2.7 | 0.0647±0.0010 | 0.0643±0.0010 |
-|  | SiLU | 0.0418±0.0014 | 0.0406±0.0014 | 2.9 | 0.0624±0.0010 | 0.0620±0.0010 |
-|  | Mish | 0.0465±0.0019 | 0.0450±0.0018 | 3.2 | 0.0653±0.0009 | 0.0648±0.0009 |
-|  | Softplus | 0.0446±0.0006 | 0.0148±0.0005 | 66.8 | 0.0720±0.0005 | 0.1169±0.0033 |
-|  | SwiGLU | 0.0173±0.0010 | 0.0170±0.0010 | 1.7 | 0.0378±0.0009 | 0.0379±0.0009 |
+GA-NAR reduced test MSE in **all 18 comparisons** against baselines with the same activation. The largest reduction was **94.3%** for ReLU on Kuramoto-64. Physical residuals decreased in **15 of 18** comparisons.
 
-[Paper, page 10](https://github.com/Z-JangCC/GA-NAR/blob/Full/paper/GA-NAR.pdf#page=10) · [Seed-level MSE](evidence/activations.csv) · [Reported and replayed residuals](evidence/residuals.csv)
+MSE and residuals are reported as mean ± sample standard deviation over three paired seeds. **Bold** marks the lower mean for each metric. Compare residuals within each physical system.
 
-**Table 17. DeepONet, FNO and PINN comparisons on three physical systems.** Each entry reports mean standardized test MSE over three paired seeds. Matched random uses a random projector with the same adapter capacity. Gains measure the percentage reduction in mean MSE relative to each reference. **Bold** marks the lowest MSE in each row.
+<table>
+  <thead>
+    <tr><th rowspan="2">System</th><th rowspan="2">Activation</th><th colspan="3">Test MSE ↓ (×10⁻⁴)</th><th colspan="2">Physical residual ↓ (×10⁻³)</th></tr>
+    <tr><th>Baseline</th><th>GA-NAR</th><th>Reduction ↑</th><th>Baseline</th><th>GA-NAR</th></tr>
+  </thead>
+  <tbody>
+    <tr><th rowspan="6" align="left">IEEE-118</th><td>ReLU</td><td align="right">0.0259±0.0021</td><td align="right"><strong>0.0238±0.0018</strong></td><td align="right">8.1%</td><td align="right">8.0308±0.5511</td><td align="right"><strong>6.9492±0.3613</strong></td></tr>
+    <tr><td>GELU</td><td align="right">0.0399±0.0007</td><td align="right"><strong>0.0353±0.0007</strong></td><td align="right">11.5%</td><td align="right">10.6149±0.1277</td><td align="right"><strong>9.2665±0.1581</strong></td></tr>
+    <tr><td>SiLU</td><td align="right">0.0435±0.0012</td><td align="right"><strong>0.0381±0.0014</strong></td><td align="right">12.4%</td><td align="right">11.3935±0.2659</td><td align="right"><strong>9.7841±0.4621</strong></td></tr>
+    <tr><td>Mish</td><td align="right">0.0381±0.0013</td><td align="right"><strong>0.0337±0.0012</strong></td><td align="right">11.5%</td><td align="right">10.5189±0.2380</td><td align="right"><strong>8.9520±0.3089</strong></td></tr>
+    <tr><td>Softplus</td><td align="right">0.0471±0.0023</td><td align="right"><strong>0.0449±0.0024</strong></td><td align="right">4.7%</td><td align="right">9.8486±0.0706</td><td align="right"><strong>9.5740±0.1361</strong></td></tr>
+    <tr><td>SwiGLU</td><td align="right">0.0182±0.0008</td><td align="right"><strong>0.0144±0.0006</strong></td><td align="right">20.9%</td><td align="right">8.5458±0.0817</td><td align="right"><strong>6.2811±0.2028</strong></td></tr>
+    <tr><th rowspan="6" align="left">Kuramoto-64</th><td>ReLU</td><td align="right">186.7747±2.5028</td><td align="right"><strong>10.6688±1.4531</strong></td><td align="right">94.3%</td><td align="right">39.1765±2.2247</td><td align="right"><strong>27.9715±2.8399</strong></td></tr>
+    <tr><td>GELU</td><td align="right">3.2497±0.4064</td><td align="right"><strong>3.1903±0.4001</strong></td><td align="right">1.8%</td><td align="right">12.0207±0.0825</td><td align="right"><strong>11.9496±0.0643</strong></td></tr>
+    <tr><td>SiLU</td><td align="right">2.2618±0.0834</td><td align="right"><strong>2.2146±0.0736</strong></td><td align="right">2.1%</td><td align="right">11.6913±0.1073</td><td align="right"><strong>11.6352±0.0895</strong></td></tr>
+    <tr><td>Mish</td><td align="right">2.4429±0.0922</td><td align="right"><strong>2.3912±0.0883</strong></td><td align="right">2.1%</td><td align="right">11.9841±0.0239</td><td align="right"><strong>11.8982±0.0326</strong></td></tr>
+    <tr><td>Softplus</td><td align="right">3.8716±0.0707</td><td align="right"><strong>3.8198±0.0695</strong></td><td align="right">1.3%</td><td align="right">12.4950±0.0709</td><td align="right"><strong>12.4272±0.0590</strong></td></tr>
+    <tr><td>SwiGLU</td><td align="right">236.0363±7.0771</td><td align="right"><strong>47.0842±0.8463</strong></td><td align="right">80.1%</td><td align="right">68.2155±5.7656</td><td align="right"><strong>64.4192±5.2922</strong></td></tr>
+    <tr><th rowspan="6" align="left">Heat FEM</th><td>ReLU</td><td align="right">0.0239±0.0007</td><td align="right"><strong>0.0234±0.0007</strong></td><td align="right">2.1%</td><td align="right"><strong>0.0401±0.0011</strong></td><td align="right">0.0402±0.0011</td></tr>
+    <tr><td>GELU</td><td align="right">0.0448±0.0008</td><td align="right"><strong>0.0436±0.0009</strong></td><td align="right">2.7%</td><td align="right">0.0647±0.0010</td><td align="right"><strong>0.0643±0.0010</strong></td></tr>
+    <tr><td>SiLU</td><td align="right">0.0418±0.0014</td><td align="right"><strong>0.0406±0.0014</strong></td><td align="right">2.9%</td><td align="right">0.0624±0.0010</td><td align="right"><strong>0.0620±0.0010</strong></td></tr>
+    <tr><td>Mish</td><td align="right">0.0465±0.0019</td><td align="right"><strong>0.0450±0.0018</strong></td><td align="right">3.2%</td><td align="right">0.0653±0.0009</td><td align="right"><strong>0.0648±0.0009</strong></td></tr>
+    <tr><td>Softplus</td><td align="right">0.0446±0.0006</td><td align="right"><strong>0.0148±0.0005</strong></td><td align="right">66.8%</td><td align="right"><strong>0.0720±0.0005</strong></td><td align="right">0.1169±0.0033</td></tr>
+    <tr><td>SwiGLU</td><td align="right">0.0173±0.0010</td><td align="right"><strong>0.0170±0.0010</strong></td><td align="right">1.7%</td><td align="right"><strong>0.0378±0.0009</strong></td><td align="right">0.0379±0.0009</td></tr>
+  </tbody>
+</table>
 
-| System | Backbone | Original | +GA-NAR | Matched random | Gain vs orig. | Gain vs rand. |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| IEEE-118 | DeepONet | 1.162093e-05 | **1.150771e-05** | 1.161483e-05 | +0.97% | +0.92% |
-| IEEE-118 | FNO-1D | 1.053946e-05 | **9.005099e-06** | 9.023167e-06 | +14.56% | +0.20% |
-| IEEE-118 | PINN | 9.877070e-05 | **9.669337e-05** | 9.875704e-05 | +2.10% | +2.09% |
-| Kuramoto-64 | DeepONet | 1.767051e-02 | **1.678558e-02** | 1.767168e-02 | +5.01% | +5.01% |
-| Kuramoto-64 | FNO-1D | 7.215122e-03 | 7.161206e-03 | **7.159552e-03** | +0.75% | -0.02% |
-| Kuramoto-64 | PINN | 1.737157e-03 | **1.088454e-03** | 1.089321e-03 | +37.34% | +0.08% |
-| Heat FEM | DeepONet | 4.300818e-06 | **4.298852e-06** | 4.299606e-06 | +0.05% | +0.02% |
-| Heat FEM | FNO-2D | 3.459924e-06 | **3.273480e-06** | 3.321364e-06 | +5.39% | +1.44% |
-| Heat FEM | PINN | 1.865184e-04 | **1.315994e-04** | 1.421128e-04 | +29.44% | +7.40% |
+[Results by seed](evidence/activations.csv) · [Reported and replayed residuals](evidence/residuals.csv) · [Evaluation protocol](https://github.com/Z-JangCC/GA-NAR/tree/Full#interpretation)
 
-GA-NAR reduced mean MSE relative to the original backbone in all nine comparisons and outperformed the matched random control in eight. On Kuramoto-64 with FNO-1D, the random control achieved a slightly lower MSE.
+### Neural operators and physics-informed networks
 
-[Paper, page 57](https://github.com/Z-JangCC/GA-NAR/blob/Full/paper/GA-NAR.pdf#page=57) · [Seed-level results](evidence/operators.csv)
+Across DeepONet, FNO and PINN, GA-NAR lowered mean test MSE in **9 of 9** comparisons with the original backbone and **8 of 9** with an equally sized adapter using a random projector.
+
+**Bold** marks the lowest mean MSE across three paired seeds. Each percentage gives the reduction relative to the named reference. A negative value favors the reference.
+
+<table>
+  <thead>
+    <tr><th rowspan="2">System</th><th rowspan="2">Backbone</th><th colspan="3">Test MSE ↓</th><th colspan="2">MSE reduction ↑</th></tr>
+    <tr><th>Original</th><th>+GA-NAR</th><th>Random</th><th>vs. original</th><th>vs. random</th></tr>
+  </thead>
+  <tbody>
+    <tr><th rowspan="3" align="left">IEEE-118</th><td>DeepONet</td><td align="right">1.162093e-5</td><td align="right"><strong>1.150771e-5</strong></td><td align="right">1.161483e-5</td><td align="right">+0.97%</td><td align="right">+0.92%</td></tr>
+    <tr><td>FNO-1D</td><td align="right">1.053946e-5</td><td align="right"><strong>9.005099e-6</strong></td><td align="right">9.023167e-6</td><td align="right">+14.56%</td><td align="right">+0.20%</td></tr>
+    <tr><td>PINN</td><td align="right">9.877070e-5</td><td align="right"><strong>9.669337e-5</strong></td><td align="right">9.875704e-5</td><td align="right">+2.10%</td><td align="right">+2.09%</td></tr>
+    <tr><th rowspan="3" align="left">Kuramoto-64</th><td>DeepONet</td><td align="right">1.767051e-2</td><td align="right"><strong>1.678558e-2</strong></td><td align="right">1.767168e-2</td><td align="right">+5.01%</td><td align="right">+5.01%</td></tr>
+    <tr><td>FNO-1D</td><td align="right">7.215122e-3</td><td align="right">7.161206e-3</td><td align="right"><strong>7.159552e-3</strong></td><td align="right">+0.75%</td><td align="right">-0.02%</td></tr>
+    <tr><td>PINN</td><td align="right">1.737157e-3</td><td align="right"><strong>1.088454e-3</strong></td><td align="right">1.089321e-3</td><td align="right">+37.34%</td><td align="right">+0.08%</td></tr>
+    <tr><th rowspan="3" align="left">Heat FEM</th><td>DeepONet</td><td align="right">4.300818e-6</td><td align="right"><strong>4.298852e-6</strong></td><td align="right">4.299606e-6</td><td align="right">+0.05%</td><td align="right">+0.02%</td></tr>
+    <tr><td>FNO-2D</td><td align="right">3.459924e-6</td><td align="right"><strong>3.273480e-6</strong></td><td align="right">3.321364e-6</td><td align="right">+5.39%</td><td align="right">+1.44%</td></tr>
+    <tr><td>PINN</td><td align="right">1.865184e-4</td><td align="right"><strong>1.315994e-4</strong></td><td align="right">1.421128e-4</td><td align="right">+29.44%</td><td align="right">+7.40%</td></tr>
+  </tbody>
+</table>
+
+[Results by seed](evidence/operators.csv) · [Checkpoints and evaluation data](https://github.com/Z-JangCC/GA-NAR/tree/Full#data-retrieval)
 
 ## Quick start
 
@@ -204,7 +222,7 @@ ga-nar predict --checkpoint runs/kuramoto/model.pt --input inputs.npy --output s
 
 ## Reproducibility
 
-Run [reproduce.py](reproduce.py) to aggregate the [published records](evidence/) offline. The report includes seed statistics, paired comparisons and both recorded and recomputed residuals for Table 3.
+Run [reproduce.py](reproduce.py) to aggregate the [published records](evidence/) offline. The report includes seed statistics, paired comparisons and both recorded and recomputed residuals for the activation benchmarks.
 
 ```bash
 python reproduce.py > statistics.json
@@ -212,7 +230,7 @@ python -m pip install -e '.[test]'
 python -m pytest -q
 ```
 
-The [Full archive](https://github.com/Z-JangCC/GA-NAR/tree/Full) provides the original checkpoints, physical measurements and figure scripts. To replay the geometry controls in Table 11, run the following commands in a separate environment.
+The [Full archive](https://github.com/Z-JangCC/GA-NAR/tree/Full) provides the original checkpoints, physical measurements and figure scripts. To replay the physical, random and uniform geometry controls, run the following commands in a separate environment.
 
 ```bash
 git clone --depth 1 --branch Full https://github.com/Z-JangCC/GA-NAR.git archive
@@ -221,4 +239,4 @@ python -m pip install -e ./ganar_reproducibility matplotlib pypdf pymupdf pillow
 python replay.py controls
 ```
 
-See the [evidence map](https://github.com/Z-JangCC/GA-NAR/tree/Full#evidence-map) for each study and its hardware requirements. The [Table 3 audit](https://github.com/Z-JangCC/GA-NAR/tree/Full#interpretation) explains how the archived anchor correction differs from the layer-wise adapter.
+See the [evidence map](https://github.com/Z-JangCC/GA-NAR/tree/Full#evidence-map) for each study and its hardware requirements. The [activation benchmark audit](https://github.com/Z-JangCC/GA-NAR/tree/Full#interpretation) explains how the archived anchor correction differs from the layer-wise adapter.
