@@ -110,46 +110,9 @@ d_\ell=\left[\mathrm{SiLU}(u_\ell+\delta_\ell)-\mathrm{SiLU}(u_\ell)\right]\odot
 
 ## Benchmark results
 
-**[Table 3](https://github.com/Z-JangCC/GA-NAR/blob/Full/paper/GA-NAR.pdf#page=10). Paired end-to-end evaluation.** GA-NAR lowered mean standardized test MSE in all 18 comparisons and reduced the reported physical residual in 15 of 18. Each baseline uses the same activation as its GA-NAR counterpart.
+[![Table 3. Paired end-to-end results for six activations on IEEE-118, Kuramoto-64 and nonlinear heat FEM. Mean standardized MSE decreases in all 18 comparisons.](docs/figures/table-3.png)](docs/figures/table-3.png)
 
-Values are mean ± sample SD over three paired seeds. **MSE × 10⁻⁴** and **residual × 10⁻³** follow the paper's units. Both reductions use the activation-matched baseline. We compute **Residual reduction** (%) as $100(1-r_{\mathrm{GA-NAR}}/r_{\mathrm{base}})$ using the unrounded [reported means](evidence/residuals.csv). Negative values indicate a higher residual.
-
-### IEEE-118 AC power flow
-
-| Activation | Baseline MSE ↓ | GA-NAR MSE ↓ | MSE reduction ↑ | Baseline residual ↓ | GA-NAR residual ↓ | Residual reduction ↑ |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| ReLU | 0.0259 ± 0.0021 | 0.0238 ± 0.0018 | 8.1% | 8.0308 ± 0.5511 | 6.9492 ± 0.3613 | 13.47% |
-| GELU | 0.0399 ± 0.0007 | 0.0353 ± 0.0007 | 11.5% | 10.6149 ± 0.1277 | 9.2665 ± 0.1581 | 12.70% |
-| SiLU | 0.0435 ± 0.0012 | 0.0381 ± 0.0014 | 12.4% | 11.3935 ± 0.2659 | 9.7841 ± 0.4621 | 14.13% |
-| Mish | 0.0381 ± 0.0013 | 0.0337 ± 0.0012 | 11.5% | 10.5189 ± 0.2380 | 8.9520 ± 0.3089 | 14.90% |
-| Softplus | 0.0471 ± 0.0023 | 0.0449 ± 0.0024 | 4.7% | 9.8486 ± 0.0706 | 9.5740 ± 0.1361 | 2.79% |
-| SwiGLU | 0.0182 ± 0.0008 | 0.0144 ± 0.0006 | 20.9% | 8.5458 ± 0.0817 | 6.2811 ± 0.2028 | 26.50% |
-
-### Kuramoto-64
-
-| Activation | Baseline MSE ↓ | GA-NAR MSE ↓ | MSE reduction ↑ | Baseline residual ↓ | GA-NAR residual ↓ | Residual reduction ↑ |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| ReLU | 186.7747 ± 2.5028 | 10.6688 ± 1.4531 | 94.3% | 39.1765 ± 2.2247 | 27.9715 ± 2.8399 | 28.60% |
-| GELU | 3.2497 ± 0.4064 | 3.1903 ± 0.4001 | 1.8% | 12.0207 ± 0.0825 | 11.9496 ± 0.0643 | 0.59% |
-| SiLU | 2.2618 ± 0.0834 | 2.2146 ± 0.0736 | 2.1% | 11.6913 ± 0.1073 | 11.6352 ± 0.0895 | 0.48% |
-| Mish | 2.4429 ± 0.0922 | 2.3912 ± 0.0883 | 2.1% | 11.9841 ± 0.0239 | 11.8982 ± 0.0326 | 0.72% |
-| Softplus | 3.8716 ± 0.0707 | 3.8198 ± 0.0695 | 1.3% | 12.4950 ± 0.0709 | 12.4272 ± 0.0590 | 0.54% |
-| SwiGLU | 236.0363 ± 7.0771 | 47.0842 ± 0.8463 | 80.1% | 68.2155 ± 5.7656 | 64.4192 ± 5.2922 | 5.57% |
-
-### Nonlinear heat FEM
-
-| Activation | Baseline MSE ↓ | GA-NAR MSE ↓ | MSE reduction ↑ | Baseline residual ↓ | GA-NAR residual ↓ | Residual reduction ↑ |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| ReLU | 0.0239 ± 0.0007 | 0.0234 ± 0.0007 | 2.1% | 0.0401 ± 0.0011 | 0.0402 ± 0.0011 | −0.17% |
-| GELU | 0.0448 ± 0.0008 | 0.0436 ± 0.0009 | 2.7% | 0.0647 ± 0.0010 | 0.0643 ± 0.0010 | 0.54% |
-| SiLU | 0.0418 ± 0.0014 | 0.0406 ± 0.0014 | 2.9% | 0.0624 ± 0.0010 | 0.0620 ± 0.0010 | 0.54% |
-| Mish | 0.0465 ± 0.0019 | 0.0450 ± 0.0018 | 3.2% | 0.0653 ± 0.0009 | 0.0648 ± 0.0009 | 0.70% |
-| Softplus | 0.0446 ± 0.0006 | 0.0148 ± 0.0005 | 66.8% | 0.0720 ± 0.0005 | 0.1169 ± 0.0033 | −62.39% |
-| SwiGLU | 0.0173 ± 0.0010 | 0.0170 ± 0.0010 | 1.7% | 0.0378 ± 0.0009 | 0.0379 ± 0.0009 | −0.24% |
-
-[Seed-level MSE](evidence/activations.csv) · [Residual audit](https://github.com/Z-JangCC/GA-NAR/tree/Full#interpretation)
-
-The tables use the original Table 3 residuals. Independent replay reverses the direction of the residual comparison for Heat FEM with ReLU and Softplus. The linked audit reports both sets of values.
+[Paper, page 10](https://github.com/Z-JangCC/GA-NAR/blob/Full/paper/GA-NAR.pdf#page=10) · [Seed-level MSE](evidence/activations.csv) · [Reported and replayed residuals](evidence/residuals.csv)
 
 ## Quick start
 
