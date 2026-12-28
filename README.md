@@ -4,33 +4,26 @@
 
 [Paper](https://github.com/Z-JangCC/GA-NAR/blob/Full/paper/GA-NAR.pdf) · [Results](#benchmark-results) · [Quick start](#quick-start) · [Reproducibility](#reproducibility) · [Data and checkpoints](https://github.com/Z-JangCC/GA-NAR/tree/Full#data-retrieval)
 
-GA-NAR is a PyTorch library for predicting the equilibrium state of a physical system from its parameters. It learns how strongly to shift each nonlinear layer for a given input. Physical Jacobian measurements guide training. At inference, the network predicts the shifts from the input alone.
-
-## Overview
-
-A power grid can operate at two points with nearly identical voltage magnitudes yet respond differently to a change in load. GA-NAR uses this variation in sensitivity to guide a neural surrogate.
-
-- **Nonlinear Response Geometry Decomposition (NRGD)** identifies input directions along which sensitivity changes most consistently. It also measures the strength and directional distribution of that change at each operating point.
-- **Geometry-Adaptive Nonlinear Representation (GANR)** encodes the dominant and complementary directions separately. A shared controller mixes the two representations and distributes their contribution across the residual blocks.
+GA-NAR is a PyTorch library for learning equilibrium states of implicit physical systems. It uses physical sensitivities during training to learn input-dependent preactivation shifts. Inference requires only the system parameters.
 
 <p align="center">
   <a href="docs/figures/architecture.png"><img src="docs/figures/architecture.png" width="960" alt="NRGD supplies a projector and training targets to GANR, which shifts the preactivations of the residual backbone."></a>
 </p>
 
-**GA-NAR architecture.** Dashed arrows show the physical measurements used during training. Solid arrows trace the prediction path, including the fixed projector and the learned controller.
+**GA-NAR architecture.** Solid arrows denote the forward pass. Dashed arrows denote training-only inputs.
 
 ## Method
 
-### Nonlinear response geometry
+### Nonlinear Response Geometry Decomposition (NRGD)
 
-Let $q$ denote physical parameters and $z$ the state satisfying $\mathcal F(z,q)=0$. In coordinates standardized using training data, the local solution map is $y=G(x)$. Its Jacobian describes the sensitivity of the state to changes in the input. NRGD measures how this Jacobian varies over a finite step $h$ along a unit direction $n$.
+For a physical system $\mathcal F(z,q)=0$, let $y=G(x)$ map standardized parameters to standardized states. NRGD measures the change in the solution Jacobian along a unit direction $n$ at scale $h$.
 
 ```math
 \Delta_G^h(x,n)=\frac{J_G(x+hn)-J_G(x-hn)}{2h},
 \qquad r_G^h(x,n)=\|\Delta_G^h(x,n)\|_F^2.
 ```
 
-[The geometry estimator](src/ga_nar/geometry.py) uses random sign vectors $v_k$ to estimate this response from Jacobian-vector products. It weights each sampled direction $s_{ij}$ by its response at training center $x_i$.
+[NRGD](src/ga_nar/geometry.py) estimates directional responses using $K_H$ random sign probes $v_k$ per direction. It aggregates $K_S$ directions per center over $N_G$ training centers.
 
 ```math
 \begin{aligned}
@@ -40,7 +33,7 @@ Let $q$ denote physical parameters and $z$ the state satisfying $\mathcal F(z,q)
 \end{aligned}
 ```
 
-Here $N_G$ counts training centers, $K_S$ counts directions per center and $K_H$ counts probes per direction. The estimator normalizes the moment by its trace, applies the spherical backprojection and projects the eigenvalues onto the probability simplex. For input dimension $d$, the leading eigenvectors form the **Dominant Nonlinear-Response Subspace**. By default, $R$ is the smallest rank that captures at least 90% of the projected spectral mass.
+In $d$ input dimensions, spherical backprojection followed by eigenvalue projection onto the probability simplex yields $\widehat M_G$. The default rank $R$ retains at least 90% of its spectral mass.
 
 ```math
 \widehat M_G=\Pi_{\Delta_+}\left(
@@ -48,7 +41,7 @@ Here $N_G$ counts training centers, $K_S$ counts directions per center and $K_H$
 \right),\qquad P_R=U_{1:R}U_{1:R}^{\top}.
 ```
 
-The projector is shared across inputs. Two local targets describe what changes with the operating point. **Intensity** compares the total response $\tau_G$ with its training mean $\bar\tau$. **Allocation** gives the shares of the dimension-corrected response totals in the two subspaces.
+The dominant subspace projector $P_R$ is fixed across inputs. Local intensity compares total response $\tau_G$ with its training mean $\bar\tau$. Local allocation splits the response between the dominant subspace and its complement using dimension-corrected totals.
 
 ```math
 \rho_G^\star(x)=\frac{\tau_G(x)}{\tau_G(x)+\bar\tau},
@@ -61,11 +54,11 @@ The projector is shared across inputs. Two local targets describe what changes w
   <a href="docs/figures/response-geometry.png"><img src="docs/figures/response-geometry.png" width="720" alt="Six panels show a coupled state surface, directional probes, Jacobian variation, local intensity, subspace allocation and responses at three operating points."></a>
 </p>
 
-**Response geometry of a synthetic implicit system.** The fourth state varies even with the fourth input fixed at zero. The bands of high intensity have a different spatial pattern from the regions where the dominant subspace accounts for most of the response.
+**Synthetic implicit system.** Parameter coupling changes $z_4$ even at $q_4=0$. The intensity and allocation maps peak in different regions.
 
-### Layer-wise modulation
+### Geometry-Adaptive Nonlinear Representation (GANR)
 
-[GANR](src/ga_nar/model.py) encodes both components of the standardized input. The controller reads the input and both codes once per sample. It predicts an intensity $\rho$, two branch weights $\pi$ and a distribution $\beta$ over the four blocks.
+[GANR](src/ga_nar/model.py) encodes the two subspaces separately. A shared controller predicts intensity $\rho$, branch weights $\pi$ and depth weights $\beta$ from the input and both codes.
 
 ```math
 e_R=E_R(P_Rx),\qquad e_\perp=E_\perp((I_d-P_R)x),
@@ -95,7 +88,7 @@ d_\ell=\left[\mathrm{SiLU}(u_\ell+\delta_\ell)-\mathrm{SiLU}(u_\ell)\right]\odot
   <a href="docs/figures/swiglu.png"><img src="docs/figures/swiglu.png" width="850" alt="Four IEEE-118 residual blocks with signed SwiGLU output changes in blue and RMS magnitudes in red."></a>
 </p>
 
-**SwiGLU on IEEE-118.** Each blue hexagon counts validation samples and gate coordinates with similar preactivations and signed changes. The red curve shows the RMS change within each preactivation bin. In block 3, the curve rises sharply near zero, where the blue distribution spreads in both directions. The vertical scales differ across blocks.
+**SwiGLU on IEEE-118.** Blue hexagons show the density of signed output changes across validation samples and gate coordinates. Red curves show RMS change by preactivation bin. Vertical scales vary by block.
 
 ### Training objective
 
@@ -112,9 +105,9 @@ d_\ell=\left[\mathrm{SiLU}(u_\ell+\delta_\ell)-\mathrm{SiLU}(u_\ell)\right]\odot
 
 ### Activation benchmarks
 
-GA-NAR reduced test MSE in **all 18 comparisons** against baselines with the same activation. The largest reduction was **94.3%** for ReLU on Kuramoto-64. Physical residuals decreased in **15 of 18** comparisons.
+The archived paired models reduced test MSE in all 18 comparisons, with the largest reduction on Kuramoto-64 using ReLU (94.3%). Reported physical residuals decreased in 15 comparisons.
 
-MSE and residuals are reported as mean ± sample standard deviation over three paired seeds. **Bold** marks the lower mean for each metric. Compare residuals within each physical system.
+Values are mean ± sample SD over three paired seeds. Residual scales are system-specific.
 
 <table>
   <thead>
@@ -143,13 +136,15 @@ MSE and residuals are reported as mean ± sample standard deviation over three p
   </tbody>
 </table>
 
-[Results by seed](evidence/activations.csv) · [Reported and replayed residuals](evidence/residuals.csv) · [Evaluation protocol](https://github.com/Z-JangCC/GA-NAR/tree/Full#interpretation)
+The [archived models](https://github.com/Z-JangCC/GA-NAR/tree/Full#interpretation) used an anchor correction. The Python package implements the layer-wise preactivation adapter.
+
+[Results by seed](evidence/activations.csv) · [Reported and replayed residuals](evidence/residuals.csv)
 
 ### Neural operators and physics-informed networks
 
-Across DeepONet, FNO and PINN, GA-NAR lowered mean test MSE in **9 of 9** comparisons with the original backbone and **8 of 9** with an equally sized adapter using a random projector.
+GA-NAR reduced mean test MSE in all nine comparisons with the original backbone and in eight of nine comparisons with the equal-capacity random-projector control.
 
-**Bold** marks the lowest mean MSE across three paired seeds. Each percentage gives the reduction relative to the named reference. A negative value favors the reference.
+Results are averaged over three paired seeds.
 
 <table>
   <thead>
@@ -173,7 +168,7 @@ Across DeepONet, FNO and PINN, GA-NAR lowered mean test MSE in **9 of 9** compar
 
 ## Quick start
 
-Use Python 3.10 or later. The CPU example builds the geometry of a coupled quadratic map, trains a four-block surrogate and reports held-out RMSE in the original state units. It generates its own data.
+Requires Python 3.10 or later. The [CPU example](example.py) generates a coupled quadratic dataset, trains a four-block surrogate and reports test RMSE in physical units.
 
 ```bash
 git clone --depth 1 --branch release https://github.com/Z-JangCC/GA-NAR.git
@@ -184,7 +179,7 @@ python example.py
 
 ### Using your own system
 
-To integrate your own solver, provide training centers and a function returning the solution Jacobian applied to a vector, both in standardized coordinates. [The example](example.py) shows how to account for the input and state scales.
+Supply standardized training centers and a Jacobian-vector product function, `jvp(point, vector)`, in standardized coordinates.
 
 ```python
 from ga_nar import GeometryAdaptiveSurrogate, build_response_geometry
@@ -196,11 +191,11 @@ model = GeometryAdaptiveSurrogate(
 prediction, controls = model(x, return_aux=True)
 ```
 
-Use a two-dimensional float32 tensor for `x`. Inspect `controls["rho"]`, `controls["pi"]` and `controls["beta"]` to see the predicted intensity, branch weights and depth weights for each sample.
+`x` is a float32 tensor of shape `(batch_size, input_dim)`. The returned controls are `rho` (intensity), `pi` (subspace weights) and `beta` (depth weights).
 
 ## Physical benchmarks
 
-Download one system with curl and run a short training job. The downloader checks each file against the SHA-256 of the archived benchmark.
+[benchmark.py](benchmark.py) downloads the selected system with curl and verifies SHA-256 checksums.
 
 ```bash
 python benchmark.py kuramoto64
@@ -214,7 +209,7 @@ ga-nar evaluate --checkpoint runs/kuramoto/model.pt
 | Coupled oscillators | `kuramoto64` |
 | Nonlinear heat conduction | `nonlinear_heat_fem` |
 
-Choose `relu`, `gelu`, `silu`, `mish`, `softplus` or `swiglu`. For inference, supply an unstandardized NumPy array of shape `(samples, input_dim)`. The checkpoint stores the normalization and projector.
+Supported activations include `relu`, `gelu`, `silu`, `mish`, `softplus` and `swiglu`. The checkpoint includes the normalization statistics and projector. Prediction takes an unstandardized NumPy array of shape `(samples, input_dim)`.
 
 ```bash
 ga-nar predict --checkpoint runs/kuramoto/model.pt --input inputs.npy --output states.npy
@@ -222,7 +217,9 @@ ga-nar predict --checkpoint runs/kuramoto/model.pt --input inputs.npy --output s
 
 ## Reproducibility
 
-Run [reproduce.py](reproduce.py) to aggregate the [published records](evidence/) offline. The report includes seed statistics, paired comparisons and both recorded and recomputed residuals for the activation benchmarks.
+### Offline evaluation
+
+[reproduce.py](reproduce.py) computes benchmark statistics from the [bundled records](evidence/).
 
 ```bash
 python reproduce.py > statistics.json
@@ -230,7 +227,9 @@ python -m pip install -e '.[test]'
 python -m pytest -q
 ```
 
-The [Full archive](https://github.com/Z-JangCC/GA-NAR/tree/Full) provides the original checkpoints, physical measurements and figure scripts. To replay the physical, random and uniform geometry controls, run the following commands in a separate environment.
+### Physical geometry controls
+
+Use a separate environment for the [Full archive](https://github.com/Z-JangCC/GA-NAR/tree/Full).
 
 ```bash
 git clone --depth 1 --branch Full https://github.com/Z-JangCC/GA-NAR.git archive
@@ -239,4 +238,4 @@ python -m pip install -e ./ganar_reproducibility matplotlib pypdf pymupdf pillow
 python replay.py controls
 ```
 
-See the [evidence map](https://github.com/Z-JangCC/GA-NAR/tree/Full#evidence-map) for each study and its hardware requirements. The [activation benchmark audit](https://github.com/Z-JangCC/GA-NAR/tree/Full#interpretation) explains how the archived anchor correction differs from the layer-wise adapter.
+[Experiment index and hardware requirements](https://github.com/Z-JangCC/GA-NAR/tree/Full#evidence-map)
