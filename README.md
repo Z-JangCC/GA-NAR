@@ -98,10 +98,10 @@ python -m pip install -e '.[test]'
 python -m pytest -q
 ```
 
-The [compact records](evidence/) support offline aggregation across the paper. For raw vectors, model replay and figure generation, retrieve the matching archive on demand. For example, the following checks the physical geometry controls in Table 11.
+The [compact records](evidence/) support offline aggregation across the paper. The report includes both the historical and replayed residuals for Table 3. For raw vectors, model replay and figure generation, retrieve the matching archive on demand. For example, the following checks the physical geometry controls in Table 11.
 
 ```bash
-git clone --depth 1 --branch response-data https://github.com/Z-JangCC/GA-NAR.git archive
+git clone --depth 1 --branch Full https://github.com/Z-JangCC/GA-NAR.git archive
 cd archive
 python -m pip install -e ./ganar_reproducibility matplotlib pypdf pymupdf pillow psutil pytest reportlab
 python replay.py controls
