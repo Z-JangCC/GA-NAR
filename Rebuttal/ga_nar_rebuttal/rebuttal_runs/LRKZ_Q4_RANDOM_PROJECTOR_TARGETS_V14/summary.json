@@ -1,0 +1,42 @@
+{
+  "status": "LRKZ_Q4_V14_RANDOM_PROJECTOR_EXACT_TARGETS_EXPLORATORY",
+  "model_seeds": [
+    0,
+    1,
+    2
+  ],
+  "random_projector_seeds": [
+    202611080,
+    202611081,
+    202611082
+  ],
+  "centers": 1024,
+  "rank": 5,
+  "mean_pi_dominant_by_seed": [
+    0.05436094226425836,
+    0.03482138752729717,
+    0.06535425814452976
+  ],
+  "sample_sd_pi_dominant_by_seed": [
+    0.0007890340227371693,
+    0.0006251926001508312,
+    0.0002224758401113756
+  ],
+  "max_relative_total_trace_difference_from_physical_basis": 8.019076072639338e-08,
+  "mean_relative_total_trace_difference_from_physical_basis": 3.5193079090002927e-08,
+  "max_center_physical_residual": 9.978682551674955e-13,
+  "physical_response_wall_sec": 233.99848671630025,
+  "test_data_used": false,
+  "appendix_j_certified": false,
+  "source_hashes": {
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "physical_targets": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+    "physical_response_bank": "d35c963178ea6e3a6cee2a06cfd2cab3809fbc1fcbc84fe085bae9f26573371e",
+    "physical_target_verification": "6d362e26cb6c58d6adc213c6d699bb43fda4de1de27b61f5eff16078abf8be9b",
+    "config": "1b4d0bea4fec571156b735b2c58770f5694652de0e278b5feaf0de7913b27b2d",
+    "targets": "74bc70ca0bdd9ea4ae30688a008c7eb3bd7cd5e80385266bd055215d61a98565",
+    "scoring_code": "80582a170c60980ebb6267146e975f593781a0ed979af14f3e6825fe3553c9d2",
+    "code": "af85f5a4e5c472c1b1b152d4ca28ab802798e721dfd8cc686c28064858e69803"
+  },
+  "scope": "Three prespecified rank-5 random orthogonal projectors; local pi is recomputed from real exact traces on the same train-only centers. The physical rho target is held identical. Revised estimator and failed original gate make this exploratory."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "GYPJ_IEEE_STABLE_RANK4_V25_TARGET_BANK_READY",
+  "slot": "physical",
+  "centers": 1024,
+  "rank": 4,
+  "response_calls": 101376,
+  "max_center_residual": 9.978682551674955e-13,
+  "max_relative_total_trace_error": 6.494662286087217e-08,
+  "rho_mean": 0.49857210502980986,
+  "pi_dominant_mean": 0.8275417004651661,
+  "pi_dominant_sample_sd": 0.009327028842641884,
+  "wall_sec": 157.71552898176014,
+  "test_data_used": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "6cfb1b8d103105839dc8eb8c6be3c0b555706f4926f5d2080b5cdaea46d64b59",
+    "targets": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+    "builder": "71a721ccdb01bc1a8a618edfae77d087e02deebb926e127052fe9defad578ca1"
+  }
+}

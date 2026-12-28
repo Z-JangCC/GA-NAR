@@ -1,0 +1,19 @@
+{
+  "status": "PRESPECIFIED_GYPJ_PINN_V57_BEFORE_NEW_HOLDOUT_GENERATION",
+  "system": "ieee118_acpf",
+  "network_family": "independent_Tanh_PINN",
+  "seed": 2026114057,
+  "count": 1000,
+  "sampler": "scale ~ Uniform(0.85,1.15); q=scale*(1+Uniform(-0.05,0.05)^99); real AC power-flow solve",
+  "physical_label_residual_max": 1e-8,
+  "trained_seeds": [0, 1, 2],
+  "variants": ["original", "physical_exact5", "random_exact5", "capacity_matched_no_geometry"],
+  "primary_endpoint": "mean standardized holdout MSE and per-seed paired differences",
+  "prospective_complete_capacity_rule": "Physical mean MSE below original, rank-matched random and equal-parameter no-geometry, with at least 2/3 paired wins against each; all outcomes reported.",
+  "secondary_endpoint": "mean raw physical equation residual and paired wins for every comparator",
+  "all_arms_and_seeds_required": true,
+  "model_retraining_or_reselection": false,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_final_method_or_appendix_j_certified": false,
+  "scope": "Third independent input holdout of the same three trained PINN seeds. Does not change previous V22/V23 outcomes or certify the submitted rank-10 method."
+}

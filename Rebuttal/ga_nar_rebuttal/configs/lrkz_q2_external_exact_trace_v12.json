@@ -1,0 +1,23 @@
+{
+  "protocol_id": "LRKZ_Q2_IEEE_EXTERNAL_EXACT_TRACE_V12",
+  "status": "LOCKED_BEFORE_EXTERNAL_GEOMETRY_TARGETS",
+  "external_labels": "rebuttal_runs/G1_REVISED_HOLDOUT_V10/labels.npz",
+  "external_quality": "audits/g1_ieee_holdout_v10_quality.json",
+  "original_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "train_targets": "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz",
+  "train_response_bank": "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/response_bank.npz",
+  "model_protocol": "G1_REVISED_EXACT_TRACE_V9",
+  "model_variants": ["revised_no_aux", "revised_rho_pi_aux"],
+  "model_seeds": [0, 1, 2],
+  "center_count": 512,
+  "center_namespace": "LRKZ_Q2_EXTERNAL_EXACT_TRACE_V12_INPUTS",
+  "rank": 5,
+  "scale": 0.02,
+  "directions_per_center": 99,
+  "parameter_trace_probes": 99,
+  "rho_normalizer_source": "frozen_train_targets_v8",
+  "workers": 32,
+  "model_training_or_selection_uses_these_geometry_targets": false,
+  "appendix_j_certificate": false,
+  "external_inputs_previously_used_for_v10_model_evaluation": true
+}

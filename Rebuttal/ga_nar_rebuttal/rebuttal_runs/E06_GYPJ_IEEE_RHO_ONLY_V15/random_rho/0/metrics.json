@@ -1,0 +1,17 @@
+{
+  "status": "E06_IEEE_LOWLABEL_JOINT_OPERATOR_TRAINED_HOLDOUT_UNREAD",
+  "mode": "random_rho",
+  "seed": 0,
+  "best_validation_mse": 1.1327771176183887e-05,
+  "best_epoch": 1996,
+  "epochs_completed": 2000,
+  "training_wall_sec": 241.81935589015484,
+  "supervised_train_count": 2000,
+  "geometry_center_count": 1024,
+  "trainable_parameters": 406917,
+  "manifest_sha256": "42290524d6b266cc05ae14282e84de2450a5aa0cec26be98b6f74b483995bad8",
+  "checkpoint_sha256": "4076ead7fccc98e3d327a11aa6471e4adb9e5c3824fe18f65c1fbf865757397a",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "Prospective exploratory data-efficiency test of a common strong DeepONet architecture. Physical geometry targets use additional train-only solver information and their offline cost must be disclosed."
+}

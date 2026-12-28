@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_Q2_SHARED_PROBE_DESCRIPTOR_64_V2",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "bank_seeds": [101, 202, 303],
+  "probe_count": 64,
+  "probe_seed": 20261112,
+  "probe_scale": 0.02,
+  "response_directions": 8,
+  "allocation_directions": 8,
+  "hutchinson_probes": 8,
+  "train_only": true,
+  "exclude_all_training_centers": true,
+  "test_used_for_selection": false,
+  "scope": "Expanded 64-input common train-side diagnostic disjoint from all three independent center banks; no model training or test-time Jacobian access"
+}

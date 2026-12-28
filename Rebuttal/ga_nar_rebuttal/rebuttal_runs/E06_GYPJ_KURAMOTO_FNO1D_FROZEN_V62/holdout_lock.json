@@ -1,0 +1,62 @@
+{
+  "status": "LOCKED_GYPJ_V62_ALL_FNO1D_MODELS_HOLDOUT_UNREAD",
+  "records": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "checkpoint_sha256": "6bf5e00fa9c96d834d6e29e2223c3742234fcb6c90f94e6171b9d65904e7a937",
+      "backbone_sha256": "0472243062940d24c03bd96cd85d3375e86b835be70e710b04172b2288f32261"
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "checkpoint_sha256": "354de22535dee2a9a72090800bbd6182d78c1232e476c1e187f648146578ef41",
+      "best_epoch": 359
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "checkpoint_sha256": "a6ea6ae729d668a71465e5070e0c95d3424907b68b00599b7017a6fd3490934f",
+      "best_epoch": 33
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "checkpoint_sha256": "7ccf14088f6507e9cabd36a74ab6ca75ee52a8f86e72ae0b5a4de635bbd35902",
+      "backbone_sha256": "4d2e9a8ec0de07a0ab422c73f000749b182edcb1250bdd8b909c44ea9d8df8b9"
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "checkpoint_sha256": "e8d10f9e0d0ba950225efed12e8abf8d47f96d77483fa8343ebc7c73ebc8de88",
+      "best_epoch": 379
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "checkpoint_sha256": "3b4611a36bef3076ebf7d0b22d81dc9e6eac7a1b080441d33e414f06a20c54a9",
+      "best_epoch": 99
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "checkpoint_sha256": "400c40c809d92247ce6fbc5003cf19aa4a8af301702b6538bf9b2fc0a0cc8383",
+      "backbone_sha256": "627b5ecf9fe0a0de1b17965ba563b0e9371df27f5d5a7442859b61cd6b2d71fd"
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "checkpoint_sha256": "334046e3414d0fc79e22ee0401a878ef24218f3f807ddb94bc7c22c68c2ae17b",
+      "best_epoch": 202
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "checkpoint_sha256": "b8df01ad8d5d6bdd56a9abc97addea21a488141765ffe8c57930c753555bbd2b",
+      "best_epoch": 100
+    }
+  ],
+  "config_sha256": "aa7a4a1f3150da8710de4a2c50e24117cc4e249140767cf554b89ac16dcb0ade",
+  "training_lock_sha256": "efd13eb9628b30217b6902dee0e59a6e1e119bf48c656bc2859bf96f35b43e89",
+  "holdout_used_for_selection": false
+}

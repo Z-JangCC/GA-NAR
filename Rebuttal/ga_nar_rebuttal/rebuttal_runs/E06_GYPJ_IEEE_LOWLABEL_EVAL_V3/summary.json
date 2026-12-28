@@ -1,0 +1,157 @@
+{
+  "status": "E06_IEEE_LOWLABEL_HOLDOUT_EVALUATED_EXPLORATORY",
+  "training_protocol": "LOCKED_E06_IEEE_LOWLABEL_CENTERS_INCLUDED_V3",
+  "supervised_train_count": 2000,
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 1.154456433479688e-05,
+      "physical_residual_mean": 0.0049983799845037995,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.20058108307421,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "vectors_sha256": "631895b55bbbd5792f141e9f61e1943c6450954f3930da8c91210e60e7a388e0"
+    },
+    {
+      "mode": "physics",
+      "seed": 0,
+      "standardized_mse": 1.156944480402321e-05,
+      "physical_residual_mean": 0.005005908630371785,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 233.1035150345415,
+      "checkpoint_sha256": "f2c9ca31d9ad84fdaf3419f44a92d212d80681ed62907e441cb1f9391841b598",
+      "vectors_sha256": "cd53128d3ec8e2f30b2fbe10b3a3696b617b31367b035f96b7fdcec4e40ae210"
+    },
+    {
+      "mode": "generic",
+      "seed": 0,
+      "standardized_mse": 1.1748642793015088e-05,
+      "physical_residual_mean": 0.005008925788328627,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 244.87941461242735,
+      "checkpoint_sha256": "d4088fcd65c2a8829fd9ddc4384dbe063bf79fee70b0d804345f8b896253ca8e",
+      "vectors_sha256": "96140c4c11d982703a6681ab62521b05948010f86e8691c880e418d19936b8d2"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 1.1704298343008332e-05,
+      "physical_residual_mean": 0.0052064161621785884,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.22667359933257,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "vectors_sha256": "0fe483e82f77f253318fb7357e7cfebb6561fbf845ffc382d728b73fbcf78630"
+    },
+    {
+      "mode": "physics",
+      "seed": 1,
+      "standardized_mse": 1.170872513402816e-05,
+      "physical_residual_mean": 0.005208666050959254,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 237.84066258184612,
+      "checkpoint_sha256": "06ed257a1f45054ea1591216b714ee487b16cb4867c79c1b6388fdf97ddde5fd",
+      "vectors_sha256": "73862cac3ae21cfbf4b7c3fdeeb9cd86e9c02c2217434ac03192ce9e3c02856e"
+    },
+    {
+      "mode": "generic",
+      "seed": 1,
+      "standardized_mse": 1.1794298628608015e-05,
+      "physical_residual_mean": 0.00521754483699076,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 235.5416834168136,
+      "checkpoint_sha256": "c09f8fa93e1b1445a60a530929c767c6a6595fe33ed3bb091b1c244c87298b06",
+      "vectors_sha256": "87137b0776d563db7a6264a5f0e0cdb0f3888ee3fb4b32e09b0f74996a4d16cf"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 1.2346664566707998e-05,
+      "physical_residual_mean": 0.005007549738408393,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 46.773749105632305,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "vectors_sha256": "332c30ea5379331be392930a474ebd0203debc1fb2175c48986c91e22f8a1818"
+    },
+    {
+      "mode": "physics",
+      "seed": 2,
+      "standardized_mse": 1.2421729583387477e-05,
+      "physical_residual_mean": 0.005049657300705963,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 242.58876051940024,
+      "checkpoint_sha256": "460207c2a78324681b46d272dd08d158497ae586b9c56419bc6b18ea556cc054",
+      "vectors_sha256": "7c7306b4161128f7de953659f9dc66a729c79df7e18a5a327e85e7f4da224c99"
+    },
+    {
+      "mode": "generic",
+      "seed": 2,
+      "standardized_mse": 1.2468030703092612e-05,
+      "physical_residual_mean": 0.005039867053798591,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 241.63274104334414,
+      "checkpoint_sha256": "1fcb19d4a22a418dcfdae524fc00bf5ee1fe63a2150fb522d7d5affda42b7b81",
+      "vectors_sha256": "1290076fdca3bd9b966317064208510c9d12d0007afc0db81c2bde19a7abbb4d"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 1.186517574817107e-05,
+      "mse_sample_sd": 4.245613620277864e-07,
+      "residual_mean": 0.005070781961696927,
+      "residual_sample_sd": 0.00011755210909163806,
+      "trainable_parameters": 340982,
+      "mean_training_wall_sec": 49.73366792934636
+    },
+    "physics": {
+      "mse_mean": 1.1899966507146283e-05,
+      "mse_sample_sd": 4.571950167905139e-07,
+      "residual_mean": 0.005088077327345667,
+      "residual_sample_sd": 0.00010669918807595328,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 237.8443127119293
+    },
+    "generic": {
+      "mse_mean": 1.2003657374905238e-05,
+      "mse_sample_sd": 4.0280647311058185e-07,
+      "residual_mean": 0.005088779226372659,
+      "residual_sample_sd": 0.00011258231360036035,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 240.68461302419504
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physics_minus_generic_mse": -1.7919798899187793e-07,
+      "physics_minus_original_mse": 2.4880469226329482e-08,
+      "physics_minus_generic_residual": -3.0171579568421744e-06
+    },
+    {
+      "seed": 1,
+      "physics_minus_generic_mse": -8.557349457985532e-08,
+      "physics_minus_original_mse": 4.426791019827983e-09,
+      "physics_minus_generic_residual": -8.878786031505867e-06
+    },
+    {
+      "seed": 2,
+      "physics_minus_generic_mse": -4.630111970513483e-08,
+      "physics_minus_original_mse": 7.506501667947932e-08,
+      "physics_minus_generic_residual": 9.790246907371257e-06
+    }
+  ],
+  "physics_mse_wins_vs_generic": 3,
+  "physics_mse_wins_vs_original": 0,
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "source_hashes": {
+    "training_manifest": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "holdout_manifest": "fced1ecb18f437a4a8ebc8a858435589a6ffbb5c23ca178ab0fbe33fcba547c9",
+    "labels": "9832f8296c8cf4e8dd5559fa5bb92760713ba24185d77bf66c4598f84620e4fd",
+    "label_quality": "86f6d858c701987299ef7d9a5892a3429195d502747daa0a4a12a63fdc3d0815",
+    "code": "0d7c852f0e10773cb4e9c26eeb05390900b1d61f3bdb865a4ed989f54c6414c8"
+  },
+  "scope": "All geometry-center physical states are also supervised labels in every variant; 976 additional train-only labels are sampled once. This removes the extra-state-label imbalance in the earlier random 2000-label subset, while retaining the same offline geometry JVP cost and approximately matched optimizer update count."
+}

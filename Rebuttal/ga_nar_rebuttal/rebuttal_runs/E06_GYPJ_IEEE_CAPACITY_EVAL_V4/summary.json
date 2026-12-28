@@ -1,0 +1,194 @@
+{
+  "status": "E06_IEEE_CAPACITY_V4_HOLDOUT_EVALUATED_EXPLORATORY",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 1.1773499180065324e-05,
+      "physical_residual_mean": 0.005015854714539815,
+      "trainable_parameters": 340982,
+      "best_validation_mse": 1.1327482866363425e-05,
+      "best_epoch": 1996,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "vectors_sha256": "4e3b619967fd5f61fc2f213a49be29a65acd42f833c35a910c82f6db8952a4cb"
+    },
+    {
+      "mode": "physics",
+      "seed": 0,
+      "standardized_mse": 1.1720544235227234e-05,
+      "physical_residual_mean": 0.005022423672893028,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.131505257490062e-05,
+      "best_epoch": 1996,
+      "checkpoint_sha256": "f2c9ca31d9ad84fdaf3419f44a92d212d80681ed62907e441cb1f9391841b598",
+      "vectors_sha256": "ee9393fed5ccf5827fac438b850eb422cbec19ea311b4a7bf3419fa084da2457"
+    },
+    {
+      "mode": "true_projector_no_aux",
+      "seed": 0,
+      "standardized_mse": 1.209784917456041e-05,
+      "physical_residual_mean": 0.005053648109578806,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.1676444273689413e-05,
+      "best_epoch": 1987,
+      "checkpoint_sha256": "35844a6c3df4ccc957d9f80ba68285e06235533f8536ac07b51784b0f5f2c0e4",
+      "vectors_sha256": "66afaa03757f77f477e86cd31f241a68bc533519baa0854db993eaf78a54c5c6"
+    },
+    {
+      "mode": "random_projector_no_aux",
+      "seed": 0,
+      "standardized_mse": 1.1688468701435989e-05,
+      "physical_residual_mean": 0.005017735190793699,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.1234239877921937e-05,
+      "best_epoch": 1999,
+      "checkpoint_sha256": "b619559c87511454378b513ec05e634647b71749229d68db7f4b2fa36d32ff60",
+      "vectors_sha256": "f63ff7f63fd19a7a4ade99cc8166622c36390138c72e10112b57d6adfc293c32"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 1.1612357375396774e-05,
+      "physical_residual_mean": 0.00520581773328013,
+      "trainable_parameters": 340982,
+      "best_validation_mse": 1.1218157737857837e-05,
+      "best_epoch": 1998,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "vectors_sha256": "c58e6f038c669521d15eac1339d43e3bb911c8cccd8682f00484767a5505920f"
+    },
+    {
+      "mode": "physics",
+      "seed": 1,
+      "standardized_mse": 1.1604722468308958e-05,
+      "physical_residual_mean": 0.005211101712300021,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.1222046509828942e-05,
+      "best_epoch": 1998,
+      "checkpoint_sha256": "06ed257a1f45054ea1591216b714ee487b16cb4867c79c1b6388fdf97ddde5fd",
+      "vectors_sha256": "17bb5cedbfefbffb25498f26bc18eb8d5218b845c420e20a47725773bcf24320"
+    },
+    {
+      "mode": "true_projector_no_aux",
+      "seed": 1,
+      "standardized_mse": 1.1939358430334258e-05,
+      "physical_residual_mean": 0.005213076897834279,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.1537563864294498e-05,
+      "best_epoch": 1994,
+      "checkpoint_sha256": "1ec97e2b743173a5637ea10ed4415252555a3fd19e883a3fa65f9463e4995064",
+      "vectors_sha256": "d39573702bf0b8d715d439c1df536ee545d4e9360b31097b4f261175d4286db2"
+    },
+    {
+      "mode": "random_projector_no_aux",
+      "seed": 1,
+      "standardized_mse": 1.1678688887773878e-05,
+      "physical_residual_mean": 0.00520280729601214,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.1464849308140401e-05,
+      "best_epoch": 1983,
+      "checkpoint_sha256": "00185af3f468717bf6c843fb797c8fdc28b876ca560fe63a08c823eb43e1bdcc",
+      "vectors_sha256": "c916996ae3f818acb63856e3eddd726aab220e36536555e3fecedf3338267c07"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 1.2266013686165571e-05,
+      "physical_residual_mean": 0.00498963688672735,
+      "trainable_parameters": 340982,
+      "best_validation_mse": 1.1977103440585779e-05,
+      "best_epoch": 1990,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "vectors_sha256": "d0d5c7de250c1942b199ebab06b8b2dd0ec1eb94231dfbb5f2a78ee7a9ede554"
+    },
+    {
+      "mode": "physics",
+      "seed": 2,
+      "standardized_mse": 1.229703002663434e-05,
+      "physical_residual_mean": 0.00501968088382706,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.2003662050119601e-05,
+      "best_epoch": 1991,
+      "checkpoint_sha256": "460207c2a78324681b46d272dd08d158497ae586b9c56419bc6b18ea556cc054",
+      "vectors_sha256": "200d56d5d6e3d3902546cefaaddff1f11b90349af0ee82449814484259a3d8b2"
+    },
+    {
+      "mode": "true_projector_no_aux",
+      "seed": 2,
+      "standardized_mse": 1.242293062583824e-05,
+      "physical_residual_mean": 0.0049973110305937245,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.2254973398739821e-05,
+      "best_epoch": 1990,
+      "checkpoint_sha256": "a0fc8b5f616dfc517e6d24dfdf9db8de5775ba20906dab26c110b87e831a9b6f",
+      "vectors_sha256": "9e7be27bf3822ebe60c2638d00b4b164eee8323e307de314f42c78949281fec4"
+    },
+    {
+      "mode": "random_projector_no_aux",
+      "seed": 2,
+      "standardized_mse": 1.253386937655262e-05,
+      "physical_residual_mean": 0.0050502599669504395,
+      "trainable_parameters": 406917,
+      "best_validation_mse": 1.2175088045296434e-05,
+      "best_epoch": 1991,
+      "checkpoint_sha256": "4d2436e86459fee612b4a437d4baacae83a19262201f6ef4b03c7fe74ab24cee",
+      "vectors_sha256": "2214b9b5f66f0e09649a8838f88d51af38df6dce8954e6aafb6dc911310cb7a5"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 1.1883956747209223e-05,
+      "mse_sample_sd": 3.4053971685616977e-07,
+      "residual_mean": 0.005070436444849098,
+      "trainable_parameters": 340982
+    },
+    "physics": {
+      "mse_mean": 1.1874098910056844e-05,
+      "mse_sample_sd": 3.708189820520698e-07,
+      "residual_mean": 0.0050844020896733694,
+      "trainable_parameters": 406917
+    },
+    "true_projector_no_aux": {
+      "mse_mean": 1.2153379410244303e-05,
+      "mse_sample_sd": 2.465222553289392e-07,
+      "residual_mean": 0.0050880120126689365,
+      "trainable_parameters": 406917
+    },
+    "random_projector_no_aux": {
+      "mse_mean": 1.1967008988587495e-05,
+      "mse_sample_sd": 4.909398494436923e-07,
+      "residual_mean": 0.005090267484585426,
+      "trainable_parameters": 406917
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physics_minus_original_mse": -5.295494483809018e-08,
+      "physics_minus_true_projector_no_aux_mse": -3.773049393331753e-07,
+      "physics_minus_random_projector_no_aux_mse": 3.207553379124498e-08
+    },
+    {
+      "seed": 1,
+      "physics_minus_original_mse": -7.634907087816388e-09,
+      "physics_minus_true_projector_no_aux_mse": -3.346359620253008e-07,
+      "physics_minus_random_projector_no_aux_mse": -7.396641946492019e-08
+    },
+    {
+      "seed": 2,
+      "physics_minus_original_mse": 3.101634046876813e-08,
+      "physics_minus_true_projector_no_aux_mse": -1.259005992039004e-07,
+      "physics_minus_random_projector_no_aux_mse": -2.3683934991828146e-07
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "source_hashes": {
+    "v3_manifest": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "v4_manifest": "3cf97b74549bd5f4ff90308af4027352d67e8bca6c7eaad0229059264284e87f",
+    "holdout_manifest": "eb8e0760cd209f6fedbbe7de8de5b2c3b6d56099543bf8cd89574febd7e83317",
+    "labels": "0b6d49467860ac4465bb2542024b5b078797195a73aafa7d74d0057b827b1407",
+    "quality": "d4acd7f4cb30394bbff1c9ffb54a20811b4906a17d6af734d1a978acfc4db149",
+    "code": "f096811257e296086684e9411f3ee141b9388e009e8cee81365c440c065a1b41"
+  }
+}

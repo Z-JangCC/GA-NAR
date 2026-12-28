@@ -1,0 +1,157 @@
+{
+  "status": "E06_IEEE_LOWLABEL_HOLDOUT_EVALUATED_EXPLORATORY",
+  "training_protocol": "LOCKED_E06_IEEE_LOWLABEL_SAME_BACKBONE_MATRIX",
+  "supervised_train_count": 2000,
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 0.0015822637170521852,
+      "physical_residual_mean": 0.1183138109516381,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 5.53724916651845,
+      "checkpoint_sha256": "86abf9481e6abf49dd2a9fe91bb8eb084c1b4c3408c45af2d192e7d29d42fe60",
+      "vectors_sha256": "1eed1da83f1972a6946af1edba4f79d6ae26f27134453e14d2d4b6cd9cb1afba"
+    },
+    {
+      "mode": "physics",
+      "seed": 0,
+      "standardized_mse": 0.001582199442146646,
+      "physical_residual_mean": 0.11831550414096273,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 25.5341710280627,
+      "checkpoint_sha256": "8f85670dafa030b3a6b2338c6383bf1277e40a682ebbc811125b2aa655ae1844",
+      "vectors_sha256": "f88f19c80946c8f8f34c54e9171544f31ff381a58ea123963df0b307fec89abc"
+    },
+    {
+      "mode": "generic",
+      "seed": 0,
+      "standardized_mse": 0.0015815536210941243,
+      "physical_residual_mean": 0.1183277739463193,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 24.482968907803297,
+      "checkpoint_sha256": "0bc9f25eae85875f6d5bd6f40fe50d353d0b70abd08ab702a7e827a49e2e7cbb",
+      "vectors_sha256": "cf10d51d85ccdcf0247a4c1343b7a95d11782dbb2c8dee62a5106b93ef7d0980"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 0.0014156088992312676,
+      "physical_residual_mean": 0.11176130659120113,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 5.136474562808871,
+      "checkpoint_sha256": "4d6caee9929cbbf41f9a93f1301813ce77b187ce48604a2e696d928032009dcb",
+      "vectors_sha256": "50c870e2760ca4998ddfa4012fbd4994babd83453e04828d6e9fbc4ae72fc688"
+    },
+    {
+      "mode": "physics",
+      "seed": 1,
+      "standardized_mse": 0.0014154077231208918,
+      "physical_residual_mean": 0.11176546234638651,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 25.69101457670331,
+      "checkpoint_sha256": "b795377daaa1808c409c7b1c8eda95c79fa8cc54a0453330f034feb783946ad6",
+      "vectors_sha256": "01a4687db5af788101ebf4424d49a5b9a7b210e7b04024a2bde7ccf033e3fb42"
+    },
+    {
+      "mode": "generic",
+      "seed": 1,
+      "standardized_mse": 0.001413195765408646,
+      "physical_residual_mean": 0.11178390608646904,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 25.224846905097365,
+      "checkpoint_sha256": "3011ff40cd12d73d86f4607e69e44570d37a88b86b125167d687c397801974dd",
+      "vectors_sha256": "fdd7b2aa160e7a4cd2dc9bda7c0baee12cd1acf0e4c77509bb13c4c27121f38b"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 0.0013480756138355917,
+      "physical_residual_mean": 0.10779448866445622,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 5.644241565838456,
+      "checkpoint_sha256": "49d40ffc23c42c0f6781208cc295c9fadf9a1dcba76f5f4401ecea0b069f24df",
+      "vectors_sha256": "6af826bc8c4068ef02894f26b5df3fa9e00e2d86990658c985170072709ae776"
+    },
+    {
+      "mode": "physics",
+      "seed": 2,
+      "standardized_mse": 0.001346882109846989,
+      "physical_residual_mean": 0.10780373555376141,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 24.37469050474465,
+      "checkpoint_sha256": "c680cb129219f7679909d869773290cfd0e2df8c93314f35b1708189663e3d41",
+      "vectors_sha256": "1ae02ba4ebbb34ba8eff67dbcad81d90d90300086e55e432379cd81fe1e0039a"
+    },
+    {
+      "mode": "generic",
+      "seed": 2,
+      "standardized_mse": 0.0013471525826458143,
+      "physical_residual_mean": 0.10779763982956254,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 24.28231100179255,
+      "checkpoint_sha256": "8ca87745227de06ebe30e79dd474fd9ec8dc28bd3238e88c5bc25c343ec88538",
+      "vectors_sha256": "e80dd3bc2602426eb09867d41da47d7f07ab706f29555b717a02e008b06641d6"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 0.0014486494100396814,
+      "mse_sample_sd": 0.00012053950986256392,
+      "residual_mean": 0.11262320206909848,
+      "residual_sample_sd": 0.005312361358804128,
+      "trainable_parameters": 340982,
+      "mean_training_wall_sec": 5.439321765055259
+    },
+    "physics": {
+      "mse_mean": 0.0014481630917048422,
+      "mse_sample_sd": 0.00012102994401576678,
+      "residual_mean": 0.11262823401370355,
+      "residual_sample_sd": 0.005308728748030161,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 25.19995870317022
+    },
+    "generic": {
+      "mse_mean": 0.0014473006563828616,
+      "mse_sample_sd": 0.00012086488074574795,
+      "residual_mean": 0.11263643995411696,
+      "residual_sample_sd": 0.005316581761417403,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 24.663375604897738
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physics_minus_generic_mse": 6.458210525216168e-07,
+      "physics_minus_original_mse": -6.427490553922825e-08,
+      "physics_minus_generic_residual": -1.2269805356568408e-05
+    },
+    {
+      "seed": 1,
+      "physics_minus_generic_mse": 2.2119577122456727e-06,
+      "physics_minus_original_mse": -2.01176110375869e-07,
+      "physics_minus_generic_residual": -1.8443740082529914e-05
+    },
+    {
+      "seed": 2,
+      "physics_minus_generic_mse": -2.704727988253955e-07,
+      "physics_minus_original_mse": -1.1935039886028318e-06,
+      "physics_minus_generic_residual": 6.095724198865171e-06
+    }
+  ],
+  "physics_mse_wins_vs_generic": 1,
+  "physics_mse_wins_vs_original": 3,
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "source_hashes": {
+    "training_manifest": "80b266462564f92daae8a01c1a90f838aee984120fa0b85ae9af5e467cd24fdd",
+    "holdout_manifest": "fced1ecb18f437a4a8ebc8a858435589a6ffbb5c23ca178ab0fbe33fcba547c9",
+    "labels": "9832f8296c8cf4e8dd5559fa5bb92760713ba24185d77bf66c4598f84620e4fd",
+    "label_quality": "86f6d858c701987299ef7d9a5892a3429195d502747daa0a4a12a63fdc3d0815",
+    "code": "0d7c852f0e10773cb4e9c26eeb05390900b1d61f3bdb865a4ed989f54c6414c8"
+  },
+  "scope": "Prospective exploratory data-efficiency test of a common strong DeepONet architecture. Physical geometry targets use additional train-only solver information and their offline cost must be disclosed."
+}

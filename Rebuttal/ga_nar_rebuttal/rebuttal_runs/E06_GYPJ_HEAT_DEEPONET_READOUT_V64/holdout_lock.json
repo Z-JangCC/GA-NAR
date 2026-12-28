@@ -1,0 +1,62 @@
+{
+  "status": "LOCKED_GYPJ_V64_NINE_CHECKPOINTS_HOLDOUT_UNREAD",
+  "config_sha256": "2f9928bfcb8236209cb5b2d5cd559a122a03c4b487e128b779ef895b286c5443",
+  "training_lock_sha256": "78efc6d7b1dd6155df23f297dd2a5ddffa65b68f5a76b3ae42ed9f173e5be8ba",
+  "records": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "checkpoint_sha256": "54fcb07c56affd9901250409170f892c766087332e96480a7a9774f0a39f05e7",
+      "best_epoch": 87
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "checkpoint_sha256": "b1656b49984902610fce25e32ba60c7990d37da6fb1a993e218c5805da103fb9",
+      "best_epoch": 87
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "checkpoint_sha256": "5148331cadb2b83c4e6054bdd37cec6c04cddbdd9041b33993f8f2e00801d9b1",
+      "best_epoch": 87
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "checkpoint_sha256": "1a182cd0e7ed140654a5bfaf1582c064e4a99a53f9be30adbd86e6d88e4aaa22",
+      "best_epoch": 98
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "checkpoint_sha256": "6da1c6da0798aab394041a6787065b3302c86d11db4154579bf78b09a8c747aa",
+      "best_epoch": 98
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "checkpoint_sha256": "0b6763bfae31f34ea4d0d6a759dd5a48be275f9129e87a5592d7c1b08b6108a5",
+      "best_epoch": 98
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "checkpoint_sha256": "bd9491c1f634568e76a875ba07a4cc8ccf91f612c7e8ac913b6602adcdbb04ce",
+      "best_epoch": 90
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "checkpoint_sha256": "9a2359d21ab86287525b6de9996352208083fcb1d05ec402708c642f426e7b3d",
+      "best_epoch": 90
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "checkpoint_sha256": "1212e5b6195cef0260d044c5f1e0e67261d3ab398bb08d38f8030e6f52df53b2",
+      "best_epoch": 90
+    }
+  ],
+  "holdout_used_for_selection": false
+}

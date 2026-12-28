@@ -1,0 +1,37 @@
+{
+  "fresh_vectors": "Rebuttal/ga_nar_rebuttal/outputs/lrkz_kuramoto_rank3_state_fresh_v4/kuramoto64/vectors.npz",
+  "rows": [
+    {
+      "seed": 0,
+      "natural_mse": 0.00022155821584330727,
+      "sample_shuffled_mse": 0.0002215162967541202,
+      "physical_mean_mse": 0.00022007578779360379,
+      "rho_only_mse": 0.0002230282499226071,
+      "pi_only_mse": 0.00022028400420763934,
+      "rho_output_sd": 0.21792518770352673,
+      "pi_dominant_output_sd": 0.10935978008534081
+    },
+    {
+      "seed": 1,
+      "natural_mse": 0.00022599498429002663,
+      "sample_shuffled_mse": 0.00022793654437911013,
+      "physical_mean_mse": 0.00022642477872753956,
+      "rho_only_mse": 0.0002284520066519877,
+      "pi_only_mse": 0.00022671717950118733,
+      "rho_output_sd": 0.21306280960161908,
+      "pi_dominant_output_sd": 0.10838717921458582
+    },
+    {
+      "seed": 2,
+      "natural_mse": 0.00022947389634025978,
+      "sample_shuffled_mse": 0.00023102938468244356,
+      "physical_mean_mse": 0.0002288763255815665,
+      "rho_only_mse": 0.00023251433382308494,
+      "pi_only_mse": 0.00022872257000883817,
+      "rho_output_sd": 0.214183746313824,
+      "pi_dominant_output_sd": 0.11013144942214466
+    }
+  ],
+  "natural_wins_vs_sample_shuffle": 2,
+  "natural_wins_vs_physical_mean": 1
+}

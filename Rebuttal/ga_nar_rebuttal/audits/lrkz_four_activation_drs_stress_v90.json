@@ -1,0 +1,477 @@
+{
+  "status": "LRKZ_V90_ONE_TEN_SYSTEM_DRS_STRESS_TABLE",
+  "systems": 10,
+  "settings": 40,
+  "models": 360,
+  "activations": [
+    "relu",
+    "gelu",
+    "softplus",
+    "swiglu"
+  ],
+  "rows": [
+    {
+      "system": "ieee118_acpf",
+      "label": "IEEE-118",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.005791589465398092,
+          "projector_random": 0.005801252108330396,
+          "allocation_uniform": 0.0064559334100029574
+        },
+        "center_residual_p95": {
+          "physics_true": 0.008843687574323812,
+          "projector_random": 0.008667562342306933,
+          "allocation_uniform": 0.009895388315024366
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.009141818415298474,
+          "projector_random": 0.009027846062714267,
+          "allocation_uniform": 0.010240115931402626
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.005860071190030969,
+          "projector_random": 0.005817474814827429,
+          "allocation_uniform": 0.006456524290978029
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.005859888500740964,
+          "projector_random": 0.005817271058971356,
+          "allocation_uniform": 0.006456431528046633
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": 0.16656133455100536,
+        "center_residual_p95": -2.032004213655323,
+        "center_residual_worst_decile": -1.2624534334377058,
+        "drs_stress_residual_mean": -0.7322141746960615,
+        "complement_stress_residual_mean": -0.7326019595370847
+      }
+    },
+    {
+      "system": "kuramoto64",
+      "label": "Kuramoto",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.015206576347167967,
+          "projector_random": 0.04228322945710685,
+          "allocation_uniform": 0.015143383002061632
+        },
+        "center_residual_p95": {
+          "physics_true": 0.0189382180787824,
+          "projector_random": 0.05461048685565412,
+          "allocation_uniform": 0.018803929079994577
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.019401575105187453,
+          "projector_random": 0.05626866459226084,
+          "allocation_uniform": 0.019284459671081347
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.015296612085026168,
+          "projector_random": 0.042191038926602725,
+          "allocation_uniform": 0.015380567814262915
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.01499267745525955,
+          "projector_random": 0.04202524059930742,
+          "allocation_uniform": 0.01505640406454762
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": -0.4173000517634155,
+        "center_residual_p95": -0.7141539314285787,
+        "center_residual_worst_decile": -0.6073047215407883,
+        "drs_stress_residual_mean": 0.5458558503860472,
+        "complement_stress_residual_mean": 0.4232525177650008
+      }
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "label": "Heat FEM",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 4.3988967142303065e-05,
+          "projector_random": 4.4268564423668526e-05,
+          "allocation_uniform": 4.631293779043213e-05
+        },
+        "center_residual_p95": {
+          "physics_true": 5.941839579179202e-05,
+          "projector_random": 5.916634495129795e-05,
+          "allocation_uniform": 6.286012384877586e-05
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 6.183713794978462e-05,
+          "projector_random": 6.111395582745064e-05,
+          "allocation_uniform": 6.488881419260278e-05
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 4.268297628247455e-05,
+          "projector_random": 4.307693286161489e-05,
+          "allocation_uniform": 4.522627078025422e-05
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 4.2680807983447e-05,
+          "projector_random": 4.307672697939541e-05,
+          "allocation_uniform": 4.522451863533197e-05
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": 0.6315932874840922,
+        "center_residual_p95": -0.4260037369243321,
+        "center_residual_worst_decile": -1.183333843379101,
+        "drs_stress_residual_mean": 0.9145418509853804,
+        "complement_stress_residual_mean": 0.9191018531602634
+      }
+    },
+    {
+      "system": "coupled_duffing",
+      "label": "Duffing",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.05336495470835423,
+          "projector_random": 0.053384206760538344,
+          "allocation_uniform": 0.05309129506504321
+        },
+        "center_residual_p95": {
+          "physics_true": 0.11201472270082138,
+          "projector_random": 0.11391961183275802,
+          "allocation_uniform": 0.11156999437370722
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.12226883610384753,
+          "projector_random": 0.12214505405405683,
+          "allocation_uniform": 0.1205633772013681
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.056355170960089525,
+          "projector_random": 0.0565299930899115,
+          "allocation_uniform": 0.05625440803105635
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.05635523552505145,
+          "projector_random": 0.056529945811378025,
+          "allocation_uniform": 0.05625423709061978
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": -0.5154510602458503,
+        "center_residual_p95": -0.39860925834999056,
+        "center_residual_worst_decile": -1.414574593104612,
+        "drs_stress_residual_mean": -0.17912005931614447,
+        "complement_stress_residual_mean": -0.17953924833958923
+      }
+    },
+    {
+      "system": "allen_cahn_2d",
+      "label": "Allen-Cahn",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.0057511659228720365,
+          "projector_random": 0.005779754008129318,
+          "allocation_uniform": 0.005765422478265018
+        },
+        "center_residual_p95": {
+          "physics_true": 0.01065927139674818,
+          "projector_random": 0.010592983846351493,
+          "allocation_uniform": 0.010710221605332523
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.01119411899433934,
+          "projector_random": 0.011120168286377942,
+          "allocation_uniform": 0.011159105197698974
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.005566050486375105,
+          "projector_random": 0.005591571716270364,
+          "allocation_uniform": 0.005540350173582905
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.005566027240240688,
+          "projector_random": 0.0055915418130536975,
+          "allocation_uniform": 0.005540326301670742
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": 0.2472768551953825,
+        "center_residual_p95": -0.6257684459654816,
+        "center_residual_worst_decile": -0.6650142880660015,
+        "drs_stress_residual_mean": -0.4638752423040271,
+        "complement_stress_residual_mean": -0.4638885359910186
+      }
+    },
+    {
+      "system": "shallow_water_2d",
+      "label": "Shallow water",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.007665624213545978,
+          "projector_random": 0.007661237322273901,
+          "allocation_uniform": 0.00767709636375837
+        },
+        "center_residual_p95": {
+          "physics_true": 0.012109208686072718,
+          "projector_random": 0.012114384110658148,
+          "allocation_uniform": 0.012023295696291535
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.012487215543826225,
+          "projector_random": 0.01250956977633537,
+          "allocation_uniform": 0.012450278057830052
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.007502300907937608,
+          "projector_random": 0.007528306099664896,
+          "allocation_uniform": 0.007532798561074056
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.007502294491306901,
+          "projector_random": 0.007528298133356372,
+          "allocation_uniform": 0.007532791950632328
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": -0.05726087167830013,
+        "center_residual_p95": -0.7145544112974104,
+        "center_residual_worst_decile": -0.29668000846730247,
+        "drs_stress_residual_mean": 0.34543217800942055,
+        "complement_stress_residual_mean": 0.34541195883640846
+      }
+    },
+    {
+      "system": "nonlinear_resistor_4x4",
+      "label": "Resistor",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.004644965788027451,
+          "projector_random": 0.004694484456280279,
+          "allocation_uniform": 0.004648726444934129
+        },
+        "center_residual_p95": {
+          "physics_true": 0.008410718298404797,
+          "projector_random": 0.008451037436565993,
+          "allocation_uniform": 0.00847569337616481
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.009554258004552788,
+          "projector_random": 0.00969666924118438,
+          "allocation_uniform": 0.00952905781457317
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.00491274726456882,
+          "projector_random": 0.004898901443455258,
+          "allocation_uniform": 0.0048533167414009535
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.0049127866333956065,
+          "projector_random": 0.004898917685242459,
+          "allocation_uniform": 0.004853311110650754
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": 0.08089649823935527,
+        "center_residual_p95": 0.47709098987946064,
+        "center_residual_worst_decile": -0.26445626073417994,
+        "drs_stress_residual_mean": -1.2245341966020455,
+        "complement_stress_residual_mean": -1.2254628106228629
+      }
+    },
+    {
+      "system": "reaction_network_8",
+      "label": "Reaction-8",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.003225340981668781,
+          "projector_random": 0.003274585435531991,
+          "allocation_uniform": 0.0032527374448238274
+        },
+        "center_residual_p95": {
+          "physics_true": 0.005913261513815423,
+          "projector_random": 0.005982317488965511,
+          "allocation_uniform": 0.0059256838663563904
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.0065371444383616525,
+          "projector_random": 0.00659758872352106,
+          "allocation_uniform": 0.006566156128077103
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.003515935993162644,
+          "projector_random": 0.003563106504109655,
+          "allocation_uniform": 0.0035143691896705673
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.0035159040674739364,
+          "projector_random": 0.0035630973030927474,
+          "allocation_uniform": 0.0035143936010575564
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": 0.8422586704206034,
+        "center_residual_p95": 0.20963576223660177,
+        "center_residual_worst_decile": 0.4418367329310887,
+        "drs_stress_residual_mean": -0.044582780223603,
+        "complement_stress_residual_mean": -0.04297943223905025
+      }
+    },
+    {
+      "system": "elastic_membrane_5x5",
+      "label": "Membrane-25",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.0045390949414806136,
+          "projector_random": 0.004623657270880485,
+          "allocation_uniform": 0.004562876789443454
+        },
+        "center_residual_p95": {
+          "physics_true": 0.007993542850001832,
+          "projector_random": 0.00806248619258475,
+          "allocation_uniform": 0.00802566942287784
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.00841592321806138,
+          "projector_random": 0.008539186850916702,
+          "allocation_uniform": 0.008478051712642072
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.004607894412301056,
+          "projector_random": 0.0046889763178753294,
+          "allocation_uniform": 0.00463467830289838
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.004607872943016726,
+          "projector_random": 0.004688932403502216,
+          "allocation_uniform": 0.004634675413762662
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": 0.5212029397300674,
+        "center_residual_p95": 0.40029773447219186,
+        "center_residual_worst_decile": 0.7328157067979323,
+        "drs_stress_residual_mean": 0.5779018272006978,
+        "complement_stress_residual_mean": 0.5783030817292111
+      }
+    },
+    {
+      "system": "poisson_boltzmann_6x6",
+      "label": "PB-36",
+      "activations": [
+        "relu",
+        "gelu",
+        "softplus",
+        "swiglu"
+      ],
+      "raw_metrics": {
+        "center_residual_mean": {
+          "physics_true": 0.003442307035962084,
+          "projector_random": 0.0034637007511376106,
+          "allocation_uniform": 0.003427896597114967
+        },
+        "center_residual_p95": {
+          "physics_true": 0.005664473794997769,
+          "projector_random": 0.005656118960323032,
+          "allocation_uniform": 0.005634778332247369
+        },
+        "center_residual_worst_decile": {
+          "physics_true": 0.006244845438477717,
+          "projector_random": 0.006253738008976603,
+          "allocation_uniform": 0.006245434699903277
+        },
+        "drs_stress_residual_mean": {
+          "physics_true": 0.003351080310506071,
+          "projector_random": 0.0033891993513108704,
+          "allocation_uniform": 0.003340744492992058
+        },
+        "complement_stress_residual_mean": {
+          "physics_true": 0.0033510722757577934,
+          "projector_random": 0.0033891789489503845,
+          "allocation_uniform": 0.003340713853919597
+        }
+      },
+      "gain_pct": {
+        "center_residual_mean": -0.4203872094404841,
+        "center_residual_p95": -0.5270032111193209,
+        "center_residual_worst_decile": 0.009435074640501319,
+        "drs_stress_residual_mean": -0.30938665125976933,
+        "complement_stress_residual_mean": -0.31006612033063585
+      }
+    }
+  ],
+  "positive_gain_systems": {
+    "center_residual_mean": 6,
+    "center_residual_p95": 3,
+    "center_residual_worst_decile": 3,
+    "drs_stress_residual_mean": 4,
+    "complement_stress_residual_mean": 4
+  },
+  "setting_wins": {
+    "drs_vs_R": 27,
+    "drs_vs_U": 22,
+    "center_vs_R": 27,
+    "center_vs_U": 24,
+    "mse_vs_R": 23,
+    "mse_vs_U": 19
+  },
+  "source_hashes": {
+    "config": "40372ae5feca1eae7417e23f6809447d6173cc8fdaaec0541e745d0aaf143918",
+    "evaluation": "1a704c083836945f8ac88b6b614fdc2e03376b5029f74b611e1d5b98d35372a5",
+    "verification": "db96306249500868cb13ec5540166d7465eb14035cfdd281a559e282b2671c79",
+    "markdown": "aa0f42054513aeb1f93cc1f6cc7c30383fd9ec0ad8070db2ac98163f131e5469",
+    "seed_csv": "4377ca9d1c8fdb87f2a14e241ca4924397693ca5de5f417181174183f8ad84d9",
+    "builder": "dec9f881a9b427742b09b0022261a2c7560dd911fdee7b0e9156c7b34fc16609"
+  }
+}

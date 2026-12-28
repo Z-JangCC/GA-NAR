@@ -1,0 +1,50 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_GANAR_V11",
+  "config": {
+    "status": "PRESPECIFIED_INDEPENDENT_PINN_GANAR_PAIR",
+    "system": "ieee118_acpf",
+    "backbone": "independent_Tanh_PINN_MLP_width293_layers4",
+    "adapter_scale": 0.005,
+    "physics_loss_weight": 0.0001,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "supervised_train_count": 2000,
+    "epochs": 2000,
+    "batch_size": 256,
+    "validation_selection": "prediction MSE only",
+    "holdout_used_for_selection": false,
+    "scope": "Paired independent PINN MLP and PINN+GA-NAR; same Tanh MLP backbone, labels, residual-loss budget and validation rule."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "trainable_parameters": 429881,
+      "base_pinn_parameters": 340646
+    },
+    {
+      "seed": 1,
+      "trainable_parameters": 429881,
+      "base_pinn_parameters": 340646
+    },
+    {
+      "seed": 2,
+      "trainable_parameters": 429881,
+      "base_pinn_parameters": 340646
+    }
+  ],
+  "source_hashes": {
+    "config": "4b054097cfe4aa775ab4db89b75b6bb37e4c7b18e61a71c77aec50c13ae2dff8",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "4126244bc425683ff5075a952a510c9121071cb459e2b3008d6a72abcbdd93c5",
+    "physics_code": "3a7987ede2df97ddd054c9ef004e4bfc115ea7d99e8214fa3667655d1a2cae8d",
+    "ganr_wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "parent_v10_manifest_sha256": "999579cc2c97e420e720ad26735a439187c7afe5cc2083ed97843e07479197a6",
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Paired independent PINN MLP and PINN+GA-NAR; same Tanh MLP backbone, labels, residual-loss budget and validation rule."
+}

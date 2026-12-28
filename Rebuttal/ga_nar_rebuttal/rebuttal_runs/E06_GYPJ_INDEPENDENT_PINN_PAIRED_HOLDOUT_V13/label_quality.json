@@ -1,0 +1,20 @@
+{
+  "status": "LOWLABEL_REAL_SOLVER_LABELS_VERIFIED_UNEVALUATED",
+  "count": 1000,
+  "seed": 2026110972,
+  "max_physical_label_residual": 9.692438609792913e-13,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "prior_0": 0,
+    "prior_1": 0,
+    "prior_2": 0,
+    "prior_3": 0,
+    "prior_4": 0,
+    "prior_5": 0
+  },
+  "labels_sha256": "1305e0127c8d52c699c971c32475192dd453a592e1c34fd48999ad0e6211c3cd",
+  "manifest_sha256": "5fa0749cd348d29a5fed01d418db8430a624626a1ded52e8861398aa05e3629c",
+  "model_evaluation_started": false
+}

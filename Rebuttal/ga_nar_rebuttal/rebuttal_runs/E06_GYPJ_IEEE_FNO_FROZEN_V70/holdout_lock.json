@@ -1,0 +1,80 @@
+{
+  "status": "LOCKED_GYPJ_IEEE_FNO_V70_ALL_MODELS_HOLDOUT_UNREAD",
+  "records": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "checkpoint_sha256": "13fe0280519b33b4371130db8a697cec714d002b2d9e13e093b3ac3ec2472f13",
+      "best_validation_mse": 1.2294639759602433e-05,
+      "best_epoch": 287,
+      "total_real_parameters": 138657
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "checkpoint_sha256": "4d31af4cd5f7c584fc851de73fe074d6d8e341fef3f2903ed6c42dcf8b3f18b2",
+      "best_validation_mse": 1.0680749596758687e-05,
+      "best_epoch": 299,
+      "total_real_parameters": 18191
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "checkpoint_sha256": "70951259a9d2d47c1bdfa2dcbf2f3837618737cd2d73f900071c242d01b60a71",
+      "best_validation_mse": 1.0704560736485291e-05,
+      "best_epoch": 296,
+      "total_real_parameters": 18191
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "checkpoint_sha256": "21811d523737934b53fda24b3785a5809698f1819abe49a31a73025cc0b4707c",
+      "best_validation_mse": 7.1480421297565044e-06,
+      "best_epoch": 287,
+      "total_real_parameters": 138657
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "checkpoint_sha256": "afc91e3fd5810cc0b7810e0cc71cdec2348804519a9a3c6b1e6ecd0f1767afbe",
+      "best_validation_mse": 5.884731251626363e-06,
+      "best_epoch": 299,
+      "total_real_parameters": 18191
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "checkpoint_sha256": "642b43057ee12a52321bd910aa706140de9dfb92f1a672025b4cef3affbdca93",
+      "best_validation_mse": 5.908561547585123e-06,
+      "best_epoch": 299,
+      "total_real_parameters": 18191
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "checkpoint_sha256": "813071ec28ee8468491c3f65081368d73eb175777a26f81cec7bee806f395812",
+      "best_validation_mse": 1.3437000006888411e-05,
+      "best_epoch": 298,
+      "total_real_parameters": 138657
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "checkpoint_sha256": "d38cbeeebc6d389d2d86963bbc5647aa1c68ab12e645083290b6d1db83d3e458",
+      "best_validation_mse": 1.1414108371354814e-05,
+      "best_epoch": 297,
+      "total_real_parameters": 18191
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "checkpoint_sha256": "7e65f750c33d1e0398454f89fe4d1c3230828822a338e75bd0d29321e6337d19",
+      "best_validation_mse": 1.1416090160309977e-05,
+      "best_epoch": 299,
+      "total_real_parameters": 18191
+    }
+  ],
+  "config_sha256": "8e9c83667bf0bc74e98c3db4318424f16f90e9a750b0465476a334d644513281",
+  "train_lock_sha256": "22a5d16e9f2960d2abf5c4762473b42ff01dee04552613fe89f7de8e930bcd75",
+  "holdout_used_for_selection": false
+}

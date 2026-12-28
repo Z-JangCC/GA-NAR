@@ -1,0 +1,20 @@
+{
+  "status": "PRESPECIFIED_PINN_THREE_WAY_PAIR",
+  "system": "ieee118_acpf",
+  "modes": ["original", "physical", "random_projector"],
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "patience": 200,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "lr_min": 0.00001,
+  "physics_loss_weight": 0.0001,
+  "adapter_scale": 0.005,
+  "lambda_rho": 0,
+  "lambda_pi": 0,
+  "selection": "validation prediction MSE including epoch zero",
+  "holdout_used_for_selection": false,
+  "scope": "One PINN backbone per seed; physical/random adapters share identical initialization, architecture, parameters, batches and residual calls. Original has fewer parameters."
+}

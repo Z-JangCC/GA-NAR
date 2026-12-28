@@ -1,0 +1,18 @@
+{
+  "status": "GYPJ_V58_VALIDATION_SELECTED_CHECKPOINT",
+  "system": "ieee118_acpf",
+  "kind": "fno1d",
+  "variant": "rank_matched_random",
+  "seed": 0,
+  "best_validation_mse": 0.00022149332835397217,
+  "best_epoch": 98,
+  "epochs_completed": 100,
+  "physics_residual_sample_calls": 0,
+  "trainable_real_parameters": 156842,
+  "training_seconds": 105.60325641185045,
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "lock": "ad3826d91ac0e404dfc9974036917585318f4c0521422a1323d0d5be121b96c3",
+    "checkpoint": "1dd6317f7549aa4221318cbb8e4a7451dc750f1a9a4ec3656b433c4fa9e3b8e3"
+  }
+}

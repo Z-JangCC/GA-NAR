@@ -1,0 +1,20 @@
+{
+  "protocol_id": "E04J_IEEE_REVISED_EXACT_TRACE_TRAIN_TARGETS_V8",
+  "source_bank": "rebuttal_runs/E04J_IEEE_RANK_HOLDOUT_V4/response_bank.npz",
+  "source_verification": "audits/e04j_rank_holdout_v4_verification.json",
+  "pilot_bank": "rebuttal_runs/E04J_IEEE_EXACT_TRACE_V7/response_bank.npz",
+  "pilot_verification": "audits/e04j_exact_trace_v7_verification.json",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "center_count": 1024,
+  "reused_pilot_centers": 32,
+  "rank_mass_rule": 0.8,
+  "frame_index": 0,
+  "dominant_rotation_namespace": "E04J_IEEE_V7_DOMINANT_ORTHOGONAL_FRAMES",
+  "complement_rotation_namespace": "E04J_IEEE_V7_COMPLEMENT_ORTHOGONAL_FRAMES",
+  "directions_per_center": 99,
+  "exact_parameter_trace_probes": 99,
+  "scale": 0.02,
+  "workers": 32,
+  "test_data_used": false,
+  "role": "Train-only physical rho/pi targets for revised exploratory supervision; not the submitted Appendix J-certified targets"
+}

@@ -1,0 +1,15 @@
+{
+  "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+  "score_bank_sha256": "f18ec76e612f46d99aecce1da7fb561140f43e8ea538f105af4388d02275398b",
+  "code_sha256": "46dbe79b25cbc58d7ac2b04ab5e70f7e28d20bc86ceb6698721d74bb2d9821a5",
+  "projector_sha256": "77740d702fea9901d36b6c9635658c0ab7781f15a320c10f89c1b1f5e95e4185",
+  "selected_scale": 0.02,
+  "rank": 10,
+  "chunk_size": 16,
+  "allocation_worker_sha256": "3380bc8a63d119b8933bddaca9146b53792f911d18318b5628ab387eee454757",
+  "response_code_sha256": "03946eed8cd5513b6eed0d4424127666618f6f80eb0964dcaa9f2fb2b090c7a8",
+  "jvp_code_sha256": "bde7b0f2c89ae89162e2d69475b0b957cfc0cfbd92a6d907ca50ab105ad1e85b",
+  "continuation_code_sha256": "998a228427d7d23a32abda924ebdc6b4b2be884cd53871d2ed5677676b90bd7d",
+  "newton_code_sha256": "b8a443abbbf59dfca936b7c1bb2f10d7429b7055693a43a11922bf67ba039f80",
+  "system_code_sha256": "32b330cd2f550549ea697be0384c378f40912b0c2fdf6c30c3709034c7eb72a0"
+}

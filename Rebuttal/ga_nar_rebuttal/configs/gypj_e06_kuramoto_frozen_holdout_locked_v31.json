@@ -1,0 +1,59 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_FROZEN_HOLDOUT_UNEVALUATED",
+  "config": {
+    "status": "LOCKED_BEFORE_KURAMOTO_FROZEN_ADAPTER_TRAINING_OUTCOMES",
+    "seed": 2026111083,
+    "count": 1000,
+    "sampler": "z~Uniform(-0.3,0.3)^63; q=physical.parameter_from_state(z)",
+    "physical_label_residual_max": 1e-08,
+    "test_or_holdout_used_for_selection": false,
+    "model_evaluation_started": false,
+    "scope": "Fresh state-first Kuramoto physical holdout for all-bank frozen-strong-DeepONet plug-in comparison."
+  },
+  "source_hashes": {
+    "config": "c1ca7fd41a5adb5a62d0163a136b02ede4afecd192235fbe16e13157f6c99cb0",
+    "training": "d87a70a71fec7deccbcde778e72a4d8b3b6e30c76a3578dfd91c0cebf3a0dec4",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "generator": "0c8db096f114ebf2b979155ec06d495f915029a52efc4f3e51001202a9ba0b23"
+  },
+  "prior_labels": [
+    {
+      "path": "rebuttal_runs/E06_GYPJ_JOINT_HOLDOUT_V1/kuramoto64/labels.npz",
+      "sha256": "10ff80b2f1d06c96e2f12fd6e7eabe04afc26cce22c9c47ff578f1905fbbfdea"
+    },
+    {
+      "path": "rebuttal_runs/E06_GYPJ_KURAMOTO_ALIGNED_HOLDOUT_V29/labels.npz",
+      "sha256": "f38b92bca6a86e655be8778b1c320b4bca55debfd1bc0f791a6cdc7827dbcce7"
+    },
+    {
+      "path": "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_HOLDOUT_V1/kuramoto64/labels.npz",
+      "sha256": "5ca4c9742cf173a04acc12e749ead871b7a40c99407d8d00da4d282c3df65e26"
+    },
+    {
+      "path": "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_STRESS_V1/kuramoto64/labels.npz",
+      "sha256": "eb6b0e2d17a7411be814e5b34db5e23e3656905a3c701a60e82262df9fd2635c"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_FULL18_HOLDOUT_V33/kuramoto64/labels.npz",
+      "sha256": "0790ca2af61b49ba039e36149681a3549956c6f889a678cf757ae81c39184ce7"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V22/kuramoto64/labels.npz",
+      "sha256": "58d9c45b034d6e61aa46ee75762d7b95eb93d73f95975d19b03973e74c091de7"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V24/kuramoto64/labels.npz",
+      "sha256": "7b519410e637b702db6289fbc04b141e020bda9f37c195aa84c5fd464eaa3e2f"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_H7_SHUFFLED_HOLDOUT_V31/kuramoto64/labels.npz",
+      "sha256": "32d4dcd10d0d7a083560502f860d46c1743d103a1ee4a92410029a4e6921e336"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_V29_REAL_SOLVER_HOLDOUT/kuramoto64/labels.npz",
+      "sha256": "04b43e1fca3f0d9be5de92306409fdb14815081085386a90391a1c95c4b911e9"
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "model_evaluation_started": false
+}

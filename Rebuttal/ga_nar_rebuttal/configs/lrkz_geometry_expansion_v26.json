@@ -1,0 +1,18 @@
+{
+  "protocol_id": "LRKZ_Q2_TRAIN_ONLY_EXACT_TRACE_EXPANSION_V26",
+  "status": "LOCKED_BEFORE_EXPANDED_TARGETS",
+  "systems": ["kuramoto64", "nonlinear_heat_fem"],
+  "new_centers_per_system": 2048,
+  "selection_namespace": "LRKZ_Q2_V26_ADDITIONAL_TRAIN_GEOMETRY_CENTERS",
+  "exclude_existing_v21_centers": true,
+  "scale": 0.02,
+  "rank_and_projector": "frozen physical V21 projector, unchanged",
+  "rho_normalizer": "frozen V21 training-center mean total trace",
+  "target_estimator": "full standardized parameter Frobenius trace over the physical projector and complement bases",
+  "workers": 32,
+  "development_context": "V25 showed Kuramoto train-center fit but external generalization failure; this is a new exploratory data-budget hypothesis",
+  "future_confirmation": "Any model developed using V26 needs a newly generated holdout distinct from V24 before final claims",
+  "test_data_used_for_selection_or_targets": false,
+  "appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

@@ -1,0 +1,95 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_CENTERED_PI_V53",
+  "config": {
+    "status": "LOCKED_GYPJ_KURAMOTO_CENTERED_PI_V53_BEFORE_TRAINING_AND_HOLDOUT",
+    "hypothesis": "The train-population mean physical response mass is not the optimum neural baseline branch weight. Separate a learned per-layer baseline from the input-dependent, mean-centered physical pi logit; preserve its positive ordering with a bounded positive gain.",
+    "system": "kuramoto64",
+    "backbone": "frozen_validation_selected_original_PairedDeepONet_width284_rank96_relu",
+    "geometry_source": "rebuttal_runs/LRKZ_KURAMOTO_REVISED_TARGETS_V53/targets.npz",
+    "target_audit": "audits/lrkz_kuramoto_revised_targets_v53_verification.json",
+    "source_gate": "rebuttal_runs/LRKZ_OTHER_SYSTEMS_GATE_V50/kuramoto64/summary.json",
+    "parent_manifest": "configs/gypj_e06_joint_operator_locked_v1.json",
+    "original_checkpoint_root": "rebuttal_runs/E06_GYPJ_JOINT_OPERATOR_V1/kuramoto64/original",
+    "prior_mechanism_audit": "audits/gypj_kuramoto_bounded_pi_v51_mechanism.json",
+    "variants": [
+      "physical",
+      "rank_matched_random",
+      "physical_projector_uniform_target",
+      "physical_projector_shuffled_target"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "shuffle_seed_by_model_seed": [
+      2026115300,
+      2026115301,
+      2026115302
+    ],
+    "shuffle_rule": "permute physical pi targets across the same train-only centers, independently by model seed; preserve pi marginal distribution and physical projector",
+    "pi_mean_rule": "mean dominant pi from the current variant's 512 train-only target centers; stored as a fixed model buffer",
+    "network_branch_rule": "w_l(x)=sigmoid(2*tanh(b_l)+2*sigmoid(g_l)*(logit(pi_head(x))-logit(mean_train_pi))), b_l=g_l=0 initially",
+    "shared_adapter_scale": 0.1,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.01,
+    "epochs": 400,
+    "patience": 400,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "checkpoint_selection": "minimum original validation standardized MSE including identity epoch zero; one rule for every arm and seed",
+    "primary_endpoint": "standardized MSE on a fresh state-first physical holdout",
+    "secondary_endpoint": "mean raw equation residual on that holdout",
+    "success_criterion": "Physical arm has lower mean MSE than both matched random and same-projector uniform and shuffled controls, with at least 2/3 paired seed wins against each, on a holdout generated after every checkpoint is frozen. Physical residual and any adverse seed must be reported independently.",
+    "holdout_seed": 2026111053,
+    "holdout_count": 1000,
+    "holdout_state_sampler": "z ~ Uniform(-0.3,0.3)^63; q=parameter_from_state(z)",
+    "holdout_max_physical_residual": 1e-08,
+    "holdout_generated_after_all_models_frozen": true,
+    "test_or_holdout_used_for_selection": false,
+    "all_arms_and_seeds_required": true,
+    "submitted_appendix_j_certified": false,
+    "scope": "Post-V51 Kuramoto mechanism revision with four fully matched adapters. V40/V43/V47/V48/V51/V52 outcomes remain reported. Even a positive result supports only this revised Kuramoto protocol, not the submitted final GA-NAR or cross-system SOTA."
+  },
+  "records": [
+    {
+      "seed": 0,
+      "original_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "frozen_backbone_sha256": "15d37eaf50bee9264649d40d4a7cad408ecd517e34ca04b95a9a9301427ecf26",
+      "original_parameters": 239660,
+      "adapter_parameters": 45851,
+      "shuffle_permutation_sha256": "9a2ff6d3097cab67a48e9e34d4296b4c231ee27f540b204881d9dc13e032e238"
+    },
+    {
+      "seed": 1,
+      "original_checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "frozen_backbone_sha256": "c31a5fffa2b3b3c0b77878259c769997afb50cbce62d8f1b68b722a95cb0af9e",
+      "original_parameters": 239660,
+      "adapter_parameters": 45851,
+      "shuffle_permutation_sha256": "99fbd02505380156e37ce42c24007e0e6f4b12bc70410f049a80170629513e0d"
+    },
+    {
+      "seed": 2,
+      "original_checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "frozen_backbone_sha256": "66b2c7edac0727b507eb8845eef1569404f2b9ccf584ee92690558357209db2d",
+      "original_parameters": 239660,
+      "adapter_parameters": 45851,
+      "shuffle_permutation_sha256": "e02933b394c199e5f25827fee56592d1ff7296013c48b2498147209a30be222b"
+    }
+  ],
+  "source_hashes": {
+    "config": "83e1aad5f6be0822b4f9499b045c843d3988a41a2c197dbc17ebea190803940c",
+    "parent": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+    "targets": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "target_audit": "ff8377ab14633bc6f22de3bfa48a8c5bf1f8ceceb365cb4b255dc795ac3ab402",
+    "gate": "ae0595b0439455738f49add832bcf1cf3c50204eac93acdbe341ccc3f0a31ba3",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "runner": "082e52ac1b6b3075f9bd2dc7323c5fcb23eecbab501cb15361cd2e267c85b8bd",
+    "prior_mechanism": "1ffcf5559ba478ea5d3e1e47cbc650b1463b346ddacfb7c23832aa58b379b617",
+    "wrapper": "a128de84f473ecc8a9b7a88ce942a926a238161ecf94224ea3b48539970f8e01"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

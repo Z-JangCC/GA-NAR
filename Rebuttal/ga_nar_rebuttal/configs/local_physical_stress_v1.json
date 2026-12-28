@@ -1,0 +1,26 @@
+{
+  "protocol": "LOCAL_PHYSICAL_STRESS_V1",
+  "status": "TRAIN_VALIDATION_GEOMETRY_ONLY_BEFORE_TEST",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "ieee118_acpf": {
+    "train_count": 512, "validation_count": 128, "geometry_count": 512,
+    "load_scale_range": [1.15, 1.7], "load_heterogeneity": 0.03,
+    "sampling_seeds": [2026111901, 2026111902, 2026111903]
+  },
+  "kuramoto64": {
+    "train_count": 128, "validation_count": 128, "geometry_count": 512,
+    "phase_mode_amplitude": 0.35, "graph_laplacian_modes": [1, 2],
+    "sampling_seeds": [2026111911, 2026111912, 2026111913]
+  },
+  "nonlinear_heat_fem": {
+    "train_count": 256, "validation_count": 128, "geometry_count": 512,
+    "source_mode_indices": [0, 1], "source_mode_range": [-4, 4],
+    "sampling_seeds": [2026111921, 2026111922, 2026111923]
+  },
+  "projector_and_basis_source": "V97 physical projector and two exact orthonormal bases, held fixed",
+  "target_definition": "V97 exact full-output-trace finite-scale Jacobian variation at scale 0.02",
+  "target_pilot_centers": 64,
+  "target_full_centers": 512,
+  "test_data_generated_after_validation_selection": true,
+  "paper_faithful_original_distribution": false
+}

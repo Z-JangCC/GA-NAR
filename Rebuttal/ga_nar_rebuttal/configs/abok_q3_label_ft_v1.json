@@ -1,0 +1,11 @@
+{
+  "protocol_id": "ABOK_Q3_LABEL_FT_V1",
+  "source_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "variant": "baseline_warm_nplus",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "train_seeds": [0, 1, 2],
+  "epoch_caps": {"ieee118_acpf": 200, "kuramoto64": 1, "nonlinear_heat_fem": 200},
+  "training_rule": "seed-matched PM checkpoint; train all PM weights on every original and extra label each completed epoch; original validation MSE checkpoint selection",
+  "comparison_scope": "full-extra-label PM fine-tuning sensitivity, separate from near-matched-capacity frozen-backbone correction comparison",
+  "test_used_for_selection": false
+}

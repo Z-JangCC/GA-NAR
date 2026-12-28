@@ -1,0 +1,315 @@
+{
+  "source_sha256": "2c1b347656b6619ba428ae072238466394550b66f8bd787bf1be5e037126f3e5",
+  "renderer_sha256": "ab67737c98546d8377ed54c5ee9e5c8c9c3d0fddae147e76d5eafc4e7b4b0266",
+  "base_layout": "NRGD-SIX-PANEL-1.0",
+  "point_correspondences": {
+    "a": [
+      [
+        0.15999999999999992,
+        0.24
+      ],
+      [
+        -0.48000000000000004,
+        0.3999999999999999
+      ],
+      [
+        -0.16000000000000003,
+        0.48
+      ],
+      [
+        -0.48000000000000004,
+        -0.4
+      ],
+      [
+        0.12,
+        -0.44000000000000006
+      ],
+      [
+        -0.48000000000000004,
+        0.07999999999999996
+      ]
+    ],
+    "b": [
+      [
+        0.15999999999999992,
+        0.24
+      ],
+      [
+        -0.48000000000000004,
+        0.3999999999999999
+      ],
+      [
+        -0.16000000000000003,
+        0.48
+      ],
+      [
+        -0.48000000000000004,
+        -0.4
+      ],
+      [
+        0.12,
+        -0.44000000000000006
+      ],
+      [
+        -0.48000000000000004,
+        0.07999999999999996
+      ]
+    ],
+    "c": [
+      [
+        0.15999999999999992,
+        0.24
+      ],
+      [
+        -0.48000000000000004,
+        0.3999999999999999
+      ],
+      [
+        0.12,
+        -0.44000000000000006
+      ]
+    ],
+    "d": [
+      [
+        0.15999999999999992,
+        0.24
+      ],
+      [
+        -0.48000000000000004,
+        0.3999999999999999
+      ],
+      [
+        -0.16000000000000003,
+        0.48
+      ],
+      [
+        -0.48000000000000004,
+        -0.4
+      ],
+      [
+        0.12,
+        -0.44000000000000006
+      ],
+      [
+        -0.48000000000000004,
+        0.07999999999999996
+      ]
+    ],
+    "e": [
+      [
+        0.15999999999999992,
+        0.24
+      ],
+      [
+        -0.48000000000000004,
+        0.3999999999999999
+      ],
+      [
+        -0.16000000000000003,
+        0.48
+      ],
+      [
+        -0.48000000000000004,
+        -0.4
+      ],
+      [
+        0.12,
+        -0.44000000000000006
+      ],
+      [
+        -0.48000000000000004,
+        0.07999999999999996
+      ]
+    ],
+    "f": [
+      [
+        0.15999999999999992,
+        0.24
+      ],
+      [
+        -0.48000000000000004,
+        0.3999999999999999
+      ],
+      [
+        0.12,
+        -0.44000000000000006
+      ]
+    ]
+  },
+  "b_six_locations_in_one_overlaid_cloud": true,
+  "b_label_offsets_points": [
+    [
+      -10,
+      10
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      -15,
+      20
+    ],
+    [
+      -16,
+      -13
+    ],
+    [
+      9,
+      -12
+    ],
+    [
+      9,
+      -5
+    ]
+  ],
+  "b_avoid_label_collisions": true,
+  "b_labeled_curve_indices": [
+    55,
+    10,
+    33,
+    60,
+    92,
+    2
+  ],
+  "comparison_labels": [
+    "A",
+    "B",
+    "E"
+  ],
+  "comparison_ids": [
+    0,
+    1,
+    4
+  ],
+  "c_tangent_inset_removed": true,
+  "c_pair_names": [
+    "A-B",
+    "A-E",
+    "E-B"
+  ],
+  "c_pair_paths_from_solver": true,
+  "c_main_message": "same n and h at A/B/E; compare actual endpoint Jacobian planes",
+  "c_symmetric_probe_steps": [
+    -0.35,
+    0.0,
+    0.35
+  ],
+  "c_all_same_n": [
+    -0.9998997766497597,
+    -0.014157565318951801
+  ],
+  "c_pair_connections_background_only": true,
+  "c_minus_h_label_offsets_points": [
+    [
+      -4,
+      -24
+    ],
+    [
+      20,
+      -5
+    ],
+    [
+      -11,
+      -24
+    ]
+  ],
+  "f_directional_glyphs_not_pie": true,
+  "f_all_three_share_response_scale": 1.226917752921227,
+  "f_visual_style": "uniform pale grey spokes; blue/red measured component arrows; no circle or dashed reference axes",
+  "f_row_notes": [
+    "Reference",
+    "Higher intensity",
+    "State E"
+  ],
+  "f_color_legend": [
+    "Dominant",
+    "Complement"
+  ],
+  "f_legend_placement": "below panel f, centred on its column",
+  "f_legend_axes": [
+    0.697,
+    0.014,
+    0.301,
+    0.036
+  ],
+  "visible_text_policy": "short panel headings, axis symbols, colorbar symbols, point names, brief local comparisons, endpoint signs and numeric ticks; no long explanations or standalone equations",
+  "headings": {
+    "a": "Response probes",
+    "b": "Global response orientation",
+    "c": "Finite-scale Jacobian variation",
+    "d": "Local intensity",
+    "e": "Subspace allocation",
+    "f": "Local directional responses"
+  },
+  "axis_and_colorbar_symbols_restored": true,
+  "subfigure_titles_placement": "below each panel and horizontally centred",
+  "subfigure_title_positions": {
+    "a": [
+      0.16657566359082743,
+      0.486
+    ],
+    "b": [
+      0.5000347222222222,
+      0.486
+    ],
+    "c": [
+      0.8277058415725962,
+      0.486
+    ],
+    "d": [
+      0.1843277011447483,
+      -0.018
+    ],
+    "e": [
+      0.5273277011447484,
+      -0.018
+    ],
+    "f": [
+      0.8474999999999999,
+      -0.018
+    ]
+  },
+  "c_data_adaptive_label_offsets": [
+    [
+      0,
+      -14
+    ],
+    [
+      -14,
+      14
+    ],
+    [
+      0,
+      -14
+    ],
+    [
+      14,
+      0
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      0,
+      -22
+    ],
+    [
+      14,
+      0
+    ],
+    [
+      0,
+      -22
+    ]
+  ],
+  "map_limits": [
+    0,
+    1
+  ]
+}

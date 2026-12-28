@@ -1,0 +1,75 @@
+{
+  "status": "LOCKED_GYPJ_PINN_EXACT_RANK5_V22",
+  "config": {
+    "status": "PRESPECIFIED_INDEPENDENT_PINN_REVISED_RANK5_EXTENSION_AFTER_V21",
+    "system": "ieee118_acpf",
+    "backbone": "four_hidden_layer_Tanh_PINN_MLP",
+    "modes": [
+      "original",
+      "physical_exact5",
+      "random_exact5"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "supervised_train_count": 2000,
+    "geometry_centers": 1024,
+    "epochs": 2000,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "physics_loss_weight": 0.0001,
+    "adapter_scale": 0.005,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "residual_evaluations_per_seed": 16000,
+    "validation_selection": "original validation MSE including epoch-zero function",
+    "holdout_used_for_selection": false,
+    "submitted_appendix_j_certified": false,
+    "scope": "Exploratory independent PINN transfer of post-hoc 80%-mass rank-5 exact-trace targets. V13 original PINN checkpoints are reused because the backbone, initial weights, labels, residual loss and 2000-step schedule are unchanged; physical/random adapters share exact capacity and residual calls. No PINN holdout is used for selection."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "0eabb87b25a51f3b062a3f489092c95e10912524f6294140ee1ee64be5d05628",
+      "original_parameters": 340646,
+      "augmented_parameters": 429881,
+      "original_checkpoint_sha256": "388d0bb6531871e99d47971441d0eb22b565495a74168ff6e0c717edf1497d29"
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "f9e6b9926b64b920f9bf46033c0ac3aed76333ee2136fa42576cf99efeb8d001",
+      "original_parameters": 340646,
+      "augmented_parameters": 429881,
+      "original_checkpoint_sha256": "fcc283e5aeeef90913c5794d3ed90846a6a9a04df531e5219d01551766ff2f61"
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "6e33234ee71d85bc2ed94c8e3d1bb8ac2bcc62da3146df7800bf0923001ab107",
+      "original_parameters": 340646,
+      "augmented_parameters": 429881,
+      "original_checkpoint_sha256": "5942e476f286f9667b13fcf7594715dc00e3a8f2374772b43d7dc8d9b189f11e"
+    }
+  ],
+  "source_hashes": {
+    "config": "11cf59ab03ee7d37bd2abfafb73bdce3118005a3084c9e6980f503dd297be4f3",
+    "parent": "6fe894d49c9dde62faa3197a6d4f65aec5695c8228520a1e13856163a103a405",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "physical_targets": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+    "random_targets": "74bc70ca0bdd9ea4ae30688a008c7eb3bd7cd5e80385266bd055215d61a98565",
+    "physical_audit": "6d362e26cb6c58d6adc213c6d699bb43fda4de1de27b61f5eff16078abf8be9b",
+    "random_audit": "47273b1f5f29488d83d6057633883c81d16535db1d5321fd42ef483ef11f64fb",
+    "runner": "d53e03801f5c1e20f216bf38fac836f8a617d04801b11222ef0c03c1f4a4d95c",
+    "model": "2f6f40dff3e02bc20d7d7bff45fc2f10b635544c5fb5c41e65f75c6479f0aaec",
+    "parent_runner": "0b1c5502915cb566becb3631b0a93cbc3c35501f91846f360447686bec00211d",
+    "residual": "3a7987ede2df97ddd054c9ef004e4bfc115ea7d99e8214fa3667655d1a2cae8d"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

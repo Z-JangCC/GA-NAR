@@ -1,0 +1,42 @@
+{
+  "protocol_id": "LRKZ_H7_REVISED_EXACT_TRACE_V23_400E",
+  "status": "LOCKED_BEFORE_V23_MODEL_OUTCOMES",
+  "scope": "All seven Appendix H settings and all three active Eq9-14 variants; 400-epoch exploratory development extension",
+  "development_reason": "V21 validation best epochs frequently approach the 200-epoch cap on IEEE and Heat; all variants receive the same 400-epoch maximum and patience 50",
+  "selection_boundary": "V21/V22 test outcomes were already observed; V23 is a new exploratory protocol and requires a new independently generated V24 holdout after checkpoints are frozen",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "seeds": [0, 1, 2],
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "ieee_dataset": "Rebuttal/ga_nar_rebuttal/data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "ieee_physical_targets": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz",
+  "ieee_random_targets": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_Q4_RANDOM_PROJECTOR_TARGETS_V14/random_projector_targets.npz",
+  "center_count": {"ieee118_acpf": 1024, "kuramoto64": 512, "nonlinear_heat_fem": 512},
+  "scale": 0.02,
+  "rank_source": "same frozen projector bank as V21",
+  "target_estimator": "same train-only exact-trace targets as V21",
+  "random_projector_seed_rule": "same fixed seed-specific random banks as V21",
+  "rho_target": "same physical-basis total-trace normalized targets as V21",
+  "pi_target": "same physical, seed-specific random, or fixed (0.5,0.5) targets as V21",
+  "training": {
+    "epochs": 400,
+    "batch_size": 256,
+    "auxiliary_center_batch_size": 64,
+    "patience": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "adapter_scale": 0.01,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "checkpoint_selection": "minimum validation prediction MSE only"
+  },
+  "test_used_for_selection": false,
+  "geometry_centers_train_only": true,
+  "paper_faithful_submitted_claim": false,
+  "appendix_j_certified": false
+}

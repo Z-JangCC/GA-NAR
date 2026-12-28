@@ -1,0 +1,54 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_MLP_V10",
+  "config": {
+    "status": "PRESPECIFIED_INDEPENDENT_PINN_MLP_CONTROL",
+    "system": "ieee118_acpf",
+    "model": "parameter_to_state_Tanh_PINN_MLP",
+    "input_dimension": 99,
+    "output_dimension": 180,
+    "hidden_layers": 4,
+    "hidden_width": 293,
+    "activation": "tanh",
+    "physics_loss_weight": 0.0001,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "supervised_train_count": 2000,
+    "epochs": 2000,
+    "batch_size": 256,
+    "validation_selection": "prediction MSE only",
+    "holdout_used_for_selection": false,
+    "scope": "Independent PINN-style MLP, not sharing the DeepONet/FNO backbone. Parameter count is within 0.2% of the original DeepONet; residual calls are counted separately."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "trainable_parameters": 340646,
+      "original_deeponet_parameters": 340982
+    },
+    {
+      "seed": 1,
+      "trainable_parameters": 340646,
+      "original_deeponet_parameters": 340982
+    },
+    {
+      "seed": 2,
+      "trainable_parameters": 340646,
+      "original_deeponet_parameters": 340982
+    }
+  ],
+  "source_hashes": {
+    "config": "a18907c9ccd53830702098638db7c015a8b0aec184bffc1983323f8021a30ea5",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "152f943e5f85971288b077dbd72e3b0ef7db6317561197b5d00f56d80741b14b",
+    "physics_code": "3a7987ede2df97ddd054c9ef004e4bfc115ea7d99e8214fa3667655d1a2cae8d"
+  },
+  "parent_v5_manifest_sha256": "f41db5bbc508c11b4b1e96c0c50b66d0ff23ffab76b296bf61cd2492bd29e4d2",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "Independent PINN-style MLP, not sharing the DeepONet/FNO backbone. Parameter count is within 0.2% of the original DeepONet; residual calls are counted separately."
+}

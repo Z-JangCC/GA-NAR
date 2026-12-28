@@ -1,0 +1,199 @@
+{
+  "status": "CURRENT_CODE_BEHAVIORAL_REPLAY_ONLY",
+  "scope": "Selected V23 physics_true seed-2 checkpoints and archived test predictions",
+  "source_code_identity_claimed": false,
+  "cases": [
+    {
+      "activation": "relu",
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "archived_model_code_sha256": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+      "current_model_code_sha256": "292aae95c390e7cc466667d6194651d1daefb25f17b941f05c4063eb5c895c37",
+      "model_code_hashes_match": false,
+      "archived_test_prediction_max_abs_error": 2.1874747138106443e-06,
+      "acceptance_tolerance": 0.0001,
+      "controller_first_gradient_norms": {
+        "rho": 0.00012201117351651192,
+        "pi": 4.7235575038939714e-05,
+        "beta": 3.30422590195667e-05
+      },
+      "binned_rms_checks": [
+        {
+          "layer": 1,
+          "bin_count": 26,
+          "smallest_bin_positions": 19691,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 1.3010426069826053e-17
+        },
+        {
+          "layer": 2,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 1.8214596497756474e-17
+        },
+        {
+          "layer": 3,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 2.480654570646834e-16
+        },
+        {
+          "layer": 4,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 1.5439038936193583e-16
+        }
+      ],
+      "test_count": 2000,
+      "checkpoint_sha256": "2a40109857643b45bcbc6df36a40f16fc8063e20a9cde5d41cc0029198ea541f",
+      "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed"
+    },
+    {
+      "activation": "gelu",
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "archived_model_code_sha256": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+      "current_model_code_sha256": "292aae95c390e7cc466667d6194651d1daefb25f17b941f05c4063eb5c895c37",
+      "model_code_hashes_match": false,
+      "archived_test_prediction_max_abs_error": 1.9807399334048625e-06,
+      "acceptance_tolerance": 0.0001,
+      "controller_first_gradient_norms": {
+        "rho": 0.00010884842777159065,
+        "pi": 3.918103175237775e-05,
+        "beta": 2.8468375603551976e-05
+      },
+      "binned_rms_checks": [
+        {
+          "layer": 1,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 4.336808689942018e-18
+        },
+        {
+          "layer": 2,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 8.998878031629687e-18
+        },
+        {
+          "layer": 3,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 1.691355389077387e-17
+        },
+        {
+          "layer": 4,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 5.2909066017292616e-17
+        }
+      ],
+      "test_count": 2000,
+      "checkpoint_sha256": "1404f2ba301677ee88a2c6db7d9f2c03fd8fa8c866c3a977da858e4e20cca2e8",
+      "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed"
+    },
+    {
+      "activation": "softplus",
+      "system": "nonlinear_heat_fem",
+      "seed": 2,
+      "archived_model_code_sha256": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+      "current_model_code_sha256": "292aae95c390e7cc466667d6194651d1daefb25f17b941f05c4063eb5c895c37",
+      "model_code_hashes_match": false,
+      "archived_test_prediction_max_abs_error": 1.7642246858962096e-06,
+      "acceptance_tolerance": 0.0001,
+      "controller_first_gradient_norms": {
+        "rho": 2.581993248895742e-05,
+        "pi": 4.4362323023960926e-06,
+        "beta": 3.5085527088085655e-06
+      },
+      "binned_rms_checks": [
+        {
+          "layer": 1,
+          "bin_count": 26,
+          "smallest_bin_positions": 9846,
+          "largest_bin_positions": 9847,
+          "rms_reconstruction_absolute_error": 2.168404344971009e-19
+        },
+        {
+          "layer": 2,
+          "bin_count": 26,
+          "smallest_bin_positions": 9846,
+          "largest_bin_positions": 9847,
+          "rms_reconstruction_absolute_error": 0.0
+        },
+        {
+          "layer": 3,
+          "bin_count": 26,
+          "smallest_bin_positions": 9846,
+          "largest_bin_positions": 9847,
+          "rms_reconstruction_absolute_error": 1.0842021724855044e-19
+        },
+        {
+          "layer": 4,
+          "bin_count": 26,
+          "smallest_bin_positions": 9846,
+          "largest_bin_positions": 9847,
+          "rms_reconstruction_absolute_error": 2.168404344971009e-19
+        }
+      ],
+      "test_count": 1000,
+      "checkpoint_sha256": "e0a40266d931829bc7742b95f678b187367d7bf897b07207d2e76f669a9c3941",
+      "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c"
+    },
+    {
+      "activation": "swiglu",
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "archived_model_code_sha256": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+      "current_model_code_sha256": "292aae95c390e7cc466667d6194651d1daefb25f17b941f05c4063eb5c895c37",
+      "model_code_hashes_match": false,
+      "archived_test_prediction_max_abs_error": 2.078137868455343e-06,
+      "acceptance_tolerance": 0.0001,
+      "controller_first_gradient_norms": {
+        "rho": 0.0005433178739622235,
+        "pi": 1.677353066042997e-05,
+        "beta": 1.8971171812154353e-05
+      },
+      "binned_rms_checks": [
+        {
+          "layer": 1,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 1.0570971181733668e-18
+        },
+        {
+          "layer": 2,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 2.6020852139652106e-18
+        },
+        {
+          "layer": 3,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 7.589415207398531e-18
+        },
+        {
+          "layer": 4,
+          "bin_count": 26,
+          "smallest_bin_positions": 19692,
+          "largest_bin_positions": 19693,
+          "rms_reconstruction_absolute_error": 5.854691731421724e-18
+        }
+      ],
+      "test_count": 2000,
+      "checkpoint_sha256": "996c3f5588f17a366a366c876f970c921c8cd5ba7c97947a7eee6f02da0ae706",
+      "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed"
+    }
+  ]
+}

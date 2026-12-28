@@ -1,0 +1,18 @@
+{
+  "protocol": "CENTERED_LOCAL_STRESS_CONFIRM_V1",
+  "status": "LOCKED_BEFORE_FRESH_TEST_INPUTS_AND_LABELS",
+  "systems": {
+    "kuramoto64": {"activation": "relu", "scale": 0.1, "rho_gain": 0.1, "pi_gain": 0.1, "fresh_test_seed": 2026111914},
+    "nonlinear_heat_fem": {"activation": "softplus", "scale": 0.1, "rho_gain": 8.0, "pi_gain": 0.0, "fresh_test_seed": 2026111925}
+  },
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "fresh_test_count": 512,
+  "primary_endpoint": "full-test standardized-state MSE physical versus physical_mean",
+  "success_rule": "physical lower in all three paired seeds",
+  "secondary_endpoints": ["independent physical-equation residual mean", "frozen same-weight rho/pi interventions", "per-sample error decomposition"],
+  "validation_search": "same frozen anchor and exact geometry targets; 0.1 centered scale selected from validation only",
+  "new_test_generated_after_all_six_checkpoints": true,
+  "test_used_for_training_or_selection": false,
+  "same_as_original_distribution": false
+}

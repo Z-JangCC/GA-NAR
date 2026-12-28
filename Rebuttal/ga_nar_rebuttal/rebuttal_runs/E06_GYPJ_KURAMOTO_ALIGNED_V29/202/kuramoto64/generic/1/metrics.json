@@ -1,0 +1,19 @@
+{
+  "status": "E06_JOINT_OPERATOR_TRAINED_HOLDOUT_UNREAD_EXPLORATORY",
+  "system": "kuramoto64",
+  "mode": "generic",
+  "seed": 1,
+  "best_validation_mse": 0.016604789532721043,
+  "best_epoch": 5,
+  "epochs_completed": 56,
+  "training_wall_sec": 41.23967646434903,
+  "initial_backbone_state_sha256": "6c1490a7a62f63b9261013a61a3a3cdf3daf05b8337ae0a464a7a7a3699ca12f",
+  "trainable_parameters": 285507,
+  "adapter_trainable_parameters": 45847,
+  "checkpoint_sha256": "afb28af145ef9661eff7e194f4b6f3ae28f6d139bbdfe8a0285a1c85750b44e7",
+  "manifest_sha256": "bc2ba79693afe1c47b6265abc37c698e16494a4de1f125689a14a65f9bae7079",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "scope": "GypJ third-system same-backbone DeepONet comparison across all three archived Kuramoto center banks. Physical/random arms share backbone, capacity, rho, optimizer and true input-aligned physical allocation target budgets. Archived geometry gate remains unresolved; no bank/seed selection. Bank=202."
+}

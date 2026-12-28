@@ -1,0 +1,29 @@
+{
+  "protocol_id": "LRKZ_BRANCH_BALANCE_DEVELOPMENT_PILOT_V68",
+  "status": "FROZEN_BEFORE_V68_PILOT_TRAINING",
+  "development_only": true,
+  "systems": {
+    "ieee118_acpf": ["gelu"],
+    "kuramoto64": ["gelu"],
+    "nonlinear_heat_fem": ["softplus"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0],
+  "candidates": {
+    "T1": {"allocation_temperature": 1.0},
+    "T2": {"allocation_temperature": 2.0}
+  },
+  "epochs": 200,
+  "batch_size": 256,
+  "auxiliary_center_batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "adapter_scale": 0.1,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.0001,
+  "checkpoint_selection": "minimum validation standardized prediction MSE over all epochs",
+  "evaluation": "validation standardized MSE and physical residual on the same validation inputs",
+  "test_or_holdout_used": false,
+  "source_protocol": "configs/lrkz_equal_search_v65.json"
+}

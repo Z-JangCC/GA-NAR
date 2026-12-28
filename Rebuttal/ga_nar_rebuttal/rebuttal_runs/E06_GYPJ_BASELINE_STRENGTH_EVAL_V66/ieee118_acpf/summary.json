@@ -1,0 +1,128 @@
+{
+  "status": "GYPJ_V66_STRONGER_BASELINE_ALL_ARMS_EVALUATED",
+  "system": "ieee118_acpf",
+  "family": "fno1d",
+  "rows": [
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "original",
+      "seed": 0,
+      "mse": 1.2260689880906912e-05,
+      "residual": 0.014396610759599733,
+      "checkpoint_sha256": "13fe0280519b33b4371130db8a697cec714d002b2d9e13e093b3ac3ec2472f13",
+      "vector_sha256": "50596cc68a070e024810746d230f6397d52f256d461eeb3a08fb43a5a49795e1"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "physical",
+      "seed": 0,
+      "mse": 1.0724268936462471e-05,
+      "residual": 0.009724400716981144,
+      "checkpoint_sha256": "6ad7691c0e22a2b2557c0ac55359abf040f9dd642cd6637cfd7f3aaf2f9907fe",
+      "vector_sha256": "225d9d03ad36e7b27898c8db85ecf42c783b097c2f5ef2f7394656b3fc053106"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "mse": 1.0107577749119518e-05,
+      "residual": 0.011123419014743547,
+      "checkpoint_sha256": "666a8ac05129b25986fab409eac492339bd68a649fcb3948af23a9dcea1baf82",
+      "vector_sha256": "9b0e3a9a20c595dbc4cb1fb8043b16f77164fb29a098ae8424e0d8a63e37e9fd"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "original",
+      "seed": 1,
+      "mse": 7.228121482567375e-06,
+      "residual": 0.006315998637289562,
+      "checkpoint_sha256": "21811d523737934b53fda24b3785a5809698f1819abe49a31a73025cc0b4707c",
+      "vector_sha256": "41a73986aacf03c16c3ad01c3f7a4b5d2364ed65f2852a98c7206efebbfaf616"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "physical",
+      "seed": 1,
+      "mse": 8.348468120190832e-06,
+      "residual": 0.006241154938277184,
+      "checkpoint_sha256": "c378610e25e348fabe260785fe49325e9e510fd0ddf34b017d35ce3d22e68650",
+      "vector_sha256": "e19a74692a198697ac89da509c46cc1565e06c80693c83ca5d71bb3ae90289b8"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "mse": 7.540909788809532e-06,
+      "residual": 0.008568438984937988,
+      "checkpoint_sha256": "7681be5dbd12d2d9a79bf147522f11ee2a3f5656dbf26bd087cba5a8d144895f",
+      "vector_sha256": "618b3483e8f0c14dcebe7aa8380fc9c04592f4271b9834ee98283744d27f6037"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "original",
+      "seed": 2,
+      "mse": 1.3338480565264095e-05,
+      "residual": 0.012547256860884946,
+      "checkpoint_sha256": "813071ec28ee8468491c3f65081368d73eb175777a26f81cec7bee806f395812",
+      "vector_sha256": "3e055de740db56938e48e8d59731c93ac80dc5cb1fc7079376403758c76cb4b3"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "physical",
+      "seed": 2,
+      "mse": 1.193284089314089e-05,
+      "residual": 0.012849096037801717,
+      "checkpoint_sha256": "e955f327988ffa5e6219a42d02b9f7bee2f98c15adde34d4c37765414fce5c46",
+      "vector_sha256": "8891239c563cdd34c654cc0d891cea4b627f9075c2e765e76059662a0b2a7e59"
+    },
+    {
+      "system": "ieee118_acpf",
+      "family": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "mse": 1.2970819689434083e-05,
+      "residual": 0.013470947337563629,
+      "checkpoint_sha256": "1600bd4909c8cdc7a6f4e2aee606d530b00b3f8d0713ab1caa17f3e126a7bdaf",
+      "vector_sha256": "16c63e1162536a8908e706596a610aa962930674d73d844d6e8107cfea6cd6a9"
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 1.0942430642912794e-05,
+      "residual": 0.011086622085924747
+    },
+    "physical": {
+      "mse": 1.0335192649931398e-05,
+      "residual": 0.009604883897686682
+    },
+    "rank_matched_random": {
+      "mse": 1.0206435742454377e-05,
+      "residual": 0.011054268445748389
+    }
+  },
+  "physical_wins": {
+    "original": {
+      "mse": 2,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 1,
+      "residual": 3
+    }
+  },
+  "holdout_count": 1000,
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "model_lock": "6e162de3691957ef22b07c6bcde63384c32a2ed438083a6086cc6bb398b8cc3d",
+    "labels": "31d4ec122a7be74ab5eb9e9df5a9709363cc8374ddf179c24dd375bbf442deb1",
+    "evaluator": "76dd34c679922ad2cbd424be62b43b74f037ccb18bf0271a406697e4b6298024"
+  }
+}

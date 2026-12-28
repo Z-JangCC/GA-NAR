@@ -1,0 +1,56 @@
+[
+  {
+    "case": "duffing",
+    "v": 0,
+    "raw_output": "z_6",
+    "slope_min": 0.6682497059791538,
+    "slope_max": 4.000000000000001,
+    "all_points_solver_evaluated": true,
+    "max_grid_disagreement": 0.0
+  },
+  {
+    "case": "allen_cahn",
+    "v": 0,
+    "raw_output": "z_28",
+    "slope_min": 0.8078302391637536,
+    "slope_max": 3.3333333333333335,
+    "all_points_solver_evaluated": true,
+    "max_grid_disagreement": 0.0
+  },
+  {
+    "case": "shallow_water",
+    "v": 0,
+    "raw_output": "eta_28",
+    "slope_min": 0.3553708928075975,
+    "slope_max": 2.3076923076923097,
+    "all_points_solver_evaluated": true,
+    "max_grid_disagreement": 0.0
+  },
+  {
+    "case": "ieee118",
+    "v": 0,
+    "raw_output": "voltage magnitude at bus 68",
+    "slope_min": -0.010098099494424908,
+    "slope_max": 0.008573978988724655,
+    "all_points_solver_evaluated": true,
+    "max_grid_disagreement": 0.0
+  },
+  {
+    "case": "kuramoto",
+    "v": 0,
+    "raw_output": "phase theta_1 (radians)",
+    "slope_min": -4.810966440042345e-16,
+    "slope_max": 0.0335611068494444,
+    "all_points_solver_evaluated": true,
+    "max_grid_disagreement": 0.0
+  },
+  {
+    "case": "heat",
+    "v": 0,
+    "raw_output": "temperature T(0.5,0.5)",
+    "slope_min": 0.4588022997219487,
+    "slope_max": 1.3217069090959606,
+    "all_points_solver_evaluated": true,
+    "max_grid_disagreement": 0.0
+  }
+]

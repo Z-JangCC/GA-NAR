@@ -1,0 +1,153 @@
+{
+  "status": "E06_IEEE_DIMENSION_CORRECTED_V18_HOLDOUT_EVALUATED_EXPLORATORY",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 1.1334559832209257e-05,
+      "physical_residual_mean": 0.004958889722768861,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.20058108307421,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "vectors_sha256": "73dab849285e50eefb806cfdf9244fddc08e674f37bc5f0e233058bdfd5df945"
+    },
+    {
+      "mode": "physical_corrected",
+      "seed": 0,
+      "standardized_mse": 1.1352097839857161e-05,
+      "physical_residual_mean": 0.00495449472362454,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 241.42324565537274,
+      "checkpoint_sha256": "4e6b02c3f8dcb447889553d23a81a2a51f6f235c494a42e2d7700f7ef462e78c",
+      "vectors_sha256": "c4ad21f7a363ccea9a162450457f6f908ef939a3d8bcfe7de6a3e05876ed9276"
+    },
+    {
+      "mode": "random_corrected",
+      "seed": 0,
+      "standardized_mse": 1.1304285096919362e-05,
+      "physical_residual_mean": 0.0049410159762940725,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 249.41194262355566,
+      "checkpoint_sha256": "2197251056096671449d45cf941493a943eeeb43c90a1fff2c299d80aa12e0cc",
+      "vectors_sha256": "9bb4e4c129d674720efced0a679e75b3ac019da8670cbd7d308a5f233bd90387"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 1.136529732113289e-05,
+      "physical_residual_mean": 0.005203787391985513,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.22667359933257,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "vectors_sha256": "c65241c5147d86c48324f3ca096e4f398da94edba97bdaae33d7bf080229a960"
+    },
+    {
+      "mode": "physical_corrected",
+      "seed": 1,
+      "standardized_mse": 1.13536123031671e-05,
+      "physical_residual_mean": 0.005200146876775751,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 247.208855394274,
+      "checkpoint_sha256": "4a85ade20efe63334cec68ca4f0ff49e3b1ed41527805a28a6baecc320caae9a",
+      "vectors_sha256": "be69aec0582b97164ff0c1a40eb00cdeaf5ccafdebb63ba5b46b2a1aa1cd5185"
+    },
+    {
+      "mode": "random_corrected",
+      "seed": 1,
+      "standardized_mse": 1.1381328717724254e-05,
+      "physical_residual_mean": 0.005211694896044809,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 249.97030166350305,
+      "checkpoint_sha256": "3b77306472d788163818c8d945553f6d6252ba4b07568717c746161b528c6e9b",
+      "vectors_sha256": "6339c87a56ffcb09cf6b6bc05360499d73e6e8e9321a8332c03a77e648a36282"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 1.1947374879652248e-05,
+      "physical_residual_mean": 0.004931772496460261,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 46.773749105632305,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "vectors_sha256": "5e7e945a781783df329df2b8808e5d9f7ace31edda34fdc859bf7fe5a648c830"
+    },
+    {
+      "mode": "physical_corrected",
+      "seed": 2,
+      "standardized_mse": 1.2043913627818692e-05,
+      "physical_residual_mean": 0.004956295312938202,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 260.3801405839622,
+      "checkpoint_sha256": "168f89ce833c7bc57c14d0475939d151e4188ce64ca65a275556933817312a0c",
+      "vectors_sha256": "945fca35c6937d245a4bcc6f1876643826c69ac674b6c550d75a514ae59c05a6"
+    },
+    {
+      "mode": "random_corrected",
+      "seed": 2,
+      "standardized_mse": 1.1947707904860142e-05,
+      "physical_residual_mean": 0.004932649870709174,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 383.2098401878029,
+      "checkpoint_sha256": "0325720b144039f77e4bb8dfcfdaf55b6e592cd82a171eabe3cdae87effca2c7",
+      "vectors_sha256": "48dd6b6c0fc14b9b84d1d1358fab2b643bceb61e594bb7369511e412e20db9b4"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 1.1549077344331464e-05,
+      "mse_sample_sd": 3.4527799421377884e-07,
+      "residual_mean": 0.005031483203738212,
+      "residual_sample_sd": 0.0001498345285851664,
+      "trainable_parameters": 340982,
+      "mean_training_wall_sec": 49.73366792934636
+    },
+    "physical_corrected": {
+      "mse_mean": 1.1583207923614318e-05,
+      "mse_sample_sd": 3.9898356208572714e-07,
+      "residual_mean": 0.005036978971112831,
+      "residual_sample_sd": 0.0001413104193231583,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 249.67074721120298
+    },
+    "random_corrected": {
+      "mse_mean": 1.1544440573167919e-05,
+      "mse_sample_sd": 3.5135784534332803e-07,
+      "residual_mean": 0.005028453581016019,
+      "residual_sample_sd": 0.00015874675612677803,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 294.19736149162054
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physical_minus_original_mse": 1.753800764790456e-08,
+      "physical_minus_random_mse": 4.781274293779978e-08,
+      "physical_minus_random_residual": 1.3478747330467403e-05
+    },
+    {
+      "seed": 1,
+      "physical_minus_original_mse": -1.1685017965789928e-08,
+      "physical_minus_random_mse": -2.771641455715392e-08,
+      "physical_minus_random_residual": -1.1548019269057817e-05
+    },
+    {
+      "seed": 2,
+      "physical_minus_original_mse": 9.653874816644388e-08,
+      "physical_minus_random_mse": 9.620572295854931e-08,
+      "physical_minus_random_residual": 2.3645442229027792e-05
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "manifest": "730feaa73bd7eacf77cda360548eb38c66eb39f99ffca7774fa9070c88c787f9",
+    "parent": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "holdout": "5448ca5c9066658c95323dc959ab9a5885e55b15f25a0e06730f6e1f0427941a",
+    "labels": "8997aea731970642ee5e714f275c4d00013304916dff5368fdcfac38edf87afa",
+    "validation": "069b0f2879f407dcf894384865d5a5d8145963a5d424dba2598f2d6180b7e99a",
+    "targets": "4e9d45e3785401d52b38adae60f7d99620a9ee880229fc1bfce371198cf5118f",
+    "code": "4f7dbcb1918783be4e8a67833438d458c33f31ec61a616893a8bcc232b1f5a80"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "LOCKED_GYPJ_IEEE_STABLE_RANK4_TRAINING_V25",
+  "config": {
+    "status": "LOCKED_LOW_LABEL_OPERATOR_COMPARISON_BEFORE_TRAINING",
+    "system": "ieee118_acpf",
+    "backbone": "discrete_node_DeepONet_width410_rank192",
+    "supervised_train_count": 2000,
+    "supervised_subset_seed": 2026110961,
+    "geometry_centers": 1024,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "original",
+      "physical_exact4",
+      "random_exact4"
+    ],
+    "epochs": 2000,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 200,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "physics_loss_weight": 0.0,
+    "validation_selection": "original 2000-sample validation MSE, including epoch-0 function",
+    "test_or_holdout_used_for_selection": false,
+    "geometry_gate_certified": false,
+    "scope": "GypJ diagnostic: test a stable train-only revised 80%-mass rank-4 projector using exact full-trace targets for physical and three rank-matched random controls on the fixed 2000-label DeepONet. The source local stochastic gate has a rho/A-B contract mismatch and is not certified. All results including negative ones must be reported."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "d469eff7cb091bb10b8921b7aa1f309dae58679ed9bd605bd329609c6f51c198",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "3a24d9b6f63af8e20deb4e2427b044f5c9c84e0a96b83bed5be60ff1f21b4e98",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "b510cf39067094fc94732edc681f1b1bbbbf5be5d6057603f5ee9448c7d4e8ae",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    }
+  ],
+  "source_hashes": {
+    "config": "6eafb35ab8abaee996da15a5b845ca8f1f954989d50f8879ce0c5199481d8a6d",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "1061e09b311b0c9219225abb5cad1e23e9b72b0c263c94525e98663d8737bb38",
+    "joint_model_factory": "c2d827fd7cd1f8011712948bde75168a3e508d1f40b4ce08a02aae7401373219",
+    "wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "Prospective exploratory data-efficiency test of a common strong DeepONet architecture. Physical geometry targets use additional train-only solver information and their offline cost must be disclosed.",
+  "parent_manifest_sha256": "80b266462564f92daae8a01c1a90f838aee984120fa0b85ae9af5e467cd24fdd",
+  "holdout_manifest_sha256": "fced1ecb18f437a4a8ebc8a858435589a6ffbb5c23ca178ab0fbe33fcba547c9",
+  "v3_lock_script_sha256": "9371af00b13a76118d4bbd0a842a1b28c7422219a4c53b3a5833e7f22e4d64c1",
+  "all_geometry_centers_supervised": true,
+  "additional_noncenter_train_labels": 976,
+  "v25_config_sha256": "c7719e3b8fea7d38ee536592a77628308c45901381480cd41b441cd7cf2c778c",
+  "v25_parent_sha256": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+  "v25_target_lock_sha256": "6cfb1b8d103105839dc8eb8c6be3c0b555706f4926f5d2080b5cdaea46d64b59",
+  "v25_target_summary_sha256": "8b8f3264e683b99b91e786f9c7aa83668ff0621368fb334ae19a4bddacb6610d",
+  "v25_wrapper_sha256": "cc8ed0eb030a8b354a4271a6501e025c15da196bfd288ead46d429d1f857e4e7",
+  "v25_jobs": [
+    {
+      "seed": 0,
+      "target_hashes": {
+        "physical_exact4": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+        "random_exact4": "00976c257d9fff62c500bab09c4220cb21fd6f46f4ab3a23a122a7241b319e32"
+      },
+      "initial_backbone_sha256": "d469eff7cb091bb10b8921b7aa1f309dae58679ed9bd605bd329609c6f51c198",
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 1,
+      "target_hashes": {
+        "physical_exact4": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+        "random_exact4": "49a388188e29394bfbcbdcc25eb88dd2d21ba43d0071965d06f63f1a1c8d0070"
+      },
+      "initial_backbone_sha256": "3a24d9b6f63af8e20deb4e2427b044f5c9c84e0a96b83bed5be60ff1f21b4e98",
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 2,
+      "target_hashes": {
+        "physical_exact4": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+        "random_exact4": "05117186499d359dd7bc5851fd8679a94d826df7cb2109dfd1f0ed401ea1466f"
+      },
+      "initial_backbone_sha256": "b510cf39067094fc94732edc681f1b1bbbbf5be5d6057603f5ee9448c7d4e8ae",
+      "adapter_parameters": 65935
+    }
+  ]
+}

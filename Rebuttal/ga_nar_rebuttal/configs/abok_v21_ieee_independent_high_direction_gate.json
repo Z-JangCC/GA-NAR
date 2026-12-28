@@ -1,0 +1,38 @@
+{
+  "protocol_id": "ABOK_V21_IEEE_INDEPENDENT_HIGH_DIRECTION_GATE",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "excluded_response_banks": [
+    "rebuttal_runs/E04J_IEEE_DIRECTION_BUDGET_PILOT_V3/response_bank.npz",
+    "rebuttal_runs/E04J_IEEE_RANK_HOLDOUT_V4/response_bank.npz",
+    "rebuttal_runs/ABOK_V19_IEEE_INDEPENDENT_GATE/global_bank.npz"
+  ],
+  "center_seed": 20261120,
+  "center_count": 1024,
+  "global_direction_namespace": "ABOK_V21_GLOBAL_DIRECTIONS_1024",
+  "global_hutch_seed": 2026112001,
+  "global_directions_per_center": 1024,
+  "global_hutchinson_probes_per_center": 8,
+  "rank_mass_rule": 0.8,
+  "allocation_direction_namespace": "ABOK_V21_ALLOCATION_DIRECTIONS",
+  "allocation_hutch_seed": 2026112002,
+  "allocation_directions_per_subspace": 4,
+  "allocation_hutchinson_probes_per_center": 1024,
+  "scale": 0.02,
+  "workers": 64,
+  "chunk_size": 8,
+  "thresholds": {
+    "E_proj_max": 0.25,
+    "Q_sub_min": 0.9,
+    "Q_int_min": 0.9,
+    "Q_alloc_min": 0.9,
+    "S_rho_min": 2.0,
+    "S_pi_min": 2.0,
+    "coverage_min": 0.95,
+    "eigengap_min": 1e-8,
+    "projector_error_max": 1e-10
+  },
+  "test_used_for_selection": false,
+  "original_appendix_j_certified": false,
+  "pilot_derived_revised_protocol": true,
+  "scope": "Independent fresh IEEE center bank for the fixed post-V20 1024-direction/1024-probe revised numeric gate. Report every metric and failure; no center/rank selection after outcome."
+}

@@ -1,0 +1,44 @@
+# Manuscript index
+
+SHA-256 `bc048bf236494344bb7778c9f7806f65c11537d091a6b113be66212f9683fd91`
+
+- [Page 2](GA-NAR.pdf#page=2)  · blue text
+- [Page 3](GA-NAR.pdf#page=3)  · blue text
+- [Page 5](GA-NAR.pdf#page=5) Figure 1
+- [Page 8](GA-NAR.pdf#page=8) Table 1 · blue text
+- [Page 9](GA-NAR.pdf#page=9) Table 2 · blue text
+- [Page 10](GA-NAR.pdf#page=10) Table 3 · blue text
+- [Page 15](GA-NAR.pdf#page=15)  · blue text
+- [Page 16](GA-NAR.pdf#page=16)  · blue text
+- [Page 17](GA-NAR.pdf#page=17)  · blue text
+- [Page 20](GA-NAR.pdf#page=20)  · blue text
+- [Page 21](GA-NAR.pdf#page=21) Table 4, Figure 2
+- [Page 22](GA-NAR.pdf#page=22) Figure 3, Figure 4
+- [Page 23](GA-NAR.pdf#page=23) Figure 5, Figure 6
+- [Page 24](GA-NAR.pdf#page=24) Figure 7 · blue text
+- [Page 25](GA-NAR.pdf#page=25) Figure 8 · blue text
+- [Page 26](GA-NAR.pdf#page=26) Figure 9 · blue text
+- [Page 27](GA-NAR.pdf#page=27) Figure 10 · blue text
+- [Page 28](GA-NAR.pdf#page=28) Figure 11 · blue text
+- [Page 29](GA-NAR.pdf#page=29) Figure 12 · blue text
+- [Page 30](GA-NAR.pdf#page=30) Figure 13 · blue text
+- [Page 31](GA-NAR.pdf#page=31) Figure 14 · blue text
+- [Page 33](GA-NAR.pdf#page=33) Table 5
+- [Page 34](GA-NAR.pdf#page=34) Table 6 · blue text
+- [Page 35](GA-NAR.pdf#page=35) Figure 15 · blue text
+- [Page 36](GA-NAR.pdf#page=36) Table 7 · blue text
+- [Page 41](GA-NAR.pdf#page=41)  · blue text
+- [Page 42](GA-NAR.pdf#page=42) Table 8 · blue text
+- [Page 43](GA-NAR.pdf#page=43)  · blue text
+- [Page 44](GA-NAR.pdf#page=44) Figure 16 · blue text
+- [Page 45](GA-NAR.pdf#page=45) Figure 17 · blue text
+- [Page 46](GA-NAR.pdf#page=46) Figure 18 · blue text
+- [Page 47](GA-NAR.pdf#page=47) Figure 19 · blue text
+- [Page 48](GA-NAR.pdf#page=48) Table 9 · blue text
+- [Page 49](GA-NAR.pdf#page=49) Table 10 · blue text
+- [Page 50](GA-NAR.pdf#page=50) Table 11, Table 12, Table 13 · blue text
+- [Page 51](GA-NAR.pdf#page=51) Table 14, Table 15 · blue text
+- [Page 54](GA-NAR.pdf#page=54)  · blue text
+- [Page 55](GA-NAR.pdf#page=55)  · blue text
+- [Page 56](GA-NAR.pdf#page=56) Table 16 · blue text
+- [Page 57](GA-NAR.pdf#page=57) Table 17 · blue text

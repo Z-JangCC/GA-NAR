@@ -1,0 +1,17 @@
+{
+  "protocol_id": "ABOK_HEAT_PHYSICAL_CONTROL_METRICS_V1",
+  "source_attribution_protocol": "ABOK_Q2_HEAT_ATTRIBUTION_V1",
+  "source_attribution_audit": "audits/abok_q2_heat_attribution_verification.json",
+  "system": "nonlinear_heat_fem",
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "jvp_test_inputs": 16,
+  "jvp_directions_per_input": 4,
+  "newton_correction_test_inputs": 64,
+  "test_index_seed": 20271120,
+  "direction_seed": 20271121,
+  "metrics": ["relative_implicit_jvp_rmse", "mean_jvp_cosine", "newton_correction_standardized_rms", "physical_residual_rms_mean"],
+  "selection_rule": "none; all matched variants, banks and seeds retained",
+  "test_used_for_selection": false
+}

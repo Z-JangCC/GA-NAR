@@ -1,0 +1,274 @@
+{
+  "name": "Nonlinear heat conduction",
+  "equation": "(91)–(95)",
+  "physical_input_dimension": 16,
+  "physical_state_dimension": 529,
+  "section": "q_11=100.0*(1+u), q_12=18v; remaining coefficients zero; original raw T(0.5,0.5)",
+  "scalar_output": "temperature T(0.5,0.5)",
+  "output_index": 264,
+  "input_domain_u_v": [
+    -1,
+    1
+  ],
+  "source_files": [
+    "ganar_reproducibility\\src\\ganar_lw_independent\\physics_satisfaction.py"
+  ],
+  "quadrature": "same registered seven-point degree-5 triangular FEM quadrature",
+  "solver": "sparse Newton using exactly differentiated registered element residual",
+  "input_matrix": [
+    [
+      100.0,
+      0.0
+    ],
+    [
+      0.0,
+      18.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "reference_parameter": [
+    100.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "population_note": "Positive-source extrapolation of the unchanged original FEM equation, beyond the paper coefficient sampling box [-1,1]. This is a numerical model operating study, not a reproduction or measured physical data.",
+  "output_transform": "none",
+  "equation_coefficients_changed": false,
+  "source_positivity_note": "q_11>=0; |q_12|<=18 over [-1,1]^2, so 1+0.05*(q_11*sin(pi*x)*sin(pi*y)+q_12*sin(pi*x)*sin(2*pi*y))>=0.1.",
+  "initialization_note": "A 17x17 grid of exact full-state solves supplies only Newton initial guesses. Every final state is independently converged against the original residual; outputs are not interpolated.",
+  "evaluations": 40653,
+  "maximum_equation_residual": 1.9999731037945168e-12,
+  "seconds": 352.52049112319946,
+  "maximum_temperature_evaluated": 2.201527377160177,
+  "positive_source_factor_lower_bound": 0.1,
+  "newton_iteration_total": 83464,
+  "all_final_values_from_exact_original_equation": true,
+  "section_implementation_sha256": "6a4cbcb4878ebdd022475c640408cf60df1fef3a9d471b0db92681b0aa09547e",
+  "case": "heat",
+  "function": "Original full-dimensional implicit equation restricted to declared two-input section; scalar output is the named state coordinate.",
+  "scope": "2D scalar mechanism section of the paper system; not the original full-dimensional NRGD spectrum or benchmark replication.",
+  "paper_pdf": ".\\materials\\submission.pdf",
+  "paper_pages": [
+    31,
+    32,
+    33
+  ],
+  "h": 0.35,
+  "h_note": "Illustrative two-input section uses frozen-template h=0.35; paper Table 8 full-dimensional benchmark uses 0.02.",
+  "geometry_centres": 256,
+  "angular_directions": 16,
+  "angular_rule": "uniform 2D spherical quadrature; antipodal response identity used exactly",
+  "display_domain": [
+    -0.8,
+    0.8
+  ],
+  "physical_section_coordinate_domain": [
+    -1,
+    1
+  ],
+  "geometry_population": "uniform over this declared two-dimensional section; not the paper full-dimensional training population",
+  "rank_used": 1,
+  "eigenvalues": [
+    1.0,
+    0.0
+  ],
+  "comparison_labels": [
+    "A",
+    "B",
+    "E"
+  ],
+  "comparison_ids": [
+    0,
+    1,
+    4
+  ],
+  "comparison_notes": [
+    "Reference",
+    "Higher intensity",
+    "State E"
+  ],
+  "pair_names": [
+    "A-B",
+    "A-E",
+    "E-B"
+  ],
+  "display": {
+    "t_label": "$u$",
+    "s_label": "$v$",
+    "z_label": "$T$",
+    "t_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "s_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "z_ticks": [
+      0.952,
+      1.53,
+      2.11
+    ],
+    "response_ticks": [
+      -1.0,
+      0,
+      1.0
+    ],
+    "auto_probe_labels": true
+  },
+  "rho_range": [
+    0.06756435942278737,
+    0.8972407954091023
+  ],
+  "pi_R_range": [
+    0.9999999982120883,
+    0.9999999999999426
+  ],
+  "allocation_undefined_at_zero_response": true,
+  "allocation_undefined_grid_count": 0,
+  "allocation_undefined_display": "masked grey, never assigned an invented fraction",
+  "locations": {
+    "A": {
+      "u_v": [
+        0.19999999999999996,
+        0.24
+      ],
+      "value": 1.8019152383710781,
+      "rho": 0.19476453395231497,
+      "pi_R": 0.9999999999914367
+    },
+    "B": {
+      "u_v": [
+        -0.48000000000000004,
+        0.28
+      ],
+      "value": 1.3044818452885525,
+      "rho": 0.6644305410359397,
+      "pi_R": 0.9999999998954288
+    },
+    "C": {
+      "u_v": [
+        -0.28,
+        0.52
+      ],
+      "value": 1.4757464738796506,
+      "rho": 0.4853631508628881,
+      "pi_R": 0.9999999998882645
+    },
+    "D": {
+      "u_v": [
+        -0.48000000000000004,
+        -0.4
+      ],
+      "value": 1.3044816343954506,
+      "rho": 0.6644327456810879,
+      "pi_R": 0.9999999998383863
+    },
+    "E": {
+      "u_v": [
+        0.19999999999999996,
+        -0.44000000000000006
+      ],
+      "value": 1.801915285038723,
+      "rho": 0.19476506574980681,
+      "pi_R": 0.9999999999880171
+    },
+    "F": {
+      "u_v": [
+        -0.48000000000000004,
+        -0.040000000000000036
+      ],
+      "value": 1.3044820436118352,
+      "rho": 0.6644284669099437,
+      "pi_R": 0.9999999999618834
+    }
+  },
+  "point_selection": "Data-selected A/B/E separated by >0.55 section units, remaining locations spread by >0.31; maps/operator unchanged.",
+  "independent_solver_or_original_residual_max_value_error": 5.595524044110789e-13,
+  "independent_gradient_max_error": 4.808375919651553e-13,
+  "gradient_finite_difference_max_error": 1.2990097886245167e-10,
+  "npz_sha256": "841d09a1ac44f5f67e651d968bfbd07a233f1a3422b4c383895369150622afe6",
+  "generator_sha256": "4b96996b793445684fbfabdf0b08c67e54403372106ebba1ce5ee6e5772a1d98",
+  "adapter_sha256": "576989963e10fd7278f4df520c8f7c0cf7f4c561229ae9a2a4a046c0797f9305",
+  "original_source_hashes": {
+    "ganar_reproducibility\\src\\ganar_lw_independent\\physics_satisfaction.py": "69de3b6f6921bc9b51c4da4d29a2e360421f56344dd144d41a1d0dd953bb0df4"
+  },
+  "point_spreading_previous_npz_sha256": "2cec161a1bc09adfa39a62e87bbb82aaba7447fba4f33b14ea363588a2250d11",
+  "point_spreading_script_sha256": "134e02752b0d01fc84d9e7bb0514ee911d17980eb1fdb4b4a42d802a62fb0374",
+  "point_spreading_independent_max_error": 2.788880237858393e-13,
+  "previous_npz_sha256": "970838e75539fc458e46b4dd3ae7efdca8f5420513424bf44601f8cb75f8bd1d",
+  "displayed_location_direction_count": 96,
+  "profile_refinement": "96 actual solver-evaluated local directions; global and heatmap quadrature remains unchanged",
+  "profile_refinement_script_sha256": "2a7be482456d6ee9fa8707f61a822c0d6b9182478d49a14a69188592ec02da9b",
+  "profile_refinement_source_residual": 1.6474877018168854e-12
+}

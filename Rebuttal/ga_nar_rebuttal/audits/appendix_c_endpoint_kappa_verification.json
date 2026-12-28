@@ -1,0 +1,23 @@
+{
+  "status": "PASS_60_TRUE_KAPPA_RECOMPUTED_FROM_SAVED_ENDPOINTS",
+  "jobs": 60,
+  "probe_centers_per_job": [
+    1024
+  ],
+  "max_abs_difference": 1.1822644374603897e-07,
+  "max_relative_difference": 5.888816296468783e-08,
+  "appendix_c_lineage_sha256": "ea0cb810cf84e1b1d2acce4ff752d3a5fd169efa416fadbfef79715280495ddd",
+  "probe_bin_verification_sha256": "d32acc8d182665cda53fd245c93af85211b39815ae1d2f0b27cd991260521902",
+  "rows_csv_sha256": "401b7f9885caf190518aae011cb4fb431825353a72c2ca6ec0add853bcd3a61f",
+  "data_hashes": {
+    "representation/data/full/allen_cahn-57f64e5efd28.npz": "cf5ff4daa734cb028d718d0bc6cbf9b3bf5460aa1c188ab914203b05c4572334",
+    "representation/data/full/controlled-2a3dbd23e725.npz": "18e706febaa6a087248e577702ac74a5e8b0b26dee4e5d2b87d612ab2824aca4",
+    "representation/data/full/duffing-ce99a40dafda.npz": "6c138fff0280348693c2497a29f98eeff99daabb6948957a958f35380eafb861",
+    "representation/data/full/ieee118-8d453a67a433.npz": "fc18dd3ed0c1acda8d8120b575c581356cb874e162fddc41496cb970915cf21d",
+    "representation/data/full/shallow_water-407abec68d49.npz": "6c7a5e2ae936e5a9eb1b87c23c537f7713d761eefdcfcb50789bbaeebedb0ca5"
+  },
+  "solver_calls": 0,
+  "physical_probe_solutions_recomputed": false,
+  "endpoint_arrays_reused": true,
+  "claim_boundary": "True kappa is independently recomputed from archived probe center/endpoint arrays using each checkpoint's saved float32 target standardizer. No physical solver endpoint was rerun."
+}

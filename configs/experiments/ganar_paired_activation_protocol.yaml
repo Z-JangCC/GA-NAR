@@ -1,0 +1,12 @@
+protocol: ganar-paired-activation-v1
+purpose: paired activation baselines and warm-started non-layer-wise GA-NAR-LW
+systems: [ieee118_acpf, kuramoto64, nonlinear_heat_fem]
+activations: [relu, gelu, silu, swiglu]
+methods: [baseline_B, B_plus_GA-NAR-LW]
+seeds: [0, 1, 2]
+candidate_designs: [O03, O06, O11, O13, O14, O15, O16, O17, O18]
+selection: validation_MSE_only; select one design per system-activation before test evaluation
+warm_start: GA-NAR-LW copies the selected PM-B predictor weights and adds zero-initialized geometry pathway parameters
+paired_rule: each activation baseline B is compared only with its corresponding B+GA-NAR-LW
+test_access_during_selection: false
+reporting: mean_plus_sample_SD_over_three_seeds; retain raw seed records in machine-readable artifacts

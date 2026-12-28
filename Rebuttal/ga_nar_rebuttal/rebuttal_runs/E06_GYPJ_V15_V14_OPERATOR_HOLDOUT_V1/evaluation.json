@@ -1,0 +1,79 @@
+{
+  "status": "GYPJ_V15_V14_REVISED_VS_DEEPONET_HOLDOUT_EVALUATED",
+  "holdout_count": 2000,
+  "rows": [
+    {
+      "method": "v14_revised_ganar",
+      "seed": 0,
+      "mse_std": 1.8521968106729115e-05,
+      "physical_residual_mean": 0.010378340133695024,
+      "physical_residual_sample_sd": 0.002367715955919272,
+      "vectors_sha256": "b8a78d6c36801c3253b2940862e8c0c14a21c9ecc9f557f97da1d7b3558e67bc"
+    },
+    {
+      "method": "discrete_deeponet",
+      "seed": 0,
+      "mse_std": 4.911628003605754e-06,
+      "physical_residual_mean": 0.011274848566535736,
+      "physical_residual_sample_sd": 0.005208322958767466,
+      "vectors_sha256": "ee44e0c1dc85ccec6e2f06fbf9d5831e951a18496f289546ba46f547c1d012bd"
+    },
+    {
+      "method": "v14_revised_ganar",
+      "seed": 1,
+      "mse_std": 2.0068383440075798e-05,
+      "physical_residual_mean": 0.012815446539939714,
+      "physical_residual_sample_sd": 0.003444947506813502,
+      "vectors_sha256": "59611829107a30a7a3dcac93f9e366def7ae05e6cfdcd13a3d12fd9c37d858a9"
+    },
+    {
+      "method": "discrete_deeponet",
+      "seed": 1,
+      "mse_std": 5.1181873590629294e-06,
+      "physical_residual_mean": 0.0024848973202437905,
+      "physical_residual_sample_sd": 0.0006349001192107785,
+      "vectors_sha256": "9f64132de433e7b60e9c00e74b884a25c8588e801b03f59aed20d83d0fa86053"
+    },
+    {
+      "method": "v14_revised_ganar",
+      "seed": 2,
+      "mse_std": 1.316085426716289e-05,
+      "physical_residual_mean": 0.00892752633728707,
+      "physical_residual_sample_sd": 0.0019420369333213016,
+      "vectors_sha256": "a2ca854160e6e3f3df0b29b4c9edb501d9ddc92a0d8690593790d745b258d542"
+    },
+    {
+      "method": "discrete_deeponet",
+      "seed": 2,
+      "mse_std": 5.513971040807734e-06,
+      "physical_residual_mean": 0.00500195607731423,
+      "physical_residual_sample_sd": 0.00227623861736395,
+      "vectors_sha256": "a56db0157eee75973fe8c1e4a115a5519432328920640b5f0e6ee05fb3e4fc6f"
+    }
+  ],
+  "summaries": {
+    "v14_revised_ganar": {
+      "mse_mean": 1.7250401937989266e-05,
+      "mse_sample_sd": 3.625072442003542e-06,
+      "residual_mean": 0.010707104336973935,
+      "residual_sample_sd": 0.001964699799350236
+    },
+    "discrete_deeponet": {
+      "mse_mean": 5.181262134492139e-06,
+      "mse_sample_sd": 3.0608512555825137e-07,
+      "residual_mean": 0.006253900654697919,
+      "residual_sample_sd": 0.0045267355397325395
+    }
+  },
+  "test_used_for_training_or_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "source_hashes": {
+    "manifest": "ae8e8939e26bdc78cec541ff0d0293e4985c610231fdacfa7de2a82d3bebd72c",
+    "labels": "34a5ce078d9639cd7db78495c3342740fe668f5c836e17b548e33032059e52e3",
+    "quality": "619c7e1a210ff55bd22f9870d4ef08c8aa0cb8209b1fa55eeec1131bc8a774b1",
+    "v14_verification": "0a61aa0ff7d015caee4ff7615f6f3f6ff1d88e856c35c4ac7345853fce3a8260",
+    "code": "136182505279fbed6ce0c37acec7f06011ff58e7ed71a00412b79cff1b65acba"
+  },
+  "claim_boundary": "Independent holdout for revised V14 layer-wise candidate versus existing capacity-matched discrete DeepONet; no holdout outcome is used for selection."
+}

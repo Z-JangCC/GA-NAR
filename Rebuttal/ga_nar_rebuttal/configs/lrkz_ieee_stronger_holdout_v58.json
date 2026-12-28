@@ -1,0 +1,21 @@
+{
+  "protocol_id": "LRKZ_IEEE_STRONGER_ACTIVE_REAL_SOLVER_HOLDOUT_V58",
+  "status": "LOCKED_BEFORE_V57_MODEL_COMPLETION_AND_V58_LABELS",
+  "system": "ieee118_acpf",
+  "count": 1000,
+  "sampler_seed": 2026115891,
+  "sampler": "scale~U(0.85,1.15); eps~U(-0.05,0.05)^99; q=scale*(1+eps)",
+  "solver_workers": 8,
+  "physical_residual_max": 1e-8,
+  "model_source": "rebuttal_runs/LRKZ_IEEE_STRONGER_TRAIN_V57",
+  "training_protocol": "configs/lrkz_ieee_stronger_active_v57.json",
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "activations": ["relu", "gelu", "silu", "mish", "softplus", "swiglu"],
+  "seeds": [0, 1, 2],
+  "models_frozen_before_holdout_generation": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "all_six_activations_and_three_seeds_reported": true,
+  "revised_source_numeric_gate_pass": true,
+  "original_appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

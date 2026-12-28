@@ -1,0 +1,14 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_THREE_WAY_V13",
+  "mode": "original",
+  "seed": 0,
+  "best_validation_mse": 9.327666793979006e-05,
+  "best_epoch": 1997,
+  "epochs_completed": 2000,
+  "training_wall_sec": 94.78665562346578,
+  "trainable_parameters": 340646,
+  "extra_residual_calls": 16000,
+  "manifest_sha256": "6fe894d49c9dde62faa3197a6d4f65aec5695c8228520a1e13856163a103a405",
+  "checkpoint_sha256": "388d0bb6531871e99d47971441d0eb22b565495a74168ff6e0c717edf1497d29",
+  "test_or_holdout_used_for_selection": false
+}

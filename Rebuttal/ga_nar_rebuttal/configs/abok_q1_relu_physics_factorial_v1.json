@@ -1,0 +1,23 @@
+{
+  "protocol_id": "ABOK_Q1_RELU_PHYSICS_FACTORIAL_V1",
+  "system": "nonlinear_heat_fem",
+  "model": "ganar_relu",
+  "activation": "relu",
+  "source_release": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE",
+  "seeds": [0, 1, 2],
+  "initialization_seed_rule": "20261109 + training_seed",
+  "physics_weights": [0.0, 10.0],
+  "rho_loss_weight": 0.0,
+  "pi_loss_weight": 0.0,
+  "epochs": 400,
+  "batch_size": 256,
+  "patience": 50,
+  "gamma_init": -8.0,
+  "anchor_features": false,
+  "ridge_adapter": true,
+  "validation_selection": "prediction_mse + physics_weight * mean_squared_heat_residual",
+  "test_used_for_selection": false,
+  "historical_command_proven": false,
+  "paper_faithful_result": false,
+  "scope": "Post-checkpoint diagnostic of the inferred H7/ReLU physical-residual selection weight; all six paired settings fixed before this run."
+}

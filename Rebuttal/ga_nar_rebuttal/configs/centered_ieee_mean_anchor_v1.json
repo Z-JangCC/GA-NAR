@@ -1,0 +1,21 @@
+{
+  "protocol": "CENTERED_IEEE_MEAN_ANCHOR_V1",
+  "status": "VALIDATION_ONLY_BEFORE_FRESH_HOLDOUT",
+  "system": "ieee118_acpf",
+  "activation": "relu",
+  "mean_anchor_source": "LOCAL_MEAN_MATCHED_V1 physical_mean full-label checkpoints",
+  "local_target_source": "LRKZ_EXACT_TRACE_TARGETS_V97 projector 0",
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "adapter_scales": [0.05, 0.1, 0.2],
+  "adapter_epochs": [100, 200],
+  "adapter_batch_size": 256,
+  "adapter_learning_rate": 0.0003,
+  "base_predictor_frozen": true,
+  "base_rho_pi": "exact training-geometry physical means in both arms",
+  "local_controller": "same train-only RBF kernel basis, target labels physical or physical_mean",
+  "extra_gate_parameters": 3072,
+  "correction_path": "four preactivations; static plus centered rho/pi terms, no output skip",
+  "validation_selection": "paired MSE; complete candidate table retained",
+  "test_or_holdout_used_for_selection": false
+}

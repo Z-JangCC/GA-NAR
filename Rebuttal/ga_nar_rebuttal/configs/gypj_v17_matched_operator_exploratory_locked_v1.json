@@ -1,0 +1,54 @@
+{
+  "status": "GYPJ_V17_PRELOCKED_PARAMETER_MATCHED_OPERATOR",
+  "source_hashes": {
+    "config": "dcc0509edc4c3552913a2ad8acc38f8debbe5a728d203c86903e35f09d25f3e5",
+    "runner": "ce07362f4e023371ac944a240fcdae9ce28201496a0bd5b5c8973f20a05fd965",
+    "kuramoto64:data_store/processed/kuramoto64/dataset.npz": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "kuramoto64:data_store/geometry/kuramoto64/geometry.npz": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+    "kuramoto64:pm:0": "1a09caba05b19689ec902647ac06b213d35b9b2a3e8558ba5f2233c952eb660e",
+    "kuramoto64:pm:1": "5f006c7385e47b907292ad40436821e535bc3d74b19eceab43d743990d8a24e1",
+    "kuramoto64:pm:2": "55349e35d3fd5cf8c66757790778046f60637e70958046f5a26da6f6a8c96dcd",
+    "nonlinear_heat_fem:data_store/processed/nonlinear_heat_fem/dataset.npz": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "nonlinear_heat_fem:data_store/geometry/nonlinear_heat_fem/geometry.npz": "e2260272273dc421046d1bd33ff98e21700fb53b591b0f13f62b8d21c27c7806",
+    "nonlinear_heat_fem:pm:0": "9ae2825a6d36e477b4e1a93f936bc42715fb899d5007b021a4c4d0d13cef2588",
+    "nonlinear_heat_fem:pm:1": "51626d924f933ff95b01e3d1896971c2141840d153f25f927b253103d88ac7af",
+    "nonlinear_heat_fem:pm:2": "1da81719467c6b0b22515690311d8085e943026a2f5671da4cf3a214cf23b106"
+  },
+  "architectures": {
+    "kuramoto64": {
+      "width": 363,
+      "rank": 32,
+      "trainable_parameters": 315913,
+      "reference_trainable_parameters": 315558,
+      "relative_parameter_gap": 0.001124991285278776
+    },
+    "nonlinear_heat_fem": {
+      "width": 370,
+      "rank": 96,
+      "trainable_parameters": 362165,
+      "reference_trainable_parameters": 362136,
+      "relative_parameter_gap": 8.008041177900016e-05
+    }
+  },
+  "systems": {
+    "kuramoto64": {
+      "activation": "relu",
+      "target_trainable_parameters": 315558,
+      "epochs": 400
+    },
+    "nonlinear_heat_fem": {
+      "activation": "softplus",
+      "target_trainable_parameters": 362136,
+      "epochs": 400
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "claim_boundary": "Parameter-matched paired-anchor DeepONet control for V16 exploratory layer-wise candidates; legacy PM anchor is frozen and disclosed. This is not a final Full GA-NAR claim."
+}

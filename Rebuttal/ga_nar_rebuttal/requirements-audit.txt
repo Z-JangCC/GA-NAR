@@ -1,0 +1,16 @@
+# Direct dependencies in the environment used for the current rebuttal audits.
+# torch's +cu130 wheel requires a compatible CUDA wheel source when installed fresh.
+matplotlib==3.9.2
+networkx==3.4.2
+numpy==1.26.4
+packaging==24.2
+pandas==2.2.2
+Pillow==10.4.0
+pypdf==5.2.0
+PYPOWER==5.1.21
+psutil==6.0.0
+pytest==8.3.4
+PyYAML==6.0.2
+PyMuPDF==1.25.2
+scipy==1.15.1
+torch==2.9.1+cu130

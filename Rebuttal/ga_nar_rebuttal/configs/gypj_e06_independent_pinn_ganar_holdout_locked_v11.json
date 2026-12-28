@@ -1,0 +1,18 @@
+{
+  "status": "LOCKED_INDEPENDENT_PINN_GANAR_HOLDOUT_UNEVALUATED",
+  "source_hashes": {
+    "config": "f42866e59ae1b9fa1bd87df67bf2fe71fbd200fed0040ead5e24ac9d8bc4774d",
+    "training_lock": "6e7b7fa11c0cd7ab490f4298d4e8864e5b398dfc6a4d2a6ab25c298ebfab9f1b",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "generator": "d40fcdd00d142cad2eba74a5234369758ae0bef97cca1cb5dde6b3049503fdf9",
+    "prior_0": "b1c1c793df4345b1958ca96ae2adeefc88435f2e42f01255cd835bae0485acbb",
+    "prior_1": "a86501726d235202becc085293393cc2a8c6402082db6616efa30f54332c584d",
+    "prior_2": "c712358cedaa709cbd29d846eeb9f196bd59fe698252e7abc7ed2a23950edd39",
+    "prior_3": "7310affe7904075eea4d180be8433008e03ba64c1917457df7130017f37d815b"
+  },
+  "seed": 2026110969,
+  "count": 1000,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "v11_wrapper_sha256": "8cf2d71e08f4bbc2678aed66ca7be5465fa9573703ce93f4e04ca857c698bbb7"
+}

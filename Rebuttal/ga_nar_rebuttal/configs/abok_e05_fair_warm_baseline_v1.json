@@ -1,0 +1,32 @@
+{
+  "protocol_id": "ABOK_E05_FAIR_WARM_BASELINE_V1",
+  "systems": {
+    "ieee118_acpf": {
+      "activation": "relu",
+      "extra_labels": "rebuttal_runs/ABOK_E05_IEEE_EQUAL_CALLS_V3_LABELS/labels.npz",
+      "extra_label_count": 32768,
+      "geometry_nominal_calls": 327680,
+      "label_nominal_calls": 327680
+    },
+    "nonlinear_heat_fem": {
+      "activation": "softplus",
+      "extra_labels": "rebuttal_runs/E05_HEAT_EQUAL_SOLVER_LABELS_V1/labels.npz",
+      "extra_label_count": 40960,
+      "geometry_nominal_calls": 163840,
+      "label_nominal_calls": 163840
+    }
+  },
+  "training_seeds": [0, 1, 2],
+  "variant": "baseline_warm_nplus",
+  "common_initialization": "seed-matched frozen PM baseline checkpoint, also used as the legacy correction anchor",
+  "epochs": 200,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "batch_size": 256,
+  "patience": 50,
+  "selection_metric": "original validation standardized MSE",
+  "test_used_for_selection": false,
+  "pre_outcome_lock": false,
+  "protocol_scope": "Post-prior-outcome diagnostic to correct the geometry-versus-extra-label comparison; all six cells are frozen together, with no selection by test outcome."
+}

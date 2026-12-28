@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_BEFORE_UNLABELED_CAPACITY_CONTROL_OUTCOMES",
+  "seed": 2026110962,
+  "count": 1000,
+  "sampler": "scale~U(0.85,1.15), eps~U(-0.05,0.05), q=scale*(1+eps)",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "New IEEE real-solver holdout for V3 physics/original and V4 no-aux equal-capacity controls, all checkpoint settings fixed before evaluation."
+}

@@ -1,0 +1,68 @@
+{
+  "status": "LOCKED_KURAMOTO_SAME_BACKBONE_EXPLORATORY",
+  "jobs": [
+    {
+      "seed": 0,
+      "adapter_parameters": 45847,
+      "sources": {
+        "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+        "geometry": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+        "geometry_meta": "23fa220155c71124a6cee8bd5790cca797fed49664962fc72b47c609f2d72bc1",
+        "backbone": "ffef8c58e4c7c93e05bac8f620e81aa02fc52917545a3169a5989648c88e9700"
+      },
+      "physical_projector_sha256": "afb6287f35574f035e0717d039df40ba5e32fa527a634d8fe8119e3fec5a1fd0",
+      "generic_projector_sha256": "d1b75a17727febb4ddbd48d17639866fe5bc3b12aca2b1840b436fbb831b7db6",
+      "target_permutation_sha256": "8af8ec4862e2697a8cc3874d434cc9d75a973b1c4ccc673ccf815c4fbfd7645f"
+    },
+    {
+      "seed": 1,
+      "adapter_parameters": 45847,
+      "sources": {
+        "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+        "geometry": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+        "geometry_meta": "23fa220155c71124a6cee8bd5790cca797fed49664962fc72b47c609f2d72bc1",
+        "backbone": "cfb29b83ece7bf7f40ac08de02cd2bfe0ea11142a2aff691a3328718f91da91d"
+      },
+      "physical_projector_sha256": "afb6287f35574f035e0717d039df40ba5e32fa527a634d8fe8119e3fec5a1fd0",
+      "generic_projector_sha256": "5a81e07b40e71b2cda6e4a9713e7958ca9d3bf4d2342d54054a9233a05ffae3f",
+      "target_permutation_sha256": "a902ffb899ba826c04915d11d204b63cb5f64ece495c6b8a8db01aed839e82f8"
+    },
+    {
+      "seed": 2,
+      "adapter_parameters": 45847,
+      "sources": {
+        "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+        "geometry": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+        "geometry_meta": "23fa220155c71124a6cee8bd5790cca797fed49664962fc72b47c609f2d72bc1",
+        "backbone": "746e2c12b560a4a1376e5afcce19a459b6ff921424dd3248a3f2fae95592fd57"
+      },
+      "physical_projector_sha256": "afb6287f35574f035e0717d039df40ba5e32fa527a634d8fe8119e3fec5a1fd0",
+      "generic_projector_sha256": "ca0c0daea6e362293bb67035bbd9b74030cbc7994dec80506bff676ce0c19d2b",
+      "target_permutation_sha256": "745c956873a23c51e7a48f4d11097c7503eb280a3439cd38a6e578e426b77812"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "physics",
+    "generic"
+  ],
+  "epochs": 400,
+  "batch_size": 256,
+  "geometry_batch_size": 64,
+  "patience": 50,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "lambda_rho": 0.01,
+  "lambda_pi": 0.0001,
+  "physics_loss_weight": 0.0,
+  "validation_selection": "standardized MSE including original epoch-0 function",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "runner_sha256": "81c1db40a30ee6b0d8abad5f3f176af094d38fff2d4c626f2b625a67bab76e36",
+  "wrapper_sha256": "9278d9a7d40af18ca26bc89522a8cb04f08455887831819e4676302f8c9cc238",
+  "claim_boundary": "Same frozen Kuramoto DeepONet backbone and equal-capacity plug-in adapters. Archived geometry gate unresolved."
+}

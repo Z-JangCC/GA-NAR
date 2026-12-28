@@ -1,0 +1,22 @@
+{
+  "protocol_id": "LRKZ_Q2_IEEE_ALLOCATION_NOISE_PILOT_V20",
+  "status": "LOCKED_BEFORE_HUTCHINSON_NOISE_PILOT",
+  "source_v18_summary": "rebuttal_runs/LRKZ_Q2_IEEE_1536_DIRECTION_V18/summary.json",
+  "source_v18_bank": "rebuttal_runs/LRKZ_Q2_IEEE_1536_DIRECTION_V18/response_bank.npz",
+  "source_state_bank": "data_store/geometry/ieee118_acpf_v2/score_bank.npz",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "center_count": 256,
+  "rank": 7,
+  "latent_directions_per_subspace": 128,
+  "hutchinson_probes_per_center": 64,
+  "direction_split": "first_half_vs_second_half",
+  "hutchinson_split": "first_half_vs_second_half",
+  "scale": 0.02,
+  "latent_namespace_dominant": "LRKZ_Q2_IEEE_ALLOCATION_NOISE_DOMINANT_V20",
+  "latent_namespace_complement": "LRKZ_Q2_IEEE_ALLOCATION_NOISE_COMPLEMENT_V20",
+  "hutchinson_namespace": "LRKZ_Q2_IEEE_ALLOCATION_NOISE_HUTCH_V20",
+  "workers": 32,
+  "test_data_used": false,
+  "appendix_j_certified": false,
+  "model_training_started": false
+}

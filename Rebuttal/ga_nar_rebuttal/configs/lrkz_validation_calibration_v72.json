@@ -1,0 +1,17 @@
+{
+  "protocol_id": "LRKZ_H7_EQUAL_ARM_VALIDATION_TEMPERATURE_CALIBRATION_V72",
+  "status": "FROZEN_BEFORE_V72_TEMPERATURE_SWEEP_AND_FUTURE_HOLDOUT",
+  "source_training_protocol": "configs/lrkz_calibrated_full_v70.json",
+  "source_training_root": "rebuttal_runs/LRKZ_CALIBRATED_FULL_TRAIN_V70",
+  "source_training_verification": "audits/lrkz_calibrated_full_v70_training_verification.json",
+  "candidate_absolute_temperatures": [0.5, 1.0, 2.0, 4.0, 8.0],
+  "include_learned_checkpoint_temperature": true,
+  "candidate_selection": "minimum validation physical residual among candidates whose validation MSE is at most 1.10 times the checkpoint baseline; exact ties select the learned checkpoint temperature, then smaller absolute temperature",
+  "validation_mse_ceiling_ratio": 1.10,
+  "same_candidate_grid_and_selection_rule_for_all_63_models": true,
+  "test_or_holdout_used_for_calibration": false,
+  "new_holdout_after_calibration_freeze": true,
+  "report_all_7_settings_3_arms_3_seeds": true,
+  "original_appendix_j_certified": false,
+  "submitted_architecture_unchanged": false
+}

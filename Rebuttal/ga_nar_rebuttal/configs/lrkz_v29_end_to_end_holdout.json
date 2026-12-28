@@ -1,0 +1,23 @@
+{
+  "protocol_id": "LRKZ_V29_NEW_REAL_SOLVER_END_TO_END_CONFIRMATION",
+  "status": "LOCKED_BEFORE_V28_MODEL_COMPLETION_AND_V29_LABELS",
+  "systems": {
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "count_per_system": 1000,
+  "sampler_seed_by_system": {
+    "kuramoto64": 2026110941,
+    "nonlinear_heat_fem": 2026110942
+  },
+  "sampler": "same system-specific proposal distribution as frozen supervised dataset",
+  "physical_residual_max": 1e-8,
+  "solver_workers": 8,
+  "candidate_source": "rebuttal_runs/LRKZ_V28_END_TO_END_PHYSICS_PILOT",
+  "comparison_source": "rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23",
+  "candidate_and_comparison_frozen_before_holdout_generation": true,
+  "selection_from_holdout": false,
+  "metrics": ["standardized_test_MSE", "mean_raw_equation_residual_L2_over_sqrt_state_dim"],
+  "appendix_j_certified": false,
+  "causal_attribution_claim_allowed": false
+}

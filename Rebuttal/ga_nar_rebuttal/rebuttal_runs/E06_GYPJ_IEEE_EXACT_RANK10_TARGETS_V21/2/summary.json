@@ -1,0 +1,20 @@
+{
+  "status": "GYPJ_IEEE_EXACT_RANK10_V21_TARGET_BANK_READY",
+  "slot": "2",
+  "centers": 1024,
+  "rank": 10,
+  "response_calls": 101376,
+  "max_center_residual": 9.978682551674955e-13,
+  "max_relative_total_trace_error_vs_rank5": 7.860915438509326e-08,
+  "rho_mean": 0.49857210502980986,
+  "pi_dominant_mean": 0.08362857643494695,
+  "pi_dominant_sample_sd": 0.00039698430940825316,
+  "wall_sec": 160.18378598429263,
+  "test_data_used": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "c1bac23fc512592d9ce9a6a29c28daea9310e89f35c8b85ed072b93bd586aa59",
+    "targets": "0b0e5693221587bab7972463cf726c2ec107206578cd573fea5876b394bd2863",
+    "builder": "c0257d2dcdc1e406eb305adcebed9d189cb6ac2ac2ebb129d9ae8afbe18639d1"
+  }
+}

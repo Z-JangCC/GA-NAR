@@ -1,0 +1,79 @@
+{
+  "status": "LOCKED_GYPJ_HEAT_FNO_ALIGNED_HOLDOUT_UNEVALUATED",
+  "config": {
+    "status": "LOCKED_BEFORE_HEAT_FNO_ALIGNED_RANDOM_TRAINING_OUTCOMES",
+    "seed": 2026111051,
+    "count": 1000,
+    "sampler": "q~Uniform(-1,1)^16; states solved by the archived nonlinear heat FEM solver",
+    "physical_label_residual_max": 1e-08,
+    "workers": 8,
+    "model_evaluation_started": false,
+    "test_or_holdout_used_for_selection": false,
+    "scope": "Fresh real nonlinear Heat FEM holdout shared across three bank-by-seed same-FNO comparisons."
+  },
+  "source_hashes": {
+    "config": "7222b243a5b3be44939479c5f47625b6d65e2ab99e78744be6ea5471439045d7",
+    "cohort": "56e9d8b41ce2030f0d56b799f7c9698e974d69b556bebff89aa0827a282e4f9b",
+    "dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "generator": "42bd407d0b24c2e2e740a3eae6896cbf6f9a3a5a65d05ea2560f82b77bab53d6",
+    "bank_101": "fcf437a748dcdfcc4672b682ef33274c7e19fd20a7f66b0c7d98cbca8998b135",
+    "bank_202": "d883ac7363387a7152661f28aadf32968ad2579e876ba7fb990ffc2bc38b34bc",
+    "bank_303": "427fa5d09499e16d4e9012de112263bede95910cd2365b4296ae23c10134d22c"
+  },
+  "prior_labels": [
+    {
+      "path": "rebuttal_runs/ABOK_Q3_HEAT_BASE_LABEL_COST_V1/labels.npz",
+      "sha256": "8bb56cd105c8500af930d8ee4122b8660b222d702ebc775226e2ce20757a2487"
+    },
+    {
+      "path": "rebuttal_runs/ABOK_Q3_HEAT_WALL_NEAR_LABELS_V1/labels.npz",
+      "sha256": "d0f7ae7568556f37794ddd562e2263680abf7cfebd7c6a4da9cfa4c60f26de55"
+    },
+    {
+      "path": "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/nonlinear_heat_fem/labels.npz",
+      "sha256": "2ef727364b0fd48df791c2970c93da362951bbeec35e222b292ebd17246161bb"
+    },
+    {
+      "path": "rebuttal_runs/E05_HEAT_EQUAL_SOLVER_LABELS_V1/labels.npz",
+      "sha256": "981fc64b17f2c396c23ec7910e2da92baddd887a4d08caa6b2efc268f67dfb52"
+    },
+    {
+      "path": "rebuttal_runs/E05_LABEL_PILOT/nonlinear_heat_fem/labels.npz",
+      "sha256": "5f4ce460df9d59f0cfc494fdd55dab380c15b2bb5255e08af46777b709cafb85"
+    },
+    {
+      "path": "rebuttal_runs/E06_GYPJ_JOINT_HOLDOUT_V1/nonlinear_heat_fem/labels.npz",
+      "sha256": "39522243a87420ec0319b8ffb74fb3b79a13547ec218e289358f98acaea7c29a"
+    },
+    {
+      "path": "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_HOLDOUT_V1/nonlinear_heat_fem/labels.npz",
+      "sha256": "dab75d60339b45d1ed4aa0c410683fd1c24d2e731da0d264f05e373cfc406beb"
+    },
+    {
+      "path": "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_STRESS_V1/nonlinear_heat_fem/labels.npz",
+      "sha256": "1bd44459a2aa30194a357f568529cc77fc7a218513d62f7f80e0a6f841c832d3"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_FULL18_HOLDOUT_V33/nonlinear_heat_fem/labels.npz",
+      "sha256": "6dd39e9d15cc20212e41b62f2af9c6c2c79af8684e8d8cd2a0e426118cea4fbc"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V22/nonlinear_heat_fem/labels.npz",
+      "sha256": "fcba6125fbe8cc0725859bd40d9fc7be25f66583ab4fb51d5a6a1d2338bde72e"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V24/nonlinear_heat_fem/labels.npz",
+      "sha256": "c4188735a77254740802f0b37815c81bede74ad31f1bbee0868a6e296a465fb6"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_H7_SHUFFLED_HOLDOUT_V31/nonlinear_heat_fem/labels.npz",
+      "sha256": "5df3bdf863e0d57557cac3d3a594858a9df569a4439fc42d0cb2b9fc86813067"
+    },
+    {
+      "path": "rebuttal_runs/LRKZ_V29_REAL_SOLVER_HOLDOUT/nonlinear_heat_fem/labels.npz",
+      "sha256": "7cdf7fb271390fd85f913cf8eaace821bec75d05288f36fef3f9219e2bf0858e"
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "model_evaluation_started": false
+}

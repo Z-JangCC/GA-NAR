@@ -1,0 +1,15 @@
+{
+  "status": "PRESPECIFIED_SAME_SOFTPLUS_DEEPONET_RESIDUAL_CONTROL",
+  "system": "ieee118_acpf",
+  "backbone": "discrete_node_DeepONet_width410_rank192_softplus",
+  "control": "differentiable_physics_residual_training",
+  "physics_loss_weight": 0.0001,
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "geometry_center_count": 1024,
+  "epochs": 2000,
+  "batch_size": 256,
+  "validation_selection": "prediction MSE only",
+  "holdout_used_for_selection": false,
+  "scope": "Same-backbone Softplus DeepONet with differentiable IEEE residual loss. Extra residual evaluations are counted explicitly and are not assigned to GA-NAR or FiLM."
+}

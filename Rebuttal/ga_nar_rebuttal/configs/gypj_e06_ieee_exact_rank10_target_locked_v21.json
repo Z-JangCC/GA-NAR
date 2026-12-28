@@ -1,0 +1,55 @@
+{
+  "status": "LOCKED_GYPJ_IEEE_EXACT_RANK10_TARGETS_V21",
+  "config": {
+    "status": "PRESPECIFIED_RANK_ESTIMATOR_DISCRIMINATION_AFTER_V19",
+    "system": "ieee118_acpf",
+    "projector_rank": 10,
+    "rank_mass_rule": 0.9,
+    "modes": [
+      "original",
+      "physical_exact10",
+      "random_exact10"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "geometry_centers": 1024,
+    "supervised_train_count": 2000,
+    "response_scale": 0.02,
+    "exact_directions_per_center": 99,
+    "exact_parameter_trace_probes": 99,
+    "workers_per_bank": 16,
+    "epochs": 2000,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 200,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "validation_selection": "original validation MSE including epoch-zero function",
+    "holdout_used_for_selection": false,
+    "submitted_appendix_j_certified": false,
+    "scope": "Mechanism discriminator after V19: hold rank at the submitted 90%-mass rank 10, replace noisy allocation responses with exact 99-direction/99-probe traces for physical and three rank-matched random projectors. Same DeepONet, labels, train centers, optimizer and auxiliary weights as V19. This is not a submitted Appendix J pass."
+  },
+  "source_hashes": {
+    "config": "1ff23be8da24938ec7599f7f069a4975b2c61ab3055a09b9857b6fd54bca3511",
+    "parent": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "exact_rank5": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+    "rank_audit": "b1d6c66577004a19870679983c77b36ae678dc93722e7786044cef95b8f9a211",
+    "builder": "c0257d2dcdc1e406eb305adcebed9d189cb6ac2ac2ebb129d9ae8afbe18639d1"
+  },
+  "projector_traces": {
+    "physical": 10.000000000000004,
+    "0": 9.999999999999998,
+    "1": 10.0,
+    "2": 10.0
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

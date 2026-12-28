@@ -1,0 +1,171 @@
+{
+  "status": "E06_SAME_BACKBONE_HOLDOUT_EVALUATED_EXPLORATORY",
+  "system": "nonlinear_heat_fem",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 0,
+      "variant": "original",
+      "standardized_test_mse": 3.4351250747292467e-06,
+      "physical_residual_mean": 7.134353517762206e-05,
+      "physical_residual_sample_sd": 1.725233692095131e-05,
+      "total_real_parameters": 748786,
+      "trainable_adapter_parameters": 0,
+      "checkpoint_sha256": "7bbdb50f6d1d213a62d4c691fcb283fc8c3aeda628f365998315e94826948165",
+      "vectors_sha256": "aa82549f944d122b7faf51378e58df1cc2e69c66fa83011bb9d002a199c45164"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 0,
+      "variant": "physics",
+      "standardized_test_mse": 3.434617970961168e-06,
+      "physical_residual_mean": 7.134342927544823e-05,
+      "physical_residual_sample_sd": 1.725245310016127e-05,
+      "total_real_parameters": 756627,
+      "trainable_adapter_parameters": 7841,
+      "checkpoint_sha256": "00ea45e7c8bff8589c5962be2e73d800e3b28d0a8903c07685412db6b8e29578",
+      "vectors_sha256": "39f571542c93e683e1e2964fcbc880bce7173cbadd1be89412a31d8ea62640bb"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 0,
+      "variant": "generic",
+      "standardized_test_mse": 3.4350244531942795e-06,
+      "physical_residual_mean": 7.134349041493602e-05,
+      "physical_residual_sample_sd": 1.7252381202351352e-05,
+      "total_real_parameters": 756627,
+      "trainable_adapter_parameters": 7841,
+      "checkpoint_sha256": "732c5c7c10384be024b44fe5865cc30035af7c89213f83b4d953cff9bdf302b0",
+      "vectors_sha256": "ae976d421e6009ae410af104d861a3929b533d95b49f54ca2484fd42c1654941"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 1,
+      "variant": "original",
+      "standardized_test_mse": 3.4099416067505988e-06,
+      "physical_residual_mean": 7.005907537622599e-05,
+      "physical_residual_sample_sd": 1.6243387594243546e-05,
+      "total_real_parameters": 748786,
+      "trainable_adapter_parameters": 0,
+      "checkpoint_sha256": "319699d97b5bd772b630f6acf0471c9fb0d8fbe8039376ec837889790c873bbb",
+      "vectors_sha256": "e27b21274ec487f48757bc75cd7483297731b748f13325407eed77255d15d3ff"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 1,
+      "variant": "physics",
+      "standardized_test_mse": 3.4097334309534835e-06,
+      "physical_residual_mean": 7.005908104733501e-05,
+      "physical_residual_sample_sd": 1.6243361953653996e-05,
+      "total_real_parameters": 756627,
+      "trainable_adapter_parameters": 7841,
+      "checkpoint_sha256": "81eba2a941ca3ba80e339a9f8452d14111b1076fe06cd1bdd5c06ece0e890625",
+      "vectors_sha256": "d9321ac8a17f90dc3b7b956bb9b644e436c04f82ebaaf7efb98f832c766d3cfa"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 1,
+      "variant": "generic",
+      "standardized_test_mse": 3.4097686376463306e-06,
+      "physical_residual_mean": 7.005907850552298e-05,
+      "physical_residual_sample_sd": 1.624337051943541e-05,
+      "total_real_parameters": 756627,
+      "trainable_adapter_parameters": 7841,
+      "checkpoint_sha256": "17754d573ad9553f750b81f2e8430cd07472c66bd82839ab4359bfa7d7213fd0",
+      "vectors_sha256": "c73030102d71fe365621322f30e86a6ac520f9e466747c8659a8ed88b34a65ce"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 2,
+      "variant": "original",
+      "standardized_test_mse": 3.4507459947093893e-06,
+      "physical_residual_mean": 7.080709818809363e-05,
+      "physical_residual_sample_sd": 1.6849614815224313e-05,
+      "total_real_parameters": 748786,
+      "trainable_adapter_parameters": 0,
+      "checkpoint_sha256": "b0890d99968c8bf7ccb619d21d38dc339bdc0348c7e08395fd2af5d1eb6dedb6",
+      "vectors_sha256": "042063645b54bf1a99bca6fe6b9bf340ed865cb8507673819c1aa9aafa90f869"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 2,
+      "variant": "physics",
+      "standardized_test_mse": 3.4504179242591695e-06,
+      "physical_residual_mean": 7.080688980717556e-05,
+      "physical_residual_sample_sd": 1.684975038816658e-05,
+      "total_real_parameters": 756627,
+      "trainable_adapter_parameters": 7841,
+      "checkpoint_sha256": "cf1ee64cfe412b0917197f459f62f9aedb799f466932f649238eeaf0fb7f1343",
+      "vectors_sha256": "4f2fe0bac5a4b9c19b791646f77baef5c2e7e8b0be97d93af8f6dc152cf2ed23"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 2,
+      "variant": "generic",
+      "standardized_test_mse": 3.450058898271785e-06,
+      "physical_residual_mean": 7.080686204139222e-05,
+      "physical_residual_sample_sd": 1.6849534112169224e-05,
+      "total_real_parameters": 756627,
+      "trainable_adapter_parameters": 7841,
+      "checkpoint_sha256": "c7a6b920dd2e01a83aeb86e3f7dbac122e58834674d88bfb1d15e5f4e2868a50",
+      "vectors_sha256": "2eadc794ee342c49d6c26666da73fb76c21df82b6035aad8314a75faec4da402"
+    }
+  ],
+  "summary": {
+    "original": {
+      "mse_mean": 3.431937558729745e-06,
+      "mse_sample_sd": 2.0588096387431784e-08,
+      "residual_mean": 7.073656958064722e-05,
+      "residual_sample_sd": 6.451278622892206e-07
+    },
+    "physics": {
+      "mse_mean": 3.4315897753912735e-06,
+      "mse_sample_sd": 2.051059421840937e-08,
+      "residual_mean": 7.073646670998627e-05,
+      "residual_sample_sd": 6.45063680753842e-07
+    },
+    "generic": {
+      "mse_mean": 3.4316173297041317e-06,
+      "mse_sample_sd": 2.0360074734013042e-08,
+      "residual_mean": 7.073647698728374e-05,
+      "residual_sample_sd": 6.450922648287641e-07
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physics_minus_generic_mse": -4.064822331115522e-10,
+      "physics_minus_generic_residual": -6.113948778675715e-11,
+      "physics_minus_original_mse": -5.071037680787519e-10
+    },
+    {
+      "seed": 1,
+      "physics_minus_generic_mse": -3.5206692847135676e-11,
+      "physics_minus_generic_residual": 2.541812029951962e-12,
+      "physics_minus_original_mse": -2.081757971153076e-10
+    },
+    {
+      "seed": 2,
+      "physics_minus_generic_mse": 3.5902598738455445e-10,
+      "physics_minus_generic_residual": 2.7765783338425283e-11,
+      "physics_minus_original_mse": -3.2807045021981314e-10
+    }
+  ],
+  "physics_mse_wins_over_generic": 2,
+  "physics_residual_wins_over_generic": 1,
+  "physics_mse_wins_over_original": 3,
+  "shared_pretrained_backbone_exact": true,
+  "adapter_parameter_count_equal": true,
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "source_hashes": {
+    "training_manifest": "cc5d63a1f0c47c79a8ba307ebaf2c610a3cd4614e07473d9c8e5f7b158816fd4",
+    "holdout_manifest": "4915b902713b6917500c221bfc231e44a84ae7cc9418b0be6e38e0cdbb6bc995",
+    "labels": "dab75d60339b45d1ed4aa0c410683fd1c24d2e731da0d264f05e373cfc406beb",
+    "label_quality": "4e3bdff55b23a06ff4bd9968ab0c649a1b134753fe8338b96fc0f0bd85525879",
+    "code": "f061349129fbcf997749a544cca0cd32db2061e335a926a8df86becc33b50c01"
+  },
+  "claim_boundary": "Matched-backbone, matched-adapter plug-in study. IEEE geometry uses the revised rank-5 exploratory target bank; Heat uses an unresolved archived bank. No submitted Appendix J or final Full GA-NAR certification."
+}

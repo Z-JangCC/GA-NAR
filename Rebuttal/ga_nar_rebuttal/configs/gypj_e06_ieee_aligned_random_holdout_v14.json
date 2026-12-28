@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_BEFORE_ALIGNED_RANDOM_MODEL_OUTCOMES",
+  "seed": 2026110973,
+  "count": 1000,
+  "sampler": "scale~U(0.85,1.15), eps~U(-0.05,0.05), q=scale*(1+eps)",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Fresh IEEE solver holdout for physical V3 versus valid random-projector rho/pi targets with equal response-call budget."
+}

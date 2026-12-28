@@ -1,0 +1,20 @@
+{
+  "status": "GYPJ_V14_REVISED_TRAIN_ONLY_TARGETS_BUILT_NOT_SUBMITTED_GATE",
+  "centers": 1024,
+  "rank": 5,
+  "hutchinson_probes": 1024,
+  "rho_sample_sd": 0.0810337206288781,
+  "pi_dominant_sample_sd": 0.01726910709998389,
+  "pi_dominant_min": 0.8655078710340924,
+  "pi_dominant_max": 0.9866942976238543,
+  "train_only": true,
+  "test_data_used": false,
+  "geometry_gate_certified": false,
+  "source_hashes": {
+    "bank": "19104f05b560be953ee8a4a1f33a5c2573c8128167914ff15d33ac1cc23727e1",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "gate": "4d458de0ce6e145a1c367c3d6d57532b5b022c9edea1963dfc61c3d90946347a",
+    "targets": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0"
+  },
+  "claim_boundary": "Revised exploratory rho/pi targets from independent 1024-probe train-only allocation responses; not the submitted Appendix J target protocol."
+}

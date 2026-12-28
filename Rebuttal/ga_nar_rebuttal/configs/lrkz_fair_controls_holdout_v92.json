@@ -1,0 +1,16 @@
+{
+  "protocol_id": "LRKZ_H7_TWO_STAGE_FAIR_CONTROLS_FRESH_HOLDOUT_V92",
+  "status": "LOCKED_BEFORE_V91_MODEL_AND_V92_TEST_OUTCOMES",
+  "source_training_protocol": "configs/lrkz_fair_controls_v91.json",
+  "source_training_verification": "audits/lrkz_fair_controls_v91_training_verification.json",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 1000,
+  "test_seed_by_system": {"ieee118_acpf": 2026119201, "kuramoto64": 2026119202, "nonlinear_heat_fem": 2026119203},
+  "model_count": 63,
+  "primary_endpoint": "mean raw equation residual divided by sqrt(state dimension)",
+  "secondary_endpoint": "standardized prediction MSE",
+  "descriptor_fidelity_endpoint": "held-out supervised-validation pi prediction absolute deviation from the respective train-only target is only available on a disjoint train-center geometry validation split; no test target is queried at inference",
+  "all_settings_arms_seeds_and_negative_cells_reported": true,
+  "test_or_holdout_used_for_selection": false,
+  "original_appendix_j_certified": false
+}

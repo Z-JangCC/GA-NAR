@@ -1,0 +1,54 @@
+{
+  "status": "LOCKED_E06_IEEE_DIMENSION_CORRECTED_TARGETS_V18",
+  "config": {
+    "status": "PRESPECIFIED_FORMULA_CORRECTION_AFTER_AUDIT",
+    "system": "ieee118_acpf",
+    "input_dimension": 99,
+    "projector_rank": 10,
+    "dominant_directions": 4,
+    "complement_directions": 4,
+    "hutchinson_probes": 1024,
+    "allocation_rule": "pi_R = R * mean_response_R / (R * mean_response_R + (d-R) * mean_response_complement)",
+    "intensity_rule": "shared_rho = weighted_total_physical / (weighted_total_physical + train_center_mean_weighted_total_physical)",
+    "modes": [
+      "original",
+      "physical_corrected",
+      "random_corrected"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "supervised_train_count": 2000,
+    "epochs": 2000,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 200,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "adapter_scale": 0.01,
+    "validation_selection": "original validation prediction MSE including epoch-zero function",
+    "holdout_used_for_selection": false,
+    "scope": "Corrects V14 allocation to the manuscript's dimension-weighted trace-mass definition using the actual rank-10 model projector. The source allocation diagnostic incorrectly labels this projector rank 5; its rank-5 numeric gate is invalid for these model artifacts. Reuses real train-only responses without new solver calls; random controls receive the same shared global intensity and their own dimension-corrected allocation. Submitted Appendix J still fails subspace stability."
+  },
+  "source_hashes": {
+    "config": "a1a1fafc516386dd1ce6e6b9ddec475a99450e2a5c1af56a5e8e8e218d6b7419",
+    "parent": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "physical_bank": "19104f05b560be953ee8a4a1f33a5c2573c8128167914ff15d33ac1cc23727e1",
+    "random_summary": "145de13b8a142e9a262c563824fa1e629ff879c7d1a5ffd8bbce6a6b473eca8f",
+    "rank_audit": "b1d6c66577004a19870679983c77b36ae678dc93722e7786044cef95b8f9a211",
+    "builder": "f03855e8c29b5dfd73d29dae534cda85c1c95e842d0a3e3266ba4c408f57c3ce"
+  },
+  "random_source_hashes": {
+    "0": "66f9f0f99b67697f0aea34a330469c0c0b525ae77b6b3430bf38e714485ea071",
+    "1": "b56b17ee0eae2e9229638fd3eebe58dbe5ec7b19261eadf6f2f408133e98062e",
+    "2": "a4152f8f494b2f176fb4475f02f954002126548be8bffd2177172e9919b84152"
+  },
+  "holdout_used_for_selection": false
+}

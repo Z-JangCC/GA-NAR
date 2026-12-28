@@ -1,0 +1,206 @@
+{
+  "status": "PASS_GYPJ_KURAMOTO_CENTERED_PI_V53_INDEPENDENT_REPLAY",
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "mse": 0.016127706281548883,
+      "residual": 0.02804424062577402,
+      "replay_max_error": 2.220446049250313e-15,
+      "trainable_parameters": 239660,
+      "total_parameters": 520171,
+      "reported_total_parameters": null
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "mse": 0.014771452700941778,
+      "residual": 0.028047573235583514,
+      "replay_max_error": 2.220446049250313e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "mse": 0.01611759670494452,
+      "residual": 0.02804172330396487,
+      "replay_max_error": 2.220446049250313e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 0,
+      "mse": 0.01406233162418825,
+      "residual": 0.028047569462629512,
+      "replay_max_error": 2.220446049250313e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 0,
+      "mse": 0.015447667225896387,
+      "residual": 0.02804616515041333,
+      "replay_max_error": 2.220446049250313e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "mse": 0.01595693968329193,
+      "residual": 0.024950995874104997,
+      "replay_max_error": 2.4424906541753444e-15,
+      "trainable_parameters": 239660,
+      "total_parameters": 520171,
+      "reported_total_parameters": null
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "mse": 0.015145466638776873,
+      "residual": 0.02494710902593153,
+      "replay_max_error": 2.4424906541753444e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "mse": 0.01591579857033209,
+      "residual": 0.02494694931495887,
+      "replay_max_error": 2.4424906541753444e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 1,
+      "mse": 0.013329427489615646,
+      "residual": 0.024941698348097504,
+      "replay_max_error": 2.4424906541753444e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 1,
+      "mse": 0.014049931058490688,
+      "residual": 0.024944627675722742,
+      "replay_max_error": 2.4424906541753444e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "mse": 0.016210205407717792,
+      "residual": 0.028729970663540903,
+      "replay_max_error": 2.886579864025407e-15,
+      "trainable_parameters": 239660,
+      "total_parameters": 520171,
+      "reported_total_parameters": null
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "mse": 0.01575590178627204,
+      "residual": 0.02872653840134239,
+      "replay_max_error": 2.886579864025407e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "mse": 0.016200108351664893,
+      "residual": 0.028729427806546304,
+      "replay_max_error": 2.886579864025407e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 2,
+      "mse": 0.015229405355612877,
+      "residual": 0.028726673339939945,
+      "replay_max_error": 2.886579864025407e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 2,
+      "mse": 0.015998184061036768,
+      "residual": 0.028729509945432736,
+      "replay_max_error": 2.886579864025407e-15,
+      "trainable_parameters": 45851,
+      "total_parameters": 566022,
+      "reported_total_parameters": 566022
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.016098283790852867,
+      "residual": 0.027241735721139974
+    },
+    "physical": {
+      "mse": 0.015224273708663564,
+      "residual": 0.027240406887619143
+    },
+    "rank_matched_random": {
+      "mse": 0.016077834542313835,
+      "residual": 0.027239366808490015
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0.014207054823138925,
+      "residual": 0.02723864705022232
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 0.015165260781807948,
+      "residual": 0.02724010092385627
+    }
+  },
+  "physical_win_counts": {
+    "original": {
+      "mse": 3,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 1
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0,
+      "residual": 1
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 2,
+      "residual": 1
+    }
+  },
+  "capacity_note": "Original has 239660 trainable parameters before freezing; all four plugins train the same centered-pi adapter capacity. Total deployed model counts include the frozen PM anchor and are listed in rows.",
+  "all_modes_and_seeds_reported": true,
+  "source_hashes": {
+    "config": "83e1aad5f6be0822b4f9499b045c843d3988a41a2c197dbc17ebea190803940c",
+    "lock": "50db77b9508123baf7fa6bd722acc473fcca278e11d5b31de91a86053e0024cf",
+    "labels": "5e207d61c2231b8fbaf13e8c561af020f8b4082071124a68507f929507407095",
+    "evaluation": "210ab0561e6f72bc416cb457dd3f2c0541119dc72d0541f077799cc982e76025",
+    "verifier": "71729a141e8a48a4428ce45873f3fd54bdf2b0806dab0917f367817c32d7895d"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

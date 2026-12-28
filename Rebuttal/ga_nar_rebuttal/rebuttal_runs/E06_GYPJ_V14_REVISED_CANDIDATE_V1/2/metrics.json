@@ -1,0 +1,20 @@
+{
+  "status": "GYPJ_V14_REVISED_CANDIDATE_TRAINED_VALIDATION_SELECTED_HOLDOUT_UNREAD",
+  "seed": 2,
+  "best_validation_mse": 1.3205324648879468e-05,
+  "best_epoch": 188,
+  "epochs_completed": 200,
+  "training_wall_sec": 473.61369514092803,
+  "train_count": 20000,
+  "validation_count": 2000,
+  "geometry_target_count": 1024,
+  "test_used_for_selection": false,
+  "holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "manifest_sha256": "b63da12725e169503dc89bc142fbec6ca3d38ee0b49781f0b3b7db77642b5701",
+  "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+  "targets_sha256": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+  "checkpoint_sha256": "5481c5258f7a40ae33a907cd0ef1e9cc727a6f63832b26b08f6724ff75985168",
+  "claim_boundary": "Revised rank-5/high-probe train-only target protocol with numeric exploratory gate pass; not submitted Appendix J certification."
+}

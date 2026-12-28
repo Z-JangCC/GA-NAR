@@ -1,0 +1,20 @@
+{
+  "protocol_id": "ABOK_E04R_LEGACY_ANCHOR_PATH_V1",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "activation": {
+    "ieee118_acpf": "relu",
+    "kuramoto64": "relu",
+    "nonlinear_heat_fem": "softplus"
+  },
+  "model": "legacy LayerwiseGANAR anchor_only with ridge adapter",
+  "lambda_rho": 0.0,
+  "lambda_pi": 0.0,
+  "epochs": 400,
+  "ridge_adapter": true,
+  "anchor_features": false,
+  "test_used_for_selection": false,
+  "paper_faithful_claim_allowed": false,
+  "role": "Direct stability diagnostic for the executed legacy Full path; separate from paper-faithful Eq. 9-14 claims."
+}

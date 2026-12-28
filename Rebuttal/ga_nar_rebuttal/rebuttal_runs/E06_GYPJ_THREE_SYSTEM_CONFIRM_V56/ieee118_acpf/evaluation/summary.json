@@ -1,0 +1,146 @@
+{
+  "status": "GYPJ_V56_ALL_FROZEN_ARMS_EVALUATED",
+  "system": "ieee118_acpf",
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "standardized_mse": 1.1772485140956906e-05,
+      "physical_residual_mean": 0.004979806317073061,
+      "trainable_parameters": 340982,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "vectors_sha256": "a8631860ab4aaf8d5bc8c5b9148009e44cca19b71b73750194fbaebba71ab1ba"
+    },
+    {
+      "variant": "physical_exact4",
+      "seed": 0,
+      "standardized_mse": 1.156887490808185e-05,
+      "physical_residual_mean": 0.004959380114694313,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "d5dbb25145d49ee2426a3e70f3b76b75f9756f81522ebf22e8514a10c5bddd62",
+      "vectors_sha256": "1ec514f21babc8d36b70c133741503540714949da5e099f7c9b128d66053bd26"
+    },
+    {
+      "variant": "random_exact4",
+      "seed": 0,
+      "standardized_mse": 1.1768463207331454e-05,
+      "physical_residual_mean": 0.004976420319454846,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "9be1ac7ac9d2660472632454ae3e00034925c650bffe4b45e4e1753d303d342b",
+      "vectors_sha256": "3468eae86e42bd82caf31fc7fbf292b8798065fd3372a781cb0b401c3164eb6a"
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "standardized_mse": 1.1915551203309343e-05,
+      "physical_residual_mean": 0.0052342774134851435,
+      "trainable_parameters": 340982,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "vectors_sha256": "ea2b8763d128432c1c95d4ee56806c114524f6473c298b8f0a3a2f38ce4125bd"
+    },
+    {
+      "variant": "physical_exact4",
+      "seed": 1,
+      "standardized_mse": 1.1782204972506135e-05,
+      "physical_residual_mean": 0.005222857992883707,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "aa46f2f2b97f59f546eac76a84ffdc425905ad1466e0c1cebaffad105a2e2379",
+      "vectors_sha256": "9d44b25b32821d6346c3e1d66e8442eece2fcb7ca0e01cbd879d41cf37d3fa8d"
+    },
+    {
+      "variant": "random_exact4",
+      "seed": 1,
+      "standardized_mse": 1.1899087502166775e-05,
+      "physical_residual_mean": 0.0052360440698293355,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "82968971a9d1e5568d35d700ced94c388ad0908e47d26e5ecb43d62ac36d6e46",
+      "vectors_sha256": "381b49ec53bc5b9a06368f871a6666c483d14645518b33a93d3f2f9af66750ca"
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "standardized_mse": 1.2172242088647627e-05,
+      "physical_residual_mean": 0.00496215127568214,
+      "trainable_parameters": 340982,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "vectors_sha256": "7b7a63358bba2609f722045e6dfd4a68495c5c86c508a224a1d6deb6e0f29f6c"
+    },
+    {
+      "variant": "physical_exact4",
+      "seed": 2,
+      "standardized_mse": 1.2132371667119548e-05,
+      "physical_residual_mean": 0.004964560314425217,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "32340ac885334bf90018fe0962f40f20d7dc1c6563fd91a819f76ab11878564d",
+      "vectors_sha256": "1d2c7f49e9563106de0b7638d2ff688a769e3afeb495e307fe5a8df32f2567dd"
+    },
+    {
+      "variant": "random_exact4",
+      "seed": 2,
+      "standardized_mse": 1.2170296973458591e-05,
+      "physical_residual_mean": 0.004963995791106677,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "aa6c9b6e39a584bc85e954c00a704723b7d93890d2e58aeb2d280e2447e534d2",
+      "vectors_sha256": "9059e0443e71eafb1c01de66364281b749ca16fbd6365233f18fb1a20090ff36"
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 1.1953426144304625e-05,
+      "residual": 0.005058745002080115
+    },
+    "physical_exact4": {
+      "mse": 1.1827817182569177e-05,
+      "residual": 0.005048932807334412
+    },
+    "random_exact4": {
+      "mse": 1.1945949227652274e-05,
+      "residual": 0.0050588200601302865
+    }
+  },
+  "physical_minus_comparator_by_seed": {
+    "original": {
+      "mse": [
+        -2.0361023287505608e-07,
+        -1.3334623080320857e-07,
+        -3.987042152807972e-08
+      ],
+      "residual": [
+        -2.0426202378747912e-05,
+        -1.1419420601436851e-05,
+        2.409038743076547e-06
+      ]
+    },
+    "random_exact4": {
+      "mse": [
+        -1.9958829924960428e-07,
+        -1.168825296606401e-07,
+        -3.792530633904377e-08
+      ],
+      "residual": [
+        -1.70402047605326e-05,
+        -1.3186076945628789e-05,
+        5.645233185393173e-07
+      ]
+    }
+  },
+  "physical_paired_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 2
+    },
+    "random_exact4": {
+      "mse": 3,
+      "residual": 2
+    }
+  },
+  "prospective_primary_rule_pass": true,
+  "holdout_count": 1000,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_final_method_or_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "ee74e1ccb2b7db86f7e6f212c816d2be6681502adeff7f134d7a9f3c22a6cac7",
+    "labels": "475c7de389829840a2336da0ab657e2a4ff5e643dbb24a777d01fa8c1f087baa",
+    "code": "d45ed0625d5fce02254f294829f76830b89cac22b1b06cf15520c77265db9295"
+  }
+}

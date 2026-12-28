@@ -1,0 +1,67 @@
+{
+  "protocol": "CENTERED_ORIGINAL_ORACLE_VALIDATION_V1",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "seed": 1,
+  "n": 64,
+  "rho_prediction_rmse": 0.0004707185726202279,
+  "pi_prediction_rmse": 0.00012212916325851552,
+  "rho_oracle_sd": 0.0021654618171418555,
+  "pi_oracle_sd": 0.0012868197738648802,
+  "interventions": {
+    "mean": {
+      "mse": 4.191977162815799e-06,
+      "residual_mean": 5.207266744335478e-05,
+      "cross_mse": 0.0,
+      "quadratic_mse": 0.0,
+      "beneficial_fraction": 0.0
+    },
+    "predicted": {
+      "mse": 1.9545646190156773e-06,
+      "residual_mean": 3.94736176400287e-05,
+      "cross_mse": -4.444541669476484e-06,
+      "quadratic_mse": 2.207129125676362e-06,
+      "beneficial_fraction": 0.90625
+    },
+    "oracle": {
+      "mse": 2.0876202772518355e-06,
+      "residual_mean": 4.049232047032853e-05,
+      "cross_mse": -4.388452255139652e-06,
+      "quadratic_mse": 2.2840953695756875e-06,
+      "beneficial_fraction": 0.875
+    },
+    "oracle_rho_mean_pi": {
+      "mse": 2.0876202772518355e-06,
+      "residual_mean": 4.049232047032853e-05,
+      "cross_mse": -4.388452255139652e-06,
+      "quadratic_mse": 2.2840953695756875e-06,
+      "beneficial_fraction": 0.875
+    },
+    "mean_rho_oracle_pi": {
+      "mse": 4.191977162815799e-06,
+      "residual_mean": 5.207266744335478e-05,
+      "cross_mse": 0.0,
+      "quadratic_mse": 0.0,
+      "beneficial_fraction": 0.0
+    },
+    "oracle_rho_predicted_pi": {
+      "mse": 2.0876202772518355e-06,
+      "residual_mean": 4.049232047032853e-05,
+      "cross_mse": -4.388452255139652e-06,
+      "quadratic_mse": 2.2840953695756875e-06,
+      "beneficial_fraction": 0.875
+    },
+    "predicted_rho_oracle_pi": {
+      "mse": 1.9545646190156773e-06,
+      "residual_mean": 3.94736176400287e-05,
+      "cross_mse": -4.444541669476484e-06,
+      "quadratic_mse": 2.207129125676362e-06,
+      "beneficial_fraction": 0.90625
+    }
+  },
+  "sources": {
+    "checkpoint": "2194138e0a4021ed682be16a37fc717f6525e6a6eedec7e1a3871006e857a3b5",
+    "oracle": "9f09f2b3d7270d7da973c38d69abcddfe58327c9128fcb409922d9202bce38a0",
+    "vectors": "94396fe00c7e8912c8f1edb5ef1d894bdb743f7ad9021f677a9be80551b5e167"
+  }
+}

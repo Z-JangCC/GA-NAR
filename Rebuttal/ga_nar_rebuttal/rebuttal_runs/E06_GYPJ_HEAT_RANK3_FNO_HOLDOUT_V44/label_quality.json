@@ -1,0 +1,31 @@
+{
+  "status": "PASS_GYPJ_HEAT_V44_REAL_SOLVER_LABELS_UNEVALUATED",
+  "count": 1000,
+  "max_physical_label_residual": 1.7814681144919364e-16,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "rebuttal_runs/ABOK_Q3_HEAT_BASE_LABEL_COST_V1/labels.npz": 0,
+    "rebuttal_runs/ABOK_Q3_HEAT_WALL_NEAR_LABELS_V1/labels.npz": 0,
+    "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/E05_HEAT_EQUAL_SOLVER_LABELS_V1/labels.npz": 0,
+    "rebuttal_runs/E05_LABEL_PILOT/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_HEAT_ALIGNED_HOLDOUT_V27/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_HEAT_RANK3_FNO_HOLDOUT_V39/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_HEAT_RANK3_FNO_HOLDOUT_V42/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_HEAT_SCALE_HOLDOUT_V28/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_JOINT_HOLDOUT_V1/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_HOLDOUT_V1/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_STRESS_V1/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/LRKZ_FULL18_HOLDOUT_V33/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V22/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V24/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/LRKZ_H7_SHUFFLED_HOLDOUT_V31/nonlinear_heat_fem/labels.npz": 0,
+    "rebuttal_runs/LRKZ_HEAT_REVISED_HOLDOUT_V52/labels.npz": 0,
+    "rebuttal_runs/LRKZ_V29_REAL_SOLVER_HOLDOUT/nonlinear_heat_fem/labels.npz": 0
+  },
+  "labels_sha256": "38b0b5561c02cefc14be519a99a490c2ea08f4ee12aac0f4146400e55d07cfbc",
+  "lock_sha256": "9d732038c6f9e17a931b26eb49e6daf0fe127517a4beb8868cee0453609a91f5",
+  "model_evaluation_started": false
+}

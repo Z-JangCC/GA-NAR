@@ -1,0 +1,20 @@
+{
+  "status": "LOCKED_IEEE_SOFTPLUS_SCALE_HOLDOUT_UNEVALUATED",
+  "source_hashes": {
+    "config": "e4a589273b6341ce69f15355ab4e6ee3d15ce9ecc90fc603ab6095ae585317fa",
+    "training_lock": "01652d98eb008c7b1e8bc61f9cce96ca2832473f92fa42bb6a15ef3c792032c7",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "generator": "d40fcdd00d142cad2eba74a5234369758ae0bef97cca1cb5dde6b3049503fdf9",
+    "prior_0": "b1c1c793df4345b1958ca96ae2adeefc88435f2e42f01255cd835bae0485acbb",
+    "prior_1": "a86501726d235202becc085293393cc2a8c6402082db6616efa30f54332c584d",
+    "prior_2": "c712358cedaa709cbd29d846eeb9f196bd59fe698252e7abc7ed2a23950edd39",
+    "prior_3": "9832f8296c8cf4e8dd5559fa5bb92760713ba24185d77bf66c4598f84620e4fd",
+    "prior_4": "0b6d49467860ac4465bb2542024b5b078797195a73aafa7d74d0057b827b1407",
+    "prior_5": "90b6b25fafa1a4a667bdee283b08d4a62c521c0c8e2f867ac071488153644d12"
+  },
+  "seed": 2026110964,
+  "count": 1000,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "v6_wrapper_sha256": "360212ff512b814baedd5402e743332323ed37403fd46538f6047bf00025171b"
+}

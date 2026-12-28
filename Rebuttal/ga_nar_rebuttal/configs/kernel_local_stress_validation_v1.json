@@ -1,0 +1,21 @@
+{
+  "protocol": "KERNEL_LOCAL_STRESS_VALIDATION_V1",
+  "status": "TRAIN_AND_VALIDATION_ONLY_BEFORE_NEW_TEST",
+  "dataset_root": "rebuttal_runs/LOCAL_PHYSICAL_STRESS_V1",
+  "target_root": "rebuttal_runs/LOCAL_PHYSICAL_STRESS_TARGETS_V1",
+  "systems": {
+    "ieee118_acpf": {"activation": "relu", "scales": [0.15, 0.3, 0.6], "rho_gains": [1.0], "pi_gains": [1.0]},
+    "kuramoto64": {"activation": "relu", "scales": [0.15, 0.3], "rho_gains": [0.1, 0.2, 0.5], "pi_gains": [0.1, 0.2, 0.5]},
+    "nonlinear_heat_fem": {"activation": "softplus", "scales": [0.15, 0.3], "rho_gains": [8.0, 16.0, 32.0], "pi_gains": [0.0, 1.0]}
+  },
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "anchor_epochs": 300,
+  "adapter_epochs": 300,
+  "anchor_batch_size": 64,
+  "adapter_batch_size": 64,
+  "checkpoint": "fixed final epoch for adapter",
+  "kernel_selection": "geometry-only 80/20 split, normalized rho/pi MSE",
+  "validation_selection": "physical versus physical_mean paired MSE, then independent new test",
+  "test_data_not_generated_until_lock": true
+}

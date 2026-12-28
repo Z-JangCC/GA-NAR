@@ -1,0 +1,20 @@
+{
+  "status": "GYPJ_V16_CROSS_SYSTEM_LAYERWISE_EXPLORATORY_TRAINED",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "seed": 0,
+  "best_validation_mse": 3.0042265279917046e-06,
+  "best_epoch": 391,
+  "epochs_completed": 400,
+  "training_wall_sec": 338.9084128513932,
+  "train_count": 10000,
+  "validation_count": 1000,
+  "test_count": 1000,
+  "trainable_parameters": 362136,
+  "test_used_for_selection": false,
+  "paper_faithful_result": false,
+  "geometry_gate_certified": false,
+  "manifest_sha256": "8bd1db86b116bbf6b202951072a64ab7a0a8e63c3fe89851db954cf3e8d64487",
+  "checkpoint_sha256": "09e14b96b59ed31f5f128b4aa3ef4281e2b4b7783219727caf9c78f3ea180710",
+  "claim_boundary": "Cross-system exploratory layer-wise candidate using archived train-only geometry targets whose Appendix J gates are unresolved; direct comparison is descriptive and not a final Full GA-NAR claim."
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PRESPECIFIED_GYPJ_KURAMOTO_FNO_STRENGTH_V72_BEFORE_TRAINING",
+  "hypothesis": "The current Kuramoto index-FNO original is limited by a 2048-label, 100-epoch schedule. Train the same architecture with 10000 labels and 300 epochs, then test equal physical/random nonlinear adapters on that validation-strengthened frozen backbone.",
+  "system": "kuramoto64",
+  "family": "fno1d",
+  "seeds": [0, 1, 2],
+  "original_training": {
+    "train_count": 10000,
+    "epochs": 300,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "checkpoint_rule": "minimum standardized validation MSE including epoch-zero model"
+  },
+  "adapter_training": {
+    "variants": ["physical", "rank_matched_random"],
+    "train_count": 10000,
+    "epochs": 300,
+    "patience": 80,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.00001,
+    "adapter_scale": 0.01,
+    "rho_loss_weight": 0.001,
+    "pi_loss_weight": 0.00001,
+    "pi_sqrt_probability_floor": 0.000001,
+    "checkpoint_rule": "minimum standardized validation MSE including epoch-zero exact original"
+  },
+  "holdout_count": 1000,
+  "holdout_seed": 2026112672,
+  "holdout_generated_after_all_checkpoints_frozen": true,
+  "old_short_budget_result_retained": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_final_geometry_gate_certified": false
+}

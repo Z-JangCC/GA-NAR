@@ -1,0 +1,28 @@
+{
+  "protocol_id": "LRKZ_V119_SHARED_FROZEN_BACKBONE_PILOT",
+  "status": "EXPLORATORY_LOCKED_AFTER_V114_V118_BEFORE_V119_TRAINING",
+  "source_training_protocol": "configs/lrkz_exact_trace_training_v99.json",
+  "source_model_root": "rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99",
+  "systems": {
+    "ieee118_acpf": ["swiglu"],
+    "nonlinear_heat_fem": ["relu"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform_exact"],
+  "seeds": [0, 1, 2],
+  "backbone_epochs": 220,
+  "adapter_epochs": 220,
+  "batch_size": 256,
+  "backbone_learning_rate": 0.001,
+  "adapter_learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "adapter_scale": 0.1,
+  "validation_interval_epochs": 10,
+  "validation_physics_count": 128,
+  "checkpoint_selection": "minimum full-validation standardized MSE; report first-128-validation physical residual separately",
+  "backbone_shared_by_three_arms_within_setting_seed": true,
+  "descriptor_heads_frozen_from_equal_budget_v99_training": true,
+  "adapter_initialization_shared_by_three_arms_within_setting_seed": true,
+  "test_inputs_or_labels_used_for_training_or_selection": false,
+  "no_test_generation_in_pilot": true
+}

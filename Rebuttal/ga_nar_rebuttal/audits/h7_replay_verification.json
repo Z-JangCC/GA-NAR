@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "runs": 84,
+  "max_mse_abs_error_from_vectors": 0.0,
+  "max_residual_mean_abs_error_from_vectors": 0.0,
+  "max_mse_relative_error_vs_archived_csv": 7.361119081040656e-15,
+  "max_residual_relative_error_vs_archived_csv": 7.270251484259013e-15
+}

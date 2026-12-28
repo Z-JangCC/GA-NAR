@@ -1,0 +1,14 @@
+{
+  "status": "PRESPECIFIED_SOFTPLUS_OPERATOR_SCALE_SENSITIVITY",
+  "system": "ieee118_acpf",
+  "backbone": "discrete_node_DeepONet_width410_rank192_softplus",
+  "new_adapter_scale": 0.1,
+  "reused_adapter_scale": 0.01,
+  "modes": ["physics", "noaux"],
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "validation_selection": "mean original validation MSE across three seeds, among 0.01 and 0.1 scales, before holdout access",
+  "holdout_used_for_selection": false,
+  "scope": "Prospective sensitivity of same-DeepONet Softplus preactivation adapter magnitude; report original and both scales with paired equal-capacity no-aux controls on a new holdout."
+}

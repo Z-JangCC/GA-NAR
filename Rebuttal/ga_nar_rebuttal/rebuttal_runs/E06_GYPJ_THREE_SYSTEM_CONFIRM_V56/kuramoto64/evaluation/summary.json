@@ -1,0 +1,240 @@
+{
+  "status": "GYPJ_V56_ALL_FROZEN_ARMS_EVALUATED",
+  "system": "kuramoto64",
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "standardized_mse": 0.018314233277544945,
+      "physical_residual_mean": 0.02836241603322815,
+      "trainable_parameters": 239660,
+      "checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "vectors_sha256": "84987ce4c3d17428bc70176afb9bf9a28f9cf32a37eaf06da7f00cbf28df1e3a"
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "standardized_mse": 0.01696448914957051,
+      "physical_residual_mean": 0.028361315907504608,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "ef43b760a9f61bc4b245eebef0683a83710de8c1f58b7c7165d34dd52cb7c6b4",
+      "vectors_sha256": "c722febeb395a234e27fd4fb2e78eb216759725ad8a5f4de39c7cbf9ce7d7f59"
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "standardized_mse": 0.018246470893912736,
+      "physical_residual_mean": 0.028360224573927284,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "a48c954c8df6761d7759164851006623f02540dcb450fabccec879f059b4d361",
+      "vectors_sha256": "24e4f990d8af70938d7c092613bfc35366d2da53ea8f821b73cbd6209fe0e643"
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 0,
+      "standardized_mse": 0.016124221809520813,
+      "physical_residual_mean": 0.02836401383810362,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "20aaf3e0e25745991c9ebdfe09e0f2274ef0878b79da8d62a2ae63531a198772",
+      "vectors_sha256": "91264d7816c0405ef39040009010b20b2dab656129cc3493876d2b433d82e248"
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 0,
+      "standardized_mse": 0.01752355065483051,
+      "physical_residual_mean": 0.02836110084988465,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "90188261d5beeb4d9336b50c1aef7fbed1c6cf2eb943dbc8514eede812999678",
+      "vectors_sha256": "5a9a66b897f5464700102aaa3d986a150169635ef5e6df96eee23a9a603c2885"
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "standardized_mse": 0.018160324669906313,
+      "physical_residual_mean": 0.02489178340674723,
+      "trainable_parameters": 239660,
+      "checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "vectors_sha256": "b5103603d568aa5abc8edbf3e686c8f2551b416f26f3f51ffcd3e74de0b7eeba"
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "standardized_mse": 0.017111341878415214,
+      "physical_residual_mean": 0.02488584959262762,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "8477c9c1b1dc1396fbc72481c7638df9d90ae1e1e8980f00499f31e33f70149b",
+      "vectors_sha256": "abf8de75e4a46af41d625d83acd992f599cb69635f6b958f53d19e0100097231"
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "standardized_mse": 0.018039190496275826,
+      "physical_residual_mean": 0.024891709821241344,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "0e71a019238a31568abb468a1344d8f0f98cb037620c1e38d9341061a6b84049",
+      "vectors_sha256": "3afc924a1bb5a7e0694a8c9c6e737d961cdd2411e8dd08b6969eb5643986c90d"
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 1,
+      "standardized_mse": 0.015406264942267293,
+      "physical_residual_mean": 0.024882882306760494,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "9d0d535b5b3c7dad65862b4e923edfe70f150af0f67c3a463d8dea0581557b6d",
+      "vectors_sha256": "a09264cff887852db374aac9bd6f8196b017cfe598e946a8465e2ba823e9a8fd"
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 1,
+      "standardized_mse": 0.016230717790132094,
+      "physical_residual_mean": 0.024887072899943165,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "905e398e32fed968f299f3ca885c7bc72c9007ea909f0a2c311062a404972640",
+      "vectors_sha256": "b49be5d65b11838656e3ef634aa287b3b765527534b8318eefa09be295752adb"
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "standardized_mse": 0.018272395656887673,
+      "physical_residual_mean": 0.02890772932884485,
+      "trainable_parameters": 239660,
+      "checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "vectors_sha256": "63bdb0239de1f173e5b6f1b2bb219a315d1037275480da44f7e8df1d5bdb4dbd"
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "standardized_mse": 0.017784814678542052,
+      "physical_residual_mean": 0.02890594003832072,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "8d35385ddb2cf1d60cb1507db8ff14da2c1da268894d5d6781600411b784696b",
+      "vectors_sha256": "e9290f3ea5d21d9d0240221e8df00ce9558071454b20a7491c9d0a36202f6c89"
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "standardized_mse": 0.018253034423260442,
+      "physical_residual_mean": 0.028907125555065784,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "d2c68f24e92323d4cc058e81171be9364184a7d9b4b55e9c8b2e951680e07c6a",
+      "vectors_sha256": "8ad3ebde21e1bd44fa46ba84e20f8015275971ddb9fcfe4c07d14ce9fab6f157"
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 2,
+      "standardized_mse": 0.017237354727158663,
+      "physical_residual_mean": 0.028906301395331815,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "67b581f5d179bf496f579320f4ca841e73e176dff215de86aab695c27b391c2e",
+      "vectors_sha256": "1a1e8194fe5bba4b618cea23000852378bb2a7510aeaf22c0efc788bf7570a4f"
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 2,
+      "standardized_mse": 0.01796948600925902,
+      "physical_residual_mean": 0.028908110092962812,
+      "trainable_parameters": 45851,
+      "checkpoint_sha256": "bb38f6eaf95e931e88dd95fcf9430d1053b308e78ff75c881da6ef588dc918bc",
+      "vectors_sha256": "95a44fb3dbbd06db953c0a8b9fbbd915533b833dab066284a4f414c54c55409d"
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.018248984534779644,
+      "residual": 0.027387309589606744
+    },
+    "physical": {
+      "mse": 0.017286881902175925,
+      "residual": 0.02738436851281765
+    },
+    "rank_matched_random": {
+      "mse": 0.018179565271149667,
+      "residual": 0.027386353316744803
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0.016255947159648922,
+      "residual": 0.02738439918006531
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 0.017241251484740542,
+      "residual": 0.027385427947596876
+    }
+  },
+  "physical_minus_comparator_by_seed": {
+    "original": {
+      "mse": [
+        -0.001349744127974433,
+        -0.0010489827914910987,
+        -0.00048758097834562114
+      ],
+      "residual": [
+        -1.100125723543094e-06,
+        -5.933814119611636e-06,
+        -1.7892905241310986e-06
+      ]
+    },
+    "rank_matched_random": {
+      "mse": [
+        -0.0012819817443422248,
+        -0.0009278486178606118,
+        -0.00046821974471839
+      ],
+      "residual": [
+        1.0913335773236887e-06,
+        -5.860228613725066e-06,
+        -1.1855167450641746e-06
+      ]
+    },
+    "physical_projector_uniform_target": {
+      "mse": [
+        0.0008402673400496989,
+        0.0017050769361479211,
+        0.0005474599513833889
+      ],
+      "residual": [
+        -2.697930599013937e-06,
+        2.967285867124664e-06,
+        -3.6135701109510365e-07
+      ]
+    },
+    "physical_projector_shuffled_target": {
+      "mse": [
+        -0.0005590615052600001,
+        0.0008806240882831204,
+        -0.00018467133071696853
+      ],
+      "residual": [
+        2.1505761995874173e-07,
+        -1.2233073155461238e-06,
+        -2.1700546420921896e-06
+      ]
+    }
+  },
+  "physical_paired_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 3
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0,
+      "residual": 2
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 2,
+      "residual": 2
+    }
+  },
+  "prospective_primary_rule_pass": true,
+  "holdout_count": 1000,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_final_method_or_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "ee74e1ccb2b7db86f7e6f212c816d2be6681502adeff7f134d7a9f3c22a6cac7",
+    "labels": "6721e4b95bfb095b2b7423956897c2f46ee64a9cbd17049ae91e32a9fdce2d43",
+    "code": "d45ed0625d5fce02254f294829f76830b89cac22b1b06cf15520c77265db9295"
+  }
+}

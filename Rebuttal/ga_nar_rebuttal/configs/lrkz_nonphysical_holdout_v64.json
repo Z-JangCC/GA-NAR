@@ -1,0 +1,20 @@
+{
+  "protocol_id": "LRKZ_H7_FIVE_ARM_NO_PHYSICS_HOLDOUT_V64",
+  "status": "LOCKED_BEFORE_V63_MODEL_AND_V64_LABEL_OUTCOMES",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 1000,
+  "sampler_seed_by_system": {
+    "ieee118_acpf": 2026116401,
+    "kuramoto64": 2026116402,
+    "nonlinear_heat_fem": 2026116403
+  },
+  "solver_workers": 8,
+  "physical_residual_max": 1e-8,
+  "source_frozen_review_controls": "rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23",
+  "source_nonphysical_models": "rebuttal_runs/LRKZ_H7_NONPHYSICAL_TRAIN_V63",
+  "variants": ["physics_true", "projector_random", "allocation_uniform", "random_input_conditioning", "random_uniform_no_physics"],
+  "new_models_frozen_before_label_generation": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "all_seven_settings_and_three_seeds_reported": true,
+  "original_appendix_j_certified": false
+}

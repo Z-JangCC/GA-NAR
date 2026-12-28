@@ -1,0 +1,37 @@
+{
+  "status": "LOCKED_E06_IEEE_ALIGNED_RANDOM_V14_BEFORE_TARGETS",
+  "config": {
+    "status": "PRESPECIFIED_ALIGNED_RANDOM_GEOMETRY_CONTROL",
+    "system": "ieee118_acpf",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "center_count": 1024,
+    "directions_per_center": 8,
+    "hutchinson_probes_per_center": 1024,
+    "rank": 5,
+    "scale": 0.02,
+    "workers": 16,
+    "chunk_size": 16,
+    "new_holdout_seed": 2026110973,
+    "target_rule": "same response_scores_v2, direction namespace, physical centers, Hutchinson matrix and rho/pi formula as V14 physical targets; random projector is rank matched per seed",
+    "model_rule": "same width410 rank192 DeepONet, center-included 2000 labels, 2000 epochs, identical adapter initialization, aux weights and validation rule as V3 physical cohort",
+    "holdout_used_for_selection": false,
+    "scope": "Prospective valid-random-geometry attribution control; no shuffled descriptor labels. All seeds and negative outcomes must be reported."
+  },
+  "source_hashes": {
+    "config": "379cbc3a982314ad7f52e9349219006e07e391c2e9d012cad13e66e1f1119080",
+    "source_config": "fe50fcfea7690b8f449f98186e882de95ea8b37578dff562136f434e303c04d5",
+    "parent": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "state_bank": "89877da91f57be4fc663a7fdbb9368122d14c6c8d37c1f89d9b971490b7659f4",
+    "physical_bank": "19104f05b560be953ee8a4a1f33a5c2573c8128167914ff15d33ac1cc23727e1",
+    "builder": "e9340660bed04634caea834bf77e053c6c2c13e6996d3f4f6bf0a6d13b546aea",
+    "response_code": "03946eed8cd5513b6eed0d4424127666618f6f80eb0964dcaa9f2fb2b090c7a8"
+  },
+  "physical_projector_rank": 10,
+  "holdout_used_for_selection": false
+}

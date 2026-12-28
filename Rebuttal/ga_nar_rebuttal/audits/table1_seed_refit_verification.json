@@ -1,0 +1,11 @@
+{
+  "status": "PASS_PDF_PRECISION",
+  "seed_rows": 90,
+  "numeric_cells": 90,
+  "pdf_display_matches": 90,
+  "max_mean_or_sd_abs_difference": 7.947285973752827e-08,
+  "refitted_seed_rows": 30,
+  "reused_baseline_seed_rows": 60,
+  "evidence_strength": "CURRENT_ENVIRONMENT_REFIT_AND_ARCHIVED_SEED_CSV_NO_CHECKPOINT_ARCHIVE",
+  "source_refit": "Rebuttal/ga_nar_rebuttal/audits/table1_full_refit"
+}

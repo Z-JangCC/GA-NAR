@@ -1,0 +1,12 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_GEOMETRY_BLEND_V1",
+  "system": "kuramoto64",
+  "source_geometry_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "label_comparator_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "train_seeds": [0, 1, 2],
+  "alpha_grid": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "linear_response": "registered Kuramoto graph-Laplacian inverse applied to the physical parameter q",
+  "selection_rule": "choose alpha by minimum validation physical residual, then report validation-selected test metrics; no test selection",
+  "test_used_for_selection": false,
+  "source_scope": "separate Kuramoto legacy geometry output postprocessing sensitivity; original G/L row remains unchanged"
+}

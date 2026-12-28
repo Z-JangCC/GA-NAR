@@ -1,0 +1,39 @@
+{
+  "protocol_id": "LRKZ_KURAMOTO_RANK1_STRONGER_ACTIVE_CONTROLS_V55",
+  "status": "LOCKED_BEFORE_V55_TRAINING_OUTCOMES",
+  "development_evidence": {
+    "source_gate": "audits/lrkz_other_systems_gate_v50_verification.json",
+    "source_targets": "audits/lrkz_kuramoto_revised_targets_v53_verification.json",
+    "prior_frozen_mechanism": "audits/lrkz_kuramoto_v53_mechanism.json",
+    "prior_holdout_full_matrix": "outputs/result_tables/lrkz_kuramoto_revised_v54.json"
+  },
+  "development_rationale": "V53 physical pi target has large train-center variation but 0.937 constant-normalized fit, only 0.27 percent modulation-to-base RMS, and 13/18 physical checkpoints before epoch 50. Full 400-epoch validation selection, stronger actual modulation, and stronger pi supervision are applied equally to every arm. V54 is development evidence only; final effects require a new V56 holdout.",
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "source_targets": "rebuttal_runs/LRKZ_KURAMOTO_REVISED_TARGETS_V53/targets.npz",
+  "system": "kuramoto64",
+  "rank": 1,
+  "activations": ["relu", "gelu", "silu", "mish", "softplus", "swiglu"],
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0, 1, 2],
+  "training": {
+    "epochs": 400,
+    "batch_size": 256,
+    "auxiliary_center_batch_size": 64,
+    "patience": 400,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "adapter_scale": 0.1,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.01,
+    "checkpoint_selection": "minimum validation prediction MSE only"
+  },
+  "primary_endpoint": "mean raw equation residual on a new V56 physical holdout",
+  "secondary_endpoint": "standardized MSE on the same holdout",
+  "train_centers_only": true,
+  "test_or_validation_targets_used_for_training_or_selection": false,
+  "new_holdout_required_after_checkpoint_freeze": true,
+  "revised_source_numeric_gate_pass": true,
+  "original_appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

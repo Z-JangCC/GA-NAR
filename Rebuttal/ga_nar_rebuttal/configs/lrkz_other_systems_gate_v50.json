@@ -1,0 +1,60 @@
+{
+  "protocol_id": "LRKZ_KURAMOTO_HEAT_INDEPENDENT_REVISED_NUMERIC_GATE_V50",
+  "status": "LOCKED_BEFORE_V50_PHYSICAL_RESPONSE_RESULTS",
+  "development_history": "Original Appendix J gate failures and IEEE revised rank-4 pass were observed. V50 applies a fixed resource-aware response budget and unchanged numerical thresholds to fresh Kuramoto/Heat train-only centers. No scale/rank tuning after gate results.",
+  "systems": ["kuramoto64", "nonlinear_heat_fem"],
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "center_count": 512,
+  "center_seed_by_system": {
+    "kuramoto64": 2026115001,
+    "nonlinear_heat_fem": 2026115002
+  },
+  "global_direction_seed_by_system": {
+    "kuramoto64": 2026115011,
+    "nonlinear_heat_fem": 2026115012
+  },
+  "global_hutch_seed_by_system": {
+    "kuramoto64": 2026115021,
+    "nonlinear_heat_fem": 2026115022
+  },
+  "allocation_direction_seed_by_system": {
+    "kuramoto64": 2026115031,
+    "nonlinear_heat_fem": 2026115032
+  },
+  "allocation_hutch_seed_by_system": {
+    "kuramoto64": 2026115041,
+    "nonlinear_heat_fem": 2026115042
+  },
+  "global_directions_per_center": {
+    "kuramoto64": 256,
+    "nonlinear_heat_fem": 64
+  },
+  "global_hutchinson_probes_per_center": {
+    "kuramoto64": 8,
+    "nonlinear_heat_fem": 16
+  },
+  "allocation_directions_per_subspace": 4,
+  "allocation_hutchinson_probes_per_center": 128,
+  "scale": 0.02,
+  "rank_mass_rule": 0.8,
+  "workers": 32,
+  "chunk_size": 8,
+  "thresholds": {
+    "E_proj_max": 0.25,
+    "Q_sub_min": 0.9,
+    "Q_int_min": 0.9,
+    "Q_alloc_min": 0.9,
+    "S_rho_min": 2.0,
+    "S_pi_min": 2.0,
+    "coverage_min": 0.95,
+    "eigengap_min": 1e-8,
+    "projector_error_max": 1e-10
+  },
+  "exclude_archived_geometry_centers": true,
+  "exclude_v21_revised_geometry_centers": true,
+  "exclude_v26_expanded_geometry_centers": true,
+  "supervised_validation_or_test_inputs_used": false,
+  "gate_result_used_to_select_scale_or_rank": false,
+  "no_model_training_or_test_selection": true,
+  "original_appendix_j_certified": false
+}

@@ -1,0 +1,16 @@
+{
+  "protocol_id": "LRKZ_H7_EXACT_TRACE_FRESH_HOLDOUT_V100",
+  "status": "LOCKED_BEFORE_V99_MODEL_AND_V100_TEST_OUTCOMES",
+  "source_training_protocol": "configs/lrkz_exact_trace_training_v99.json",
+  "source_training_verification": "audits/lrkz_exact_trace_training_v99_verification.json",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 1000,
+  "test_seed_by_system": {"ieee118_acpf": 2026120001, "kuramoto64": 2026120002, "nonlinear_heat_fem": 2026120003},
+  "model_count": 63,
+  "primary_endpoint": "mean raw governing-equation residual divided by sqrt(state dimension)",
+  "secondary_endpoint": "standardized prediction MSE",
+  "all_seven_settings_three_arms_three_seeds_reported": true,
+  "test_or_holdout_used_for_model_selection": false,
+  "test_labels_generated_after_all_checkpoints_freeze": true,
+  "original_appendix_j_certified": false
+}

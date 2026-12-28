@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "ieee118_acpf",
+  "activation": "relu",
+  "method": "Generic Geometry Control",
+  "model": "generic_geometry_relu",
+  "seed": 2,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/ieee118_acpf/generic_geometry_relu/2/checkpoint.pt",
+  "checkpoint_sha256": "e1f65d9819145481a2ca8e64ee8abe6768a99b0e1e03d0ac02556c471a4f17d1",
+  "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+  "prediction_sha256": "9c7963dc10a1a132db28a82e73504b22f46bacc0935853d4122ae4aebfb8c3e7",
+  "residual_sha256": "5f26faac666007aead920f7e1001dbdd5dc7b58e7c8d979f47c4be752b1ddd4e",
+  "replayed_mse_std": 2.6930001834357292e-06,
+  "archived_mse_std": 2.693000183435725e-06,
+  "replayed_residual_norm_mean": 0.007801401086104842,
+  "archived_residual_norm_mean": 0.007801401086104822,
+  "replayed_residual_rms": 0.008117413919289595,
+  "archived_residual_rms": 0.008117413919289582,
+  "mse_relative_error": 1.5726566831749287e-15,
+  "residual_relative_error": 2.5571457938837777e-15
+}

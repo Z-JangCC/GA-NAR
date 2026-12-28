@@ -1,0 +1,168 @@
+{
+  "status": "PASS_GYPJ_KURAMOTO_RANK1_V52_INDEPENDENT_REPLAY",
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "mse": 0.01571254901089739,
+      "residual": 0.028345915293942106,
+      "replay_max_error": 1.9984014443252818e-15,
+      "trainable_parameters": 239660,
+      "total_parameters": 520171,
+      "reported_total_parameters": null
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "mse": 0.014233545541752064,
+      "residual": 0.028346833007266852,
+      "replay_max_error": 1.9984014443252818e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "mse": 0.015676403082879157,
+      "residual": 0.028345527382400697,
+      "replay_max_error": 1.9984014443252818e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "physical_projector_uniform_pi",
+      "seed": 0,
+      "mse": 0.013745225713122122,
+      "residual": 0.02834792667724698,
+      "replay_max_error": 1.9984014443252818e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "mse": 0.015629147438357017,
+      "residual": 0.024904762642413637,
+      "replay_max_error": 2.6645352591003757e-15,
+      "trainable_parameters": 239660,
+      "total_parameters": 520171,
+      "reported_total_parameters": null
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "mse": 0.013056474130833036,
+      "residual": 0.02489751526254566,
+      "replay_max_error": 2.6645352591003757e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "mse": 0.015552458946433922,
+      "residual": 0.024902641299673203,
+      "replay_max_error": 2.6645352591003757e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "physical_projector_uniform_pi",
+      "seed": 1,
+      "mse": 0.013114508748073895,
+      "residual": 0.02489928928032077,
+      "replay_max_error": 2.6645352591003757e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "mse": 0.015574318908831831,
+      "residual": 0.028782398016595975,
+      "replay_max_error": 3.1086244689504383e-15,
+      "trainable_parameters": 239660,
+      "total_parameters": 520171,
+      "reported_total_parameters": null
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "mse": 0.015413677242037066,
+      "residual": 0.028783928605559173,
+      "replay_max_error": 3.1086244689504383e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "mse": 0.015596459082884649,
+      "residual": 0.028781412438238833,
+      "replay_max_error": 3.1086244689504383e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    },
+    {
+      "variant": "physical_projector_uniform_pi",
+      "seed": 2,
+      "mse": 0.014622752512645894,
+      "residual": 0.02877955272400048,
+      "replay_max_error": 3.1086244689504383e-15,
+      "trainable_parameters": 45847,
+      "total_parameters": 566018,
+      "reported_total_parameters": 566018
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.015638671786028745,
+      "residual": 0.027344358650983905
+    },
+    "physical": {
+      "mse": 0.014234565638207389,
+      "residual": 0.02734275895845723
+    },
+    "rank_matched_random": {
+      "mse": 0.015608440370732576,
+      "residual": 0.02734319370677091
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 0.013827495657947303,
+      "residual": 0.027342256227189412
+    }
+  },
+  "physical_win_counts": {
+    "original": {
+      "mse": 3,
+      "residual": 1
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 1
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 1,
+      "residual": 2
+    }
+  },
+  "capacity_note": "Total includes the frozen PM anchor; original has 239660 trainable parameters before freezing, and each plugin trains 45847 adapter parameters. Evaluation-summary original total_parameters is a trainable-only field; these replay counts are authoritative for full deployed model size.",
+  "all_modes_and_seeds_reported": true,
+  "source_hashes": {
+    "config": "ba1b2fdfe4e7636cacf3b8f715d0c466c8977a465a8822e2693a3e434d3b4d0a",
+    "lock": "17c768e4979c7831b5b2334280e62d28bba5ee67eb2e6b63c319a007a1c84efb",
+    "labels": "f0ab5beca7315d61816a7a6dc8f31fbcc7dc2a5db7ad8f0e080ce2e636021ae8",
+    "evaluation": "5545a69d261ce508c5e32e5d721084325851766e1094ed5b6ff7d42bf9a82753",
+    "verifier": "e473981378554d3e928ed0d25875078c353baa19e3f0846e0ec81e035d7d251e"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

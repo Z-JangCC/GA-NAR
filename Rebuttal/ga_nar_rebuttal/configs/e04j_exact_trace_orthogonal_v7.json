@@ -1,0 +1,17 @@
+{
+  "protocol_id": "E04J_IEEE_REVISED_RANK_EXACT_TRACE_ORTHOGONAL_V7",
+  "source_bank": "rebuttal_runs/E04J_IEEE_RANK_HOLDOUT_V4/response_bank.npz",
+  "source_verification": "audits/e04j_rank_holdout_v4_verification.json",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "center_count": 32,
+  "rank_mass_rule": 0.8,
+  "independent_orthogonal_frames": 2,
+  "directions_per_frame": 99,
+  "exact_parameter_trace_probes": 99,
+  "dominant_rotation_namespace": "E04J_IEEE_V7_DOMINANT_ORTHOGONAL_FRAMES",
+  "complement_rotation_namespace": "E04J_IEEE_V7_COMPLEMENT_ORTHOGONAL_FRAMES",
+  "scale": 0.02,
+  "workers": 32,
+  "test_data_used": false,
+  "role": "Train-only exact-trace and orthogonal-direction viability pilot for the revised 80%-mass geometry estimator"
+}

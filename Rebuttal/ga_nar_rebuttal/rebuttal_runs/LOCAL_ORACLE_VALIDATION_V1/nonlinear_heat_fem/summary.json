@@ -1,0 +1,22 @@
+{
+  "protocol": "LOCAL_ORACLE_VALIDATION_V1",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "count": 64,
+  "rank": 3,
+  "rho_mean": 0.5002165455532761,
+  "rho_sd": 0.0021654618171418555,
+  "pi_dominant_mean": 0.8582225189053583,
+  "pi_dominant_sd": 0.0012868197738648802,
+  "rho_basis_split_rmse": 1.3899346715774135e-10,
+  "pi_basis_split_rmse": 8.819029560470598e-11,
+  "source_state_residual_max": 9.272688198303404e-13,
+  "sources": {
+    "config": "a79385a688c911f92d08b1901ef0f5881c5a5a9a8241381864b7c9aeaa7f4be7",
+    "dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "exact_bank": "772fb23b80b21da8620f0d6719b984cff0334d1510ec08bc4e108cd2c0220cee",
+    "exact_bank_summary": "3bebc4a9ebec4a7825b4004d848a418ddd5204fa70162611e563929c77614f06",
+    "targets": "9f09f2b3d7270d7da973c38d69abcddfe58327c9128fcb409922d9202bce38a0",
+    "builder": "a83664022e4ab76b57b2a51c8f86a56a5e4eba66166b1e68be221b161388b854"
+  }
+}

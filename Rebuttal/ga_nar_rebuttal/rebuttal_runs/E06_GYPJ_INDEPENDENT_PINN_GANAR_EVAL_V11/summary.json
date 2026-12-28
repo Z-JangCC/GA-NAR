@@ -1,0 +1,86 @@
+{
+  "status": "E06_INDEPENDENT_PINN_GANAR_V11_HOLDOUT_EVALUATED_EXPLORATORY",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "variant": "independent_pinn",
+      "seed": 0,
+      "standardized_mse": 0.00011083526474122957,
+      "physical_residual_mean": 0.01977117831617106,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "479561bd80c21f6d060109241ca8a6785755e00db97e0059eaf316a0fc59d73d"
+    },
+    {
+      "variant": "independent_pinn",
+      "seed": 1,
+      "standardized_mse": 0.00010568368449062078,
+      "physical_residual_mean": 0.019271721729183757,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "e284c83df80ce340c7327f81f292937ba76f79d55e25fba585b2aae712d2abbc"
+    },
+    {
+      "variant": "independent_pinn",
+      "seed": 2,
+      "standardized_mse": 0.0001022203928914292,
+      "physical_residual_mean": 0.01915838899640222,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "062dded3e32b9ed310ca9753c58000e0b2494bb4c644e097d9b68ee0a26bf4dc"
+    },
+    {
+      "variant": "independent_pinn_ganar",
+      "seed": 0,
+      "standardized_mse": 0.00010051047041814336,
+      "physical_residual_mean": 0.01932415841710224,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "384b145a5abd5c3f949a875642397273e8a9638b605c22fee15ad7138a7753fe"
+    },
+    {
+      "variant": "independent_pinn_ganar",
+      "seed": 1,
+      "standardized_mse": 0.00010322935509720447,
+      "physical_residual_mean": 0.01902464982848439,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "b81c0af41f93a1097fb60dbe3ef1dca3cc39c6acd71ad1dc4f33e699669cd627"
+    },
+    {
+      "variant": "independent_pinn_ganar",
+      "seed": 2,
+      "standardized_mse": 9.719943227753893e-05,
+      "physical_residual_mean": 0.01926922412251767,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "04e39a0576b31a6afce8e7a732c88950d16ce02a26047cdc01800b33c32826b7"
+    }
+  ],
+  "summaries": {
+    "independent_pinn": {
+      "mse_mean": 0.00010624644737442651,
+      "mse_sample_sd": 4.334919929440765e-06,
+      "residual_mean": 0.01940042968058568,
+      "residual_sample_sd": 0.0003260398597890273,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000
+    },
+    "independent_pinn_ganar": {
+      "mse_mean": 0.00010031308593096226,
+      "mse_sample_sd": 3.019803433936654e-06,
+      "residual_mean": 0.0192060107893681,
+      "residual_sample_sd": 0.00015944683370914902,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    }
+  },
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "manifest": "6e7b7fa11c0cd7ab490f4298d4e8864e5b398dfc6a4d2a6ab25c298ebfab9f1b",
+    "holdout": "cb18514dea379d3441e492bceed16e5da26e79eb2b3834437ee8bdc28514d9c9",
+    "labels": "e11e9bb6301c516d488a180f878fba13e6e2f42f42dd1d9eb6298c13dfce2003",
+    "original_manifest": "999579cc2c97e420e720ad26735a439187c7afe5cc2083ed97843e07479197a6",
+    "code": "b75d791e4fa6123cfb486a46c9d4e2aeea0fe39a688cd4560f4921b647e1cb2d"
+  }
+}

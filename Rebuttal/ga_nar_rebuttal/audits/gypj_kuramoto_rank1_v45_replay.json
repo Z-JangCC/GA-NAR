@@ -1,0 +1,131 @@
+{
+  "status": "PASS_GYPJ_KURAMOTO_RANK1_V45_INDEPENDENT_CONFIRMATION_REPLAY",
+  "rows": [
+    {
+      "seed": 0,
+      "variant": "original",
+      "mse": 0.01825431795117383,
+      "residual": 0.02835182778239542,
+      "max_replay_error": 2.4424906541753444e-15
+    },
+    {
+      "seed": 0,
+      "variant": "physical",
+      "mse": 0.016120897356226606,
+      "residual": 0.028354071590181662,
+      "max_replay_error": 2.4424906541753444e-15
+    },
+    {
+      "seed": 0,
+      "variant": "rank_matched_random",
+      "mse": 0.018131454170004207,
+      "residual": 0.0283461478224264,
+      "max_replay_error": 2.4424906541753444e-15
+    },
+    {
+      "seed": 0,
+      "variant": "physical_projector_uniform_pi",
+      "mse": 0.016086162748404836,
+      "residual": 0.028353884432703248,
+      "max_replay_error": 2.4424906541753444e-15
+    },
+    {
+      "seed": 1,
+      "variant": "original",
+      "mse": 0.018260081055741013,
+      "residual": 0.025178726780443313,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "seed": 1,
+      "variant": "physical",
+      "mse": 0.015459078435600562,
+      "residual": 0.025170495196067358,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "seed": 1,
+      "variant": "rank_matched_random",
+      "mse": 0.018105462359393674,
+      "residual": 0.02517793632140255,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "seed": 1,
+      "variant": "physical_projector_uniform_pi",
+      "mse": 0.015458290984789303,
+      "residual": 0.025171033736270644,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "seed": 2,
+      "variant": "original",
+      "mse": 0.018190822388795918,
+      "residual": 0.028916060511782474,
+      "max_replay_error": 2.609024107869118e-15
+    },
+    {
+      "seed": 2,
+      "variant": "physical",
+      "mse": 0.017150093155057843,
+      "residual": 0.028914096313888436,
+      "max_replay_error": 2.609024107869118e-15
+    },
+    {
+      "seed": 2,
+      "variant": "rank_matched_random",
+      "mse": 0.018220047525725494,
+      "residual": 0.02891475176274052,
+      "max_replay_error": 2.55351295663786e-15
+    },
+    {
+      "seed": 2,
+      "variant": "physical_projector_uniform_pi",
+      "mse": 0.01715021171288806,
+      "residual": 0.028914586187871676,
+      "max_replay_error": 2.609024107869118e-15
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.018235073798570253,
+      "residual": 0.027482205024873734
+    },
+    "physical": {
+      "mse": 0.016243356315628336,
+      "residual": 0.027479554366712487
+    },
+    "rank_matched_random": {
+      "mse": 0.01815232135170779,
+      "residual": 0.02747961196885649
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 0.016231555148694066,
+      "residual": 0.02747983478561519
+    }
+  },
+  "physical_win_counts": {
+    "original": {
+      "mse": 3,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 1,
+      "residual": 2
+    }
+  },
+  "source_hashes": {
+    "config": "9bd79538ead024ff007030b65f243d7be54c0f9d057de80ac3dd611d9acce818",
+    "lock": "3abaf86f88d76c59c8bf63cb69cf4ff2669f92179ac82ce1d88fbb2cf04bcc3c",
+    "labels": "b77013875eb567d0751c80eb3caca9b2f665aff19cce5d0cb3adb5b871132481",
+    "evaluation": "bf50c8dc19cf722aedc0e8e470fddb1139f8ecb783c50cba6b5a2daa645406b5",
+    "verifier": "6298d1f74b9ee7a30964fa6275ad109e9fdce879f342c7c851d976550a1f45a5"
+  },
+  "same_frozen_v43_models": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

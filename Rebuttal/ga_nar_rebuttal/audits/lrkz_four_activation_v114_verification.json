@@ -1,0 +1,12 @@
+{
+  "status": "PASS_LRKZ_V114_108_MODEL_VECTOR_PHYSICS_REPLAY",
+  "models": 108,
+  "settings": 12,
+  "max_mse_replay_error": 0.0,
+  "max_residual_replay_error": 0.0,
+  "source_hashes": {
+    "evaluation": "0c3c2de93db115d5e1e5342a376e6c60b0dc787fe5e8801a3e3c7fafec13f8ad",
+    "labels": "eb7ad8c7164b9fe8f879d7b031451c6056ed936427e5da42755d47988ffd1588",
+    "verifier": "76045b82b9302eb73e8f1b872e3a58453c6cce8dd61c332b44a05b735ba3d1cb"
+  }
+}

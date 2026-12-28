@@ -1,0 +1,31 @@
+{
+  "status": "LOCKED_BEFORE_OPERATOR_ADAPTER_EVALUATION",
+  "datasets": {
+    "ieee118_acpf": {
+      "seed": 2026110808,
+      "count": 2000,
+      "parameter_sampling": "scale~U(0.85,1.15); eps~U(-0.05,0.05); q=scale*(1+eps)",
+      "prior_pools": [
+        "rebuttal_runs/G1_REVISED_HOLDOUT_V10/labels.npz",
+        "rebuttal_runs/E06_GYPJ_V11_MODULATION_HOLDOUT_V1/labels.npz",
+        "rebuttal_runs/E06_GYPJ_V15_V14_OPERATOR_HOLDOUT_V1/labels.npz",
+        "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/ieee118_acpf/labels.npz",
+        "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz"
+      ]
+    },
+    "nonlinear_heat_fem": {
+      "seed": 2026110809,
+      "count": 1000,
+      "parameter_sampling": "q~U(-1,1)^16",
+      "prior_pools": [
+        "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/nonlinear_heat_fem/labels.npz",
+        "rebuttal_runs/E05_LABEL_PILOT/nonlinear_heat_fem/labels.npz"
+      ]
+    }
+  },
+  "workers": 8,
+  "physical_label_residual_max": 1e-8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "claim_boundary": "Independent real-solver holdouts for locked same-backbone operator plug-in comparisons; no outcome may alter variants, seeds, hyperparameters or model selection."
+}

@@ -1,0 +1,111 @@
+{
+  "status": "E06_INDEPENDENT_PINN_GENERIC_V12_HOLDOUT_EVALUATED_EXPLORATORY",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "variant": "independent_pinn",
+      "seed": 0,
+      "standardized_mse": 0.00010938282641743697,
+      "physical_residual_mean": 0.01974464444670643,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn",
+      "seed": 1,
+      "standardized_mse": 0.00010583053187698383,
+      "physical_residual_mean": 0.01945385614581822,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn",
+      "seed": 2,
+      "standardized_mse": 0.00010906911863612447,
+      "physical_residual_mean": 0.019282832820880592,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn_ganar",
+      "seed": 0,
+      "standardized_mse": 0.00010752124096443085,
+      "physical_residual_mean": 0.019439280598852866,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn_ganar",
+      "seed": 1,
+      "standardized_mse": 0.00011419223955367416,
+      "physical_residual_mean": 0.018811814275164786,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn_ganar",
+      "seed": 2,
+      "standardized_mse": 0.00010362021706473529,
+      "physical_residual_mean": 0.01942222492158601,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn_generic",
+      "seed": 0,
+      "standardized_mse": 0.00011641662906249172,
+      "physical_residual_mean": 0.018533371051400873,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn_generic",
+      "seed": 1,
+      "standardized_mse": 0.00010105569538695554,
+      "physical_residual_mean": 0.01894478513820903,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "independent_pinn_generic",
+      "seed": 2,
+      "standardized_mse": 0.00011077782809014649,
+      "physical_residual_mean": 0.019767973781870594,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    }
+  ],
+  "summaries": {
+    "independent_pinn": {
+      "mse_mean": 0.00010809415897684842,
+      "mse_sample_sd": 1.9666237256895487e-06,
+      "residual_mean": 0.019493777804468416,
+      "residual_sample_sd": 0.0002334797604911677,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000
+    },
+    "independent_pinn_ganar": {
+      "mse_mean": 0.00010844456586094677,
+      "mse_sample_sd": 5.346149223979061e-06,
+      "residual_mean": 0.019224439931867888,
+      "residual_sample_sd": 0.00035744604272394323,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    },
+    "independent_pinn_generic": {
+      "mse_mean": 0.00010941671751319792,
+      "mse_sample_sd": 7.770394928706411e-06,
+      "residual_mean": 0.019082043323826833,
+      "residual_sample_sd": 0.0006286420544794476,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    }
+  },
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "manifest": "ef1ac7481efde85486557221366221735f39b35d600aadbe87ad77f82c7f9357",
+    "holdout": "155beded05add0adbec1e6de1b2c204c59284788f1fdc2dd28b62487fc4ce2be",
+    "labels": "1ff6a1b1cffb14c7ab30c96cf96a9090f70d386427451c3f159c9df167741d91",
+    "code": "64536e6d997b41eae7e1b7d5914f56d8a309cb59540db7013947b839b8b95ec6"
+  }
+}

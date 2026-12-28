@@ -1,0 +1,125 @@
+{
+  "status": "LOCKED_GYPJ_V59_BEFORE_TRAINING_AND_HOLDOUT",
+  "config": {
+    "status": "PRESPECIFIED_POST_V58_GYPJ_V59_BEFORE_NEW_HOLDOUT",
+    "scope": "Validation-motivated follow-up after V58: frozen pretrained Heat DeepONet with full-train equal-budget adapters, and a new 8x8 Kuramoto FNO-2D original/physical/random comparison. V58 outcomes remain reported.",
+    "cells": [
+      "nonlinear_heat_fem/deeponet",
+      "kuramoto64/fno2d"
+    ],
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "heat": {
+      "train_count": 10000,
+      "adapter_epochs": 400,
+      "batch_size": 256,
+      "geometry_batch_size": 64,
+      "adapter_scale": 0.5,
+      "rho_loss_weight": 0.01,
+      "pi_loss_weight": 0.0001,
+      "learning_rate": 0.001,
+      "weight_decay": 1e-05,
+      "original_rule": "reuse frozen validation-selected Heat DeepONet; train physical/random adapters equally on the same frozen backbone",
+      "checkpoint_rule": "minimum original validation standardized MSE including epoch-zero identity"
+    },
+    "kuramoto": {
+      "train_count": 10000,
+      "epochs": 200,
+      "batch_size": 256,
+      "geometry_batch_size": 64,
+      "fno_grid": [
+        8,
+        8
+      ],
+      "spectral_modes": [
+        3,
+        3
+      ],
+      "channels": 32,
+      "adapter_scale": 0.1,
+      "rho_loss_weight": 0.01,
+      "pi_loss_weight": 0.01,
+      "learning_rate": 0.001,
+      "weight_decay": 1e-05,
+      "checkpoint_rule": "minimum original validation standardized MSE including epoch zero; same train budget for all arms"
+    },
+    "holdout": {
+      "heat_seed": 2026111459,
+      "kuramoto_seed": 2026111559,
+      "count": 1000,
+      "generated_after_all_checkpoints_frozen": true,
+      "all_arms_and_seeds_required": true
+    },
+    "kuramoto_2d_embedding_boundary": "The Watts-Strogatz graph has no canonical Euclidean 8x8 grid. Archived node order is mapped row-major to 8x8 with the reference phase at the last cell; this is a transparent 2D spectral architecture stress test, not a geometry-faithful mesh discretization.",
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_method_certified": false
+  },
+  "records": [
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 0,
+      "initial_backbone_sha256": "47565ee8b147b14186859aaf0485e261aed39803de4e54abfb267e1391d70ea6",
+      "physical_parameters": 55987,
+      "random_parameters": 55987
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 1,
+      "initial_backbone_sha256": "137218f8b8c1267fd11e311e93ff2e9c2b0f69e784cf46755a49983c4ca4ccf2",
+      "physical_parameters": 55987,
+      "random_parameters": 55987
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 2,
+      "initial_backbone_sha256": "d49524d2bca1a036995cee95b7eeb3e6bae6d8d9e95019c1ea9e8df9cc794562",
+      "physical_parameters": 55987,
+      "random_parameters": 55987
+    },
+    {
+      "system": "kuramoto64",
+      "seed": 0,
+      "initial_backbone_sha256": "2bfc60374f4f5e20011efdb9373de3706a4a7988b08478562e7929e67a028fbf",
+      "physical_parameters": 174704,
+      "random_parameters": 174704
+    },
+    {
+      "system": "kuramoto64",
+      "seed": 1,
+      "initial_backbone_sha256": "81acda14f3f33b1f5e6839c568b87378bea62656e389cab2f57f3942f8a2deae",
+      "physical_parameters": 174704,
+      "random_parameters": 174704
+    },
+    {
+      "system": "kuramoto64",
+      "seed": 2,
+      "initial_backbone_sha256": "eba7c10da3b1e2cfe29b72ba51552a1c437f23071e25ea7595cb1b35d694b44c",
+      "physical_parameters": 174704,
+      "random_parameters": 174704
+    }
+  ],
+  "source_hashes": {
+    "config": "6801579ec83b99055362f60cc69c378fca85b9a479cae0acb79028a2aa9f434f",
+    "runner": "ff7212e53433c9470801153036c1e67cb6d8da3e695750635bcead575d7b28ed",
+    "fno2d_model": "e158bc780a888755bd3dc73a8454ddbe0fd0c266fcbd5262238bd787bde32afb",
+    "heat_wrapper": "9278d9a7d40af18ca26bc89522a8cb04f08455887831819e4676302f8c9cc238",
+    "centered_modulator": "a128de84f473ecc8a9b7a88ce942a926a238161ecf94224ea3b48539970f8e01",
+    "heat_data": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "kuramoto_data": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "heat_targets": "6ca3c001acd74c9c055e7ad74a4f31ff6a1055d1ef4f7485b1bd704a4f65290a",
+    "kuramoto_targets": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "heat_original_config": "6613bed45cc60432041163f76fe8a7272c51b671f99ff1b5500c96d02a4507a4",
+    "heat_original_0": "2ab57fb97ca4c652a13c05505d03db5af1fb113ed72ed10ea77acc46191fb433",
+    "heat_original_1": "bfdf8bc33fb59abb7b25f8d38dc1d20b08a336842dd9c9f5ae90bb09c946af45",
+    "heat_original_2": "15ae7d963061e25bf42c38ac358685efcb90e355eac4377871da0f4394f8b142"
+  },
+  "test_or_holdout_used_for_selection": false
+}

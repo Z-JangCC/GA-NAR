@@ -1,0 +1,94 @@
+{
+  "status": "PASS_LRKZ_V50_TWO_SYSTEM_REVISED_GATE_BANK_REPLAYS",
+  "systems": {
+    "kuramoto64": {
+      "system": "kuramoto64",
+      "status": "LRKZ_V50_REVISED_NUMERIC_GATE_PASS",
+      "rank": 1,
+      "all_numeric_pass": true,
+      "values": {
+        "E_proj": 0.22205226688319446,
+        "Q_sub": 0.9760526090451224,
+        "Q_int": 0.9676110415002129,
+        "Q_alloc": 0.9997649840399547,
+        "S_rho": 7.529600993976756,
+        "S_pi": 11.67941638405468,
+        "f_moment": 1.0,
+        "f_alloc": 1.0,
+        "g_R": 0.9732709799279603,
+        "E_sym": 0.0,
+        "E_idem": 6.29966806731412e-16,
+        "E_trace": 4.440892098500626e-16
+      },
+      "passes": {
+        "E_proj": true,
+        "Q_sub": true,
+        "Q_int": true,
+        "Q_alloc": true,
+        "S_rho": true,
+        "S_pi": true,
+        "f_moment": true,
+        "f_alloc": true,
+        "g_R": true,
+        "E_sym": true,
+        "E_idem": true,
+        "E_trace": true
+      },
+      "physical_response_spots": 12,
+      "max_spot_abs_error": 0.0,
+      "source_hashes": {
+        "summary": "ae0595b0439455738f49add832bcf1cf3c50204eac93acdbe341ccc3f0a31ba3",
+        "global_bank": "416dc0d172a186f2dda2525aa359e9e390b5c652baeb2d8021fe30897395f0ff",
+        "allocation_bank": "ce57863b2c683036b91340da2bb150bee26b5742d1b80187a00ab2ab52bdd49b"
+      }
+    },
+    "nonlinear_heat_fem": {
+      "system": "nonlinear_heat_fem",
+      "status": "LRKZ_V50_REVISED_NUMERIC_GATE_PASS",
+      "rank": 3,
+      "all_numeric_pass": true,
+      "values": {
+        "E_proj": 0.02447687295145037,
+        "Q_sub": 0.9339491631607229,
+        "Q_int": 0.99444148103338,
+        "Q_alloc": 0.9999541010466423,
+        "S_rho": 13.460938333316937,
+        "S_pi": 9.590918262582202,
+        "f_moment": 1.0,
+        "f_alloc": 1.0,
+        "g_R": 0.06587345818311284,
+        "E_sym": 0.0,
+        "E_idem": 1.3407588502102436e-15,
+        "E_trace": 2.220446049250313e-15
+      },
+      "passes": {
+        "E_proj": true,
+        "Q_sub": true,
+        "Q_int": true,
+        "Q_alloc": true,
+        "S_rho": true,
+        "S_pi": true,
+        "f_moment": true,
+        "f_alloc": true,
+        "g_R": true,
+        "E_sym": true,
+        "E_idem": true,
+        "E_trace": true
+      },
+      "physical_response_spots": 12,
+      "max_spot_abs_error": 0.0,
+      "source_hashes": {
+        "summary": "6f7485842b9a795dc1eb505616ba713a43d3fcf6c6d59da780597599f070677e",
+        "global_bank": "8bc8632792147abaaeb01bdc6d1e4bf4e72b4121e23946c2ee3c4b3d41d2288a",
+        "allocation_bank": "cb400a8013b63b86b3ddd323e116e4b603f16cc50f9e48ea1e67634221173605"
+      }
+    }
+  },
+  "center_count_per_system": 512,
+  "original_appendix_j_certified": false,
+  "source_hashes": {
+    "config": "a1ec5480a1d2984c3c1239defae7807eb329ed3cd185dbd1da80b7d2f5b653d8",
+    "verification_code": "f33b7e7a12d03e6a5683a2c5c9a3dd789fdd56a12b55c815901353a0fddae732"
+  },
+  "claim_boundary": "Two new revised train-only gate banks replay from saved response vectors and independent physical spots. Pass/fail outcomes apply only to this fixed revised protocol, not submitted Appendix J."
+}

@@ -1,0 +1,25 @@
+{
+  "protocol": "LOCAL_ORACLE_VALIDATION_V1",
+  "status": "LOCKED_BEFORE_VALIDATION_ORACLE_INTERVENTIONS",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "activation_by_system": {
+    "ieee118_acpf": "relu",
+    "kuramoto64": "relu",
+    "nonlinear_heat_fem": "softplus"
+  },
+  "validation_points_per_system": 64,
+  "selection_seed_by_system": {
+    "ieee118_acpf": 2026111801,
+    "kuramoto64": 2026111802,
+    "nonlinear_heat_fem": 2026111803
+  },
+  "target_source": "LRKZ_EXACT_TRACE_TARGETS_V97",
+  "projector_index": 0,
+  "basis_indices": [0, 1],
+  "response_scale": 0.02,
+  "exact_hutchinson": "sqrt(d) times all d coordinate basis vectors",
+  "workers": 16,
+  "chunk_size": 4,
+  "no_test_inputs_or_targets": true,
+  "frozen_model_source": "LRKZ_EXACT_TRACE_TRAIN_V99/physics_true"
+}

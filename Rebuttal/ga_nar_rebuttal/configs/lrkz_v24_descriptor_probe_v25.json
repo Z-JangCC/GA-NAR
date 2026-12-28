@@ -1,0 +1,20 @@
+{
+  "protocol_id": "LRKZ_V24_EXTERNAL_EXACT_TRACE_DESCRIPTOR_PROBE_V25",
+  "status": "LOCKED_BEFORE_V24_LABEL_GENERATION",
+  "source_holdout_protocol": "configs/lrkz_h7_independent_holdout_v24.json",
+  "source_model_protocol": "configs/lrkz_h7_revised_400e_v23.json",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "center_selection": "first_512_rows_of_each_frozen_V24_holdout",
+  "center_count_per_system": 512,
+  "rank_and_projector": "same frozen physical projector as V23 for each system",
+  "scale": 0.02,
+  "parameter_trace_probes": "sqrt_dimension_identity",
+  "subspace_directions": "complete orthonormal physical-projector and complement bases",
+  "rho_normalizer": "frozen mean total trace on each V23 training-center target bank",
+  "primary_comparison": "frozen V23 physics_true rho/pi controller heads versus constant training-target means",
+  "rho_metric": "MSE and Pearson correlation",
+  "pi_metric": "squared Hellinger mean and dominant-share Pearson correlation",
+  "no_model_or_hyperparameter_selection": true,
+  "test_time_targets_supplied_to_model": false,
+  "appendix_j_certified": false
+}

@@ -1,0 +1,225 @@
+\section{Additional NRGD Experimental Analysis}
+\label{app:nrgd-additional}
+
+\begin{revision}This appendix examines the finite-scale nonlinear-response geometry underlying Nonlinear Response Geometry Decomposition (NRGD). The response field $\Delta_G^h$ and $r_G^h$, projected response operator $\widehat M_G$, response rank $R$, Dominant Nonlinear-Response Subspace (DRS) projector $P_R$, local intensity $\rho_G^\star$, and dominant/complement allocation $\boldsymbol\pi_G^\star$ provide the geometric quantities of interest. Experiments on five physical systems characterize finite-scale stability, sensitivity to geometry sampling, state-dependent response structure, and descriptor recoverability.\end{revision}
+
+\begin{revision}Direction-resolved diagnostic quantities carry the superscript $\mathrm{diag}$ to distinguish them from the two-component intensity and allocation descriptors used by GANR. Both representations characterize the finite-scale physical response field at complementary levels of resolution.\end{revision}
+
+\subsection{Diagnostic Quantities and Experimental Settings}
+\label{app:nrgd-diagnostic-scope}
+
+The independent study uses Synthetic, IEEE-118, Duffing, Allen--Cahn, and shallow-water. For a geometry center $x_i$, unit direction $n_{ik}$, and finite scale $h$, the offline analysis computes
+\begin{equation}
+    \Delta_{ik}^{h}:=\Delta_G^h(x_i,n_{ik})
+    =\frac{J_G(x_i+h n_{ik})-J_G(x_i-h n_{ik})}{2h}.
+    \label{eq:app-nrgd-delta}
+\end{equation}
+The independent five-system allocation-only study uses these full Jacobian differences to construct its diagnostic targets and final interface benchmark, as summarized in Appendix Table~\ref{tab:final-hyperparameters}. The end-to-end GA-NAR construction described in the main method remains matrix-free and estimates directional response magnitudes from Jacobian--vector products and Hutchinson probes.
+
+For several local analyses, let $\mathcal V_i$ be the valid direction set at center $i$. We form the diagnostic directional second moment and its total response
+\begin{equation}
+    B_i^{\rm diag}
+    =\frac{1}{|\mathcal V_i|}\sum_{k\in\mathcal V_i}
+    r_G^h(x_i,n_{ik})\,n_{ik}n_{ik}^{\top},
+    \qquad
+    e_i^{\rm diag}=\operatorname{tr}(B_i^{\rm diag}).
+    \label{eq:app-nrgd-local-moment}
+\end{equation}
+Let $u_j^{\rm diag}$ denote the retained directions of this independent diagnostic and let $R_{\rm diag}$ be its retained rank. The response carried by each retained direction and by the residual complement is
+\begin{equation}
+\begin{aligned}
+    b_{ij}^{\rm diag}
+    &=\max\!\left((u_j^{\rm diag})^{\top}B_i^{\rm diag}u_j^{\rm diag},0\right),\\
+    b_{i,\perp}^{\rm diag}
+    &=\max\!\left(e_i^{\rm diag}-\sum_{j=1}^{R_{\rm diag}}b_{ij}^{\rm diag},0\right).
+\end{aligned}
+\label{eq:app-nrgd-diag-strengths}
+\end{equation}
+These direction-resolved quantities are used only to expose the structure hidden by a two-component summary. Let $\epsilon=10^{-12}$, let $\mathbf 1$ denote the all-ones vector of length $R_{\rm diag}+1$, and let $\bar e^{\rm diag}$ be the training-population mean of $e_i^{\rm diag}$. The corresponding diagnostic fraction vector, bounded total-response scalar, and complete allocation vector are
+\begin{equation}
+\begin{gathered}
+    f_i^{\rm diag}
+    =\frac{(b_{i1}^{\rm diag},\ldots,b_{iR_{\rm diag}}^{\rm diag},b_{i,\perp}^{\rm diag})+\epsilon\mathbf 1}
+    {e_i^{\rm diag}+(R_{\rm diag}+1)\epsilon},\\[2pt]
+    \alpha_i^{\rm diag}
+    =\frac{e_i^{\rm diag}}{e_i^{\rm diag}+\bar e^{\rm diag}},
+    \qquad
+    w_i^{\rm diag}=\bigl(1-\alpha_i^{\rm diag},\;\alpha_i^{\rm diag}f_i^{\rm diag}\bigr),
+\end{gathered}
+\label{eq:app-nrgd-diag-target}
+\end{equation}
+Up to the common dimension factor used in the main NRGD estimator, $\alpha_i^{\rm diag}$ has the same bounded relative-intensity normalization as $\rho_G^\star$. By contrast, $f_i^{\rm diag}$ resolves retained directions individually and is therefore a finer, basis-dependent evaluation coordinate than the main two-component DRS/complement target $\boldsymbol\pi_G^\star$. The scalar $\alpha_i^{\rm diag}$ is therefore evaluated as a total-response descriptor, not as physical energy or intrinsic neural capacity.
+
+Table~\ref{tab:app-nrgd-settings} records the dimensions and geometry budgets of the five-system study. To avoid collision with the current NRGD rank $R$, $R_{\rm diag}$ denotes the retained rank used in this independent analysis and $R_{90}^{\rm diag}$ denotes its uncapped 90\% spectral-rank diagnostic.
+
+\begin{table}[t]
+\caption{Settings of the independent five-system NRGD study. $m$ and $d$ are state and standardized-input dimensions. The Centers column gives the number of geometry centers, $K_{\rm dir}$ is the number of explicit directions per center, Mass is the spectral mass captured by $R_{\rm diag}$, and $\bar\alpha^{\rm diag}$ is the mean bounded total-response scalar used in the interface-fidelity experiment.}
+\label{tab:app-nrgd-settings}
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+System & $m$ & $d$ & Centers & $K_{\rm dir}$ & $R_{\rm diag}$ & $R_{90}^{\rm diag}$ & Mass & $\bar\alpha^{\rm diag}$ \\
+\midrule
+Synthetic & 50 & 50 & 1024 & 12 & 5 & 5 & 1.000 & 0.469 \\
+IEEE-118 & 180 & 36 & 1024 & 12 & 6 & 5 & 0.951 & 0.469 \\
+Duffing & 16 & 16 & 1024 & 16 & 12 & 12 & 0.913 & 0.496 \\
+Allen--Cahn & 64 & 64 & 1536 & 12 & 14 & 23 & 0.769 & 0.471 \\
+Shallow-water & 64 & 64 & 1280 & 16 & 16 & 44 & 0.568 & 0.491 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The contrast between $R_{\rm diag}$ and $R_{90}^{\rm diag}$ already shows that the global response spectrum is strongly system dependent. In particular, Allen--Cahn and shallow-water retain longer spectral tails than Synthetic, IEEE-118, and Duffing under this diagnostic. This motivates preserving an explicit complement channel rather than interpreting the retained directions as an exhaustive response basis.
+
+\subsection{Finite-Scale Stability and Global Response Structure}
+\label{app:nrgd-global-evidence}
+
+NRGD is defined at finite perturbation scale, so the first audit tests whether the measured response geometry is dominated by a particular radius choice. The same center and direction banks are reused at
+\begin{equation}
+    h\in\{0.00125,0.0025,0.005,0.01,0.02,0.04,0.08\}.
+    \label{eq:app-nrgd-radius-grid}
+\end{equation}
+The recorded invalid-pair rate is zero for all five systems. Figure~\ref{fig:app-radius} compares adjacent radii using the normalized change of the diagnostic global response matrix, drift of $w_i^{\rm diag}$, and dominant-subspace deficit $1-\mathrm{overlap}$. Because the geometry samples are fixed across radii, the curves isolate scale sensitivity rather than resampling variability.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/geometry_radius_stability.png}
+\caption{Finite-scale stability of the five-system NRGD diagnostic. Columns show Synthetic, IEEE-118, Duffing, Allen--Cahn, and shallow-water. Matrix discrepancy and allocation drift use the logarithmic left axis; dominant-subspace deficit $1-\mathrm{overlap}$ uses the logarithmic right axis. The same center and direction banks are reused across radii.}
+\label{fig:app-radius}
+\end{figure}
+
+Across the evaluated grid, all three diagnostics remain small. The largest adjacent matrix discrepancy is $1.26\times10^{-4}$, the minimum subspace overlap is $0.9999999977$, and the maximum allocation drift is $3.52\times10^{-10}$; all three extrema occur for Duffing. These measurements support finite-scale stability over the evaluated range. They do not replace the scale-selection and resolution tests of the main NRGD construction protocol.
+
+Figure~\ref{fig:app-spectrum} next examines global spectral concentration at $h=0.02$. The plotted object is the trace-normalized mean of $(\Delta_{ik}^{h})^{\top}\Delta_{ik}^{h}$ across the recorded center--direction pairs. It is a full-matrix diagnostic of the same finite-scale response field, not the projected response operator $\widehat M_G$ used by the main NRGD construction.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.99\linewidth]{figures/geometry_global_spectra.png}
+\caption{Global spectral concentration of the full-matrix response diagnostic at $h=0.02$. Columns show Synthetic, IEEE-118, Duffing, Allen--Cahn, and shallow-water. Points show descending eigenvalue mass and curves show cumulative mass; the dashed line marks 90\% cumulative mass and defines $R_{90}^{\rm diag}$ for this diagnostic.}
+\label{fig:app-spectrum}
+\end{figure}
+
+Synthetic concentrates essentially all spectral mass in five directions, and IEEE-118 also crosses 90\% at five. Duffing reaches 90\% at rank 12, whereas Allen--Cahn and shallow-water require ranks 23 and 44. Their fixed diagnostic ranks $(14,16)$ consequently capture 76.25\% and 56.91\% of the mass, respectively. The spectra therefore support the central NRGD premise that response geometry differs substantially across physical systems, while making no claim that spectral rank is itself a measure of approximation difficulty or intrinsic physical dimension.
+
+\subsection{Sensitivity to Finite Geometry Budgets}
+\label{app:nrgd-budget-evidence}
+
+The next audit varies the number of geometry centers and explicit directions using nested prefixes of fixed maximum arrays. This construction reduces unrelated resampling variability and directly tests how the estimated response subspace changes as measurement coverage increases.
+
+Figure~\ref{fig:app-budget-overlap} compares each budget-limited retained subspace with the joint maximum-center, maximum-direction reference. The direction budgets are $K_{\rm dir}=(2,4,6,8,12)$ for Synthetic, IEEE-118, and Allen--Cahn and $K_{\rm dir}=(2,4,6,10,16)$ for Duffing and shallow-water. The center prefixes are $(96,192,384,768)$, $(24,48,96,192)$, $(128,256,512,1024)$, $(192,384,768,1536)$, and $(160,320,640,1280)$ in system order.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.99\linewidth]{figures/budget_sweep_overlap.png}
+\caption{Subspace stability under finite center and direction budgets. The vertical axis is overlap $\|U_r^{\top}V_r\|_F^2/r$ with the joint maximum-budget reference, using $r=\min(r_U,r_V)$. Each curve fixes a direction budget. The unit-overlap endpoint at the joint maximum budget is true by construction; the informative behavior is the approach to that endpoint.}
+\label{fig:app-budget-overlap}
+\end{figure}
+
+Overlap generally increases with additional centers, although the trend is not strictly monotone. At the largest direction budget, Duffing is already close to its reference at the smallest center prefix, while Synthetic approaches the reference more gradually. IEEE-118, Allen--Cahn, and shallow-water require broader center coverage. Lower direction budgets remain separated from the reference even at large center counts, indicating that both operating-point coverage and directional probing affect the estimated subspace.
+
+Figure~\ref{fig:app-budget-mass} complements this comparison by tracking the spectral mass captured by the fixed $R_{\rm diag}$ as the direction budget changes. The fixed ranks are $(5,6,12,14,16)$ in system order.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.99\linewidth]{figures/budget_sweep_mass.png}
+\caption{Spectral mass captured by the fixed diagnostic rank under finite direction budgets at $h=0.02$. Columns show Synthetic, IEEE-118, Duffing, Allen--Cahn, and shallow-water; colored curves fix center prefixes. The plotted rank is $R_{\rm diag}$ from Table~\ref{tab:app-nrgd-settings}, not the main NRGD rank-selection curve.}
+\label{fig:app-budget-mass}
+\end{figure}
+
+Captured mass generally decreases as additional directions expose response structure that was not visible at smaller budgets, with the largest changes concentrated at the smallest budgets. Duffing and Synthetic flatten most clearly at larger budgets, whereas IEEE-118, Allen--Cahn, and shallow-water retain stronger direction-budget dependence. This behavior supports the use of explicit geometry-resolution checks rather than treating a single finite budget as exact.
+
+\subsection{State-Dependent Local Response Structure}
+\label{app:nrgd-local-evidence}
+
+The global analyses above summarize magnitude, concentration, and subspace stability but do not show where the finite-scale Jacobian variation is expressed across state and input coordinates. Figure~\ref{fig:app-diagnostic-D} therefore visualizes representative $\Delta_G^h(x_i,n_{ik})$ matrices at $h=0.02$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.99\linewidth]{figures/diagnostic_D_heatmaps.png}
+\caption{Representative finite-scale Jacobian variations $\Delta_G^h(x_i,n_{ik})$ at $h=0.02$. Panels show Synthetic, IEEE-118, Duffing, Allen--Cahn, and shallow-water. State coordinates are rows and standardized-input coordinates are columns. Colors show $\log_{10}(|\Delta_G^h|+10^{-12})$ with independent panel normalization.}
+\label{fig:app-diagnostic-D}
+\end{figure}
+
+The displayed center indices are $(26,88,187,162,146)$ in system order, with direction index zero. The patterns are visibly nonuniform across both systems and coordinates: Synthetic is comparatively dispersed, IEEE-118 has pronounced row/column structure, and the remaining systems contain more localized diagonal or near-diagonal patterns. The scalar score $r_G^h$ summarizes response magnitude and therefore cannot retain this entrywise organization; the heatmaps illustrate the structure from which the scalar directional responses are derived. Because each panel uses an independent color range, the figure should not be used for cross-system magnitude comparison.
+
+Figure~\ref{fig:app-local} examines operating-point dependence through $B_i^{\rm diag}$. The first three rows show centers selected at low, median, and high $e_i^{\rm diag}$, while the bottom row shows the fine-grained diagnostic fractions $f_i^{\rm diag}$ across retained directions and complement.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.99\linewidth,trim=0bp 172.8bp 0bp 0bp,clip]{figures/local_geometry_allocation_heatmaps.png}
+\caption{Local response structure at $h=0.02$. Columns show Synthetic, IEEE-118, Duffing, Allen--Cahn, and shallow-water. The first three rows visualize $B_i^{\rm diag}$ at low, median, and high response activity using a shared scale within each system. The bottom row shows the fine-grained diagnostic fractions over retained directions and complement, with centers ordered by increasing total response.}
+\label{fig:app-local}
+\end{figure}
+
+Within each system, response magnitude and off-diagonal structure change with the operating point, and the bottom row shows corresponding variation in directional composition. This is direct evidence that a single global spectrum is insufficient to describe all local operating states. It motivates the state-dependent intensity and allocation descriptors used by NRGD, without implying that every individual basis-resolved fraction must be recovered at inference time.
+
+\begin{revision}
+\input{nrgd_appendix_latex/nrgd_appendix.tex}
+\end{revision}
+
+\subsection{Extended Interface-Fidelity Analysis}
+\label{app:nrgd-interface-extended}
+
+The compact main-paper table reports complete allocation MSE, total-response MSE, and fraction NMSE. Here we retain two complementary diagnostics from the same five-system experiment: an information-rich target-recovery test and a full input-only-versus-directional-sketch comparison with total-response $R^2$ and fraction correlation. These are descriptor-fidelity results, not end-to-end state-prediction results.
+
+\paragraph{Information-rich target-recovery diagnostic.}
+A learned descriptor predictor is first supplied with the local quantities from which the fine-grained diagnostic target is constructed,
+\begin{equation}
+    \left(b_{i1}^{\rm diag},\ldots,b_{iR_{\rm diag}}^{\rm diag},
+    b_{i,\perp}^{\rm diag},e_i^{\rm diag}\right),
+    \label{eq:app-nrgd-rich-input}
+\end{equation}
+with feature standardization fitted on training rows only. This intentionally information-rich setting tests whether the target map itself is learnable from finite samples; it is neither an inference-time input setting nor an analytic ceiling.
+
+\begin{table}[t]
+\caption{Information-rich target-recovery diagnostic on the five independent NRGD systems. Values are validation means over three training seeds. Allocation MSE averages all entries of $w_i^{\rm diag}$; fraction MSE averages the entries of $f_i^{\rm diag}$; fraction NMSE normalizes by the mean validation variance of the fraction channels.}
+\label{tab:nrgd-rich-input}
+\vspace{4pt}
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+System & Allocation MSE & Fraction MSE & Fraction NMSE $\downarrow$ \\
+\midrule
+Synthetic & $1.24\times10^{-5}$ & $6.22\times10^{-4}$ & 0.673 \\
+IEEE-118 & $4.99\times10^{-6}$ & $1.71\times10^{-5}$ & 0.042 \\
+Duffing & $5.63\times10^{-7}$ & $2.33\times10^{-6}$ & 0.004 \\
+Allen--Cahn & $1.79\times10^{-6}$ & $8.23\times10^{-6}$ & 0.092 \\
+Shallow-water & $1.28\times10^{-6}$ & $5.22\times10^{-6}$ & 0.086 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All five fraction NMSE values are below one, ranging from $0.004$ to $0.673$. Thus, when the construction variables are exposed, the fine-grained allocation contains recoverable sample-dependent structure relative to its validation variance. The result does not imply comparable recovery from input-only features.
+
+\paragraph{Input-only and directional-sketch settings.}
+The input-only NRGD descriptor predictor uses standardized input $x$ together with frozen-subspace features derived from the retained diagnostic basis: signed, absolute, squared, and eigenvalue-weighted retained coordinates plus complement-norm features. The raw-input control uses $x$ alone; the random-projector control substitutes a seeded random orthonormal basis; the intensity-only control predicts $\alpha_i^{\rm diag}$ but assigns uniform fractions; and the training-mean control ignores the input.
+
+For the richer directional-sketch setting, let $q_k\in\mathbb R^d$ denote the $k$th fixed normalized Gaussian probe and let $K=\min(4R_{\rm diag},d)$ be the number of probes. We denote the resulting scalar response measurement by $s_{ik}$ and its dimension-corrected trace estimate by $\widehat e_i^{\rm diag}$. They are
+\begin{equation}
+    s_{ik}=q_k^{\top}B_i^{\rm diag}q_k,
+    \qquad
+    \widehat e_i^{\rm diag}=\frac{d}{K}\sum_{k=1}^{K}s_{ik},
+    \label{eq:app-nrgd-sketch}
+\end{equation}
+These measurements are computed offline from precomputed local response matrices. The learned models do not receive the exact retained-direction strengths, complement strength, or exact target trace. This is why the main paper treats the directional sketch as an information-rich diagnostic rather than an inference-time baseline.
+
+For the expanded table, allocation MSE averages squared error over all entries of $w_i^{\rm diag}$. Let $V_0$ denote the common validation partition and let $\operatorname{MSE}_{\alpha}$ be the validation MSE of the bounded total-response scalar. Total-response $R^2$ is
+\begin{equation}
+    R_{\rm resp}^2
+    =1-\frac{\operatorname{MSE}_{\alpha}}
+    {\max\{\operatorname{Var}_{V_0}(\alpha^{\rm diag}),10^{-12}\}}.
+    \label{eq:app-nrgd-response-r2}
+\end{equation}
+Fraction NMSE divides fraction MSE by the mean per-channel target variance, and fraction correlation averages channelwise Pearson correlations with numerical denominator floors. The experiment uses an 80/20 train/validation split and training seeds $(0,1,2)$; reported scores are validation results after early stopping.
+
+Table~\ref{tab:app-nrgd-interface-extended} shows that input-only NRGD has lower allocation MSE than the listed input-only controls on all five systems, matching the compact main-paper result. Adding the directional sketch lowers NRGD allocation MSE on every system. The improvement is not uniform across every fraction metric---for Synthetic, for example, fraction NMSE changes from $0.890$ to $1.000$---which reinforces the distinction between recovering aggregate response allocation and recovering each fine-grained directional fraction. The intensity-only control provides the complementary observation: accurate total-response information does not by itself recover where that response is distributed.
+
+\input{tables/table_nrgd_geometry_sketch.tex}
+
+\subsection{Summary and Scope}
+\label{app:nrgd-boundaries}
+
+Together, the supplementary experiments establish four properties of the independent NRGD study. The measured finite-scale response is stable across the audited radius grid; the dominant response summary becomes more stable as center and direction coverage increases; global spectral concentration and local response structure vary substantially across systems and operating states; and the NRGD interface contains learnable structure whose recovery improves when richer local-response measurements are available. These observations support the system-side role assigned to NRGD in GA-NAR, while the end-to-end predictive claims remain those evaluated separately for the complete GA-NAR method. As throughout the main paper, the conclusions are finite-scale and protocol-defined and should not be read as claims of intrinsic curvature, exact Hessian recovery, globally unique physical modes, or universal measurement-budget convergence.

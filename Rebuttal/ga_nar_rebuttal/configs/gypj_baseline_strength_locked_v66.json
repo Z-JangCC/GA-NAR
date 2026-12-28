@@ -1,0 +1,143 @@
+{
+  "status": "LOCKED_GYPJ_V66_BASELINE_STRENGTH_BEFORE_MODEL_OUTCOMES",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_V66_BASELINE_STRENGTH_BEFORE_NEW_TRAINING",
+    "purpose": "Validation-only audit of three short-budget GypJ model-family cells, followed by same-backbone matched physical/random retraining and a fresh physical holdout if the strengthened originals improve validation. Preserve all older results.",
+    "cells": [
+      [
+        "ieee118_acpf",
+        "fno1d"
+      ],
+      [
+        "kuramoto64",
+        "pinn"
+      ],
+      [
+        "nonlinear_heat_fem",
+        "pinn"
+      ]
+    ],
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "train_count_by_system": {
+      "ieee118_acpf": 10000,
+      "kuramoto64": 10000,
+      "nonlinear_heat_fem": 10000
+    },
+    "epochs": 300,
+    "batch_size": 128,
+    "geometry_batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "pinn_residual_weight": 0.0001,
+    "pinn_residual_batch_size": 16,
+    "candidate_selection": "compare original mean validation standardized MSE across all three seeds against the previous short-budget original; no test/holdout access",
+    "checkpoint_selection": "minimum original validation standardized MSE including epoch-zero model, same rule for all arms",
+    "all_arms_and_seeds_required_before_holdout": true,
+    "holdout_count": 1000,
+    "holdout_seed_by_system": {
+      "ieee118_acpf": 2026112166,
+      "kuramoto64": 2026112266,
+      "nonlinear_heat_fem": 2026112366
+    },
+    "holdout_generated_after_checkpoint_freeze": true,
+    "test_or_holdout_used_for_selection": false,
+    "submitted_final_geometry_gate_certified": false
+  },
+  "jobs": [
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "seed": 0,
+      "initial_backbone_sha256": "5357fac73d984f38577723105960b13d8b76d0165467585c3334b69ef4c54b88",
+      "old_original_validation_mse": 0.00021806973381899297,
+      "old_original_metrics_sha256": "a594d82a8c164b95308186877ba356b2b75021b455e55329c108e177bf71d5f8"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "seed": 1,
+      "initial_backbone_sha256": "d4352bafb13bb96ccaaea9ca266bce3247139fbdc5c26bcf1235b59b2b4697de",
+      "old_original_validation_mse": 0.0004801703144039493,
+      "old_original_metrics_sha256": "268587193cc1ee4e58a82da2e310cc77d88c1cc54218205f8be80d827a1c27c9"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "seed": 2,
+      "initial_backbone_sha256": "1e5778d34646a22af01b4155cdbbc239d76b3b311ce340e157a17c6b4f40c79b",
+      "old_original_validation_mse": 0.00019879662431776524,
+      "old_original_metrics_sha256": "e746ff4e59d1c7b7c89331f9093b7573791a57e60e7279c584349b02e54d4ddb"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "seed": 0,
+      "initial_backbone_sha256": "ab8cc4933e26bf9fe751c17b4b2efb4d98865fdf06dfb542cf5788c160076eb1",
+      "old_original_validation_mse": 0.025557877961546183,
+      "old_original_metrics_sha256": "559be01d6c6150c40a36abfd844394cbacce86a648062ff54375821f7581fce7"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "seed": 1,
+      "initial_backbone_sha256": "67fc1190836cf44af44789b16b004bd7144e506fbf8d70b2a4481756de9f7993",
+      "old_original_validation_mse": 0.025233650114387274,
+      "old_original_metrics_sha256": "3be4c79a7034e3eb403698d210ddfa1991d28c093c9cbefff5d053745fac0346"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "seed": 2,
+      "initial_backbone_sha256": "69f7948ae7e3193ff13fbd6cbe61f747c51f438ed2acd8478d077843191dd772",
+      "old_original_validation_mse": 0.024929378181695938,
+      "old_original_metrics_sha256": "6230e067c3405e83b64c050d226ac9fda7958ca47fe1e1e5f4c0ef7fbb07c681"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "seed": 0,
+      "initial_backbone_sha256": "067af113cc52605477d081d222734b0fbcf4afd878cfed1a7d8d66a81fc8d308",
+      "old_original_validation_mse": 0.0032055724877864122,
+      "old_original_metrics_sha256": "3cb8c02c049c6b38189852d6ef4024ccaf388746e6ebd06583190395d11c5007"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "seed": 1,
+      "initial_backbone_sha256": "5fa3c7e3781141e0159323767f25401a602364747665184b01b163ef279d25bf",
+      "old_original_validation_mse": 0.0030087403138168156,
+      "old_original_metrics_sha256": "ba1c7827873e18c1331a26d8112170ee12c1a878e436fbf94b823571cc2e6a18"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "seed": 2,
+      "initial_backbone_sha256": "3dd094cd277b173705888e622d2fd12b88340760c28033c512fbac76a5ef47ab",
+      "old_original_validation_mse": 0.003118945984169841,
+      "old_original_metrics_sha256": "8a7c56858efd290d04c64efbcb3dbbb499b454d5031b6266d04c56503addc9ef"
+    }
+  ],
+  "source_hashes": {
+    "config": "de1fc36bb58bf06f45896095b5448e5511d616c2425f053fb2d02cb536dba65a",
+    "runner": "b07ad56c424e58f774bd4b0db55b117c09a9ce6b2bd9d84939c911cc77912951",
+    "old_config": "fac8b112e5a5a701f7890aafe26209844245019eb5e3707cd93a4f5bf506213f",
+    "old_lock": "ad3826d91ac0e404dfc9974036917585318f4c0521422a1323d0d5be121b96c3",
+    "model": "9684d1ab13e9551134eea20670d755b037a033debd306edb893a3033edc38c3b",
+    "old_runner": "1415f0790c2e9ccb9ac357b4878f277625ad4287172dab91d5d17ea632ad7abd",
+    "dataset:ieee118_acpf": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "dataset:kuramoto64": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "dataset:nonlinear_heat_fem": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c"
+  },
+  "test_or_holdout_used_for_selection": false
+}

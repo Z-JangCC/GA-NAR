@@ -1,0 +1,2 @@
+"""Failure-gated experiment pipeline."""
+

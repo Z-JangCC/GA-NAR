@@ -1,0 +1,18 @@
+{
+  "protocol_id": "ABOK_E05_IEEE_EQUAL_NOMINAL_CALLS_V3",
+  "system": "ieee118_acpf",
+  "label_count": 32768,
+  "nominal_calls_per_label": 10,
+  "geometry_nominal_solver_calls": 327680,
+  "solver_workers": 8,
+  "sampler_seed": 20261108,
+  "output_path": "rebuttal_runs/ABOK_E05_IEEE_EQUAL_CALLS_V3_LABELS",
+  "base_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "geometry_cost_audit": "audits/e05_v2_geometry_cost.json",
+  "prior_extra_label_pool": "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz",
+  "training_seeds": [0, 1, 2],
+  "training_epochs": 200,
+  "selection_rule": "327680 archived nominal geometry continuation calls divided by 10 nominal continuation calls per IEEE solver label; the count is fixed independently of model test outcomes.",
+  "test_used_for_selection": false,
+  "paper_faithful_claim_allowed": false
+}

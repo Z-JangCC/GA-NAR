@@ -1,0 +1,176 @@
+{
+  "status": "E06_JOINT_OPERATOR_HOLDOUT_EVALUATED_EXPLORATORY",
+  "system": "ieee118_acpf",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "system": "ieee118_acpf",
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 5.156689687067393e-06,
+      "physical_residual_mean": 0.003993125716498613,
+      "physical_residual_sample_sd": 0.0009705303930856751,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 42.97556906752288,
+      "checkpoint_sha256": "494be2f07e040afe4a46bbf0d43c931be71f1106cd446ab0d8085e702cb3601d",
+      "vectors_sha256": "a542877906ca03d54c079e24dd088e547cc4fd4988ab74c9eacbb80141d4a62d"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "physics",
+      "seed": 0,
+      "standardized_mse": 5.098999395507817e-06,
+      "physical_residual_mean": 0.003989760723555461,
+      "physical_residual_sample_sd": 0.000962125994906516,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 215.18448767252266,
+      "checkpoint_sha256": "b0d33155a3f3944b4baba317f35e3cfb5ebadd1b832063dad5a691a82445285b",
+      "vectors_sha256": "850aafbe354010762c8bf55e9ffcd02dabbbace711ea0e38e073681eda8df70d"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "generic",
+      "seed": 0,
+      "standardized_mse": 5.149420953595721e-06,
+      "physical_residual_mean": 0.003996465428243647,
+      "physical_residual_sample_sd": 0.0009716674067885965,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 216.804909825325,
+      "checkpoint_sha256": "7236f3c01bc203c3bec28eb0a65d0da0b9fd4aae29207af0ebb6fedd46ea7173",
+      "vectors_sha256": "b7d8173ed6167b24cb0eb45c139bc13207d4674e952fadaa3be360a85bcd8760"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 5.113635445674757e-06,
+      "physical_residual_mean": 0.004068897056117861,
+      "physical_residual_sample_sd": 0.0010623918649061454,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 42.783801320940256,
+      "checkpoint_sha256": "421d9b0db97f33f31cdac2809af71c4965787cad589e75da9f8598de6689cc9a",
+      "vectors_sha256": "887f59c436dbbd7a9a2add0aea493be2244dcc017800fd307431639b44301c33"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "physics",
+      "seed": 1,
+      "standardized_mse": 5.1200690834618524e-06,
+      "physical_residual_mean": 0.004067831451976085,
+      "physical_residual_sample_sd": 0.0010612407108603933,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 213.36041929759085,
+      "checkpoint_sha256": "01114f0987525c75a794a77da2fbbdfb0ffa2743b1f1ea16b3b9e0b611dfa2db",
+      "vectors_sha256": "3918ff3f5c5be3efd6b6077cd5ae8bbe1bfe499750991394b267bb85be270780"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "generic",
+      "seed": 1,
+      "standardized_mse": 5.117552768044917e-06,
+      "physical_residual_mean": 0.004051828471304146,
+      "physical_residual_sample_sd": 0.0010383503622522785,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 220.09558664821088,
+      "checkpoint_sha256": "16b8be59ce46100dedaae669776b778d414da0a00d825212d74d99693a83faae",
+      "vectors_sha256": "c4e5ab21897e3f65ffaab3027f4142938e916ab0e0a5badee016f35d7045085e"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 5.269628167331232e-06,
+      "physical_residual_mean": 0.00392388352010408,
+      "physical_residual_sample_sd": 0.0009357229076731433,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 44.36896049045026,
+      "checkpoint_sha256": "551f7bb81cf2a0fd21bd837c1546fabf8b4e6a4028d334f8abbb24273cdc4568",
+      "vectors_sha256": "12708ef6654f64c67081da351b9fc614ee15c764adb68c7c30774e107fbba643"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "physics",
+      "seed": 2,
+      "standardized_mse": 5.313631767610601e-06,
+      "physical_residual_mean": 0.003939375157011268,
+      "physical_residual_sample_sd": 0.0009470124776812202,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 210.91163472272456,
+      "checkpoint_sha256": "c370c9d3dbc72c3d109279217f537cfc033386e43b4e79a911b1459ef6ae87bd",
+      "vectors_sha256": "509ccef9454a6d68ff2d553d8d29a0416d9e53892ae5d970b59dfa156474ca13"
+    },
+    {
+      "system": "ieee118_acpf",
+      "mode": "generic",
+      "seed": 2,
+      "standardized_mse": 5.2833886103636085e-06,
+      "physical_residual_mean": 0.0039254010501232365,
+      "physical_residual_sample_sd": 0.0009368622351260127,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 220.89702141471207,
+      "checkpoint_sha256": "c68bc0d07e69aa2f18354520f00f1733a7844295857f4b644d073575a90b7e13",
+      "vectors_sha256": "007ec020b92819942241f4c18573c8cdb25bae6f2e4c505068f1722d2d1ba821"
+    }
+  ],
+  "summary": {
+    "original": {
+      "mse_mean": 5.179984433357794e-06,
+      "mse_sample_sd": 8.056311939094242e-08,
+      "residual_mean": 0.003995302097573518,
+      "residual_sample_sd": 7.25312614170088e-05,
+      "mean_training_wall_sec": 43.376110292971134,
+      "trainable_parameters": 340982
+    },
+    "physics": {
+      "mse_mean": 5.17756674886009e-06,
+      "mse_sample_sd": 1.1830574767652974e-07,
+      "residual_mean": 0.003998989110847605,
+      "residual_sample_sd": 6.472346775345382e-05,
+      "mean_training_wall_sec": 213.15218056427935,
+      "trainable_parameters": 406917
+    },
+    "generic": {
+      "mse_mean": 5.183454110668082e-06,
+      "mse_sample_sd": 8.800041752526788e-08,
+      "residual_mean": 0.003991231649890343,
+      "residual_sample_sd": 6.337600124260302e-05,
+      "mean_training_wall_sec": 219.26583929608265,
+      "trainable_parameters": 406917
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physics_minus_generic_mse": -5.042155808790427e-08,
+      "physics_minus_original_mse": -5.769029155957615e-08,
+      "physics_minus_generic_residual": -6.704704688186014e-06
+    },
+    {
+      "seed": 1,
+      "physics_minus_generic_mse": 2.5163154169354233e-09,
+      "physics_minus_original_mse": 6.433637787095622e-09,
+      "physics_minus_generic_residual": 1.6002980671938824e-05
+    },
+    {
+      "seed": 2,
+      "physics_minus_generic_mse": 3.024315724699216e-08,
+      "physics_minus_original_mse": 4.400360027936868e-08,
+      "physics_minus_generic_residual": 1.3974106888031343e-05
+    }
+  ],
+  "physics_mse_wins_vs_generic": 1,
+  "physics_mse_wins_vs_original": 1,
+  "identical_initial_operator_backbone_per_seed": true,
+  "physics_generic_adapter_capacity_equal": true,
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "source_hashes": {
+    "training_lock": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+    "holdout_lock": "30c9e0ca0f74b26d4bd32cab8c974b9e266213a69b22e3f2ad59eda433a69788",
+    "labels": "c712358cedaa709cbd29d846eeb9f196bd59fe698252e7abc7ed2a23950edd39",
+    "label_quality": "c9ff3847cc37f28204932afcabc563d0095d1b43f76ea81ce43edab61404345c",
+    "code": "381a8fdef6da612cebc4384ba42bc409d2a861407ecb4a5f1778de3777a8e836"
+  },
+  "scope": "Joint training on same initial operator backbone and identical trainable adapter capacity. Submitted Appendix J gate remains unresolved; all variants, systems and seeds are retained."
+}

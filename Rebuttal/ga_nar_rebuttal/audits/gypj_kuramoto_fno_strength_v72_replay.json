@@ -1,0 +1,38 @@
+{
+  "status": "PASS_GYPJ_KURAMOTO_FNO_STRENGTH_V72_ALL_ARM_REPLAY",
+  "jobs": 9,
+  "max_replay_error": 1.7763568394002505e-15,
+  "means": {
+    "original": {
+      "mse": 0.007215121861191731,
+      "residual": 0.02074340440191209
+    },
+    "physical": {
+      "mse": 0.00716120629551955,
+      "residual": 0.020304384202460474
+    },
+    "rank_matched_random": {
+      "mse": 0.007159552197472608,
+      "residual": 0.02034201913386654
+    }
+  },
+  "physical_wins": {
+    "original": {
+      "mse": 2,
+      "residual": 3
+    },
+    "rank_matched_random": {
+      "mse": 2,
+      "residual": 3
+    }
+  },
+  "submitted_final_geometry_gate_certified": false,
+  "source_hashes": {
+    "config": "4a1ccc75604cbbb917be7a4a6b41877680b4b9f649b95207775aab77f4d4dc2a",
+    "train_lock": "094e2a5607133ffafa6cced2a2d147913e308e3ff94f5fd89de61c17df723fdf",
+    "model_lock": "fdb788e03bce982aef382a4a229ca7884f83fd6dfa956986e4b55cb914c24e62",
+    "labels": "966fe3f46e0e744d938ae920cf574b59fead142ba213ac2d00e33adde4ae29f8",
+    "evaluation": "1837eb561e7b48bd29196886c299eb6ebcbd1dd01fc7d6a46c0c766eac8bfc21",
+    "verifier": "767f0a30946190c80143b4c2093898127e2c3d96bfc654973e587e8ddf396c1b"
+  }
+}

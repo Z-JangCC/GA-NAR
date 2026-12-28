@@ -1,0 +1,17 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_CENTERED_PI_V53",
+  "variant": "physical",
+  "seed": 0,
+  "best_validation_mse": 0.015577340498566628,
+  "best_epoch": 399,
+  "epochs_completed": 400,
+  "training_wall_sec": 277.92225231975317,
+  "trainable_parameters": 45851,
+  "total_parameters": 566022,
+  "frozen_backbone_sha256": "15d37eaf50bee9264649d40d4a7cad408ecd517e34ca04b95a9a9301427ecf26",
+  "original_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+  "manifest_sha256": "50db77b9508123baf7fa6bd722acc473fcca278e11d5b31de91a86053e0024cf",
+  "checkpoint_sha256": "ef43b760a9f61bc4b245eebef0683a83710de8c1f58b7c7165d34dd52cb7c6b4",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

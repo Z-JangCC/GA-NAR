@@ -1,0 +1,18 @@
+{
+  "protocol_id": "ABOK_V20_IEEE_DIRECTION_BUDGET_SENSITIVITY",
+  "source_v19_config": "configs/abok_v19_ieee_independent_gate.json",
+  "source_v19_summary": "rebuttal_runs/ABOK_V19_IEEE_INDEPENDENT_GATE/summary.json",
+  "source_v19_global_bank": "rebuttal_runs/ABOK_V19_IEEE_INDEPENDENT_GATE/global_bank.npz",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "new_direction_namespace": "ABOK_V20_EXTRA_DIRECTIONS_768",
+  "additional_directions_per_center": 768,
+  "nested_direction_budgets": [256, 512, 1024],
+  "center_count": 1024,
+  "rank_mass_rule": 0.8,
+  "scale": 0.02,
+  "workers": 64,
+  "chunk_size": 8,
+  "test_used": false,
+  "gate_certification": false,
+  "scope": "Post-V19 fixed-center direction-budget sensitivity only. A favorable nested budget cannot certify a new protocol without a separate disjoint-center replication."
+}

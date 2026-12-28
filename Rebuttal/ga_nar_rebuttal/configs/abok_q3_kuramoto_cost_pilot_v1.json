@@ -1,0 +1,19 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_COST_PILOT_V1",
+  "system": "kuramoto64",
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "dataset": "GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/processed/kuramoto64/dataset.npz",
+  "reference_geometry": "GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/geometry/kuramoto64/geometry.json",
+  "geometry_output": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/ABOK_Q3_KURAMOTO_COST_PILOT_V1/geometry",
+  "label_output": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/ABOK_Q3_KURAMOTO_COST_PILOT_V1/labels_10000.npz",
+  "label_count": 10000,
+  "label_seed": 20261110,
+  "geometry_centers": 512,
+  "response_directions_per_center": 8,
+  "allocation_directions_per_center": 8,
+  "hutchinson_probes_per_center": 8,
+  "geometry_workers": 16,
+  "test_used_for_selection": false,
+  "paper_faithful_result": false,
+  "scope": "Measure original-budget Kuramoto fresh geometry and fresh same-distribution inverse-construction labels before fixing a budget comparison. Inverse construction is physically valid but cheaper than iterative solver labels."
+}

@@ -1,0 +1,18 @@
+{
+  "protocol_id": "ABOK_Q3_ACTIVE_MODULATION_V3",
+  "source_frontier_protocol": "ABOK_Q3_EFFICIENCY_FRONTIER_V1",
+  "source_frontier_config_sha256": "53777b282c1ee73c70b4ce42d514598209693d40dad2ba17ef3a882718ed7037",
+  "source_frontier_summary_sha256": "1535ac10131df9b7bea75bbf6ce8e0e98a31a9f26a822d65a5747799cc2cb846",
+  "systems": ["shallow_water_2d", "nonlinear_resistor_4x4", "allen_cahn_2d", "reaction_transport_5x5", "hydraulic_pipe_8x8"],
+  "geometry_centers": 24,
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "variants": ["geometry", "labels"],
+  "adapter_scale": 0.1,
+  "learnable_layer_scale": false,
+  "training_device": "cpu",
+  "training_change": "fixed layer scale 1 in both arms; prior V2 run invalid because its entry point ignored this setting",
+  "checkpoint_contract": "no layer_scale key in any saved state_dict",
+  "selection_rule": "same validation prediction MSE and fixed 100-epoch cap; no test-based variant, bank or seed selection",
+  "test_used_for_selection": false
+}

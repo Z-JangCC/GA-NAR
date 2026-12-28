@@ -1,0 +1,73 @@
+{
+  "status": "FAIL_GYPJ_IEEE_RANK10_COMPLETE_TRACE_GATE_V38",
+  "protocol_id": "GYPJ_IEEE_SUBMITTED_RANK10_COMPLETE_TRACE_CONFIRMATION_V38",
+  "rank": 10,
+  "center_count": 1024,
+  "train_only": true,
+  "disjoint_from_previous_banks": true,
+  "global_directions_per_center": 198,
+  "exact_parameter_trace_probes": 99,
+  "allocation_directions_total": 198,
+  "values": {
+    "E_proj": 0.11884502577916867,
+    "Q_sub": 0.6468670977263715,
+    "Q_int": 0.9999999999298143,
+    "Q_alloc": 1.0,
+    "S_rho": 183099.04509279307,
+    "S_pi": 71523.84006754027,
+    "f_moment": 1.0,
+    "f_alloc": 1.0,
+    "g_R": 0.0014074942136712671,
+    "E_sym": 0.0,
+    "E_idem": 4.5449949523649936e-15,
+    "E_trace": 1.7763568394002505e-15,
+    "source_projector_overlap": 0.3950464347467436,
+    "free_mass_selected_rank": 8
+  },
+  "passes": {
+    "E_proj": true,
+    "Q_sub": false,
+    "Q_int": true,
+    "Q_alloc": true,
+    "S_rho": true,
+    "S_pi": true,
+    "f_moment": true,
+    "f_alloc": true,
+    "g_R": true,
+    "E_sym": true,
+    "E_idem": true,
+    "E_trace": true
+  },
+  "thresholds": {
+    "E_proj_max": 0.25,
+    "Q_sub_min": 0.9,
+    "Q_int_min": 0.9,
+    "Q_alloc_min": 0.9,
+    "S_rho_min": 2.0,
+    "S_pi_min": 2.0,
+    "coverage_min": 1.0,
+    "projector_error_max": 1e-08
+  },
+  "all_numeric_pass": false,
+  "max_center_physical_residual": 9.066797395127289e-13,
+  "source_hashes": {
+    "config": "1d6a5c81ceca4f147da32d9cd25886325dcb0bd4dfda2912dd4af156fa67f417",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "source_projector": "5f57adb8c4a57e7a798212bce791c5e428baf300b892e67abefbd5a39dc9e6c0",
+    "runner": "5294385943fa992e075f3933d6d87752c637a77cef6806d521fc93b8ffea8018",
+    "global_bank": "d6807a231213fdf2217997d6380d9a7d1f9c9c56ee7074db937c5a3a9f2f50bf",
+    "allocation_bank": "7878a680e1490ada149b0661f45f9857c53d03dbb7bbc7045f20f483d4ff1da6",
+    "excluded_banks": {
+      "data_store/geometry/ieee118_acpf_v2/geometry.npz": "11435f376a9ee1f98054c52f773fc842220f8424111a24269ce1af1baf08f854",
+      "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/global_bank.npz": "36bab2e36abb8f60795093397ad2a127b885b18ff640c94ee25c552d5dbb88e0",
+      "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/allocation_bank.npz": "cf06414144650a5a0be1210e23d4025a4ce9df476340b7fcd46f002d85718b11",
+      "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+      "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_TARGETS_V25/physical/targets.npz": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+      "rebuttal_runs/E06_GYPJ_IEEE_EXACT_TRACE_GATE_V37/global_exact_bank.npz": "81baaf43b1d7cc21af6a1c42ed69a1377481c7bdeff9f96b800be4b358259d8a"
+    }
+  },
+  "test_used_for_selection": false,
+  "gate_result_used_to_select_scale_or_rank": false,
+  "original_appendix_j_certified": false,
+  "claim_boundary": "Independent complete-orthonormal exact-trace confirmation of the fixed submitted 90%-mass rank-10 projector. This does not alter the submitted stochastic Appendix J definition; a pass would only certify this exact-trace diagnostic."
+}

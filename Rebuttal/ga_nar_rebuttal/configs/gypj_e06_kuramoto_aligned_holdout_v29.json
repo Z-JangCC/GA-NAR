@@ -1,0 +1,10 @@
+{
+  "status": "LOCKED_BEFORE_KURAMOTO_ALIGNED_TRAINING_OUTCOMES",
+  "seed": 2026111071,
+  "count": 1000,
+  "sampler": "z~Uniform(-0.3,0.3)^63; q=physical.parameter_from_state(z)",
+  "physical_label_residual_max": 1e-8,
+  "test_or_holdout_used_for_selection": false,
+  "model_evaluation_started": false,
+  "scope": "Fresh Kuramoto64 state-first physical holdout shared by three bank-by-seed paired DeepONet comparisons."
+}

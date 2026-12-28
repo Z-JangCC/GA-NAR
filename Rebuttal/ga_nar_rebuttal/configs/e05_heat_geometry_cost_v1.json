@@ -1,0 +1,17 @@
+{
+  "protocol_id": "E05_HEAT_FRESH_GEOMETRY_COST_V1",
+  "system": "nonlinear_heat_fem",
+  "dataset": "GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/processed/nonlinear_heat_fem/dataset.npz",
+  "output": "rebuttal_runs/E05_HEAT_FRESH_GEOMETRY_V1",
+  "workers": 16,
+  "primary_budget_unit": "same_host_cpu_wall_clock_sec",
+  "secondary_budget_units": ["nominal_continuation_solver_calls", "jvp_factorizations", "linear_rhs_actions"],
+  "original_train_count": 10000,
+  "geometry_centers": 512,
+  "response_scales": 4,
+  "sphere_directions": 8,
+  "allocation_directions": 8,
+  "hutchinson_probes": 8,
+  "test_used_for_budget_selection": false,
+  "role": "Prospective cost measurement for a second-system E05 extra-label comparison"
+}

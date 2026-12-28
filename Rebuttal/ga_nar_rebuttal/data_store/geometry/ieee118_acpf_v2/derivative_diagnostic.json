@@ -1,0 +1,13 @@
+{
+  "status": "IEEE_V2_DIAGNOSTIC_COMPLETE",
+  "protocol": "IEEE_V2_DIAGNOSTIC_NOT_PRESPECIFIED_APPENDIX_J_CERTIFICATE",
+  "rows": 3,
+  "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+  "geometry_sha256": "11435f376a9ee1f98054c52f773fc842220f8424111a24269ce1af1baf08f854",
+  "all_numeric_checks_pass": true,
+  "max_residual_derivative_rel": 2.4689139046027343e-10,
+  "max_solution_jvp_rel": 2.8403992011875666e-09,
+  "max_adjacent_stability_rel": 2.987408685514537e-08,
+  "appendix_j_certificate": false,
+  "reason": "center selection and reference conventions are diagnostic, not prespecified"
+}

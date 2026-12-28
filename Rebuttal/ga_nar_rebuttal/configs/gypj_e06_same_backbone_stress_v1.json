@@ -1,0 +1,25 @@
+{
+  "status": "LOCKED_RESPONSE_STRESS_TEST_BEFORE_MODEL_EVALUATION",
+  "systems": {
+    "ieee118_acpf": {
+      "seed": 2026110901,
+      "count": 500,
+      "sampler": "250 scales U(0.78,0.84), 250 scales U(1.16,1.22); each coordinate eps U(-0.05,0.05); q=scale*(1+eps)"
+    },
+    "kuramoto64": {
+      "seed": 2026110902,
+      "count": 500,
+      "sampler": "theta_i=sign_i*U(0.30,0.38), independent signs; q=parameter_from_state(theta), z=theta"
+    },
+    "nonlinear_heat_fem": {
+      "seed": 2026110903,
+      "count": 500,
+      "sampler": "q_i=sign_i*U(1.0,1.25), independent signs"
+    }
+  },
+  "workers": 8,
+  "physical_label_residual_max": 1e-8,
+  "model_evaluation_started": false,
+  "model_or_hyperparameter_selection_allowed": false,
+  "scope": "Post-primary exploratory response-stress test on the same frozen operator checkpoints; all systems, seeds and variants must be reported regardless of outcome."
+}

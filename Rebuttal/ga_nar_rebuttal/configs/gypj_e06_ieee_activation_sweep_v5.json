@@ -1,0 +1,16 @@
+{
+  "status": "PRESPECIFIED_SAME_DEEPONET_ACTIVATION_SWEEP",
+  "system": "ieee118_acpf",
+  "backbone": "discrete_node_DeepONet_width410_rank192",
+  "activations": ["relu", "silu", "softplus"],
+  "reused_activation": "gelu",
+  "modes": ["original", "physics", "noaux"],
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "geometry_center_count": 1024,
+  "epochs": 2000,
+  "batch_size": 256,
+  "validation_selection": "original 2000-sample validation MSE including epoch-0",
+  "holdout_selection": false,
+  "claim_scope": "Prospective activation comparison within an unchanged IEEE DeepONet operator; physical and no-aux adapters have identical capacity and initial weights, while original activations have fewer parameters. All activation and seed outcomes must be reported."
+}

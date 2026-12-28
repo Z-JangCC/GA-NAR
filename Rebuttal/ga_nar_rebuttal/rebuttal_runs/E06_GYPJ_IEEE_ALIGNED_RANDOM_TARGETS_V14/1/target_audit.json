@@ -1,0 +1,12 @@
+{
+  "seed": 1,
+  "targets_sha256": "b56b17ee0eae2e9229638fd3eebe58dbe5ec7b19261eadf6f2f408133e98062e",
+  "physical_response_calls": 8192,
+  "nominal_rhs_actions": 16777216,
+  "rho_sample_sd": 0.057758142314352535,
+  "pi_dominant_sample_sd": 0.09869346340089044,
+  "max_response_spot_abs_error": 0.0,
+  "wall_sec": 75.31193034537137,
+  "execution_workers": 4,
+  "resumed": true
+}

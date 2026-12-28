@@ -1,0 +1,17 @@
+{
+  "status": "PASS_TRAIN_ONLY_RANDOM_PROJECTOR_ALLOCATION_BANK_NOT_PAPER_CLAIM",
+  "seed": 20261112,
+  "rank": 10,
+  "centers": 1024,
+  "selected_scale": 0.02,
+  "all_valid": true,
+  "allocation_finite": true,
+  "projector_symmetric": true,
+  "projector_idempotent": true,
+  "score_bank_sha256": "f18ec76e612f46d99aecce1da7fb561140f43e8ea538f105af4388d02275398b",
+  "geometry_meta_sha256": "5f57adb8c4a57e7a798212bce791c5e428baf300b892e67abefbd5a39dc9e6c0",
+  "allocation_bank_sha256": "30925832e354309ac479b3818a62af53c65ee8404cc685151cfb43b5a0e65c94",
+  "test_data_used": false,
+  "paper_faithful_result": false,
+  "claim_boundary": "Deterministic random-projector allocation control prepared from train-only response scores; no model result or paper-faithful claim."
+}

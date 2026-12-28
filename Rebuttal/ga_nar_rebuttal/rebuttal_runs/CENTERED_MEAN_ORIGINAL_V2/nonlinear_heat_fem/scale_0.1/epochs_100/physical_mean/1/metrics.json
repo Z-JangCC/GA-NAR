@@ -1,0 +1,39 @@
+{
+  "protocol": "CENTERED_MEAN_ORIGINAL_V2",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "variant": "physical_mean",
+  "seed": 1,
+  "scale": 0.1,
+  "epochs": 100,
+  "rho_gain": 8.0,
+  "pi_gain": 0.0,
+  "validation_mse": 2.0517798020591727e-06,
+  "base_validation_mse": 3.2414166071248474e-06,
+  "feature_kind": "source_modes",
+  "controller_gamma": 0.030882799630186638,
+  "controller_ridge": 0.001,
+  "controller_rmse": {
+    "rho": 0.002205563709139824,
+    "pi": 0.0012787578161805868
+  },
+  "modulation_gate_rms_ratios": [
+    0.02997342124581337,
+    0.05484674125909805,
+    0.046950872987508774,
+    0.04031721130013466
+  ],
+  "static_gate_norm": 1.407312035560608,
+  "rho_gate_norm": 0.0,
+  "pi_gate_norm": 0.0,
+  "trainable_parameter_count": 3072,
+  "test_access": false,
+  "sources": {
+    "config": "e55a6c30794550423233d7cb9ad06081a71b82b4f50d1f8529db825a80f75cdb",
+    "dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "exact_bank": "772fb23b80b21da8620f0d6719b984cff0334d1510ec08bc4e108cd2c0220cee",
+    "base_checkpoint": "be4052ba384f06f2ba4267b14abedc331f8fbb3613241ac7076bde60c7744a24",
+    "checkpoint": "35eb64a424ec6e1a4951d5186c34940a512113bfa17dff22a872f3f328c5b31f",
+    "trainer": "b919243c185945d7f00a77ecc1998945f67f0d837fa2b152a208031f15e89ddf"
+  }
+}

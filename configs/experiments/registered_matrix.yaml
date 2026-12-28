@@ -1,0 +1,15 @@
+protocol: ganar-main-protocol
+systems: [ieee118_acpf, kuramoto64, nonlinear_heat_fem]
+seeds: [0, 1, 2]
+experiments:
+  experiment_i: [quartic, ieee118_acpf, kuramoto64, nonlinear_heat_fem]
+  experiment_ii: [pm_relu, pm_swiglu]
+  experiment_iii: [ganr_pred, ganr_int, ganr_alloc, ganar, ganar_randproj, ganar_uniformdepth, ganar_prebackbone]
+  experiment_iv:
+    kuramoto64: [pm_swiglu, ganar]
+    nonlinear_heat_fem: [pm_swiglu, ganar, fno]
+neural_run_budget: 42
+formal_data_sizes:
+  ieee118_acpf: [20000, 2000, 2000]
+  kuramoto64: [10000, 1000, 1000]
+  nonlinear_heat_fem: [10000, 1000, 1000]

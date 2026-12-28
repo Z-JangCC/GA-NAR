@@ -1,0 +1,215 @@
+{
+  "status": "LOCKED_GYPJ_MISSING_BACKBONES_V58_UNTRAINED",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_V58_BEFORE_TRAINING_AND_HOLDOUT",
+    "scope": "Complete the missing cells of a 3 systems x 3 network-family comparison. Within each cell compare original, GA-NAR physical, and equal-capacity rank-matched random geometry. Report every cell and seed regardless of direction.",
+    "cells": [
+      [
+        "nonlinear_heat_fem",
+        "deeponet"
+      ],
+      [
+        "ieee118_acpf",
+        "fno1d"
+      ],
+      [
+        "kuramoto64",
+        "fno1d"
+      ],
+      [
+        "nonlinear_heat_fem",
+        "pinn"
+      ],
+      [
+        "kuramoto64",
+        "pinn"
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "training": {
+      "train_count": 2048,
+      "epochs": 100,
+      "batch_size": 128,
+      "geometry_batch_size": 32,
+      "learning_rate": 0.001,
+      "weight_decay": 1e-05,
+      "rho_loss_weight": 0.01,
+      "pi_loss_weight": 0.0001,
+      "pinn_residual_weight": 0.0001,
+      "pinn_collocation_batch_size": 16,
+      "validation_rule": "minimum standardized validation MSE including epoch zero",
+      "adapter_scale_deeponet": 0.1,
+      "adapter_scale_fno1d": 0.1,
+      "adapter_scale_pinn": 0.005
+    },
+    "architectures": {
+      "fno1d": "four spectral/local blocks on a learned 1D parameter field with fixed output index coordinates; modes=12, channels=32",
+      "pinn": "four-hidden-layer width-128 Tanh MLP with differentiable physical residual loss",
+      "deeponet": "existing Heat width-395 rank-96 DeepONet with common frozen PM anchor"
+    },
+    "holdout": {
+      "count": 1000,
+      "seed_by_system": {
+        "ieee118_acpf": 2026111158,
+        "kuramoto64": 2026111258,
+        "nonlinear_heat_fem": 2026111358
+      },
+      "generated_after_all_checkpoints_frozen": true,
+      "all_arms_seeds_and_cells_required": true
+    },
+    "fno_ieee_limitation": "Fourier modes act on the archived bus-state index order, which is not a physical regular grid; this is a controlled 1D spectral surrogate stress test, not a canonical spatial FNO for the IEEE network.",
+    "cross_family_absolute_rank_allowed": false,
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_method_certified": false
+  },
+  "jobs": [
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "seed": 0,
+      "original_parameters": 405765,
+      "adapted_parameters": 461752,
+      "initial_backbone_sha256": "47565ee8b147b14186859aaf0485e261aed39803de4e54abfb267e1391d70ea6"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "seed": 1,
+      "original_parameters": 405765,
+      "adapted_parameters": 461752,
+      "initial_backbone_sha256": "137218f8b8c1267fd11e311e93ff2e9c2b0f69e784cf46755a49983c4ca4ccf2"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "seed": 2,
+      "original_parameters": 405765,
+      "adapted_parameters": 461752,
+      "initial_backbone_sha256": "d49524d2bca1a036995cee95b7eeb3e6bae6d8d9e95019c1ea9e8df9cc794562"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "seed": 0,
+      "original_parameters": 138657,
+      "adapted_parameters": 156842,
+      "initial_backbone_sha256": "5357fac73d984f38577723105960b13d8b76d0165467585c3334b69ef4c54b88"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "seed": 1,
+      "original_parameters": 138657,
+      "adapted_parameters": 156842,
+      "initial_backbone_sha256": "d4352bafb13bb96ccaaea9ca266bce3247139fbdc5c26bcf1235b59b2b4697de"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "seed": 2,
+      "original_parameters": 138657,
+      "adapted_parameters": 156842,
+      "initial_backbone_sha256": "1e5778d34646a22af01b4155cdbbc239d76b3b311ce340e157a17c6b4f40c79b"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "seed": 0,
+      "original_parameters": 110721,
+      "adapted_parameters": 125450,
+      "initial_backbone_sha256": "64325912dbcaadadbddc044da233dcf910a53cd70f74dd2ad954d8948a666e01"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "seed": 1,
+      "original_parameters": 110721,
+      "adapted_parameters": 125450,
+      "initial_backbone_sha256": "5d1cb8f977a99bfee12a06297656ac139a33d879676f32f10b130c33b32d21ff"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "seed": 2,
+      "original_parameters": 110721,
+      "adapted_parameters": 125450,
+      "initial_backbone_sha256": "e251bf95b4a959cc1870743ac8135ad6dc7d542b642f5f0c9473acb6fd0e56e3"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "seed": 0,
+      "original_parameters": 119953,
+      "adapted_parameters": 157660,
+      "initial_backbone_sha256": "067af113cc52605477d081d222734b0fbcf4afd878cfed1a7d8d66a81fc8d308"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "seed": 1,
+      "original_parameters": 119953,
+      "adapted_parameters": 157660,
+      "initial_backbone_sha256": "5fa3c7e3781141e0159323767f25401a602364747665184b01b163ef279d25bf"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "seed": 2,
+      "original_parameters": 119953,
+      "adapted_parameters": 157660,
+      "initial_backbone_sha256": "3dd094cd277b173705888e622d2fd12b88340760c28033c512fbac76a5ef47ab"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "seed": 0,
+      "original_parameters": 65855,
+      "adapted_parameters": 108074,
+      "initial_backbone_sha256": "ab8cc4933e26bf9fe751c17b4b2efb4d98865fdf06dfb542cf5788c160076eb1"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "seed": 1,
+      "original_parameters": 65855,
+      "adapted_parameters": 108074,
+      "initial_backbone_sha256": "67fc1190836cf44af44789b16b004bd7144e506fbf8d70b2a4481756de9f7993"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "seed": 2,
+      "original_parameters": 65855,
+      "adapted_parameters": 108074,
+      "initial_backbone_sha256": "69f7948ae7e3193ff13fbd6cbe61f747c51f438ed2acd8478d077843191dd772"
+    }
+  ],
+  "source_hashes": {
+    "config": "fac8b112e5a5a701f7890aafe26209844245019eb5e3707cd93a4f5bf506213f",
+    "trainer": "1415f0790c2e9ccb9ac357b4878f277625ad4287172dab91d5d17ea632ad7abd",
+    "model": "9684d1ab13e9551134eea20670d755b037a033debd306edb893a3033edc38c3b",
+    "deepnet_config": "6613bed45cc60432041163f76fe8a7272c51b671f99ff1b5500c96d02a4507a4",
+    "dataset:ieee118_acpf": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "targets:ieee118_acpf:physical": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+    "targets:ieee118_acpf:0": "00976c257d9fff62c500bab09c4220cb21fd6f46f4ab3a23a122a7241b319e32",
+    "targets:ieee118_acpf:1": "49a388188e29394bfbcbdcc25eb88dd2d21ba43d0071965d06f63f1a1c8d0070",
+    "targets:ieee118_acpf:2": "05117186499d359dd7bc5851fd8679a94d826df7cb2109dfd1f0ed401ea1466f",
+    "dataset:nonlinear_heat_fem": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "targets:nonlinear_heat_fem": "6ca3c001acd74c9c055e7ad74a4f31ff6a1055d1ef4f7485b1bd704a4f65290a",
+    "dataset:kuramoto64": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "targets:kuramoto64": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "deepnet:0": "2ab57fb97ca4c652a13c05505d03db5af1fb113ed72ed10ea77acc46191fb433",
+    "deepnet:1": "bfdf8bc33fb59abb7b25f8d38dc1d20b08a336842dd9c9f5ae90bb09c946af45",
+    "deepnet:2": "15ae7d963061e25bf42c38ac358685efcb90e355eac4377871da0f4394f8b142"
+  },
+  "test_or_holdout_used_for_training_or_selection": false
+}

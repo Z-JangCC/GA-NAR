@@ -1,0 +1,47 @@
+{
+  "status": "PASS_GYPJ_IEEE_RANK10_COMPLETE_TRACE_GATE_V38_NEGATIVE_REPLAY",
+  "source_hashes": {
+    "config": "1d6a5c81ceca4f147da32d9cd25886325dcb0bd4dfda2912dd4af156fa67f417",
+    "summary": "9aa06ec7e6dbf21199d843dac857f217f8b3c7d75cf1c2a4c965fbe8468d6fbe",
+    "global_bank": "d6807a231213fdf2217997d6380d9a7d1f9c9c56ee7074db937c5a3a9f2f50bf",
+    "allocation_bank": "7878a680e1490ada149b0661f45f9857c53d03dbb7bbc7045f20f483d4ff1da6",
+    "audit_code": "7fd6c943bf6850b38be99414263cdc287e8721c7c8f536a66a2a9c5a01b4a941"
+  },
+  "values": {
+    "E_proj": 0.11884502577916867,
+    "Q_sub": 0.6468670977263715,
+    "Q_int": 0.9999999999298143,
+    "Q_alloc": 1.0,
+    "S_rho": 183099.04509279307,
+    "S_pi": 71523.84006754027,
+    "f_moment": 1.0,
+    "f_alloc": 1.0,
+    "g_R": 0.0014074942136712671,
+    "E_sym": 0.0,
+    "E_idem": 4.5449949523649936e-15,
+    "E_trace": 1.7763568394002505e-15,
+    "source_projector_overlap": 0.3950464347467436,
+    "free_mass_selected_rank": 8
+  },
+  "passes": {
+    "E_proj": true,
+    "Q_sub": false,
+    "Q_int": true,
+    "Q_alloc": true,
+    "S_rho": true,
+    "S_pi": true,
+    "f_moment": true,
+    "f_alloc": true,
+    "g_R": true,
+    "E_sym": true,
+    "E_idem": true,
+    "E_trace": true
+  },
+  "failed_necessary_criterion": "Q_sub",
+  "source_projector_overlap": 0.3950464347467436,
+  "free_mass_selected_rank": 8,
+  "train_only": true,
+  "test_used_for_selection": false,
+  "original_appendix_j_certified": false,
+  "claim_scope": "Exact-trace negative diagnostic for the submitted 90%-mass rank-10 projector; it does not alter the submitted method or certify Appendix J."
+}

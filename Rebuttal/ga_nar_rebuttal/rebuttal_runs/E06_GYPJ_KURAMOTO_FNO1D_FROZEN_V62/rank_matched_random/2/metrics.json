@@ -1,0 +1,15 @@
+{
+  "status": "GYPJ_V62_FROZEN_FNO1D_PLUGIN_VALIDATION_SELECTED",
+  "variant": "rank_matched_random",
+  "seed": 2,
+  "best_validation_mse": 0.014474871335551143,
+  "best_epoch": 100,
+  "epochs_completed": 181,
+  "adapter_trainable_parameters": 14735,
+  "training_wall_sec": 336.82967563532293,
+  "source_hashes": {
+    "lock": "efd13eb9628b30217b6902dee0e59a6e1e119bf48c656bc2859bf96f35b43e89",
+    "checkpoint": "b8df01ad8d5d6bdd56a9abc97addea21a488141765ffe8c57930c753555bbd2b"
+  },
+  "holdout_used_for_selection": false
+}

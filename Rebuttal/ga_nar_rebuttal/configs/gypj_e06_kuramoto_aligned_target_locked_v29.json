@@ -1,0 +1,67 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_ALIGNED_RANDOM_TARGETS_V29",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_KURAMOTO_ALIGNED_RANDOM_ALL_THREE_BANKS_V29",
+    "system": "kuramoto64",
+    "bank_seeds": [
+      101,
+      202,
+      303
+    ],
+    "train_seeds": [
+      0,
+      1,
+      2
+    ],
+    "geometry_centers_per_bank": 512,
+    "random_projector_rule": "rank-matched Gaussian QR projector with deterministic bank-specific seed 2026110830+bank",
+    "random_target_rule": "real physical allocation recomputed under each bank's random projector with same train centers, eight directions, eight Hutchinson probes and h_pi=0.02",
+    "random_target_workers": 16,
+    "allocation_scale": 0.02,
+    "original_backbone": "PairedDeepONet_width284_rank96_relu_with_identical_frozen_PM_anchor",
+    "supervised_train_count": 10000,
+    "epochs": 400,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "all_banks_reported": true,
+    "test_or_holdout_used_for_selection": false,
+    "submitted_appendix_j_certified": false,
+    "scope": "GypJ third-system same-backbone DeepONet comparison across all three archived Kuramoto center banks. Physical/random arms share backbone, capacity, rho, optimizer and true input-aligned physical allocation target budgets. Archived geometry gate remains unresolved; no bank/seed selection."
+  },
+  "banks": [
+    {
+      "bank": 101,
+      "rank": 2,
+      "source_target_sha256": "7e82044ec3f27e8c09bef7b66cc163d3a6a290cc07eabe447a2da1744c9e31ea",
+      "source_manifest_sha256": "8718028225f7bcac4ba23cb162f9877b1392b9a94cc695c50fda851cd577a950"
+    },
+    {
+      "bank": 202,
+      "rank": 3,
+      "source_target_sha256": "ea66743c1c882333edc55df11ddd4915f36d4e2f515063023c04597ea81b88aa",
+      "source_manifest_sha256": "a903e69387ba8450dee78dfcc775e2834870e2b8a7d34cf4a970d9d1738697c3"
+    },
+    {
+      "bank": 303,
+      "rank": 3,
+      "source_target_sha256": "b72c7d43dbb3e9ff94ecc19ee2af55e6dc3a9373b53b779cc1e060a381db4c26",
+      "source_manifest_sha256": "ef29e772556c3cbd44d59671ed91dc449a73a4a0d567fa3bd5605f6edf359d68"
+    }
+  ],
+  "source_hashes": {
+    "config": "6e28c4730f8c2d8ce057b4beff7af840b8c427a84e122d18cc326b097715db39",
+    "source_summary": "4cc117899f50459b1c449db141ce7eb1b63821eb8bb3d2fd3aa2e256958233e0",
+    "source_audit": "702aca94d5a933a418536d9f3e8337d86366c377b37fc26acb58dee8f521961a",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "builder": "43aebae2e6f48831002aeb16dbf2c062cbcc82e338c3c3d57e8ae8f10924a997",
+    "random_projector_code": "81c1db40a30ee6b0d8abad5f3f176af094d38fff2d4c626f2b625a67bab76e36"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

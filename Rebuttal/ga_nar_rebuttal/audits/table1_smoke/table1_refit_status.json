@@ -1,0 +1,22 @@
+{
+  "systems": [
+    "synthetic"
+  ],
+  "summary_rows": 10,
+  "captured_seed_rows": 30,
+  "elapsed_seconds": 124.77107593975961,
+  "maximum_summary_difference": 0.0,
+  "summary_match_1e_minus_8": true,
+  "source_hashes": {
+    "builder_sha256": "a6cf43ee16c24cef5b0c40bc42ada50fc8f7f399a4994efa7f86a5bcb6a0b1da",
+    "baseline_comparison_sha256": "c71533d21aa8f5893c5957de8d3df2978ecb49b7fd3f70df364cedc9a764a469",
+    "training_code_sha256": "16b63ff0b192d42052ace196d692981ce7735a39d9370d2be88e6ee3a6e7d9cc"
+  },
+  "asset_hashes": {
+    "synthetic": {
+      "target_sha256": "4d2c548df91abb20852e41c1541374f5ce9f9112d6cf57b589239410a4d5f10c",
+      "local_geometry_sha256": "7c06dbd2a58345071523efa045b74d784d1e5ef4a8a6d78193ed0aec76a4b0d8"
+    }
+  },
+  "output_root": "Rebuttal/ga_nar_rebuttal/audits/table1_smoke"
+}

@@ -1,0 +1,16 @@
+{
+  "protocol": "LOCAL_MEAN_LOWLABEL_IEEE_V1",
+  "status": "VALIDATION_SELECTION_ONLY_BEFORE_FRESH_HOLDOUT",
+  "system": "ieee118_acpf",
+  "activation": "relu",
+  "projector": "V97 physical projector 0, identical in both arms",
+  "target_bank": "V97 exact double-trace training-center rho/pi",
+  "prediction_label_budgets": [512, 2048],
+  "subset_rule": "seeded choice without replacement from registered training split; seed=2026111800+model_seed",
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "stage_a_epochs": 300,
+  "stage_b_epochs": 400,
+  "selection": "validation MSE; proceed only when physical beats physical_mean for all three seeds at one registered budget",
+  "test_access_during_selection": false
+}

@@ -1,0 +1,21 @@
+{
+  "protocol": "LRKZ_HEAT_SWIGLU_FRESH_V4",
+  "status": "LOCKED_BEFORE_FRESH_INPUT_GENERATION",
+  "activation": "swiglu",
+  "fresh_test_count": 1000,
+  "systems": {
+    "nonlinear_heat_fem": {
+      "seed": 3012006,
+      "activation": "swiglu",
+      "modulation_scale": 0.05,
+      "model_root": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_HEAT_SWIGLU_GAIN_NORM_VALIDATION_V4",
+      "model_seeds": [0, 1, 2],
+      "adapter": "full",
+      "learnable_layer_gain": true,
+      "solution_label_count": 10000,
+      "selection": "requested matched test of the strongest existing Heat backbone; seed-0 validation was negative before lock"
+    }
+  },
+  "primary_endpoint": "paired standardized prediction MSE on fresh original-distribution Heat inputs",
+  "old_test_metrics_used_for_selection": false
+}

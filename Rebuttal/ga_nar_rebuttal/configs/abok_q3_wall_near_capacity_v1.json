@@ -1,0 +1,33 @@
+{
+  "protocol_id": "ABOK_Q3_WALL_NEAR_CAPACITY_V1",
+  "systems": {
+    "ieee118_acpf": {
+      "label_count": 20000,
+      "labels": "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz",
+      "label_summary": "rebuttal_runs/E05_IEEE_LABEL_COST_V2/summary.json",
+      "label_quality": "audits/e05_ieee_cost_v2_quality.json",
+      "geometry_cost": "rebuttal_runs/ABOK_Q3_IEEE_FULL_GEOMETRY_V1/data_store/geometry/ieee118_acpf_v2/cost_summary.json",
+      "capacity_width": 1113
+    },
+    "nonlinear_heat_fem": {
+      "label_count": 22000,
+      "sampler_seed": 20261117,
+      "solver_workers": 16,
+      "labels": "rebuttal_runs/ABOK_Q3_HEAT_WALL_NEAR_LABELS_V1/labels.npz",
+      "label_summary": "rebuttal_runs/ABOK_Q3_HEAT_WALL_NEAR_LABELS_V1/summary.json",
+      "geometry_cost": "rebuttal_runs/E05_HEAT_FRESH_GEOMETRY_V2/cost_summary.json",
+      "capacity_width": 743,
+      "count_rule": "Round 10000 * 208.85192910395563 / 94.57396780326962 to the nearest 1000 before this run; count fixed at 22000"
+    }
+  },
+  "train_seeds": [0, 1, 2],
+  "epochs": 200,
+  "variant": "capacity_warm_nplus",
+  "common_warm_checkpoint": "frozen activation- and seed-matched PM anchor",
+  "evaluation": ["standardized_test_mse", "physical_residual_mean"],
+  "selection_metric": "original validation standardized MSE",
+  "test_used_for_selection": false,
+  "post_prior_outcome": true,
+  "paper_faithful_result": false,
+  "scope": "Exploratory realized-wall-near extra-label comparison against the previously fixed legacy geometry-N correction. Nominal physics calls differ and all outcomes will be reported."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PRESPECIFIED_INDEPENDENT_PINN_MLP_CONTROL",
+  "system": "ieee118_acpf",
+  "model": "parameter_to_state_Tanh_PINN_MLP",
+  "input_dimension": 99,
+  "output_dimension": 180,
+  "hidden_layers": 4,
+  "hidden_width": 293,
+  "activation": "tanh",
+  "physics_loss_weight": 0.0001,
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "batch_size": 256,
+  "validation_selection": "prediction MSE only",
+  "holdout_used_for_selection": false,
+  "scope": "Independent PINN-style MLP, not sharing the DeepONet/FNO backbone. Parameter count is within 0.2% of the original DeepONet; residual calls are counted separately."
+}

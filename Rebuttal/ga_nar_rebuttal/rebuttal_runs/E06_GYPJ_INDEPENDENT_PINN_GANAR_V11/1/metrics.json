@@ -1,0 +1,14 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_GANAR_V11",
+  "seed": 1,
+  "best_validation_mse": 9.674440934759332e-05,
+  "best_epoch": 1979,
+  "epochs_completed": 2000,
+  "training_wall_sec": 217.88179008848965,
+  "trainable_parameters": 429881,
+  "extra_residual_calls": 16000,
+  "manifest_sha256": "6e7b7fa11c0cd7ab490f4298d4e8864e5b398dfc6a4d2a6ab25c298ebfab9f1b",
+  "checkpoint_sha256": "b81c0af41f93a1097fb60dbe3ef1dca3cc39c6acd71ad1dc4f33e699669cd627",
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Paired independent PINN MLP and PINN+GA-NAR; same Tanh MLP backbone, labels, residual-loss budget and validation rule."
+}

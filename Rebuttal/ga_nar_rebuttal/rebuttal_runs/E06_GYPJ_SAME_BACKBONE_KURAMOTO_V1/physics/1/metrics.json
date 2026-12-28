@@ -1,0 +1,17 @@
+{
+  "status": "E06_KURAMOTO_SAME_BACKBONE_TRAINED_HOLDOUT_UNREAD",
+  "seed": 1,
+  "variant": "physics",
+  "best_validation_mse": 0.01656362507492304,
+  "best_epoch": 207,
+  "epochs_completed": 258,
+  "training_wall_sec": 151.21421016007662,
+  "adapter_parameters": 45847,
+  "backbone_checkpoint_sha256": "cfb29b83ece7bf7f40ac08de02cd2bfe0ea11142a2aff691a3328718f91da91d",
+  "checkpoint_sha256": "fc557ed38ee4ad1a6d48d191479ee1d17df7e5c02c5d1078d8550fcfa4bf272e",
+  "manifest_sha256": "3e61f095f6882c3452f1dade0eb3e2404f35bc52d61714c0167bcc9cede6dbf5",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "claim_boundary": "Same frozen Kuramoto DeepONet backbone and equal-capacity plug-in adapters. Archived geometry gate unresolved."
+}

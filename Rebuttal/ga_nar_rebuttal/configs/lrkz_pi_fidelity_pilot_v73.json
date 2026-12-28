@@ -1,0 +1,30 @@
+{
+  "protocol_id": "LRKZ_EQUAL_ARM_PI_FIDELITY_FINETUNE_PILOT_V73",
+  "status": "FROZEN_BEFORE_V73_TRAINING",
+  "development_only": true,
+  "source_training_protocol": "configs/lrkz_calibrated_full_v70.json",
+  "source_training_root": "rebuttal_runs/LRKZ_CALIBRATED_FULL_TRAIN_V70",
+  "source_training_verification": "audits/lrkz_calibrated_full_v70_training_verification.json",
+  "rationale": "V70 train-center audit found nonconstant effective allocation in uniformly supervised U and incomplete physical pi uptake in Kuramoto; increase the same pi supervision weight for all arms.",
+  "systems": {
+    "ieee118_acpf": ["relu"],
+    "kuramoto64": ["gelu"],
+    "nonlinear_heat_fem": ["softplus"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0],
+  "epochs": 100,
+  "batch_size": 256,
+  "auxiliary_center_batch_size": 64,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.01,
+  "checkpoint_selection": "minimum validation standardized MSE over epochs 50-99 inclusive",
+  "same_architecture_capacity_and_budget_all_arms": true,
+  "train_centers_only": true,
+  "test_or_holdout_used": false,
+  "new_holdout_required_if_promoted": true,
+  "original_appendix_j_certified": false
+}

@@ -1,0 +1,23 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_EQUAL_WALL_V1",
+  "system": "kuramoto64",
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "cost_pilot": "audits/abok_q3_kuramoto_cost_pilot.json",
+  "labels": "rebuttal_runs/ABOK_Q3_KURAMOTO_EQUAL_WALL_V1/labels.npz",
+  "label_quality": "rebuttal_runs/ABOK_Q3_KURAMOTO_EQUAL_WALL_V1/label_quality.json",
+  "label_count": 3650000,
+  "label_seed": 20261111,
+  "label_generation_chunk": 50000,
+  "train_seeds": [0, 1, 2],
+  "geometry_variant": "legacy_n",
+  "label_variant": "capacity_warm_nplus",
+  "geometry_epochs_max": 200,
+  "label_epochs_max": 1,
+  "selection_metric": "original validation standardized MSE",
+  "trainable_capacity_gap_limit": 0.001,
+  "count_rule": "Round 10000 * 180.62760666757822 / 0.49484881944954395 to the nearest 10000 before any model outcome; 3.65 million labels fixed. This is a wall-time physical-generation comparison, not a matched-training-steps comparison.",
+  "test_used_for_selection": false,
+  "post_pilot": true,
+  "paper_faithful_result": false,
+  "scope": "Exploratory third-system original-budget wall-time comparison. Kuramoto labels use exact inverse construction, not iterative nonlinear solves; full label pass and geometry arm have different optimization steps. Report physical generation, serialization and training wall times separately."
+}

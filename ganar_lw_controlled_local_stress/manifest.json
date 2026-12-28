@@ -1,0 +1,26 @@
+{
+  "system": {
+    "state_dim": 8,
+    "input_dim": 8,
+    "alpha": 0.4,
+    "coupling": 0.5,
+    "rank": 4,
+    "condition": 5.0,
+    "localization": 2.0,
+    "interaction": 0.5,
+    "matrix_seed": 1729
+  },
+  "operating_sweep": "q0,q1 uniform [-0.9,0.9]; q2:q7=0",
+  "response_score": "sum squared Frobenius finite difference of exact implicit input Jacobian",
+  "h": 0.05,
+  "dominant_axes": [
+    0,
+    2,
+    4,
+    7
+  ],
+  "rho_sd": 0.16836013887345092,
+  "pi_dominant_sd": 0.045878256326551285,
+  "dataset_sha256": "9a929f2f070699a9d5c71a277ce2f1a2a08b37054aab7ca5ffcf2ca3b7018755",
+  "test_access_for_selection": false
+}

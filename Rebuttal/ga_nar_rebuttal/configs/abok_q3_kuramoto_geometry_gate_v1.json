@@ -1,0 +1,16 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_GEOMETRY_GATE_V1",
+  "system": "kuramoto64",
+  "candidate_gamma_init": [-8.0, -2.0, 0.0],
+  "train_seeds": [0, 1, 2],
+  "source_geometry": "../../GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/geometry/kuramoto64/geometry.json",
+  "source_q3_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "geometry_centers": 512,
+  "epoch_cap": 200,
+  "loss": "standardized supervised MSE",
+  "checkpoint_selection": "original validation MSE",
+  "gate_selection": "lowest mean validation physical residual over all three train seeds",
+  "physical_budget_rule": "same archived geometry bank; no additional physical construction calls",
+  "test_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

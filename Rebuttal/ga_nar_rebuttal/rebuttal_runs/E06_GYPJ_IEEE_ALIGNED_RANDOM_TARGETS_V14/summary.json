@@ -1,0 +1,49 @@
+{
+  "status": "E06_IEEE_ALIGNED_RANDOM_TARGETS_READY_UNEVALUATED",
+  "rows": [
+    {
+      "seed": 0,
+      "targets_sha256": "66f9f0f99b67697f0aea34a330469c0c0b525ae77b6b3430bf38e714485ea071",
+      "physical_response_calls": 8192,
+      "nominal_rhs_actions": 16777216,
+      "rho_sample_sd": 0.05798836715771446,
+      "pi_dominant_sample_sd": 0.10381773981379473,
+      "max_response_spot_abs_error": 2.90745205688836e-12,
+      "wall_sec": null,
+      "execution_workers": 16,
+      "resumed": false
+    },
+    {
+      "seed": 1,
+      "targets_sha256": "b56b17ee0eae2e9229638fd3eebe58dbe5ec7b19261eadf6f2f408133e98062e",
+      "physical_response_calls": 8192,
+      "nominal_rhs_actions": 16777216,
+      "rho_sample_sd": 0.057758142314352535,
+      "pi_dominant_sample_sd": 0.09869346340089044,
+      "max_response_spot_abs_error": 0.0,
+      "wall_sec": 75.31193034537137,
+      "execution_workers": 4,
+      "resumed": true
+    },
+    {
+      "seed": 2,
+      "targets_sha256": "a4152f8f494b2f176fb4475f02f954002126548be8bffd2177172e9919b84152",
+      "physical_response_calls": 8192,
+      "nominal_rhs_actions": 16777216,
+      "rho_sample_sd": 0.060268493197376344,
+      "pi_dominant_sample_sd": 0.10190026865855581,
+      "max_response_spot_abs_error": 0.0,
+      "wall_sec": 75.3773156106472,
+      "execution_workers": 4,
+      "resumed": true
+    }
+  ],
+  "source_hashes": {
+    "lock": "84929a9cab9419754eecbdb11f16c5b91baa2930b4d647f4d6befbfc6890b8c6",
+    "physical_bank": "19104f05b560be953ee8a4a1f33a5c2573c8128167914ff15d33ac1cc23727e1",
+    "original_builder": "e9340660bed04634caea834bf77e053c6c2c13e6996d3f4f6bf0a6d13b546aea",
+    "resume_code": "1a16ab7a788037a45ab4edcd1ba896955001c04459bbeb937879a12faa7ef17c"
+  },
+  "execution_note": "Original 16-worker process exited 143 after seed 0 was saved. Seed 0 was kept; missing seeds use the identical response function with fewer workers. Three fixed-center direct replays per seed validate target formulas. Seed 0 wall time was not recorded and is null.",
+  "holdout_used_for_selection": false
+}

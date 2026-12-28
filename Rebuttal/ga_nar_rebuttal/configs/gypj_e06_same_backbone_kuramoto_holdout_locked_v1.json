@@ -1,0 +1,13 @@
+{
+  "status": "LOCKED_KURAMOTO_PHYSICAL_HOLDOUT_UNEVALUATED",
+  "count": 1000,
+  "sampler_seed": 2026110860,
+  "source_hashes": {
+    "config": "0cbd14431b33670b1da8ad32a687f25efb7fe0ceef5e37008365b2b46066297a",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "training_manifest": "3e61f095f6882c3452f1dade0eb3e2404f35bc52d61714c0167bcc9cede6dbf5",
+    "generator": "7151eed328c1d3b70072ed1442c186d0df2de4d165f25e9318d0f9bf70427391"
+  },
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false
+}

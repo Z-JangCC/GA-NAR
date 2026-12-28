@@ -1,0 +1,18 @@
+{
+  "protocol_id": "E05_HEAT_FRESH_GEOMETRY_COST_V2",
+  "system": "nonlinear_heat_fem",
+  "dataset": "data_store/processed/nonlinear_heat_fem/dataset.npz",
+  "reference_geometry_meta": "GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/geometry/nonlinear_heat_fem/geometry.json",
+  "output": "rebuttal_runs/E05_HEAT_FRESH_GEOMETRY_V2",
+  "workers": 16,
+  "primary_budget_unit": "same_host_cpu_wall_clock_sec",
+  "secondary_budget_units": ["nominal_continuation_solver_calls", "jvp_factorizations", "linear_rhs_actions"],
+  "original_train_count": 10000,
+  "geometry_centers": 512,
+  "response_scales": 4,
+  "sphere_directions": 8,
+  "allocation_directions": 8,
+  "hutchinson_probes": 8,
+  "test_used_for_budget_selection": false,
+  "role": "Corrected Heat geometry cost measurement bound to the original protocol hash"
+}

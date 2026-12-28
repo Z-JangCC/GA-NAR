@@ -1,0 +1,21 @@
+{
+  "status": "FAIL_NECESSARY_CRITERIA",
+  "protocol_id": "REBUTTAL_IEEE_OUTPUT_V2_GEOMETRY_CANDIDATE",
+  "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+  "score_bank_sha256": "f18ec76e612f46d99aecce1da7fb561140f43e8ea538f105af4388d02275398b",
+  "geometry_npz_sha256": "11435f376a9ee1f98054c52f773fc842220f8424111a24269ce1af1baf08f854",
+  "geometry_json_sha256": "5f57adb8c4a57e7a798212bce791c5e428baf300b892e67abefbd5a39dc9e6c0",
+  "gate_csv_sha256": "4b8b95811c4d3d351c0dfa9b41cb94b2adca4182a79a5412de7e2537445bafa7",
+  "n_geo": 1024,
+  "selected_scale": 0.02,
+  "rank": 10,
+  "necessary_failed_metrics": [
+    "E_proj",
+    "Q_sub",
+    "S_rho",
+    "S_pi"
+  ],
+  "full_appendix_j_certified": false,
+  "rho_pi_supervision_certified": false,
+  "scientific_performance_result": false
+}

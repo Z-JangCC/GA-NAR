@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_SPARSE_PHYSICS_V1",
+  "system": "kuramoto64",
+  "train_seeds": [0, 1, 2],
+  "gamma_init": -1.0,
+  "physics_weight": 1.0,
+  "learning_rate": 0.001,
+  "epoch_cap": 200,
+  "device_rule": "one run at a time on the same device",
+  "scientific_change": "none; edge-list residual algebraically equals the dense graph residual",
+  "cost_comparator": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "fresh_holdout_required": true,
+  "test_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

@@ -1,0 +1,39 @@
+{
+  "status": "LOCKED_E06_V10_IEEE_EXPLORATORY_NOT_FINAL_GANAR",
+  "source_root": "Rebuttal/ga_nar_rebuttal",
+  "code_sha256": "695f944f7b3c773a1026388d4cf3fb29aa5bf6855c52fc43483a1208ae4a7e3d",
+  "source_hashes": {
+    "v10_config": "db311594f3754e37eefefa508d4b781de5bf6adde747db22120990d426a32820",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "holdout_labels": "253c27b1e0d1c03cc9e55dbe9944eafad0c4cead2ded508d606cfa7613f72520",
+    "holdout_quality": "829bea691868083b7ecd991883b883800594007a4b4fe58da523c1aeca95f366",
+    "v10_reference_audit": "1802d3369d5697e8b9fc429c3a209a309efb4fb47977e3f9fbd35e4c333b9c52",
+    "v10_physics_code": "3a7987ede2df97ddd054c9ef004e4bfc115ea7d99e8214fa3667655d1a2cae8d",
+    "deeponet_model_code": "dae1976decd5769fa453ce88fa39ae914954bc46b4984c8a057398a8890e1406"
+  },
+  "architecture": {
+    "width": 362,
+    "rank": 32,
+    "trainable_parameters": 341330,
+    "reference_trainable_parameters": 341019,
+    "relative_parameter_gap": 0.0009119726466853753
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 200,
+  "patience": 50,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "gradient_clip_norm": 1.0,
+  "physics_residual_squared_weight": 0.05,
+  "checkpoint_selection": "original_validation_standardized_mse_only",
+  "input_representation": "standardized IEEE q and fixed output index coordinates",
+  "geometry_rho_pi_supervision": false,
+  "independent_holdout_used_for_training_or_selection": false,
+  "original_test_used_for_training_or_selection": false,
+  "scope": "Capacity-matched operator baseline with the same V10 differentiable physics penalty and train/validation protocol; V10 candidate alone also receives train-only rho/pi geometry targets. Geometry gate is not certified."
+}

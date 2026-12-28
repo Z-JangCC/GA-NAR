@@ -1,0 +1,63 @@
+{
+  "status": "LOCKED_STRESS_SAMPLES_AND_FROZEN_OPERATOR_MODELS",
+  "systems": {
+    "ieee118_acpf": {
+      "seed": 2026110901,
+      "count": 500,
+      "sampler": "250 scales U(0.78,0.84), 250 scales U(1.16,1.22); each coordinate eps U(-0.05,0.05); q=scale*(1+eps)"
+    },
+    "kuramoto64": {
+      "seed": 2026110902,
+      "count": 500,
+      "sampler": "theta_i=sign_i*U(0.30,0.38), independent signs; q=parameter_from_state(theta), z=theta"
+    },
+    "nonlinear_heat_fem": {
+      "seed": 2026110903,
+      "count": 500,
+      "sampler": "q_i=sign_i*U(1.0,1.25), independent signs"
+    }
+  },
+  "source_hashes": {
+    "config": "c1b1341cdecbfe31647ee9e674a8976ff2f36d80433ebece166790245c46705a",
+    "generator": "b3f9dbe1a6188c878df310dd6cdd2bd42bdeaf6ff3fcc103aaf772940b91e7e3",
+    "physics_code": "12bfe416fd10c4432afc988d254bc12a30991a4efdfaf5206c0ec44f474f20d7",
+    "ieee118_acpf:dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "ieee118_acpf:iid_holdout": "b1c1c793df4345b1958ca96ae2adeefc88435f2e42f01255cd835bae0485acbb",
+    "ieee118_acpf:original_0": "84d123088cbb003142bb699ca60ba614eb481d44df53d8dae5b87e64309b2f83",
+    "ieee118_acpf:physics_0": "3a587227fc9e0118cc3a70367b53851b78f891aac39bb14db22ad23163763255",
+    "ieee118_acpf:generic_0": "8a7999b02bfdc60cdcd4c5e9fd94c86d5b7196d1fc3992c4ea012d3818450dfa",
+    "ieee118_acpf:original_1": "9e1e5ec4f5d8d1a839a2da4c6fd3dfcd0b58a418040a164339c15acce28659e5",
+    "ieee118_acpf:physics_1": "fe2492ac5eeda53d4076b1cc407d07b649cee0e070448851ce3913876c4f05e3",
+    "ieee118_acpf:generic_1": "71bbf63241879cbd36f724165fea3750d99e403f2586a4bd53c65c5325b57c17",
+    "ieee118_acpf:original_2": "e572aba41ae5ae2a8524986042f65d574b9b30ff157cecfce2809df48de48ec1",
+    "ieee118_acpf:physics_2": "69066ac02251677bba4a9e905a7052b70366fa7af98108b8147a4d3651de7259",
+    "ieee118_acpf:generic_2": "cec8b574bab927482060fd9bb5a5c5b8af95ef723c4be1ce0d984dd4ed0095bb",
+    "kuramoto64:dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "kuramoto64:iid_holdout": "5ca4c9742cf173a04acc12e749ead871b7a40c99407d8d00da4d282c3df65e26",
+    "kuramoto64:original_0": "ffef8c58e4c7c93e05bac8f620e81aa02fc52917545a3169a5989648c88e9700",
+    "kuramoto64:physics_0": "217bd5091a376775be293aad4c6312c6b18d5f41619a01ffa304912a59482634",
+    "kuramoto64:generic_0": "c254b5a41d7b6f0d3e09ba5c47a536fba08947f3273653f8301e424fa3a9a1b6",
+    "kuramoto64:original_1": "cfb29b83ece7bf7f40ac08de02cd2bfe0ea11142a2aff691a3328718f91da91d",
+    "kuramoto64:physics_1": "fc557ed38ee4ad1a6d48d191479ee1d17df7e5c02c5d1078d8550fcfa4bf272e",
+    "kuramoto64:generic_1": "f65ff2511f515e770039897f09fdb4419396e96d7b4c935244487ab46a8748c3",
+    "kuramoto64:original_2": "746e2c12b560a4a1376e5afcce19a459b6ff921424dd3248a3f2fae95592fd57",
+    "kuramoto64:physics_2": "361bac1c0fc44c8aa124570adf21b3e5a00373470bea69a8cfccdfbbb9cf8dd2",
+    "kuramoto64:generic_2": "d123773057710d45a43edd0f0a0182a52958889f707e3baad4978108ac34d426",
+    "nonlinear_heat_fem:dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "nonlinear_heat_fem:iid_holdout": "dab75d60339b45d1ed4aa0c410683fd1c24d2e731da0d264f05e373cfc406beb",
+    "nonlinear_heat_fem:original_0": "7bbdb50f6d1d213a62d4c691fcb283fc8c3aeda628f365998315e94826948165",
+    "nonlinear_heat_fem:physics_0": "00ea45e7c8bff8589c5962be2e73d800e3b28d0a8903c07685412db6b8e29578",
+    "nonlinear_heat_fem:generic_0": "732c5c7c10384be024b44fe5865cc30035af7c89213f83b4d953cff9bdf302b0",
+    "nonlinear_heat_fem:original_1": "319699d97b5bd772b630f6acf0471c9fb0d8fbe8039376ec837889790c873bbb",
+    "nonlinear_heat_fem:physics_1": "81eba2a941ca3ba80e339a9f8452d14111b1076fe06cd1bdd5c06ece0e890625",
+    "nonlinear_heat_fem:generic_1": "17754d573ad9553f750b81f2e8430cd07472c66bd82839ab4359bfa7d7213fd0",
+    "nonlinear_heat_fem:original_2": "b0890d99968c8bf7ccb619d21d38dc339bdc0348c7e08395fd2af5d1eb6dedb6",
+    "nonlinear_heat_fem:physics_2": "cf1ee64cfe412b0917197f459f62f9aedb799f466932f649238eeaf0fb7f1343",
+    "nonlinear_heat_fem:generic_2": "c7a6b920dd2e01a83aeb86e3f7dbac122e58834674d88bfb1d15e5f4e2868a50"
+  },
+  "workers": 8,
+  "physical_label_residual_max": 1e-08,
+  "model_evaluation_started": false,
+  "model_or_hyperparameter_selection_allowed": false,
+  "scope": "Post-primary exploratory response-stress test on the same frozen operator checkpoints; all systems, seeds and variants must be reported regardless of outcome."
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PRESPECIFIED_GYPJ_V58_BEFORE_TRAINING_AND_HOLDOUT",
+  "scope": "Complete the missing cells of a 3 systems x 3 network-family comparison. Within each cell compare original, GA-NAR physical, and equal-capacity rank-matched random geometry. Report every cell and seed regardless of direction.",
+  "cells": [
+    ["nonlinear_heat_fem", "deeponet"],
+    ["ieee118_acpf", "fno1d"],
+    ["kuramoto64", "fno1d"],
+    ["nonlinear_heat_fem", "pinn"],
+    ["kuramoto64", "pinn"]
+  ],
+  "seeds": [0, 1, 2],
+  "variants": ["original", "physical", "rank_matched_random"],
+  "training": {
+    "train_count": 2048,
+    "epochs": 100,
+    "batch_size": 128,
+    "geometry_batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "pinn_residual_weight": 0.0001,
+    "pinn_collocation_batch_size": 16,
+    "validation_rule": "minimum standardized validation MSE including epoch zero",
+    "adapter_scale_deeponet": 0.1,
+    "adapter_scale_fno1d": 0.1,
+    "adapter_scale_pinn": 0.005
+  },
+  "architectures": {
+    "fno1d": "four spectral/local blocks on a learned 1D parameter field with fixed output index coordinates; modes=12, channels=32",
+    "pinn": "four-hidden-layer width-128 Tanh MLP with differentiable physical residual loss",
+    "deeponet": "existing Heat width-395 rank-96 DeepONet with common frozen PM anchor"
+  },
+  "holdout": {
+    "count": 1000,
+    "seed_by_system": {
+      "ieee118_acpf": 2026111158,
+      "kuramoto64": 2026111258,
+      "nonlinear_heat_fem": 2026111358
+    },
+    "generated_after_all_checkpoints_frozen": true,
+    "all_arms_seeds_and_cells_required": true
+  },
+  "fno_ieee_limitation": "Fourier modes act on the archived bus-state index order, which is not a physical regular grid; this is a controlled 1D spectral surrogate stress test, not a canonical spatial FNO for the IEEE network.",
+  "cross_family_absolute_rank_allowed": false,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "submitted_final_method_certified": false
+}

@@ -1,0 +1,23 @@
+{
+  "benchmark": "coupled_duffing",
+  "centers": 512,
+  "diagnostic_centers": [
+    187,
+    422,
+    378
+  ],
+  "directions_per_center": 16,
+  "protocol": "GA-NRL-18.0-FIVE-BENCHMARKS-GEOMETRY-DIAGNOSTICS",
+  "r90": 12,
+  "rank": 12,
+  "scales": [
+    0.00125,
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08
+  ],
+  "selected_scale": 0.02
+}

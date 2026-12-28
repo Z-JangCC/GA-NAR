@@ -1,0 +1,22 @@
+{
+  "status": "PROSPECTIVE_AFTER_V14_RHO_ONLY_DIAGNOSTIC",
+  "system": "ieee118_acpf",
+  "modes": ["physical_rho", "random_rho"],
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "geometry_centers": 1024,
+  "epochs": 2000,
+  "batch_size": 256,
+  "geometry_batch_size": 64,
+  "patience": 200,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "lr_min": 0.00001,
+  "lambda_rho": 0.01,
+  "lambda_pi": 0,
+  "adapter_scale": 0.01,
+  "validation_selection": "original 2000-sample validation MSE including epoch-zero function",
+  "holdout_used_for_selection": false,
+  "hypothesis": "Low train-center variance of physical pi may make allocation supervision unhelpful; remove pi loss symmetrically while retaining real input-aligned rho targets for both projectors.",
+  "scope": "Post-V14 exploratory diagnostic; report all seeds and both residual/MSE endpoints."
+}

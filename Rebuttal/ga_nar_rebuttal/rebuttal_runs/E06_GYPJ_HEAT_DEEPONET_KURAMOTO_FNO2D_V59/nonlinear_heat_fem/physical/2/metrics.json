@@ -1,0 +1,16 @@
+{
+  "status": "GYPJ_V59_FROZEN_TRAINING",
+  "system": "nonlinear_heat_fem",
+  "variant": "physical",
+  "seed": 2,
+  "best_validation_mse": 4.416610977386881e-06,
+  "best_epoch": -1,
+  "epochs_completed": 60,
+  "trainable_real_parameters": 55987,
+  "training_wall_sec": 33.97711132839322,
+  "source_hashes": {
+    "lock": "22f5d6e95dd44e3b903ac54a5052f2a3667665801eee36438b9a92f6570d8a64",
+    "checkpoint": "e8f0fb7615dcd42810314b134dbf6bde4189577617b73b1c7df51a3c6d678903"
+  },
+  "test_or_holdout_used_for_selection": false
+}

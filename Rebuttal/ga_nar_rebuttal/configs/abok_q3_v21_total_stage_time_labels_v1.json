@@ -1,0 +1,17 @@
+{
+  "protocol_id": "ABOK_Q3_V21_TOTAL_STAGE_TIME_LABELS_V1",
+  "system": "ieee118_acpf",
+  "variant": "capacity_warm_nplus",
+  "seeds": [0, 1, 2],
+  "epochs": 90,
+  "selection_metric": "original validation standardized MSE",
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "labels": "rebuttal_runs/ABOK_Q3_IEEE_V21_WALL_LABELS_V1/labels.npz",
+  "label_quality": "rebuttal_runs/ABOK_Q3_IEEE_V21_WALL_LABELS_V1/summary.json",
+  "geometry_comparator": "audits/abok_q3_v21_wall_capacity_verification.json",
+  "timing_basis": "The prior 200-epoch label controls took 101.87-120.01 seconds. Ninety epochs was fixed from that runtime range and the 55.04-second mean training allowance left after label generation; no test metric was used to set the cap.",
+  "post_prior_outcome": true,
+  "test_used_for_selection": false,
+  "paper_faithful_result": false,
+  "scope": "Exploratory 80k-label capacity control at approximately matched total construction/generation plus training wall time. Actual measured stage times determine whether the match succeeds."
+}

@@ -1,0 +1,36 @@
+protocol: controlled-exact-local-low-response-v1
+status: locked_before_test_evaluation
+system: ganar_reproducibility.src.nonlinear_geometry.systems.ControlledImplicitSystem
+system_parameters:
+  state_dim: 8
+  input_dim: 8
+  alpha: 0.4
+  coupling: 0.5
+  rank: 4
+  condition: 5.0
+  localization: 2.0
+  interaction: 0.5
+  matrix_seed: 1729
+operating_sweep: q0,q1 uniform in [-0.9,0.9]; q2:q7 fixed at zero
+input_seeds: {prediction_train: 1001, validation: 1002, test: 1003, geometry: 1004}
+projector: top four coordinate directions by train-center exact Jacobian-variation energy
+descriptors: exact implicit Jacobian finite difference at h=0.05; rho is normalized total energy; pi is dominant/complement energy fraction
+geometry_centers: {total: 2048, train: 1536, heldout: 512}
+controller: frozen RBF kernel ridge on q0,q1; gamma=32; ridge=0.001; same centers and capacity in all arms
+anchor: seed-matched frozen ReLU residual MLP trained on first 128 prediction labels
+adapter: descriptor_only four-layer anchor gate offsets; 2048 trainable direction parameters
+variants: [physical, physical_mean, shuffled, prediction_only]
+training: {prediction_labels: 128, epochs: 300, modulation_scale: 0.6, batch_size: 64, optimizer: AdamW, learning_rate: 0.0003}
+primary_test_stratum:
+  name: low_physical_response_intensity
+  definition: exact physical rho <= train-center 25th percentile
+  threshold: 0.33520648720064206
+  minimum_test_samples: 30
+primary_endpoint: standardized prediction MSE of physical versus physical_mean, paired by seeds 0/1/2
+success_rule: physical MSE lower than physical_mean in all three seeds on primary stratum
+secondary_endpoints: [full_test_mse, physical_residual_rms, physical_vs_shuffled, physical_vs_prediction_only, frozen_weight_interventions]
+selection_note: >-
+  The selected scale/stratum came from validation-only exploration of scales
+  0.15, 0.3, 0.6 and five physical-response strata. All explored validation
+  comparisons, including negative ones, must be retained. Test data were
+  generated but not read for model or stratum selection.

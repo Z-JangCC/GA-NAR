@@ -1,0 +1,53 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_GENERIC_V12",
+  "config": {
+    "status": "PRESPECIFIED_INDEPENDENT_PINN_CAPACITY_CONTROL",
+    "system": "ieee118_acpf",
+    "backbone": "independent_Tanh_PINN_MLP_width293_layers4",
+    "adapter": "same_GA-NAR_topology_random_projector_no_auxiliary_targets",
+    "adapter_scale": 0.005,
+    "physics_loss_weight": 0.0001,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "supervised_train_count": 2000,
+    "epochs": 2000,
+    "batch_size": 256,
+    "validation_selection": "prediction MSE only",
+    "holdout_used_for_selection": false,
+    "scope": "Capacity-matched generic adapter on the independent PINN backbone. It has exactly the same adapter topology/parameter count as PINN+GA-NAR, but uses a rank-matched random projector and no aligned physical target loss."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "trainable_parameters": 429881,
+      "ganr_adapter_parameters": 89235
+    },
+    {
+      "seed": 1,
+      "trainable_parameters": 429881,
+      "ganr_adapter_parameters": 89235
+    },
+    {
+      "seed": 2,
+      "trainable_parameters": 429881,
+      "ganr_adapter_parameters": 89235
+    }
+  ],
+  "source_hashes": {
+    "config": "7819bfc40a2818fb36d9ebc47aca08220e7faad6bae558b902ca133b573ef991",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "57704fb066b0779f302dd806f0a16f4bc905a845d96a501008b465603362cc8d",
+    "physics_code": "3a7987ede2df97ddd054c9ef004e4bfc115ea7d99e8214fa3667655d1a2cae8d",
+    "ganr_wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "parent_v10_manifest_sha256": "999579cc2c97e420e720ad26735a439187c7afe5cc2083ed97843e07479197a6",
+  "generic_projector_seed": 0,
+  "generic_projector_sha256": "9d8725a23502dca54833988f360be4431b5c435b5dce29170bf3a63cc3740792",
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Capacity-matched generic adapter on the independent PINN backbone. It has exactly the same adapter topology/parameter count as PINN+GA-NAR, but uses a rank-matched random projector and no aligned physical target loss."
+}

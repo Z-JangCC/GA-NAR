@@ -1,0 +1,18 @@
+{
+  "status": "GYPJ_V58_VALIDATION_SELECTED_CHECKPOINT",
+  "system": "nonlinear_heat_fem",
+  "kind": "pinn",
+  "variant": "physical",
+  "seed": 1,
+  "best_validation_mse": 0.002836019906681031,
+  "best_epoch": 95,
+  "epochs_completed": 100,
+  "physics_residual_sample_calls": 25600,
+  "trainable_real_parameters": 157660,
+  "training_seconds": 29.515276404097676,
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "lock": "ad3826d91ac0e404dfc9974036917585318f4c0521422a1323d0d5be121b96c3",
+    "checkpoint": "f44c8db7c12fba4e7edaf319f8ffa1b613dba0a446b6ae973db7a65ea1718877"
+  }
+}

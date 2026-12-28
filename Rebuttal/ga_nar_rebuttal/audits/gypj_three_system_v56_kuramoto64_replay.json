@@ -1,0 +1,56 @@
+{
+  "status": "PASS_GYPJ_V56_ALL_ARMS_INDEPENDENT_REPLAY",
+  "system": "kuramoto64",
+  "jobs": 15,
+  "max_replay_error": 3.1086244689504383e-15,
+  "means": {
+    "original": {
+      "mse": 0.018248984534779644,
+      "residual": 0.027387309589606744
+    },
+    "physical": {
+      "mse": 0.017286881902175925,
+      "residual": 0.02738436851281765
+    },
+    "rank_matched_random": {
+      "mse": 0.018179565271149667,
+      "residual": 0.027386353316744803
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0.016255947159648922,
+      "residual": 0.02738439918006531
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 0.017241251484740542,
+      "residual": 0.027385427947596876
+    }
+  },
+  "physical_paired_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 3
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0,
+      "residual": 2
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 2,
+      "residual": 2
+    }
+  },
+  "prospective_primary_rule_pass": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_final_method_or_appendix_j_certified": false,
+  "source_hashes": {
+    "config": "87957d3117986d9b196b1f843bf29ad10e822d3e69bd961483ae74cf6240609c",
+    "lock": "ee74e1ccb2b7db86f7e6f212c816d2be6681502adeff7f134d7a9f3c22a6cac7",
+    "labels": "6721e4b95bfb095b2b7423956897c2f46ee64a9cbd17049ae91e32a9fdce2d43",
+    "evaluation": "80cbb2fc26a74fe6bf2dc901d4b30a19679b5bade920843b2af41c09776a62ac",
+    "verifier": "d45ed0625d5fce02254f294829f76830b89cac22b1b06cf15520c77265db9295"
+  }
+}

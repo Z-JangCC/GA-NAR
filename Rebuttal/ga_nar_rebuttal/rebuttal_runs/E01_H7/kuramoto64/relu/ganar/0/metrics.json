@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "kuramoto64",
+  "activation": "relu",
+  "method": "Full GA-NAR",
+  "model": "ganar_relu",
+  "seed": 0,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/kuramoto64/ganar_relu/0/checkpoint.pt",
+  "checkpoint_sha256": "713778d704820c7d1b4e65feae1494353134d7f35ccb15c70bc6041b970b9de0",
+  "dataset_sha256": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+  "prediction_sha256": "cec9c1be2cc063090652e85d0e2b4dbadaee4a3b6ee2332e2260baa6714ea4fc",
+  "residual_sha256": "d1fae98031ee2a8c2198cc115b6d7e68df55f64550d10007fd3e82225e117674",
+  "replayed_mse_std": 0.0010730647986699658,
+  "archived_mse_std": 0.0010730647986699655,
+  "replayed_residual_norm_mean": 0.028192004635280293,
+  "archived_residual_norm_mean": 0.028192004635280293,
+  "replayed_residual_rms": 0.029019502626841633,
+  "archived_residual_rms": 0.029019502626841633,
+  "mse_relative_error": 2.0207580638733902e-16,
+  "residual_relative_error": 0.0
+}

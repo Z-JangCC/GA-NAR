@@ -1,0 +1,35 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.13}
+\caption{Four-way controlled attribution: standardized test MSE. Each value row gives mean $\pm$ sample SD over seeds $\{0,1,2\}$; the row immediately below gives paired improvement versus the Original Baseline for the three controlled variants. The Original Baseline is shown once and vertically spans the value/improvement pair. System labels state the applied scale. Lower MSE and larger positive improvement are better.}
+\label{tab:controlled-ablation-mse}
+\vspace{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccc}
+\toprule
+System & Activation & Original Baseline & Capacity Control & Generic Geometry Control & Full GA-NAR \\
+\midrule
+\multirow{6}{*}{IEEE-118 ($\times10^{-6}$)} & \multirow{2}{*}{ReLU} & \multirow{2}{*}{$2.587\!\pm\!0.210$} & $2.453\!\pm\!0.178$ & $2.548\!\pm\!0.197$ & $2.376\!\pm\!0.182$ \\
+ & & & $5.15\!\pm\!0.87\%$ & $1.50\!\pm\!0.45\%$ & $8.13\!\pm\!0.58\%$ \\
+\addlinespace[1.2pt]
+ & \multirow{2}{*}{GELU} & \multirow{2}{*}{$3.990\!\pm\!0.072$} & $3.496\!\pm\!0.074$ & $3.659\!\pm\!0.085$ & $3.529\!\pm\!0.070$ \\
+ & & & $12.38\!\pm\!0.34\%$ & $8.32\!\pm\!0.74\%$ & $11.56\!\pm\!0.17\%$ \\
+\addlinespace[1.2pt]
+ & \multirow{2}{*}{SwiGLU} & \multirow{2}{*}{$1.825\!\pm\!0.084$} & $1.472\!\pm\!0.053$ & $1.552\!\pm\!0.040$ & $1.443\!\pm\!0.054$ \\
+ & & & $19.29\!\pm\!1.80\%$ & $14.90\!\pm\!2.48\%$ & $20.90\!\pm\!1.70\%$ \\
+\midrule
+\multirow{4}{*}{Kuramoto-64 ($\times10^{-3}$)} & \multirow{2}{*}{ReLU} & \multirow{2}{*}{$18.677\!\pm\!0.250$} & $1.002\!\pm\!0.115$ & $0.953\!\pm\!0.095$ & $1.055\!\pm\!0.128$ \\
+ & & & $94.64\!\pm\!0.60\%$ & $94.90\!\pm\!0.50\%$ & $94.36\!\pm\!0.64\%$ \\
+\addlinespace[1.2pt]
+ & \multirow{2}{*}{GELU} & \multirow{2}{*}{$0.325\!\pm\!0.041$} & $0.321\!\pm\!0.040$ & $0.321\!\pm\!0.040$ & $0.319\!\pm\!0.040$ \\
+ & & & $1.12\!\pm\!0.66\%$ & $1.11\!\pm\!0.67\%$ & $1.83\!\pm\!0.56\%$ \\
+\midrule
+\multirow{4}{*}{Heat FEM ($\times10^{-6}$)} & \multirow{2}{*}{ReLU} & \multirow{2}{*}{$2.393\!\pm\!0.071$} & $1.288\!\pm\!0.103$ & $1.291\!\pm\!0.103$ & $1.283\!\pm\!0.104$ \\
+ & & & $46.22\!\pm\!2.68\%$ & $46.11\!\pm\!2.67\%$ & $46.46\!\pm\!2.74\%$ \\
+\addlinespace[1.2pt]
+ & \multirow{2}{*}{Softplus} & \multirow{2}{*}{$4.461\!\pm\!0.063$} & $1.946\!\pm\!0.026$ & $1.946\!\pm\!0.028$ & $0.461\!\pm\!0.045$ \\
+ & & & $56.37\!\pm\!0.69\%$ & $56.38\!\pm\!0.70\%$ & $89.67\!\pm\!1.14\%$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}

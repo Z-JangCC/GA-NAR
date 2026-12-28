@@ -1,0 +1,15 @@
+{
+  "status": "LOCKED_GYPJ_PINN_EXACT_RANK5_V22",
+  "mode": "random_exact5",
+  "seed": 2,
+  "best_validation_mse": 9.683818916528253e-05,
+  "best_epoch": 1981,
+  "epochs_completed": 2000,
+  "training_wall_sec": 339.5663056783378,
+  "trainable_parameters": 429881,
+  "extra_residual_calls": 16000,
+  "manifest_sha256": "b5c4bff6f41c77acf5526c4f1d9d80e3595d366b5ea927cd4a937e093ca1e716",
+  "checkpoint_sha256": "919092c99ed400495290b2c0a359d8c3486403059ae4ca5d97d90e4dc6076efe",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

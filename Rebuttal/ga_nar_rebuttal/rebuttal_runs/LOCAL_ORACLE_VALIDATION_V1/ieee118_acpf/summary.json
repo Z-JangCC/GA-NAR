@@ -1,0 +1,22 @@
+{
+  "protocol": "LOCAL_ORACLE_VALIDATION_V1",
+  "system": "ieee118_acpf",
+  "activation": "relu",
+  "count": 64,
+  "rank": 4,
+  "rho_mean": 0.49278137791491244,
+  "rho_sd": 0.026178832254146904,
+  "pi_dominant_mean": 0.8258036446205944,
+  "pi_dominant_sd": 0.009255925151617881,
+  "rho_basis_split_rmse": 4.628381461419513e-09,
+  "pi_basis_split_rmse": 3.1665715779708293e-09,
+  "source_state_residual_max": 7.928370349732615e-13,
+  "sources": {
+    "config": "a79385a688c911f92d08b1901ef0f5881c5a5a9a8241381864b7c9aeaa7f4be7",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "exact_bank": "44902b6200faff35c94b21f039d0972635b9bff952b030cdaa9a5ed62146401a",
+    "exact_bank_summary": "bfa9c2bbca6d9273ee167c13c7cc3210aba39797f04e3ca8784df8ba45b0ddff",
+    "targets": "67e776d0070b932fb7e2e688fd8de99aa899a72efdf2651a2de0fb3eb3c49ac0",
+    "builder": "a83664022e4ab76b57b2a51c8f86a56a5e4eba66166b1e68be221b161388b854"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_Q2_SHARED_PROBE_DESCRIPTOR_V1",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "bank_seeds": [101, 202, 303],
+  "probe_count": 16,
+  "probe_seed": 20261110,
+  "probe_scale": 0.02,
+  "response_directions": 8,
+  "allocation_directions": 8,
+  "hutchinson_probes": 8,
+  "train_only": true,
+  "exclude_all_training_centers": true,
+  "test_used_for_selection": false,
+  "scope": "Common train-side probe inputs disjoint from all three center banks; projector overlap, rho and pi are evaluated on the same physical inputs. Diagnostic only, separate from model training and original Appendix J gate."
+}

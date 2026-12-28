@@ -1,0 +1,14 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_MLP_V10",
+  "seed": 0,
+  "best_validation_mse": 0.00010386861231381772,
+  "best_epoch": 1937,
+  "epochs_completed": 2000,
+  "training_wall_sec": 87.6132518928498,
+  "trainable_parameters": 340646,
+  "extra_residual_calls": 16000,
+  "manifest_sha256": "999579cc2c97e420e720ad26735a439187c7afe5cc2083ed97843e07479197a6",
+  "checkpoint_sha256": "479561bd80c21f6d060109241ca8a6785755e00db97e0059eaf316a0fc59d73d",
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Independent PINN-style MLP, not sharing the DeepONet/FNO backbone. Parameter count is within 0.2% of the original DeepONet; residual calls are counted separately."
+}

@@ -1,0 +1,10 @@
+protocol: ganar-optimized-final-v1
+parent_protocol: ganar-optimization-protocol-v1
+locked_candidate: O03
+primary_system: ieee118_acpf
+primary_comparator: pm_swiglu
+seeds: [0, 1, 2]
+primary_success: GA-NAR_O03_MSE_less_than_PM-SwiGLU_for_all_three_seeds
+secondary_comparators: [pm_relu, ganr_pred, ganr_int, ganr_alloc, ganar_randproj]
+secondary_comparator_rule: descriptive_no_all_methods_winner_requirement
+geometry_claims: retain_original_gate_status

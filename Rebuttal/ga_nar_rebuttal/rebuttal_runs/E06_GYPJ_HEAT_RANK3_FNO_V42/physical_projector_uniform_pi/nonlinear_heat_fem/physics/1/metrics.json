@@ -1,0 +1,19 @@
+{
+  "status": "E06_JOINT_OPERATOR_TRAINED_HOLDOUT_UNREAD_EXPLORATORY",
+  "system": "nonlinear_heat_fem",
+  "mode": "physics",
+  "seed": 1,
+  "best_validation_mse": 3.3255419111810625e-06,
+  "best_epoch": 398,
+  "epochs_completed": 400,
+  "training_wall_sec": 393.5987387318164,
+  "initial_backbone_state_sha256": "4faebffba69e54f0cbe5cef922ae18d8fbe0707eebe81aeb7785ceacba8df58d",
+  "trainable_parameters": 422018,
+  "adapter_trainable_parameters": 7841,
+  "checkpoint_sha256": "7ee248a1bf4bf8c52b2fd48d8557de8f189f461c6bf7ac89f97c9ed0d1af3b01",
+  "manifest_sha256": "1d37dd13611c48580ce667d97826a03a9bf73dc48bcffa28dbd3295b77c153e5",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "scope": "GypJ same-FNO revised rank-3 scale-0.1 test. All three adapter arms have equal topology, initialization, data, optimization and response budget. A new holdout is required after all models freeze. This revised result does not certify the submitted final GA-NAR. Variant=physical_projector_uniform_pi; seed=1."
+}

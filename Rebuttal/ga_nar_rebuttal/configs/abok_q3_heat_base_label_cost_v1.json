@@ -1,0 +1,16 @@
+{
+  "protocol_id": "ABOK_Q3_HEAT_BASE_LABEL_COST_V1",
+  "system": "nonlinear_heat_fem",
+  "label_count": 10000,
+  "sampler_seed": 20261108,
+  "solver_workers": 16,
+  "sampling_distribution": "uniform(-1,1) independently in 16 physical parameter coordinates",
+  "continuation_calls_per_label": 4,
+  "reference_geometry_cost": "audits/e05_heat_geometry_cost_verification.json",
+  "source_dataset": "GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/processed/nonlinear_heat_fem/dataset.npz",
+  "prior_extra_labels": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HEAT_EQUAL_SOLVER_LABELS_V1/labels.npz",
+  "output": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/ABOK_Q3_HEAT_BASE_LABEL_COST_V1",
+  "role": "Fresh same-distribution training-size label-generation cost measurement only",
+  "model_training_allowed": false,
+  "test_used_for_selection": false
+}

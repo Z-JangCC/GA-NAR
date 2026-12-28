@@ -1,0 +1,22 @@
+{
+  "protocol_id": "LRKZ_IEEE_QUANTILE_RANDOM_REAL_SOLVER_HOLDOUT_V41",
+  "status": "LOCKED_BEFORE_V41_LABEL_GENERATION",
+  "system": "ieee118_acpf",
+  "count": 1000,
+  "sampler_seed": 2026114191,
+  "sampler": "scale~U(0.85,1.15); eps~U(-0.05,0.05); q=scale*(1+eps)",
+  "solver_workers": 8,
+  "physical_residual_max": 1e-8,
+  "new_model_source": "rebuttal_runs/LRKZ_IEEE_QUANTILE_TRAIN_V40",
+  "new_training_protocol": "configs/lrkz_ieee_quantile_random_v40.json",
+  "reference_model_source": "rebuttal_runs/LRKZ_IEEE_MODULATION_TRAIN_V36",
+  "reference_training_protocol": "configs/lrkz_ieee_modulation_scale_v36.json",
+  "reference_variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "new_variant": "random_quantile_matched",
+  "models_frozen_before_holdout_generation": true,
+  "all_six_activations_and_three_seeds_reported": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "revised_source_gate_pass": true,
+  "original_appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

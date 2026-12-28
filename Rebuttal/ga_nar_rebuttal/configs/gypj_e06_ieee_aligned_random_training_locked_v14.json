@@ -1,0 +1,111 @@
+{
+  "status": "LOCKED_E06_IEEE_ALIGNED_RANDOM_TRAINING_V14",
+  "config": {
+    "status": "LOCKED_LOW_LABEL_OPERATOR_COMPARISON_BEFORE_TRAINING",
+    "system": "ieee118_acpf",
+    "backbone": "discrete_node_DeepONet_width410_rank192",
+    "supervised_train_count": 2000,
+    "supervised_subset_seed": 2026110961,
+    "geometry_centers": 1024,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "aligned_random"
+    ],
+    "epochs": 2000,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 200,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "physics_loss_weight": 0.0,
+    "validation_selection": "original 2000-sample validation MSE, including epoch-0 function",
+    "test_or_holdout_used_for_selection": false,
+    "geometry_gate_certified": false,
+    "scope": "Exact-capacity random projector with corresponding physical response descriptors; paired with V3 original/physical DeepONet checkpoints on a new holdout."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "d469eff7cb091bb10b8921b7aa1f309dae58679ed9bd605bd329609c6f51c198",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "3a24d9b6f63af8e20deb4e2427b044f5c9c84e0a96b83bed5be60ff1f21b4e98",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "b510cf39067094fc94732edc681f1b1bbbbf5be5d6057603f5ee9448c7d4e8ae",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    }
+  ],
+  "source_hashes": {
+    "config": "6eafb35ab8abaee996da15a5b845ca8f1f954989d50f8879ce0c5199481d8a6d",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "1061e09b311b0c9219225abb5cad1e23e9b72b0c263c94525e98663d8737bb38",
+    "joint_model_factory": "c2d827fd7cd1f8011712948bde75168a3e508d1f40b4ce08a02aae7401373219",
+    "wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "Prospective exploratory data-efficiency test of a common strong DeepONet architecture. Physical geometry targets use additional train-only solver information and their offline cost must be disclosed.",
+  "parent_manifest_sha256": "80b266462564f92daae8a01c1a90f838aee984120fa0b85ae9af5e467cd24fdd",
+  "holdout_manifest_sha256": "fced1ecb18f437a4a8ebc8a858435589a6ffbb5c23ca178ab0fbe33fcba547c9",
+  "v3_lock_script_sha256": "9371af00b13a76118d4bbd0a842a1b28c7422219a4c53b3a5833e7f22e4d64c1",
+  "all_geometry_centers_supervised": true,
+  "additional_noncenter_train_labels": 976,
+  "parent_v3_manifest_sha256": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+  "target_lock_sha256": "84929a9cab9419754eecbdb11f16c5b91baa2930b4d647f4d6befbfc6890b8c6",
+  "target_summary_sha256": "145de13b8a142e9a262c563824fa1e629ff879c7d1a5ffd8bbce6a6b473eca8f",
+  "wrapper_sha256": "16dd3a81a9c6d563b5043aed60b5ec8beaf0e7e94c0f2bcdfdd19f46958c2304",
+  "physical_jobs": [
+    {
+      "seed": 0,
+      "original_checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "physical_checkpoint_sha256": "f2c9ca31d9ad84fdaf3419f44a92d212d80681ed62907e441cb1f9391841b598"
+    },
+    {
+      "seed": 1,
+      "original_checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "physical_checkpoint_sha256": "06ed257a1f45054ea1591216b714ee487b16cb4867c79c1b6388fdf97ddde5fd"
+    },
+    {
+      "seed": 2,
+      "original_checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "physical_checkpoint_sha256": "460207c2a78324681b46d272dd08d158497ae586b9c56419bc6b18ea556cc054"
+    }
+  ],
+  "aligned_random_targets": [
+    {
+      "seed": 0,
+      "sha256": "66f9f0f99b67697f0aea34a330469c0c0b525ae77b6b3430bf38e714485ea071",
+      "physical_response_calls": 8192,
+      "nominal_rhs_actions": 16777216
+    },
+    {
+      "seed": 1,
+      "sha256": "b56b17ee0eae2e9229638fd3eebe58dbe5ec7b19261eadf6f2f408133e98062e",
+      "physical_response_calls": 8192,
+      "nominal_rhs_actions": 16777216
+    },
+    {
+      "seed": 2,
+      "sha256": "a4152f8f494b2f176fb4475f02f954002126548be8bffd2177172e9919b84152",
+      "physical_response_calls": 8192,
+      "nominal_rhs_actions": 16777216
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "benchmark": "allen_cahn_2d",
+  "centers": 1536,
+  "diagnostic_centers": [
+    162,
+    831,
+    567
+  ],
+  "directions_per_center": 12,
+  "protocol": "GA-NRL-18.0-FIVE-BENCHMARKS-GEOMETRY-DIAGNOSTICS",
+  "r90": 23,
+  "rank": 14,
+  "scales": [
+    0.00125,
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08
+  ],
+  "selected_scale": 0.02
+}

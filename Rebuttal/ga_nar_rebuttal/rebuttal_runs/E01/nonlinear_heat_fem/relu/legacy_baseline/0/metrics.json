@@ -1,0 +1,21 @@
+{
+  "experiment_id": "E01",
+  "protocol_id": "LEGACY_MAIN_RIDGE",
+  "system": "nonlinear_heat_fem",
+  "activation": "relu",
+  "variant": "legacy_baseline",
+  "seed": 0,
+  "checkpoint_path": "GA_NAR_LW_LATEST_REPRO_RELEASE/ganar_lw_independent/results/nonlinear_heat_fem/pm_relu/0/checkpoint.pt",
+  "checkpoint_sha256": "959a37e71f0f8e91861d00636f8fdcd46e788cf24a5a03dc6ce90b941f8887e4",
+  "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+  "prediction_sha256": "b5ea95cdb094091ce04bfa766c1c0f11c128a84f33316300e483c178476f00cb",
+  "residual_sha256": "e98383004c738dc210b7d667b1abecf23cfd92ba1eaded09f2c0855aa3950d57",
+  "replayed_mse_std": 2.4746198448399136e-06,
+  "historical_mse_std": 2.474619844839915e-06,
+  "replayed_residual_norm_mean": 4.14160043626644e-05,
+  "replayed_residual_rms": 4.359647394340563e-05,
+  "historical_residual_norm_mean": 4.141600436266458e-05,
+  "historical_residual_rms": 4.3596473943405775e-05,
+  "residual_relative_error": 4.25397997078923e-15,
+  "status": "REPLAYED_MSE_AND_RESIDUAL"
+}

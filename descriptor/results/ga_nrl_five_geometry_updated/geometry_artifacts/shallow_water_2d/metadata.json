@@ -1,0 +1,23 @@
+{
+  "benchmark": "shallow_water_2d",
+  "centers": 1280,
+  "diagnostic_centers": [
+    964,
+    1194,
+    1170
+  ],
+  "directions_per_center": 16,
+  "protocol": "GA-NRL-18.0-FIVE-BENCHMARKS-GEOMETRY-DIAGNOSTICS",
+  "r90": 44,
+  "rank": 16,
+  "scales": [
+    0.00125,
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08
+  ],
+  "selected_scale": 0.02
+}

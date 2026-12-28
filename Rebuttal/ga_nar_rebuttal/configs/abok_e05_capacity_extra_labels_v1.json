@@ -1,0 +1,33 @@
+{
+  "protocol_id": "ABOK_E05_CAPACITY_EXTRA_LABELS_V1",
+  "systems": {
+    "ieee118_acpf": {
+      "activation": "relu",
+      "extra_label_count": 32768,
+      "correction_width": 1113,
+      "legacy_trainable_parameters": 313009,
+      "labels": "rebuttal_runs/ABOK_E05_IEEE_EQUAL_CALLS_V3_LABELS/labels.npz"
+    },
+    "nonlinear_heat_fem": {
+      "activation": "softplus",
+      "extra_label_count": 40960,
+      "correction_width": 743,
+      "legacy_trainable_parameters": 406010,
+      "labels": "rebuttal_runs/E05_HEAT_EQUAL_SOLVER_LABELS_V1/labels.npz"
+    }
+  },
+  "variant": "capacity_warm_nplus",
+  "seeds": [0, 1, 2],
+  "epochs": 200,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "batch_size": 256,
+  "patience": 50,
+  "selection_metric": "original validation standardized MSE",
+  "trainable_parameter_gap_limit": 0.001,
+  "common_warm_checkpoint": "frozen seed-matched PM anchor",
+  "test_used_for_selection": false,
+  "post_prior_outcome": true,
+  "paper_faithful_result": false
+}

@@ -1,0 +1,26 @@
+{
+  "status": "GYPJ_V11_REAL_IEEE_LABELS_FROZEN_NOT_MODEL_EVALUATED",
+  "count": 2000,
+  "unique_inputs": 2000,
+  "overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "previous_holdout": 0,
+    "other_pool_0": 0,
+    "other_pool_1": 0
+  },
+  "sampler_seed": 2026110801,
+  "solver_workers": 8,
+  "label_wall_sec": 11.491811536252499,
+  "nominal_continuation_solver_calls": 20000,
+  "max_physical_label_residual": 9.945356894708463e-13,
+  "model_evaluation_started": false,
+  "test_used_for_training_or_selection": false,
+  "source_hashes": {
+    "manifest": "4a869f7d2b8a6dc8f5d738cc57d2254914c3d75f5fc87ddceed49dd0c18e308b",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "labels": "daee8cdf040aa9656ba9f2f50e4f7d5ddf0e082125c7fdcba6fbc0dcf926ffcc",
+    "code": "cdc11a1aa5786460e7b92cdc35d313ccf4105a2ae2d2f66ed7985c2b640b94dc"
+  }
+}

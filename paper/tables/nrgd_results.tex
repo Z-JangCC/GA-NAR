@@ -1,0 +1,55 @@
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.0pt}
+\renewcommand{\arraystretch}{0.94}
+\caption{NRGD descriptor prediction across five systems (mean $\pm$ SD, three seeds; lower is better).}
+\label{tab:nrgd-interface-fidelity}
+\vspace{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ccccc}
+\toprule
+\multirow{2}{*}{System} & \multirow{2}{*}{Method} & Allocation MSE $\downarrow$ & Total-response MSE $\downarrow$ & Fraction NMSE $\downarrow$ \\
+& & $(\times10^{-3})$ & $(\times10^{-3})$ & dimensionless \\
+\midrule
+\multirow{6}{*}{Synthetic}
+& NRGD (input-only) & \cellcolor{methodrowblue}$\second{1.901\!\pm\!0.014}$ & \cellcolor{methodrowblue}$\second{7.707\!\pm\!0.090}$ & \cellcolor{methodrowblue}$\best{0.890\!\pm\!0.037}$ \\
+& NRGD + directional sketch & \cellcolor{methodrowblue}$\best{0.241\!\pm\!0.002}$ & \cellcolor{methodrowblue}$\best{0.736\!\pm\!0.004}$ & \cellcolor{methodrowblue}$\second{1.000\!\pm\!0.015}$ \\
+& Raw-input control & $4.848\!\pm\!0.056$ & $19.735\!\pm\!0.393$ & $2.507\!\pm\!0.414$ \\
+& Random-projector control & $4.781\!\pm\!0.141$ & $18.645\!\pm\!0.196$ & $2.720\!\pm\!0.253$ \\
+& Intensity-only control & $22.995\!\pm\!0.356$ & $18.515\!\pm\!1.245$ & $319.281\!\pm\!15.640$ \\
+& Training-mean control & $4.723\!\pm\!0.000$ & $19.054\!\pm\!0.000$ & $1.006\!\pm\!0.000$ \\
+\midrule
+\multirow{6}{*}{IEEE-118}
+& NRGD (input-only) & \cellcolor{methodrowblue}$\second{0.669\!\pm\!0.011}$ & \cellcolor{methodrowblue}$\second{3.355\!\pm\!0.042}$ & \cellcolor{methodrowblue}$1.068\!\pm\!0.040$ \\
+& NRGD + directional sketch & \cellcolor{methodrowblue}$\best{0.168\!\pm\!0.000}$ & \cellcolor{methodrowblue}$\best{0.487\!\pm\!0.003}$ & \cellcolor{methodrowblue}$\best{0.952\!\pm\!0.004}$ \\
+& Raw-input control & $0.908\!\pm\!0.020$ & $4.044\!\pm\!0.168$ & $2.218\!\pm\!0.157$ \\
+& Random-projector control & $0.880\!\pm\!0.008$ & $4.358\!\pm\!0.032$ & $1.254\!\pm\!0.056$ \\
+& Intensity-only control & $14.914\!\pm\!0.037$ & $3.800\!\pm\!0.177$ & $155.312\!\pm\!14.930$ \\
+& Training-mean control & $2.157\!\pm\!0.000$ & $10.577\!\pm\!0.000$ & $\second{1.008\!\pm\!0.000}$ \\
+\midrule
+\multirow{6}{*}{Duffing}
+& NRGD (input-only) & \cellcolor{methodrowblue}$\second{0.248\!\pm\!0.003}$ & \cellcolor{methodrowblue}$\second{1.544\!\pm\!0.034}$ & \cellcolor{methodrowblue}$1.008\!\pm\!0.002$ \\
+& NRGD + directional sketch & \cellcolor{methodrowblue}$\best{0.132\!\pm\!0.000}$ & \cellcolor{methodrowblue}$\best{0.281\!\pm\!0.005}$ & \cellcolor{methodrowblue}$\best{0.855\!\pm\!0.000}$ \\
+& Raw-input control & $0.267\!\pm\!0.004$ & $1.597\!\pm\!0.022$ & $1.116\!\pm\!0.014$ \\
+& Random-projector control & $0.264\!\pm\!0.011$ & $1.624\!\pm\!0.082$ & $1.087\!\pm\!0.036$ \\
+& Intensity-only control & $0.720\!\pm\!0.008$ & $1.839\!\pm\!0.230$ & $4.892\!\pm\!0.249$ \\
+& Training-mean control & $0.266\!\pm\!0.000$ & $1.776\!\pm\!0.000$ & $\second{1.004\!\pm\!0.000}$ \\
+\midrule
+\multirow{6}{*}{Allen--Cahn}
+& NRGD (input-only) & \cellcolor{methodrowblue}$\second{0.079\!\pm\!0.001}$ & \cellcolor{methodrowblue}$\second{0.776\!\pm\!0.011}$ & \cellcolor{methodrowblue}$1.074\!\pm\!0.039$ \\
+& NRGD + directional sketch & \cellcolor{methodrowblue}$\best{0.033\!\pm\!0.000}$ & \cellcolor{methodrowblue}$\best{0.150\!\pm\!0.003}$ & \cellcolor{methodrowblue}$\best{0.993\!\pm\!0.003}$ \\
+& Raw-input control & $0.109\!\pm\!0.002$ & $1.056\!\pm\!0.029$ & $1.800\!\pm\!0.235$ \\
+& Random-projector control & $0.115\!\pm\!0.009$ & $1.109\!\pm\!0.081$ & $1.240\!\pm\!0.047$ \\
+& Intensity-only control & $7.740\!\pm\!0.168$ & $1.135\!\pm\!0.051$ & $398.857\!\pm\!7.798$ \\
+& Training-mean control & $1.498\!\pm\!0.000$ & $15.007\!\pm\!0.000$ & $\second{1.002\!\pm\!0.000}$ \\
+\midrule
+\multirow{6}{*}{Shallow-water}
+& NRGD (input-only) & \cellcolor{methodrowblue}$\second{0.030\!\pm\!0.000}$ & \cellcolor{methodrowblue}$\second{0.278\!\pm\!0.005}$ & \cellcolor{methodrowblue}$1.080\!\pm\!0.020$ \\
+& NRGD + directional sketch & \cellcolor{methodrowblue}$\best{0.021\!\pm\!0.000}$ & \cellcolor{methodrowblue}$\best{0.110\!\pm\!0.001}$ & \cellcolor{methodrowblue}$\best{0.927\!\pm\!0.001}$ \\
+& Raw-input control & $0.042\!\pm\!0.002$ & $0.328\!\pm\!0.015$ & $1.754\!\pm\!0.024$ \\
+& Random-projector control & $0.038\!\pm\!0.002$ & $0.331\!\pm\!0.032$ & $1.309\!\pm\!0.026$ \\
+& Intensity-only control & $6.774\!\pm\!0.028$ & $0.332\!\pm\!0.022$ & $503.327\!\pm\!22.674$ \\
+& Training-mean control & $0.447\!\pm\!0.000$ & $5.233\!\pm\!0.000$ & $\second{1.002\!\pm\!0.000}$ \\
+\bottomrule
+\end{tabular*}
+\end{table}

@@ -1,0 +1,757 @@
+\documentclass{article}
+\usepackage{iclr2027_conference,times}
+\input{math_commands.tex}
+\usepackage[hypertexnames=false]{hyperref}
+\hypersetup{hidelinks}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{stfloats}
+\usepackage{microtype}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage[table]{xcolor}
+% Revision-marking interface: all newly written or substantively rewritten
+% passages are enclosed in the revision environment. The clean PDF is built
+% by switching \showrevisionstrue to \showrevisionsfalse.
+\newif\ifshowrevisions
+\showrevisionstrue
+\definecolor{revisionblue}{RGB}{0,70,200}
+\newenvironment{revision}{\begingroup\ifshowrevisions\color{revisionblue}\fi}{\endgroup}
+
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\graphicspath{{figures/}}
+
+\newcommand{\method}{\textsc{GA-NAR}}
+\newcommand{\nrgd}{\textsc{NRGD}}
+\newcommand{\ganr}{\textsc{GANR}}
+\newcommand{\best}[1]{\underline{\boldsymbol{#1}}}
+\newcommand{\second}[1]{\underline{#1}}
+\definecolor{methodrowblue}{RGB}{232,243,254}
+
+\newif\ifappendixcontentsmode
+\appendixcontentsmodefalse
+\makeatletter
+\let\GAorigaddcontentsline\addcontentsline
+\renewcommand{\addcontentsline}[3]{%
+  \GAorigaddcontentsline{#1}{#2}{#3}%
+  \ifappendixcontentsmode
+    \def\GAarg{#1}\def\GAtoc{toc}%
+    \ifx\GAarg\GAtoc
+      \GAorigaddcontentsline{apc}{#2}{#3}%
+    \fi
+  \fi
+}
+\newcommand{\GAdashedtocline}[5]{%
+  \ifnum #1>\c@tocdepth\else
+    \vskip 0.06em
+    {\leftskip #2\relax \rightskip \@tocrmarg \parfillskip -\rightskip
+     \parindent #2\relax\@afterindenttrue
+     \interlinepenalty\@M
+     \leavevmode
+     \@tempdima #3\relax
+     \advance\leftskip \@tempdima \null\nobreak\hskip -\leftskip
+     #4\nobreak
+     \leaders\hbox{\kern0.28em--\kern0.28em}\hfill
+     \nobreak\hb@xt@\@pnumwidth{\hfil #5}\par}%
+  \fi
+}
+\newcommand{\printappendixcontents}{%
+  \clearpage
+  \thispagestyle{plain}%
+  \begingroup
+  \begin{center}
+    {\LARGE Appendix Contents\par}
+    \vspace{0.35em}
+    {\large Supplementary Material for GA-NAR\par}
+  \end{center}
+  \vspace{1.15em}
+  \setcounter{tocdepth}{2}%
+  \footnotesize
+  \renewcommand*\l@section[2]{\GAdashedtocline{1}{0em}{2.45em}{\bfseries ##1}{\textcolor{blue}{\bfseries ##2}}}%
+  \renewcommand*\l@subsection[2]{\GAdashedtocline{2}{1.20em}{3.20em}{\bfseries ##1}{\textcolor{blue}{\bfseries ##2}}}%
+  \renewcommand*\l@subsubsection[2]{\GAdashedtocline{3}{2.55em}{4.00em}{##1}{\textcolor{blue}{##2}}}%
+  \@starttoc{apc}%
+  \vfill
+  \endgroup
+  \clearpage
+}
+\makeatother
+
+\title{GA-NAR: Geometry-Adaptive Nonlinearity\\Allocation and Representation\\for Complex Physical Systems}
+\author{Anonymous Authors}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Many complex physical systems exhibit a recurring dominant nonlinear-response structure whose local intensity and dominant/complement allocation vary across operating conditions, while standard supervised surrogates typically apply a fixed pattern of nonlinear computation. We introduce GA-NAR (Geometry-Adaptive Nonlinearity Allocation and Representation), a backbone-compatible framework that adapts neural nonlinear computation to the structure of the physical parameter-to-solution map. GA-NAR comprises two coupled components: Nonlinear Response Geometry Decomposition (NRGD), which identifies a recurring Dominant Nonlinear-Response Subspace together with state-dependent response intensity and subspace allocation, and Geometry-Adaptive Nonlinear Representation (GANR), which uses this information to organize nonlinear computation across subspaces and network depth. Independent experiments on NRGD across five systems verify reliable recovery of the proposed response descriptors, while separate no-physics and shared-physics factorial experiments show that GANR achieves the lowest NRMSE on four of five auxiliary systems under both conditions. The complete GA-NAR framework reduces standardized test MSE in all 18 activation--system comparisons, with median reductions of 11.5\%, 2.1\%, and 2.8\% on IEEE-118, Kuramoto-64, and nonlinear heat FEM, respectively, alongside larger activation-specific gains in several cases. Physical residuals also decrease for most tested activations, showing that the predictive gains generally extend to physical consistency. We will release codes at https://anonymous.4open.science/r/GA-NAR.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+Complex physical systems can exhibit sharply varying parameter-to-solution responses across operating conditions. Neural operators such as DeepONet and FNO amortize repeated solves \citep{lu2021deeponet,li2021fno}, supported by general operator-learning theory and benchmarks \citep{kovachki2023neuraloperator,takamoto2022pdebench}; recent extensions use Laplace representations, pretraining, and latent dynamics \citep{cao2024laplace,hao2024dpot,kontolati2024latent}. Architectures also encode locality, domain geometry, conservation, long-range interactions, equivariance, or derivative structure \citep{li2020mgno,li2023geofno,cheng2024reference,liuschiaffini2024localized,liu2024clawno,lingsch2024beyond,shumaylov2025lielac,liu2026riesz}. These advances improve scientific surrogate learning but do not determine how nonlinear computation should respond to a recurring dominant nonlinear-response structure together with state-dependent response intensity and dominant/complement allocation.
+
+Pointwise accuracy does not resolve this question. Derivative-informed learning shows that similar value fits can have different Jacobian or sensitivity fidelity \citep{czarnecki2017sobolev,oleary2022dipnet,oleary2024dino,qiu2024dedeep,behroozi2025scfno}, with consequences for optimization and inverse problems \citep{cho2025sobolev,cheng2025derivative,gonzalez2026derivative}. Physics-informed learning constrains governing residuals \citep{raissi2019pinn}, but low residual and accurate recovery need not coincide \citep{krishnapriyan2021failure,wang2022ntk}; certification, benchmarking, and uncertainty studies likewise distinguish predictive, physical, and response fidelity \citep{eiras2024certification,hao2024pinnacle,magnani2025luno}. We therefore ask whether a reusable backbone can adapt its nonlinear computation to finite-scale physical response structure.
+
+GA-NAR separates system-side response measurement from model-side nonlinear allocation. NRGD extracts a dominant response subspace, local response intensity, and dominant/complement allocation from the physical map; GANR uses these descriptors to modulate nonlinear preactivations across depth while leaving the activation family unchanged. Unlike generic conditioning through FiLM \citep{perez2018film}, adapters, or low-rank adaptation \citep{houlsby2019adapter,hu2022lora,zhang2023adalora,wang2024loraga}, the control variables originate from physical response structure. We evaluate the same residual-backbone interface \citep{he2016resnet} with ReLU, GELU, SiLU, Mish, Softplus, and SwiGLU \citep{hendrycks2016gelu,ramachandran2018swish,misra2020mish,shazeer2020glu}, treating activation family as a controlled factor \citep{apicella2021activation}.
+
+Our contributions are:
+\begin{itemize}[leftmargin=*,nosep]
+\item \textbf{NRGD.} We propose Nonlinear Response Geometry Decomposition (NRGD) to expose the nonlinear-response structure that a neural surrogate must represent. From finite-scale Jacobian variation, NRGD identifies a basis-invariant, globally recurring Dominant Nonlinear-Response Subspace (DRS) together with state-dependent Local Nonlinear-Response Intensity and Local Subspace Response Allocation, providing system-side guidance for neural nonlinear representation.
+\item \textbf{GANR.} We propose Geometry-Adaptive Nonlinear Representation (GANR) to improve a neural backbone's ability to represent physical-system nonlinearity. GANR uses the response information identified by NRGD through a dual-subspace architecture that preserves dominant and complementary response channels, together with layer-wise geometry modulation that adapts their contribution and modulation strength across network depth without changing the backbone activation family.
+\item \textbf{GA-NAR.} We propose GA-NAR as a backbone-compatible mechanism for adapting nonlinear computation to physical response structure. The complete method reduces standardized test MSE in all 18 activation--system comparisons, with median reductions of 11.5\%, 2.1\%, and 2.8\% on IEEE-118, Kuramoto-64, and nonlinear heat FEM, respectively, alongside larger activation-specific gains; physical residuals also decrease for most tested activations, showing favorable physical consistency across most tested settings.
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+\begin{revision}
+\paragraph{Scientific Surrogate and Neural Operator Learning.}
+DeepONet learns nonlinear operators through branch--trunk networks, while FNO uses spectral convolutions \citep{lu2021deeponet,li2021fno}. Graph operators model nonuniform connectivity \citep{li2020mgno}; geometry-aware variants address domain changes \citep{li2023geofno,cheng2024reference,lingsch2024beyond}, and localized kernels and transformers refine spatial interactions \citep{liuschiaffini2024localized,li2023oformer}. These advances improve scientific surrogate learning but do not determine how nonlinear computation should respond to a recurring dominant nonlinear-response structure together with state-dependent response intensity and dominant/complement allocation. GA-NAR complements these architectures: NRGD measures this structure and GANR modulates nonlinear preactivations, allowing compatible backbones to retain their operator and spatial representations.
+
+\paragraph{Physics- and Derivative-Informed Learning.}
+Physics-informed methods constrain governing residuals \citep{raissi2019pinn,cho2024parameterized}; Sobolev training incorporates derivative supervision \citep{czarnecki2017sobolev,cho2025sobolev}. Derivative-informed operators use Jacobians for sensitivity fidelity and optimization \citep{oleary2022dipnet,oleary2024dino,qiu2024dedeep,behroozi2025scfno,cheng2025derivative}. GA-NAR instead starts from finite-scale variation of the physical solution Jacobian: NRGD identifies recurring nonlinear-response directions, local intensity, and dominant/complement allocation, while GANR turns these descriptors into layer-wise modulation. Physical derivatives thereby guide the internal organization of nonlinear computation, beyond their roles in residual or derivative supervision.
+
+\paragraph{Active Subspaces and Dimension Reduction.}
+Active subspaces identify influential directions from first-order sensitivity \citep{constantine2015active}; Hessian-based and derivative-informed reduction construct compact representations from higher-order or derivative structure \citep{chen2019hessian,luo2026dimension}. NRGD instead identifies recurring nonlinear-response directions from finite-scale Jacobian variation, not simply large first-order sensitivity. Its projector $P_R$ captures global orientation, while $\rho_G^\star(x)$ and $\boldsymbol\pi_G^\star(x)$ describe local intensity and dominant/complement allocation. Unlike truncation-based reduction, GANR retains both $P_Rx$ and $(I-P_R)x$ and adapts their contributions across operating states.
+
+\paragraph{Adaptive Activation Functions and Conditional Modulation.}
+Adaptive activations learn parameters of nonlinear transformations \citep{jagtap2020adaptive,jagtap2020local,apicella2021activation}; FiLM modulates intermediate features \citep{perez2018film}, while adapters and low-rank updates modify neural layers \citep{houlsby2019adapter,hu2022lora}. GANR differs in its physically derived conditioning: the NRGD projector defines dominant/complement channels, intensity and allocation guide their modulation, and learned depth weights distribute the signal across layers. RMS-matched preactivation shifts preserve the activation family while adapting nonlinear computation to the physical solution map.
+\end{revision}
+
+\section{Problem Formulation}
+\label{sec:problem}
+\subsection{Implicit physical surrogate learning}
+We use $s$ to index a physical system. For system $s$, $q\in\mathbb R^{d_s}$ denotes the physical parameter vector with input dimension $d_s$, and $z\in\mathbb R^{m_s}$ denotes the physical state with state dimension $m_s$. The symbol $\mathcal F_s$ denotes the governing residual map of that system. Training-only statistics provide parameter and state means $\mu_{q,s}$ and $\mu_{z,s}$ together with diagonal coordinate-scale matrices $D_{q,s}$ and $D_{z,s}$. We use $x\in\mathbb R^{d_s}$ and $y\in\mathbb R^{m_s}$ for the corresponding standardized parameter and state coordinates, and $G_s$ for the protocol-selected local parameter-to-solution map in standardized coordinates. These objects are related by
+\begin{equation}
+\mathcal F_s(z,q)=0,\qquad x=D_{q,s}^{-1}(q-\mu_{q,s}),\qquad y=D_{z,s}^{-1}(z-\mu_{z,s}),\qquad y=G_s(x).
+\label{eq:problem_map}
+\end{equation}
+The map $G_s$ is understood locally on protocol-selected regular solution branches rather than as a globally single-valued map over the entire parameter domain.
+
+At a regular operating point, $\bar F_s$ denotes the governing residual expressed in standardized coordinates. We write $J_{G_s}(x)\in\mathbb R^{m_s\times d_s}$ for the Jacobian of $G_s$ at standardized input $x$, so $J_{G_s}$ represents local parameter-to-state sensitivity. The matrices $\bar F_{s,y}$ and $\bar F_{s,x}$ denote the Jacobians of $\bar F_s$ with respect to the standardized state $y$ and standardized input $x$, respectively. The implicit-function relation gives
+\begin{equation}
+J_{G_s}(x)=\frac{\partial G_s(x)}{\partial x}=-\bar F_{s,y}^{-1}\bar F_{s,x}.
+\label{eq:problem_jacobian}
+\end{equation}
+
+\subsection{The representation gap}
+A conventional supervised surrogate is written as $\widehat G_\theta$, where $\theta$ denotes its trainable parameters. We denote the supervised-data distribution for system $s$ by $\Pi_s^{\rm data}$, the prediction loss by $\mathcal L_{\rm pred}$, the expectation operator by $\mathbb E$, and the Euclidean norm by $\|\cdot\|_2$. The notation $x\sim\Pi_s^{\rm data}$ means that the standardized input $x$ is drawn from this supervised-data distribution. Its primary training objective is value accuracy,
+\begin{equation}
+\mathcal L_{\rm pred}(\theta)=\mathbb E_{x\sim\Pi_s^{\rm data}}\!\left[\frac{1}{m_s}\|\widehat G_\theta(x)-G_s(x)\|_2^2\right].
+\label{eq:problem_prediction}
+\end{equation}
+
+Value accuracy alone does not determine how the learned map changes locally. We use $n\in\mathbb R^{d_s}$ for a unit perturbation direction and $h>0$ for a finite perturbation scale in standardized input coordinates. The symbol $\Delta_{G_s}^{h}(x,n)$ denotes the centered finite-scale variation of the physical Jacobian, while $r_{G_s}^{h}(x,n)$ denotes its squared directional response magnitude. The Frobenius norm is written as $\|\cdot\|_F$. These quantities are defined by
+\begin{equation}
+\Delta_{G_s}^{h}(x,n)=\frac{J_{G_s}(x+hn)-J_{G_s}(x-hn)}{2h},\qquad r_{G_s}^{h}(x,n)=\|\Delta_{G_s}^{h}(x,n)\|_F^2.
+\label{eq:problem_response}
+\end{equation}
+Throughout the paper, the recurring response subspace and the state-dependent intensity/allocation descriptors are defined relative to the training-standardized input metric and the protocol-selected finite scale; they are not intended as intrinsic coordinate-free curvature quantities.
+
+A learned surrogate can satisfy the value objective in Equation~\ref{eq:problem_prediction} without reproducing the physical response in Equation~\ref{eq:problem_response}; Proposition~1 in Appendix~\ref{app:theory} formalizes this non-identifiability. GA-NAR therefore conditions nonlinear computation on this recurring-subspace/local-descriptor structure rather than adding a mandatory response-matching loss.
+
+\section{GA-NAR Method}
+\label{sec:method}
+\subsection{Overview}
+GA-NAR addresses one problem in two inseparable stages. NRGD identifies how nonlinear response is organized in the physical parameter-to-solution map; GANR determines how that structure should be realized as nonlinear computation inside the backbone. The physical solver and physical Jacobians are used only to construct training targets and are not queried at inference. Figure~\ref{fig:overview} summarizes this system-to-network pathway.
+
+NRGD does more than estimate a scalar measure of nonlinearity. From finite-scale Jacobian variation it identifies a basis-invariant \textbf{Dominant Nonlinear-Response Subspace (DRS)}, capturing the recurring parameter directions along which nonlinear response is organized. The DRS projector is global over the training geometry population; the operating-point dependence is carried by the local intensity and allocation descriptors. It then measures \textbf{Local Nonlinear-Response Intensity} and \textbf{Local Subspace Response Allocation}, which respectively quantify how strongly the map responds at the current operating point and how that response is divided between the DRS and its complementary subspace. Retaining the complement is essential: the DRS summarizes recurrent structure without turning geometry extraction into lossy dimension reduction.
+
+GANR is designed as the matching model-side realization of these quantities. The DRS projector defines a \textbf{dual-subspace} representation with separate dominant and complementary channels; NRGD intensity and local subspace allocation supervise the amount and composition of the modulation; and a learned \textbf{layer-wise geometry modulation} distributes this response-aware signal across network depth, where no physical target exists. The resulting signal is RMS-matched to each layer and injected at the preactivation level, so GA-NAR reallocates nonlinear computation without replacing the backbone activation. For SwiGLU, only the gate branch is modulated. Thus NRGD and GANR are linked descriptor by descriptor: physical response geometry is first decomposed into orientation, local strength, and subspace allocation, then translated into representation channels, modulation magnitude/composition, and depth-wise nonlinear computation. Construction and resolution criteria are detailed in Appendix~\ref{app:protocol}, and the exact backbone interface is given in Appendix~\ref{app:ganrarch}.
+
+For compact notation, we suppress the system index $s$ below. The standardized input and output dimensions are $d$ and $m$, and $G$ denotes the physical parameter-to-solution map. The finite-scale Jacobian variation and response score are $\Delta_G^h$ and $r_G^h$. Let $R$ be the selected response rank and $P_R\in\mathbb R^{d\times d}$ the rank-$R$ DRS projector. NRGD produces the local intensity target $\rho_G^\star(x)$ and the two-component dominant/complement allocation $\boldsymbol\pi_G^\star(x)$. GANR predicts their neural counterparts and distributes the resulting modulation across $L$ nonlinear blocks.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\columnwidth]{fig2.pdf}
+\caption{GA-NAR architecture. NRGD extracts physical response geometry, and GANR converts it into layer-wise nonlinear modulation.}
+\label{fig:overview}
+\end{figure}
+
+\subsection{NRGD: Nonlinear Response Geometry Decomposition}
+NRGD starts from the finite-scale response defined in Section~\ref{sec:problem}. Its central objective is to recover the recurring directional organization of nonlinear response without collapsing the remaining response into discarded dimensions. It therefore constructs the Dominant Nonlinear-Response Subspace and couples it with local response intensity and Local Subspace Response Allocation. Together these quantities describe the orientation, strength, and dominant/complement composition of physical nonlinearity while avoiding explicit dense Hessians or Jacobians.
+
+\paragraph{Dominant Nonlinear-Response Subspace.}
+NRGD avoids explicitly forming dense Jacobians or Hessians. Let $K_H$ be the number of frozen Hutchinson probes and let $v_k\in\{-1,+1\}^{d}$ be the $k$th Rademacher probe, with probe index $k=1,\ldots,K_H$. Let $N_G$ denote the number of training-only geometry centers, let $x_i$ denote the $i$th center, and let $K_S$ be the number of frozen unit-sphere directions assigned to each center. The center index $i$ runs from $1$ to $N_G$, and the direction index $j$ runs from $1$ to $K_S$; $s_{ij}\in\mathbb R^d$ denotes direction $j$ at center $i$. The scale $h_\pi^\star>0$ is the selected finite scale used for subspace allocation. We use the superscript $\top$ to denote vector or matrix transpose. Following the Hutchinson trace-estimation principle \citep{hutchinson1990trace}, a hat indicates an empirical quantity estimated from the frozen geometry samples. We denote the stochastic directional-response estimate by $\widehat r_G^h$, the global response moment by $\widehat S_G$, and its trace-normalized form by $\widehat\Gamma_G$; $\operatorname{tr}(\cdot)$ denotes the matrix trace. These quantities are
+\begin{equation}
+\begin{gathered}
+\widehat r_G^h(x,n)=\frac{1}{K_H}\sum_{k=1}^{K_H}\|\Delta_G^h(x,n)v_k\|_2^2,\qquad
+\widehat\Gamma_G=\frac{\widehat S_G}{\operatorname{tr}(\widehat S_G)},\\[2pt]
+\widehat S_G=\frac{1}{N_GK_S}\sum_{i=1}^{N_G}\sum_{j=1}^{K_S}\widehat r_G^{h_\pi^\star}(x_i,s_{ij})s_{ij}s_{ij}^{\top}.
+\end{gathered}
+\label{eq:nrgd_moment}
+\end{equation}
+
+The smooth-limit spherical identity motivates a quadratic-response backprojection: instead of assembling a Hessian, NRGD reconstructs a normalized response operator from response-weighted directional second moments. Let $I_d$ denote the $d\times d$ identity matrix, $\widehat K_G$ the backprojected finite-scale response operator, and $\Pi_{\Delta_+}$ the operator that projects its eigenvalues onto the nonnegative unit simplex $\Delta_+$. The projected positive-semidefinite unit-trace operator is denoted by $\widehat M_G$. For this operator, $\lambda_i(\widehat M_G)$ denotes its $i$th largest eigenvalue, and $U_{1:R}\in\mathbb R^{d\times R}$ collects the corresponding first $R$ orthonormal eigenvectors. In the rank-selection expression below, $r$ is a candidate rank index. The response rank $R$ is chosen as the smallest candidate rank that captures at least $90\%$ of the projected spectral mass, after which the DRS projector $P_R$ is constructed as
+\begin{equation}
+\begin{gathered}
+\widehat K_G=\frac{(d+2)\widehat\Gamma_G-I_d}{2},\qquad \widehat M_G=\Pi_{\Delta_+}(\widehat K_G),\\[2pt]
+R=\min\!\left\{r:\sum_{i=1}^{r}\lambda_i(\widehat M_G)\ge0.9\right\},\qquad P_R=U_{1:R}U_{1:R}^{\top}.
+\end{gathered}
+\label{eq:nrgd_drs}
+\end{equation}
+The projector $P_R$, rather than a particular eigenvector basis, is the object used downstream. This makes the descriptor insensitive to rotations within the selected eigenspace. The complementary projector $I_d-P_R$ is retained explicitly: NRGD is therefore not an active-subspace truncation, but a two-channel decomposition in which the dominant and complementary responses can receive different nonlinear computation.
+
+\paragraph{Local Nonlinear-Response Intensity.}
+The global projector identifies dominant response orientation but does not measure how strongly the physical map is nonlinear at a particular operating point. Let $h_\rho^\star>0$ denote the separately calibrated finite scale used for intensity estimation, and let $s_j$ denote the $j$th frozen unit-sphere direction at the current input. We write $\tau_G(x)$ for the local total-response estimate, $\bar\tau$ for its mean over the $N_G$ training geometry centers, and $\rho_G^\star(x)$ for the resulting bounded relative intensity target. These quantities are
+\begin{equation}
+\tau_G(x)=\frac{d}{K_S}\sum_{j=1}^{K_S}\widehat r_G^{h_\rho^\star}(x,s_j),\qquad \bar\tau=\frac{1}{N_G}\sum_{i=1}^{N_G}\tau_G(x_i),\qquad \rho_G^\star(x)=\frac{\tau_G(x)}{\tau_G(x)+\bar\tau}.
+\label{eq:nrgd_intensity}
+\end{equation}
+The selected intensity scale $h_\rho^\star$ is allowed to differ from the allocation scale $h_\pi^\star$. This decouples the scale at which local response magnitude is most reliably resolved from the scale used to estimate directional allocation, rather than forcing one perturbation radius to serve two different statistical tasks. The bounded quantity $\rho_G^\star$ is interpreted as relative local nonlinear-response intensity with respect to the training geometry population. It is not interpreted as physical energy or as a ground-truth measure of neural capacity.
+
+\paragraph{Local Subspace Response Allocation.}
+NRGD next measures how the local response is distributed between the DRS and its orthogonal complement. Let $K_R$ and $K_\perp$ denote the numbers of frozen probe directions used in the dominant and complementary subspaces. The unit vector $n_{R,j}$ denotes the $j$th probe in $\operatorname{range}(P_R)$, while $n_{\perp,j}$ denotes the $j$th probe in $\operatorname{range}(I_d-P_R)$. We write $\tau_{G,R}(x)$ and $\tau_{G,\perp}(x)$ for the corresponding dimension-corrected local response totals, and $\boldsymbol\pi_G^\star(x)=(\pi_R^\star(x),\pi_\perp^\star(x))$ for the normalized two-component allocation target. They are defined by
+\begin{equation}
+\begin{gathered}
+\tau_{G,R}(x)=\frac{R}{K_R}\sum_{j=1}^{K_R}\widehat r_G^{h_\pi^\star}(x,n_{R,j}),\qquad
+\tau_{G,\perp}(x)=\frac{d-R}{K_\perp}\sum_{j=1}^{K_\perp}\widehat r_G^{h_\pi^\star}(x,n_{\perp,j}),\\[2pt]
+\boldsymbol\pi_G^\star(x)=\frac{(\tau_{G,R}(x),\tau_{G,\perp}(x))}{\tau_{G,R}(x)+\tau_{G,\perp}(x)}.
+\end{gathered}
+\label{eq:nrgd_allocation}
+\end{equation}
+The dimension factors compensate for different subspace dimensions in the isotropic-probe limit, preventing the larger subspace from receiving more response mass merely because it contains more probe directions. NRGD therefore separates three questions---dominant orientation, local response strength, and local dominant/complement composition---without forcing any one of them to stand in for the others. The geometry descriptors are used only when the prespecified resolution tests in Appendix~\ref{app:protocol} are satisfied; otherwise the corresponding quantity is treated as unresolved.
+
+\subsection{GANR: Geometry-Adaptive Nonlinear Representation}
+GANR solves the complementary translation problem: NRGD describes nonlinear response in physical parameter space, whereas a backbone must realize that information in layer-specific preactivation coordinates. GANR therefore mirrors NRGD with a dual-subspace representation and adds layer-wise geometry modulation: dominant/complement response content is preserved in separate channels, local modulation magnitude and composition are tied to NRGD targets, and the network learns at which depths that response-aware computation should be expressed. Depth allocation is learned from the predictive task because neural depth is not a physical coordinate.
+
+\paragraph{Dual-subspace geometry encoding.}
+The standardized input is decomposed by the DRS projector and its complement. We denote the dominant and complementary input components by $x_R$ and $x_\perp$, respectively. Two independent trainable encoders, denoted by $E_R$ and $E_\perp$, map these components to geometry codes $e_R$ and $e_\perp$. The encoding step is
+\begin{equation}
+x_R=P_Rx,\qquad x_\perp=(I_d-P_R)x,\qquad e_R=E_R(x_R),\qquad e_\perp=E_\perp(x_\perp).
+\label{eq:ganr_encoding}
+\end{equation}
+The encoder pair preserves the complementary component rather than treating the DRS as a lossy dimensionality reduction. Because the decomposition depends on the projector, the construction is invariant to a rotation of the chosen basis within either subspace.
+
+\paragraph{Geometry control variables.}
+Let $\phi$ denote the trainable GANR parameters. The controller map $C_\phi$ combines the standardized input and the two geometry codes into a shared controller representation $g_\phi$. We use $\rho_\phi(x)\in(0,1)$ for the predicted response intensity, $\boldsymbol\pi_\phi(x)=(\pi_{\phi,R}(x),\pi_{\phi,\perp}(x))$ for the predicted dominant/complement allocation, and $\boldsymbol\beta_\phi(x)=(\beta_{\phi,0}(x),\ldots,\beta_{\phi,L-1}(x))$ for the predicted depth allocation across the $L$ nonlinear blocks. The scalar $T_\beta>0$ is the fixed depth-softmax temperature. The symbol $\sigma$ denotes the logistic sigmoid, and $\operatorname{softmax}$ denotes the standard normalization that maps a vector of logits to a probability simplex; $w_\rho$ and $b_\rho$ are the intensity-head weight vector and bias; $W_\pi$ and $b_\pi$ are the subspace-allocation head parameters; and $W_\beta$ and $b_\beta$ are the depth-allocation head parameters. GANR computes
+\begin{equation}
+\begin{gathered}
+g_\phi(x)=C_\phi(x,e_R,e_\perp),\qquad
+\rho_\phi(x)=\sigma(w_\rho^\top g_\phi+b_\rho),\\[2pt]
+\boldsymbol\pi_\phi(x)=\operatorname{softmax}(W_\pi g_\phi+b_\pi),\qquad
+\boldsymbol\beta_\phi(x)=\operatorname{softmax}\!\left((W_\beta g_\phi+b_\beta)/T_\beta\right).
+\end{gathered}
+\label{eq:ganr_controls}
+\end{equation}
+The first two outputs are supervised toward the NRGD intensity and subspace-allocation targets. The depth-allocation vector has no physical label because neural depth is a representation choice rather than a property of the physical system; imposing a synthetic physical target on depth would mix system geometry with architecture design. It is therefore learned only through the end-to-end predictive objective.
+
+\paragraph{Layer-wise geometry modulation.}
+For nonlinear-block index $\ell\in\{0,\ldots,L-1\}$, each subspace code is mapped into the layer preactivation coordinates before the two branches are combined. For branch $b\in\{R,\perp\}$, let $H_{\ell,b}$ denote the fixed highway projection and $U_{\ell,b}V_{\ell,b}^{\top}$ a trainable low-rank residual projection. We define $\mathcal P_{\ell,b}(e_b)=(H_{\ell,b}+U_{\ell,b}V_{\ell,b}^{\top})e_b$. Let $u_\ell(x)$ denote the baseline nonlinear preactivation, let $\operatorname{RMS}(\cdot)$ denote root-mean-square magnitude, and let $\epsilon_A>0$ be a numerical floor. The raw geometry direction $a_{\ell}^{\rm geo}(x)$ and the scale-matched shift $\widetilde a_\phi^{(\ell)}(x)$ are
+\begin{equation}
+\begin{gathered}
+a_{\ell}^{\rm geo}(x)=\sqrt{\pi_{\phi,R}(x)}\,\mathcal P_{\ell,R}(e_R(x))+\sqrt{\pi_{\phi,\perp}(x)}\,\mathcal P_{\ell,\perp}(e_\perp(x)),\\[2pt]
+\widetilde a_\phi^{(\ell)}(x)=\rho_\phi(x)\sqrt{\beta_{\phi,\ell}(x)}\,
+\frac{a_\ell^{\rm geo}(x)}{\operatorname{RMS}(a_\ell^{\rm geo}(x))+\epsilon_A}\,\operatorname{RMS}(u_\ell(x)).
+\end{gathered}
+\label{eq:ganr_modulation}
+\end{equation}
+The square-root factors provide an amplitude parameterization for the probability-like controls, but the two projected branches need not have equal norms or remain orthogonal after projection. We therefore interpret $\boldsymbol\pi_\phi$ as physically informed dominant/complement branch-mixing weights rather than as an exact post-projection energy split. RMS matching controls the overall layer scale, $\rho_\phi$ controls local modulation strength, and $\boldsymbol\beta_\phi$ routes the modulation across depth while leaving the activation itself unchanged. Appendix~\ref{app:ganrarch} gives the exact dimensions and low-rank factorization.
+
+\paragraph{Backbone interface.}
+For a residual backbone \citep{he2016resnet}, let $h^{(\ell)}$ denote the hidden state entering block $\ell$. Root-mean-square normalization, written as $\operatorname{RMSNorm}$, is applied before each nonlinear preactivation \citep{zhang2019rmsnorm}. For a single-branch activation, $W_\ell$ and $b_\ell$ denote the preactivation weight matrix and bias, $u_\ell$ denotes the baseline preactivation, and $\widetilde u_\ell$ denotes its GA-NAR-modulated counterpart. The scalar $\alpha_\ell$ is the adapter scale for layer $\ell$. The output projection matrix and bias are denoted by $W_{o,\ell}$ and $b_{o,\ell}$, and $\varphi_B$ denotes the activation function associated with backbone family $B$. The block is
+\begin{equation}
+\begin{gathered}
+u_\ell=W_\ell\operatorname{RMSNorm}(h^{(\ell)})+b_\ell,\qquad
+\widetilde u_\ell=u_\ell+\alpha_\ell\widetilde a_\phi^{(\ell)},\\[2pt]
+h^{(\ell+1)}=h^{(\ell)}+W_{o,\ell}\varphi_B(\widetilde u_\ell)+b_{o,\ell}.
+\end{gathered}
+\label{eq:ganr_generic_block}
+\end{equation}
+The chosen activation family $\varphi_B$ is one of ReLU, GELU, SiLU, Mish, or Softplus. GELU and SiLU provide smooth modern alternatives to ReLU \citep{hendrycks2016gelu,ramachandran2018swish}, while Mish supplies a non-monotonic smooth activation \citep{misra2020mish}. A broader activation-function review motivates treating the activation as a controlled backbone factor rather than as part of GA-NAR itself \citep{apicella2021activation}.
+
+For the SwiGLU backbone \citep{shazeer2020glu}, $W_{g,\ell}$ and $b_{g,\ell}$ denote the gate-branch weight matrix and bias, while $W_{v,\ell}$ and $b_{v,\ell}$ denote the value-branch parameters. Their baseline preactivations are denoted by $g_\ell$ and $v_\ell$, and $\widetilde g_\ell$ denotes the modulated gate preactivation. The symbol $\odot$ denotes element-wise multiplication. GANR modulates only the gate branch,
+\begin{equation}
+\begin{gathered}
+g_\ell=W_{g,\ell}\operatorname{RMSNorm}(h^{(\ell)})+b_{g,\ell},\qquad
+v_\ell=W_{v,\ell}\operatorname{RMSNorm}(h^{(\ell)})+b_{v,\ell},\\[2pt]
+\widetilde g_\ell=g_\ell+\alpha_\ell\widetilde a_\phi^{(\ell)},\qquad
+h^{(\ell+1)}=h^{(\ell)}+W_{o,\ell}[\operatorname{SiLU}(\widetilde g_\ell)\odot v_\ell]+b_{o,\ell}.
+\end{gathered}
+\label{eq:ganr_swiglu}
+\end{equation}
+The layer-wise mechanism therefore changes the operating point of the nonlinear transformation without redefining the activation itself. Setting every modulation to zero recovers the original backbone exactly.
+
+\paragraph{Training objective.}
+The total GA-NAR training loss is denoted by $\mathcal L$. Besides the prediction term $\mathcal L_{\rm pred}$ introduced in Section~\ref{sec:problem}, we use $\mathcal L_{\rm int}$ for intensity-target supervision and $\mathcal L_{\rm alloc}$ for subspace-allocation supervision. Their nonnegative weights are denoted by $\lambda_\rho$ and $\lambda_\pi$. The function $H^2(p,q)$ denotes squared Hellinger distance between probability vectors $p$ and $q$, and the expectations in the two auxiliary losses are taken over their fixed training-only geometry-target sets. The objective is
+\begin{equation}
+\mathcal L=\mathcal L_{\rm pred}+\lambda_\rho\mathcal L_{\rm int}+\lambda_\pi\mathcal L_{\rm alloc},\qquad
+\mathcal L_{\rm int}=\mathbb E[(\rho_\phi-\rho_G^\star)^2],\qquad
+\mathcal L_{\rm alloc}=\mathbb E[H^2(\boldsymbol\pi_\phi,\boldsymbol\pi_G^\star)].
+\label{eq:ganr_loss}
+\end{equation}
+The loss weights are selected only in the development protocol and are then frozen. No depth target and no depth-specific loss are introduced.
+
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Experimental Setup}
+\begin{revision}
+The experiments examine three connected questions: whether NRGD recovers meaningful response structure, whether GANR improves prediction under matched auxiliary-physics conditions, and whether complete GA-NAR improves activation-matched predictions and physical residuals. Benchmark definitions and protocols appear in Appendices~\ref{app:benchmarks} and~\ref{app:experiment-protocols}.
+\end{revision}
+
+\input{tables/nrgd_results.tex}
+\FloatBarrier
+
+\subsection{NRGD: independent response-geometry interface}
+\begin{revision}
+\paragraph{Response-oriented structure improves recovery.}
+Table~\ref{tab:nrgd-interface-fidelity} compares NRGD with raw-input, random-projector, intensity-only, and training-mean controls across five systems. Input-only NRGD achieves the lowest allocation and total-response MSE among input-only methods throughout. Its allocation MSE falls relative to raw inputs by $60.8\%$ on Synthetic, $26.3\%$ on IEEE-118, and $27.5\%$ on Allen--Cahn; even on Duffing the reduction is $7.1\%$. On IEEE-118, the random projector yields $0.880$ versus NRGD's $0.669$ ($\times10^{-3}$), linking the improvement to physical response directions rather than an arbitrary projection.
+
+\paragraph{Response strength and distribution carry distinct information.}
+Intensity describes response magnitude; allocation specifies its distribution across directions. On IEEE-118, the intensity-only control has total-response MSE $3.800$ ($\times10^{-3}$), near NRGD's $3.355$, but allocation MSE $14.914$ versus $0.669$. Similarly, Allen--Cahn allocation errors are $7.740$ versus $0.079$. Directional sketches reduce IEEE-118 allocation error further to $0.168$, while fraction-level NMSE varies more across systems. These contrasts favor the joint intensity and dominant/complement descriptors over a scalar or individually resolved directional fractions.
+
+\paragraph{Global directions and local redistribution.}
+Appendix~\ref{app:nrgd-additional} shows that the full-matrix response diagnostic reaches $90\%$ spectral mass at rank $5$ for IEEE-118 but rank $44$ for shallow-water; local response matrices also change across operating states (Appendix~\ref{app:nrgd-local-evidence}). Thus $P_R$ captures recurring orientation, while local intensity and allocation track state-dependent response and the complementary channel preserves contributions outside dominant directions. The differing spectral concentration explains why both global and local information enter GANR.
+\end{revision}
+
+\subsection{GANR: controlled response-aware representation}
+\begin{revision}
+Table~\ref{tab:ganr_factorial} compares response-aware GANR with fixed nonlinear representations on five systems, either without equation-derived linearization (No physics) or with the same linearization shared by all models (Shared physics). This factorial design reveals the contribution of nonlinear representation alongside local physical information; the Controlled benchmark is specified in Appendix~\ref{app:aux-synthetic}.
+\end{revision}
+\input{tables/ganr_factorial_results.tex}
+\begin{revision}
+\paragraph{Response-aware representation across physical systems.}
+GANR attains the lowest NRMSE on Controlled, Duffing, IEEE-118, and shallow-water in both conditions (Table~\ref{tab:ganr_factorial}). Without shared linearization, it improves on the strongest alternatives by $31.3\%$, $32.9\%$, $11.1\%$, and $37.5\%$, respectively. The competitors differ across systems---ResMLP on Controlled and SiLU on shallow-water---indicating that geometry conditioning improves several distinct nonlinear representations. Allen--Cahn instead favors ResMLP without linearization and SwiGLU when it is shared, reflecting different response demands across the systems.
+
+\paragraph{Interaction with equation-derived information.}
+On IEEE-118, shared linearization reduces GANR NRMSE from $6.59$ to $0.54$ ($\times10^{-3}$), compared with $1.16$ for the strongest competing SwiGLU. On Controlled, GANR records $5.60$ versus SwiGLU's $8.60$; on Duffing, the respective scores are $2.70$ and $2.72$. Shared physical information and response-adaptive computation therefore address complementary aspects of the surrogate map, with system-dependent contributions.
+
+\paragraph{Why operating-point conditioning matters.}
+Response-stratified errors in Appendix~\ref{app:ganr-response-stratified} vary across operating regimes: Allen--Cahn errors rise toward higher response groups, while IEEE-118 curves are flatter. Such heterogeneity links the physical response regime to predictive difficulty. GANR exploits this dependence by adjusting modulation strength and the dominant/complement channel mixture with the input, complementing the fixed activation family.
+\end{revision}
+
+\FloatBarrier
+\subsection{GA-NAR: end-to-end evaluation}
+\input{tables/main_results_table.tex}
+\begin{revision}
+\paragraph{System- and activation-dependent improvements.}
+GA-NAR lowers standardized MSE in all $18$ activation--system pairs and every paired seed (Table~\ref{tab:main_results}). IEEE-118 gains span $4.7\%$--$20.9\%$ (median $11.5\%$), including gated SwiGLU, supporting modulation across activation families. Kuramoto-64 shows $94.3\%$ and $80.1\%$ reductions for ReLU and SwiGLU, whose initial errors were especially large; the other four improve by $1.3\%$--$2.1\%$. For heat FEM, Softplus improves by $66.8\%$ while the remaining families improve by $1.7\%$--$3.2\%$. Medians of $2.1\%$ and $2.8\%$ distinguish typical gains from larger activation-specific effects.
+
+\paragraph{Prediction and physical consistency.}
+All six physical residuals decrease on IEEE-118 and Kuramoto-64. For example, IEEE-118 SwiGLU residual falls from $8.5458$ to $6.2811$ ($\times10^{-3}$). On heat FEM, GELU, SiLU, and Mish improve both metrics; Softplus combines a large MSE reduction with a residual increase from $0.0720$ to $0.1169$ ($\times10^{-3}$). Overall, $15/18$ residuals improve. Prediction accuracy and equation consistency are distinct outcomes.
+
+\paragraph{Contribution of geometry-conditioned allocation.}
+Appendix~\ref{app:controlled-ablation} compares Full GA-NAR with capacity-matched and generic-geometry controls. Full GA-NAR obtains larger paired MSE and residual improvements in $5/7$ and $6/7$ evaluated settings, respectively. These findings support structured modulation: dominant/complement channels organize response, local descriptors control its strength and composition, and depth weights distribute it across nonlinear blocks.
+\end{revision}
+\FloatBarrier
+
+\section{Conclusion}
+\begin{revision}
+GA-NAR integrates Nonlinear Response Geometry Decomposition (NRGD) and Geometry-Adaptive Nonlinear Representation (GANR) into a unified framework for physical surrogate learning. NRGD identifies a recurring dominant nonlinear-response subspace and state-dependent intensity/allocation from finite-scale Jacobian variation. GANR uses these descriptors to organize dominant/complement representations and layer-wise preactivation modulation, adapting nonlinear computation while preserving backbone activations.
+
+Independent studies establish the recoverability and predictive value of physical response information. Full GA-NAR reduces standardized MSE in all $18$ activation--system comparisons and improves physical residuals in most settings. These findings show that physical response geometry can guide how nonlinear computation is allocated, providing a backbone-compatible approach to more accurate surrogate modeling of heterogeneous physical systems.
+\end{revision}
+
+\clearpage
+\bibliography{ganar_refs}
+\bibliographystyle{iclr2027_conference}
+
+\section*{AI Use Statement}
+Generative AI tools assisted with literature search, mathematical and implementation checks, experimental-design feedback, and manuscript drafting and editing. Every AI-assisted statement, citation, derivation, protocol choice, and implementation detail was independently reviewed by the authors against the governing definitions, primary sources, and numerical results. Generative AI was not used as empirical evidence and was not used to fabricate, alter, or selectively report experimental observations. The authors take full responsibility for the final manuscript and supplementary materials.
+
+\appendix
+\appendixcontentsmodetrue
+\printappendixcontents
+
+\section{Notation, Preprocessing, and Implementation Details}
+\label{app:implementation}
+Symbols defined in the main paper retain exactly the same meaning throughout the appendix. In particular, the standardized input and output are denoted by $x$ and $y$, the physical parameter and state by $q$ and $z$, the local parameter-to-solution map by $G$, and the NRGD projector by $P_R$. \begin{revision}These notation conventions are used consistently in the residual, derivative, and geometry calculations below.\end{revision}
+
+\subsection{Standardization, residual scaling, and implicit JVPs}
+All physical parameters and states are standardized using statistics computed only from the supervised training split. Let $\mu_q\in\mathbb R^d$ and $\mu_z\in\mathbb R^m$ denote the training means of the physical parameter and state, respectively. Let $s_{q,i}>0$ and $s_{z,j}>0$ denote the retained coordinate-wise sample standard deviations, and let $D_q\in\mathbb R^{d\times d}$ and $D_z\in\mathbb R^{m\times m}$ be the corresponding diagonal scaling matrices. Constant coordinates are removed before training, so every retained scale is strictly positive. This convention fixes the metric in which prediction error and nonlinear-response geometry are measured and follows standard normalization practice in neural-operator implementations \citep{kovachki2023neuraloperator}. The complete coordinate transformation is
+\begin{gather}
+\mu_q=(\mu_{q,1},\ldots,\mu_{q,d}),\qquad \mu_z=(\mu_{z,1},\ldots,\mu_{z,m}), \label{eq:standardization}\\[2pt]
+D_q=\operatorname{diag}(s_{q,1},\ldots,s_{q,d}),\qquad D_z=\operatorname{diag}(s_{z,1},\ldots,s_{z,m}),\\[2pt]
+q=\mu_q+D_qx,\qquad z=\mu_z+D_zy.
+\end{gather}
+The same transformation is used for supervised data, physical residuals, derivative calculations, and geometry probes. As a result, every response magnitude reported by NRGD is relative to this fixed train-derived coordinate system; it is not interpreted as an intrinsic coordinate-free curvature.
+
+Residual scaling is introduced separately from input/output standardization. Let $F^\circ$ denote the governing residual after the physical variables have been expressed through standardized coordinates. Let $(y_{\rm ref},x_{\rm ref})$ be the nominal regular reference state, and let $A^\circ_{\rm ref}$ be the state Jacobian of $F^\circ$ at that reference point. For residual row $i$, let $e_i$ be the corresponding Euclidean basis vector, let $s_{F,i}$ be the row scale, and let $D_F$ be the diagonal matrix of all row scales. These objects define the scaled residual $\bar F$ used throughout numerical evaluation:
+\begin{gather}
+F^\circ(y,x)=\mathcal F(\mu_z+D_zy,\mu_q+D_qx),\qquad A^\circ_{\rm ref}=\frac{\partial F^\circ}{\partial y}(y_{\rm ref},x_{\rm ref}), \label{eq:scaledresidual}\\[2pt]
+s_{F,i}=\max\!\left\{\|e_i^\top A^\circ_{\rm ref}\|_2,10^{-12}\right\},\qquad D_F=\operatorname{diag}(s_{F,1},\ldots,s_{F,m}),\\[2pt]
+\bar F(y,x)=D_F^{-1}F^\circ(y,x).
+\end{gather}
+Left scaling changes numerical conditioning and the residual norm used for diagnostics, but it does not change the exact local solution derivative. Derivative-informed surrogate methods similarly rely on stable derivative actions rather than dense Jacobian materialization \citep{oleary2022dipnet}.
+
+For matrix-free differentiation, let $v\in\mathbb R^d$ be an arbitrary standardized input direction and let $u\in\mathbb R^m$ denote the corresponding directional derivative of the standardized solution map. The matrices $\bar F_x$ and $\bar F_y$ denote the parameter and state Jacobians of the scaled residual. The implicit Jacobian--vector product is obtained from one linear solve,
+\begin{equation}
+\bar F_y(y,x)u=-\bar F_x(y,x)v,\qquad u=J_G(x)v.
+\label{eq:jvp}
+\end{equation}
+This is the derivative evaluation used by NRGD. It matches the Jacobian-action viewpoint used in derivative-informed operator learning \citep{oleary2024dino}; dense solution Jacobians and Hessians are never assembled during geometry construction.
+
+\subsection{Spectral projection and rank selection in NRGD}
+NRGD converts the normalized directional-response moment into a positive-semidefinite trace-one operator before extracting the dominant response subspace. Let $\widehat\Gamma_G\in\mathbb R^{d\times d}$ denote the normalized empirical response moment from the main method. Let $I_d$ be the $d\times d$ identity. The finite-scale backprojected operator is denoted by $\widehat K_G$. Its eigendecomposition uses the orthogonal matrix $V$ and raw eigenvalue vector $\kappa\in\mathbb R^d$. Because finite-scale measurements need not yield a nonnegative spectrum, the raw eigenvalues are projected onto the probability simplex, a standard Euclidean projection problem \citep{duchi2008projection}. The projected vector is denoted by $\widetilde\lambda$, the symbol $\mathbf 1$ denotes the all-ones vector, and $\sigma$ denotes the permutation that sorts the projected entries in nonincreasing order. The resulting ordered eigenvalues and eigenvectors are $\lambda^\star$ and $V^\star$. The projected response operator $\widehat M_G$ and selected response rank $R$ are then defined by
+\begin{gather}
+\widehat K_G=\frac{(d+2)\widehat\Gamma_G-I_d}{2},\qquad \widehat K_G=V\operatorname{diag}(\kappa)V^\top, \label{eq:simplexprojection}\\[2pt]
+\widetilde\lambda=\arg\min_{\lambda\in\mathbb R^d}\|\lambda-\kappa\|_2^2,\qquad \lambda_k\ge0,\qquad \mathbf 1^\top\lambda=1,\\[2pt]
+\lambda_k^\star=\widetilde\lambda_{\sigma(k)},\qquad V^\star=[v_{\sigma(1)},\ldots,v_{\sigma(d)}],\\[2pt]
+\widehat M_G=V^\star\operatorname{diag}(\lambda^\star){V^\star}^\top,\\[2pt]
+R=\min\!\left\{r:\sum_{k=1}^{r}\lambda_k^\star\ge0.90\right\}.
+\end{gather}
+The simplex projection is used only to obtain a stable finite-scale positive-semidefinite operator for response-rank selection; it is not claimed to recover an exact Hessian. The cumulative 90\% rule therefore defines a reproducible empirical response rank rather than a population-optimal intrinsic dimension.
+
+The object passed to GANR is the dominant subspace projector, not a particular eigenbasis. The affine backprojection and eigenvalue-only simplex projection preserve the eigenvectors of $\widehat\Gamma_G$. Let $U$ be its orthogonal eigenvector matrix, let $\gamma$ denote the corresponding eigenvalues ordered from largest to smallest, and let $U_{1:R}\in\mathbb R^{d\times R}$ collect the leading $R$ eigenvectors. The projector is $P_R$. The constants $K_H$, $K_S$, $K_R$, and $K_\perp$ denote the fixed numbers of Hutchinson probes, global sphere directions, dominant-subspace directions, and complementary-subspace directions, respectively. Their definitions are
+\begin{gather}
+\widehat\Gamma_G=U\operatorname{diag}(\gamma)U^\top,\qquad \gamma_1\ge\ldots\ge\gamma_d, \label{eq:projector}\\[2pt]
+U_{1:R}\in\mathbb R^{d\times R},\qquad P_R=U_{1:R}U_{1:R}^\top,\qquad K_H=K_S=8,\quad K_R=K_\perp=4.
+\end{gather}
+The Frobenius-response estimator uses the Hutchinson construction \citep{hutchinson1990trace}. Because downstream computation depends on $P_R$ rather than on individual eigenvectors, any orthogonal rotation inside the retained eigenspace leaves the decomposition unchanged.
+
+\subsection{Backbone-compatible GANR adapter and target losses}
+\label{app:ganrarch}
+GANR uses one neural interface across all evaluated activation families. The frozen projector produces the dominant and complementary standardized inputs $x_R$ and $x_\perp$. Their encoders output branch representations $e_R(x)$ and $e_\perp(x)$ in an adapter space of width $d_A$. The number of residual blocks is $L$, and the shared controller width is $d_{\rm ctrl}$. The controller feature is denoted by $g_{\rm ctrl}(x)$. Its three heads produce the scalar intensity $\rho_\phi$, the two-component subspace allocation $\boldsymbol\pi_\phi$, and the $L$-component depth allocation $\boldsymbol\beta_\phi$. The matrices and biases with subscripts $\rho$, $\pi$, and $\beta$ are the trainable head parameters, while $T_\beta>0$ is the fixed depth-softmax temperature. Using $\Delta^k$ for the probability simplex with $k+1$ components, the controller is specified by
+\begin{gather}
+x_R=P_Rx,\qquad x_\perp=(I_d-P_R)x,\qquad d_A=64,\qquad L=4,\qquad d_{\rm ctrl}=32,\\[2pt]
+\rho_\phi(x)=\operatorname{sigmoid}(w_\rho^\top g_{\rm ctrl}(x)+b_\rho),\\[2pt]
+\boldsymbol\pi_\phi(x)=\operatorname{softmax}(W_\pi g_{\rm ctrl}(x)+b_\pi),\\[2pt]
+\boldsymbol\beta_\phi(x)=\operatorname{softmax}\!\left((W_\beta g_{\rm ctrl}(x)+b_\beta)/T_\beta\right),\\[2pt]
+\boldsymbol\pi_\phi(x)\in\Delta^1,\qquad \boldsymbol\beta_\phi(x)\in\Delta^{L-1}.
+\end{gather}
+The intensity and subspace-allocation heads are supervised by NRGD targets. The depth head is optimized only through prediction because the physical geometry does not define a privileged neural depth. RMS normalization is shared by the baseline and augmented backbones \citep{zhang2019rmsnorm}, while the residual pathway follows the standard residual-network construction \citep{he2016resnet}. For SwiGLU, the gate/value decomposition follows the gated feed-forward design \citep{shazeer2020glu}.
+
+Each layer maps the shared branch codes into its own nonlinear-preactivation coordinates. For layer $\ell$ and branch $b\in\{R,\perp\}$, let $p_\ell$ be the target preactivation width, $H_{\ell,b}\in\mathbb R^{p_\ell\times d_A}$ the fixed highway, and $U_{\ell,b}V_{\ell,b}^\top$ the trainable rank-$r_A$ residual projection. The vector $r_{\ell,b}(x)$ is the resulting branch representation in layer coordinates. The raw geometry direction $a_\ell^{\rm geo}(x)$ combines the two branches using the predicted subspace allocation. The function $\operatorname{RMS}(\cdot)$ denotes root-mean-square magnitude, with $w$ used as its generic vector argument. The symbol $\epsilon_A$ is a fixed positive numerical floor, and $u_\ell(x)$ is the baseline nonlinear preactivation. Finally, $\widetilde a_\phi^{(\ell)}$ is the scale-matched geometry modulation and $\alpha_\ell$ is the multiplicative adapter scale; the design uses a shared constant $\alpha_A$ across depth. These quantities are
+\begin{gather}
+r_{\ell,b}(x)=H_{\ell,b}e_b(x)+U_{\ell,b}V_{\ell,b}^\top e_b(x), \label{eq:app_lowrank}\\[2pt]
+U_{\ell,b}\in\mathbb R^{p_\ell\times r_A},\qquad V_{\ell,b}\in\mathbb R^{d_A\times r_A},\\[2pt]
+a_\ell^{\rm geo}(x)=\sqrt{\pi_{\phi,R}(x)}\,r_{\ell,R}(x)+\sqrt{\pi_{\phi,\perp}(x)}\,r_{\ell,\perp}(x),\\[2pt]
+\operatorname{RMS}(w)=\frac{\|w\|_2}{\sqrt{\dim(w)}},\qquad \epsilon_A=10^{-12},\qquad \alpha_\ell=\alpha_A\ \ (\ell=0,\ldots,L-1),\\[2pt]
+\widetilde a_\phi^{(\ell)}(x)=\rho_\phi(x)\sqrt{\beta_{\phi,\ell}(x)}\frac{a_\ell^{\rm geo}(x)}{\operatorname{RMS}(a_\ell^{\rm geo}(x))+\epsilon_A}\operatorname{RMS}(u_\ell(x)).
+\end{gather}
+The fixed highway ensures that every layer receives the shared geometry code even when the low-rank residual is small. The trainable residual factorization follows the same parameter-efficiency principle as low-rank adaptation \citep{hu2022lora}, while the overall compositional structure is closer to neural adapters \citep{houlsby2019adapter}. RMS matching keeps the geometry perturbation commensurate with the scale of the layer it modulates and avoids introducing a separate activation-specific amplitude convention.
+
+The adapter adds trainable capacity; the exact pairing and capacity context for the end-to-end comparison are stated in Appendix~\ref{app:variants}.
+
+The training objective combines prediction fidelity with the two NRGD-supervised control targets. Let $p$ and $q$ denote generic two-component probability vectors and let $H^2(p,q)$ be their squared Hellinger distance. Let $\mathcal D_{\rm train}$ be the supervised training set, $\mathcal D_\rho$ the geometry centers with resolved intensity targets, and $\mathcal D_\pi$ the geometry centers with resolved allocation targets. The model prediction is $\widehat G_{\theta,\phi}$, where $\theta$ denotes backbone parameters and $\phi$ adapter parameters. The losses $\mathcal L_{\rm pred}$, $\mathcal L_{\rm int}$, and $\mathcal L_{\rm alloc}$ denote prediction, intensity-supervision, and allocation-supervision losses, and $\lambda_\rho,\lambda_\pi\ge0$ are their fixed weights:
+\begin{gather}
+H^2(p,q)=\frac12\sum_{k=1}^{2}(\sqrt{p_k}-\sqrt{q_k})^2,\\[2pt]
+\mathcal L_{\rm pred}=\frac{1}{|\mathcal D_{\rm train}|}\sum_{x\in\mathcal D_{\rm train}}\frac1m\|\widehat G_{\theta,\phi}(x)-G(x)\|_2^2,\\[2pt]
+\mathcal L_{\rm int}=\frac{1}{|\mathcal D_\rho|}\sum_{x\in\mathcal D_\rho}(\rho_\phi(x)-\rho_G^\star(x))^2,\\[2pt]
+\mathcal L_{\rm alloc}=\frac{1}{|\mathcal D_\pi|}\sum_{x\in\mathcal D_\pi}H^2(\boldsymbol\pi_\phi(x),\boldsymbol\pi_G^\star(x)),\\[2pt]
+\mathcal L=\mathcal L_{\rm pred}+\lambda_\rho\mathcal L_{\rm int}+\lambda_\pi\mathcal L_{\rm alloc}.
+\end{gather}
+The candidate weights, learning rate, adapter scale, and depth-softmax temperature are selected only in the nested development protocol. Once selected, they are frozen before held-out test evaluation. If an NRGD target family is unresolved, the corresponding geometry-supervised experiment is reported unresolved rather than silently dropping that loss term.
+
+\input{ga_nrl_appendix_b.tex}
+
+\input{ga_nrl_appendix_c.tex}
+
+\section{Theoretical Analysis and Proofs}
+\label{app:theory}
+The analysis supports three specific design claims. Proposition~1 shows that finite value and first-derivative supervision does not identify second-order response geometry. Proposition~2 identifies the smooth-limit response as a positive-semidefinite Hessian--Gram form and derives the spherical moment used by NRGD. Proposition~3 bounds the GANR modulation scale and establishes exact recovery of the baseline when the modulation is zero. These results justify the proposed design ingredients; they are not an optimality theorem and do not imply that larger physical response provably requires larger neural nonlinear capacity. The remaining subsections provide supporting invariance details and an analytic oracle.
+
+\subsection{Proposition 1: finite-sample non-identifiability of nonlinear-response geometry}
+The first proposition formalizes why value fitting alone cannot identify the response geometry used by NRGD. Let $\{x_i\}_{i=1}^{N}\subset\mathbb R^d$ be any finite collection of distinct sample locations, let $f:\mathbb R^d\rightarrow\mathbb R^m$ be any smooth vector-valued map, let $e_a\in\mathbb R^m$ select one output coordinate, and let $c\ne0$ be a scalar perturbation amplitude. We construct a polynomial $b$ that vanishes together with its first derivative at every sample. For a fixed sample $x_i$, the auxiliary factor $c_i(x)$ contains all terms in the product except the factor associated with $x_i$. The perturbed map $\widetilde f$ is then
+\begin{gather}
+\{x_i\}_{i=1}^{N}\subset\mathbb R^d,\qquad f:\mathbb R^d\rightarrow\mathbb R^m,\qquad e_a\in\mathbb R^m,\qquad c\ne0, \label{eq:interpolantperturb}\\[2pt]
+b(x)=\prod_{i=1}^{N}\|x-x_i\|_2^2,\qquad \widetilde f(x)=f(x)+c\,e_ab(x),\\[2pt]
+c_i(x)=\prod_{j\ne i}\|x-x_j\|_2^2,\qquad b(x)=\|x-x_i\|_2^2c_i(x),\\[2pt]
+b(x_i)=0,\qquad \nabla b(x_i)=0,\qquad \nabla^2b(x_i)=2c_i(x_i)I_d\ne0.
+\end{gather}
+The original and perturbed maps therefore agree on all sampled values and first derivatives, yet their second-order behavior differs. Since the smooth-limit response operator depends on second derivatives, finite pointwise supervision cannot identify that operator without additional information.
+
+\subsection{Proposition 2: smooth-limit Hessian--Gram response identity}
+Let $G_a$ denote output component $a$ of the solution map, and let $H_a(x)$ denote the Hessian of that component with respect to the standardized input. For a unit input direction $n$, $D_n$ denotes the directional derivative. The directional derivative of the $a$th Jacobian row is obtained by applying $H_a$ to $n$. Summing the squared row norms over all $m$ outputs defines the positive-semidefinite matrix $T_G(x)$:
+\begin{gather}
+D_n\nabla G_a(x)^\top=(H_a(x)n)^\top,\qquad \|D_nJ_G(x)\|_F^2=\sum_{a=1}^{m}\|H_a(x)n\|_2^2,\\[2pt]
+\|D_nJ_G(x)\|_F^2=n^\top T_G(x)n,\qquad T_G(x)=\sum_{a=1}^{m}H_a(x)^\top H_a(x)\succeq0.
+\end{gather}
+Twice continuous differentiability guarantees that the centered finite-scale Jacobian difference converges to this directional derivative as the perturbation scale tends to zero. The Gram structure explains why the limiting response is nonnegative in every direction and why a spectral decomposition is meaningful.
+
+\subsection{Spherical moment identity}
+Let $S^{d-1}$ denote the unit sphere in $\mathbb R^d$, and let $n$ be uniformly distributed on that sphere. For coordinate indices $i,j,k,l$, let $\delta_{ij}$ denote the Kronecker delta. Let $T\in\mathbb R^{d\times d}$ be any symmetric matrix. The fourth-order spherical moment and its contraction with the quadratic form $n^\top Tn$ are
+\begin{gather}
+S^{d-1}=\{n\in\mathbb R^d:\|n\|_2=1\},\qquad \delta_{ij}=\mathbf 1[i=j],\\[2pt]
+\mathbb E[n_in_jn_kn_l]=\frac{\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}}{d(d+2)},\\[2pt]
+\mathbb E_n[(n^\top Tn)nn^\top]=\frac{\operatorname{tr}(T)I_d+2T}{d(d+2)}.
+\end{gather}
+Taking the trace and normalizing the response moment gives the backprojection used in NRGD whenever the mean response trace is positive. The identity also shows why an isotropic response contributes an identity component that should not be mistaken for directional anisotropy.
+
+\subsection{Trace decomposition and basis invariance of the dominant/complement allocation}
+Let $P_R$ be the rank-$R$ DRS projector from the main method. Let $n_R$ be uniformly distributed on the unit sphere inside $\operatorname{range}(P_R)$, and let $n_\perp$ be uniformly distributed on the unit sphere inside the complementary subspace $\operatorname{range}(I_d-P_R)$. The smooth-limit directional response is denoted by $r_G^0$. Using the response operator $T_G(x)$ defined above, the second moments and projected response traces are
+\begin{gather}
+\mathbb E[n_Rn_R^\top]=\frac{P_R}{R},\qquad \mathbb E[n_\perp n_\perp^\top]=\frac{I_d-P_R}{d-R},\\[2pt]
+r_G^0(x,n)=n^\top T_G(x)n,\qquad R\,\mathbb E[r_G^0(x,n_R)]=\operatorname{tr}(P_RT_G(x)),\\[2pt]
+(d-R)\,\mathbb E[r_G^0(x,n_\perp)]=\operatorname{tr}((I_d-P_R)T_G(x)),\\[2pt]
+\operatorname{tr}(T_G)=\operatorname{tr}(P_RT_G)+\operatorname{tr}((I_d-P_R)T_G).
+\end{gather}
+Only the projectors appear in these identities. Consequently, an orthogonal rotation of the basis within either subspace leaves the population allocation unchanged. The result remains relative to the standardized input metric fixed by the training data.
+
+\subsection{Proposition 3: scale control and exact baseline recovery of the layer-wise adapter}
+The GANR scale-matching rule controls the adapter magnitude relative to the baseline nonlinear preactivation. For a fixed layer $\ell$, let $a_\ell^{\rm geo}$ be the raw geometry direction, $u_\ell$ the baseline preactivation, $\rho_\phi$ the sample-dependent intensity, $\beta_{\phi,\ell}$ the depth weight, and $\epsilon_A$ the numerical floor defined above. The scale-matched modulation $\widetilde a_\phi^{(\ell)}$ therefore satisfies
+\begin{gather}
+\widetilde a_\phi^{(\ell)}=\rho_\phi\sqrt{\beta_{\phi,\ell}}\frac{a_\ell^{\rm geo}}{\operatorname{RMS}(a_\ell^{\rm geo})+\epsilon_A}\operatorname{RMS}(u_\ell), \label{eq:rmsbound}\\[2pt]
+\frac{\operatorname{RMS}(\widetilde a_\phi^{(\ell)})}{\operatorname{RMS}(u_\ell)}=\rho_\phi\sqrt{\beta_{\phi,\ell}}\frac{\operatorname{RMS}(a_\ell^{\rm geo})}{\operatorname{RMS}(a_\ell^{\rm geo})+\epsilon_A},\\[2pt]
+\frac{\operatorname{RMS}(\widetilde a_\phi^{(\ell)})}{\operatorname{RMS}(u_\ell)}\le\rho_\phi\sqrt{\beta_{\phi,\ell}},\\[2pt]
+\frac{\operatorname{RMS}(\alpha_\ell\widetilde a_\phi^{(\ell)})}{\operatorname{RMS}(u_\ell)}\le|\alpha_\ell|\rho_\phi\sqrt{\beta_{\phi,\ell}},\\[2pt]
+\sum_{\ell=0}^{L-1}\alpha_A^2\rho_\phi^2\beta_{\phi,\ell}=\alpha_A^2\rho_\phi^2.
+\end{gather}
+The last identity uses the shared layer scale and the simplex constraint on the depth allocation. These are scale-control statements for the explicit adapter path only. Exact baseline recovery follows when every adapter modulation is set to zero because the residual backbone and activation definition are otherwise unchanged.
+
+\subsection{Analytic quartic oracle}
+The analytical oracle isolates the stochastic and spectral parts of NRGD from numerical physical solvers. Let $d_Q$ denote the oracle input dimension, let $x_j$ be its independent coordinates, and let $a_j$ be deterministic anisotropy coefficients increasing linearly with coordinate index $j$. The scalar oracle map is $G_Q$. Its Jacobian row is denoted by $J_Q$, its finite-scale directional Jacobian variation by $\Delta_Q^h$, and its smooth-limit response operator by $T_Q$. The population-normalized response operator is $M_Q^{\rm pop}$, the 90\%-mass oracle rank is $R_{90}^{\rm oracle}$, and $N_Q$ is the number of analytical samples:
+\begin{gather}
+d_Q=16,\qquad N_Q=1024,\qquad R_{90}^{\rm oracle}=13,\\[2pt]
+x_j\sim\operatorname{Unif}[-\sqrt3,\sqrt3],\qquad a_j=1+\frac{j-1}{15},\\[2pt]
+G_Q(x)=\frac14\sum_{j=1}^{16}a_jx_j^4,\qquad [J_Q(x)]_j=a_jx_j^3,\\[2pt]
+[\Delta_Q^h(x,n)]_j=a_j\left(3x_j^2n_j+h^2n_j^3\right),\\[2pt]
+T_Q(x)=\operatorname{diag}(9a_1^2x_1^4,\ldots,9a_{16}^2x_{16}^4),\\[2pt]
+M_Q^{\rm pop}=\frac{\operatorname{diag}(a_1^2,\ldots,a_{16}^2)}{\sum_{j=1}^{16}a_j^2}.
+\end{gather}
+Because all quantities are available in closed form, Q0 can independently validate the Hutchinson estimator, spherical backprojection, simplex projection, and rank-selection logic. No neural model is trained on this oracle.
+
+\section{Benchmark Definitions}
+\label{app:benchmarks}
+\input{tables/appendix_repro_tables_benchmarks.tex}
+
+
+\subsection{Analytical and auxiliary synthetic benchmarks}
+\label{app:aux-synthetic}
+\paragraph{Q0: anisotropic quartic analytical oracle.}
+Q0 is the closed-form quartic construction defined above. Its role is methodological rather than predictive: the exact response operator and response rank are known, so failures can be attributed to stochastic estimation or spectral processing rather than to a nonlinear physical solve.
+
+\paragraph{Synthetic ($50\!\rightarrow\!50$).}
+The independent NRGD study uses the 50-dimensional implicit benchmark defined in Appendix~\ref{app:nrgd-benchmark-specs}. It differs from Q0 in purpose: Q0 provides a closed-form analytical oracle, whereas the $50\!\rightarrow\!50$ system tests descriptor recovery and geometry resolution for a moderately high-dimensional solver-defined map.
+
+\paragraph{Controlled implicit nonlinear system.}
+The GANR factorial study uses an eight-dimensional synthetic implicit system with parameter $q\in\mathbb R^8$ and state $z\in\mathbb R^8$. Its parameter-to-solution map $G_{\rm C}:q\mapsto z$ is defined by the unique solution of
+\begin{equation}
+F_{\rm C}(z,q)=Az+\alpha\tanh\!\bigl(\ell(Bz+Cq)\bigr)+Dq+\beta E\bigl[(Pq)\odot(Qq)\bigr]=0,
+\label{eq:controlled-system}
+\end{equation}
+where $A,B,C,D,E,P,Q\in\mathbb R^{8\times8}$ are fixed matrices, $\odot$ denotes element-wise multiplication, and $\alpha=0.4$, $\ell=2.0$, and $\beta=0.5$. We use
+\begin{equation}
+A=\operatorname{diag}(1,5^{1/7},\ldots,5),\qquad B=AN,\qquad N=U\operatorname{diag}(1,0.8,0.6,0.4)V^\top,
+\end{equation}
+with $U,V\in\mathbb R^{8\times4}$ having orthonormal columns. Hence $\alpha\ell\|A^{-1}B\|_2=0.8<1$, giving a contractive fixed-point construction and a well-defined local solution branch. With $F_{{\rm C},z}$ and $F_{{\rm C},q}$ denoting the state and parameter Jacobians of~\eqref{eq:controlled-system}, the response Jacobian follows from the implicit-function relation
+\begin{equation}
+J_{G_{\rm C}}(q)=-F_{{\rm C},z}^{-1}F_{{\rm C},q}.
+\end{equation}
+Training parameters are sampled from $\operatorname{Unif}([-0.99,0.99]^8)$, validation and test parameters from $\operatorname{Unif}([-0.85,0.85]^8)$, and states are obtained by damped Newton iteration.
+
+\paragraph{P1: IEEE-118 AC power flow.}
+The power-system benchmark uses the standard IEEE-118 test case from MATPOWER together with its steady-state AC power-flow formulation \citep{zimmerman2011matpower}. Let $s_{\rm load}$ be a global load scale and let $\epsilon_i$ be an independent bus-specific perturbation for load bus $i$. Their product defines the sampled load multiplier $\ell_i$. The physical state $z$ concatenates all non-slack voltage angles $\theta_{\rm non\text{-}slack}$ and PQ-bus voltage magnitudes $V_{\rm PQ}$:
+\begin{gather}
+s_{\rm load}\sim\operatorname{Unif}[0.85,1.15],\qquad \epsilon_i\sim\operatorname{Unif}[-0.05,0.05],\\[2pt]
+\ell_i=s_{\rm load}(1+\epsilon_i),\qquad z=[\theta_{\rm non\text{-}slack},V_{\rm PQ}].
+\end{gather}
+The parameter vector consists of the load multipliers at buses with nonzero nominal demand. The slack bus fixes the reference angle, PV buses retain prescribed voltage magnitude, and PQ buses retain prescribed active and reactive demand under the standard AC power-flow convention \citep{zimmerman2011matpower}. Topology, bus types, and transformer taps are fixed, while reactive-limit switching is disabled so that residual ordering and state dimension remain constant over the selected solution branch. Labels and geometry endpoints are obtained by deterministic continuation from the reference operating point.
+
+\paragraph{P2: Kuramoto-64.}
+The synchronization benchmark uses the finite Kuramoto phase-oscillator model \citep{kuramoto1984chemical} on one fixed Watts--Strogatz graph \citep{watts1998smallworld}. Let $N_{\rm osc}$ be the oscillator count, $k_{\rm WS}$ the initial ring-lattice degree, $p_{\rm rew}$ the graph rewiring probability, and $K_{\rm kur}$ the coupling constant. The phase of node 64 is fixed to zero to remove the global phase gauge. For each remaining oscillator, $\theta_i$ is a sampled phase and $\omega_i$ the implied natural frequency. The adjacency matrix is denoted by $A$. The standardized learning problem uses the first 63 frequencies as physical parameters and the first 63 phases as physical states:
+\begin{gather}
+N_{\rm osc}=64,\qquad k_{\rm WS}=6,\qquad p_{\rm rew}=0.2,\qquad K_{\rm kur}=1,\\[2pt]
+\theta_{64}=0,\qquad \theta_i\sim\operatorname{Unif}[-0.30,0.30],\qquad i=1,\ldots,63,\\[2pt]
+\omega_i=K_{\rm kur}\sum_{j=1}^{64}A_{ij}\sin(\theta_i-\theta_j),\qquad \omega_{64}=-\sum_{i=1}^{63}\omega_i,\\[2pt]
+q=(\omega_1,\ldots,\omega_{63}),\qquad z=(\theta_1,\ldots,\theta_{63}),\qquad d=m=63.
+\end{gather}
+Sampling phases first and evaluating the equilibrium equations yields consistent natural frequencies by construction. This inverse equilibrium viewpoint is standard for finite Kuramoto systems and avoids accepting arbitrary non-equilibrium labels \citep{strogatz2000kuramoto}.
+
+\paragraph{P3: nonlinear heat conduction.}
+The PDE benchmark is posed on the unit-square domain $\Omega$. The temperature field is denoted by $T$, and homogeneous Dirichlet data are imposed on the boundary. First-order finite elements discretize the interior into $N_{\rm int}=529$ degrees of freedom, following the standard finite-element construction for elliptic problems \citep{brenner2008fem}. The parameter vector contains 16 coefficients $q_{ab}$ indexed by $a,b\in\{1,2,3,4\}$, and $\xi=(\xi_1,\xi_2)$ denotes the spatial coordinate. These coefficients define the source field $f(\xi;q)$. \begin{revision}Let $\mathbf j_T$ denote the temperature-dependent conductive flux. The nonlinear heat equation and its steady-state balance are specified by\end{revision}
+\begin{gather}
+\Omega=[0,1]^2,\qquad T|_{\partial\Omega}=0,\qquad N_{\rm int}=23^2=529,\\[2pt]
+q=(q_{ab})_{a,b=1}^{4},\qquad q_{ab}\sim\operatorname{Unif}[-1,1],\qquad \xi=(\xi_1,\xi_2)\in\Omega,\\[2pt]
+f(\xi;q)=10\left[1+0.05\sum_{a=1}^{4}\sum_{b=1}^{4}q_{ab}\sin(a\pi\xi_1)\sin(b\pi\xi_2)\right],\\[2pt]
+\mathbf j_T=(1+T^2)\nabla T,\\[2pt]
+-\nabla\!\cdot\!\mathbf j_T+0.1T^3=f(\xi;q).
+\end{gather}
+All claims concern this fixed finite-dimensional discretization. The experiment is not a mesh-convergence study and therefore makes no claim about discretization-independent continuum accuracy.
+\paragraph{Auxiliary module-level systems.}
+The independent NRGD and GANR studies additionally use the Synthetic and Controlled systems defined in Appendix~\ref{app:aux-synthetic}, together with Duffing, Allen--Cahn, and shallow-water. These experiments serve module-level geometry and representation diagnostics rather than the primary end-to-end physical claims. Appendix~\ref{app:nrgd-additional} specifies the NRGD dimensions, geometry budgets, and input settings, while Appendix~\ref{app:ganr-interface} specifies the GANR data splits, probe sets, and matched model interfaces. The primary end-to-end claims of the paper are restricted to P1--P3 above.
+
+\section{Experiment-specific Protocols}
+\label{app:experiment-protocols}
+\subsection{NRGD interface-fidelity protocol}
+The independent NRGD experiment uses five implicit systems: Synthetic, IEEE-118, Duffing, Allen--Cahn, and shallow-water. An input-only descriptor predictor is evaluated on a held-out split with three seeds. Its input setting is compared with raw-input, random-projector, intensity-only, and training-mean controls. A directional-response sketch with additional information is included only as an interface diagnostic and is not treated as an inference-time baseline. The endpoints are complete allocation MSE, total-response MSE, and fraction NMSE; lower values are better for all three, with the two MSE columns scaled by $10^{-3}$ in Table~\ref{tab:nrgd-interface-fidelity}. The target is an NRGD system-side descriptor derived from finite-scale response geometry, not the final physical state prediction.
+\input{tables/appendix_repro_tables_hyperparams.tex}
+
+
+\subsection{GANR factorial response-representation protocol}
+The independent GANR factorial uses Controlled, Duffing, IEEE-118, Allen--Cahn, and shallow-water with seeds $\{11,29,47\}$. The compared models are ReLU, GELU, SiLU, SwiGLU, ResMLP, Fourier, and the auxiliary response-aware GANR formulation. Each model is evaluated under two auxiliary conditions: No physics, in which the equation-derived linearization is absent, and Shared physics, in which the same fixed linearization is supplied to every model. The primary endpoint is standardized NRMSE, reported in Table~\ref{tab:ganr_factorial}; lower is better. For each model the upper table row is the no-physics condition and the lower row is the shared-physics condition. The comparison is interpreted within condition, so differences caused by the auxiliary physics factor are not conflated with the effect of response-aware nonlinear computation. Appendix~\ref{app:ganr-interface} gives the data splits, probe sets, response-stratified diagnostics, and strict plug-in experiment. As stated there, this auxiliary GANR formulation tests the representation premise and is not identical to the final dual-subspace, layer-wise adapter used by GA-NAR.
+
+\subsection{GA-NAR end-to-end protocol}
+The end-to-end experiment uses P1 IEEE-118 AC power flow, P2 Kuramoto-64, and P3 nonlinear heat FEM. Six activation families are paired with activation-matched baselines over three seeds, giving $6\times3\times2\times3=108$ model trainings. Each pair shares the system split, seed, minibatch order, and 400-epoch budget. Architecture and capacity differences are stated once in Appendix~\ref{app:variants}. The reported three-seed means and standard deviations are descriptive; primary endpoints are standardized test MSE and independently reevaluated physical-equation residuals (Table~\ref{tab:main_results}).
+
+\section{Backbone Pairing and Capacity Context}
+\label{app:variants}
+The primary end-to-end comparison is organized as matched activation--system pairs. Six activation families are evaluated on three physical systems with three seeds per cell, yielding $108$ trainings. Within each pair, the data split, seed, minibatch ordering, and epoch budget are identical. Residual pathways follow the standard residual-network construction \citep{he2016resnet}; GELU, SiLU/Swish, Mish, and SwiGLU follow their standard definitions \citep{hendrycks2016gelu,ramachandran2018swish,misra2020mish,shazeer2020glu}.
+
+Each activation-matched baseline contains four blocks with hidden width 128 and feed-forward width 256. The GA-NAR-augmented backbone contains four geometry-modulated blocks with hidden width 192, feed-forward width 384, geometry rank 96, and the normalized low-rank modulation path defined above. In the paired evaluation, the GANR-modulated backbone serves as a trainable residual-correction branch whose output is added to a fixed activation-matched baseline predictor. The correction is initialized by ridge regression on training residuals, with its regularization coefficient selected using validation data only.
+
+Because the augmented backbone has additional trainable capacity, Table~\ref{tab:main_results} is interpreted as an end-to-end comparison of the complete GA-NAR method rather than as parameter-matched architectural superiority. Appendix~\ref{app:nrgd-additional} isolates the validity of the system-side response geometry, and Appendix~\ref{app:ganr-interface} tests response-aware nonlinear representation under shared interfaces; neither is treated as a parameter-matched ablation of the complete end-to-end method. With three seeds per cell, means, standard deviations, and paired seed-level wins are descriptive rather than formal significance tests, and transfer claims are limited to the tested activation families and system classes.
+
+\begin{revision}
+\input{ganr_activation_appendix/ganr_activation_appendix.tex}
+\end{revision}
+
+\section{Controlled Attribution of GA-NAR Gains}
+\label{app:controlled-ablation}
+The primary end-to-end table compares the complete GA-NAR augmentation with a smaller activation-matched baseline, so it cannot by itself distinguish gains from extra correction capacity, access to NRGD information, and the structured GANR mechanism. We therefore run a dedicated four-way controlled ablation on seven representative system--activation settings using the same three seeds $\{0,1,2\}$ and the same 400-epoch training budget. The four methods are: (i) the Original Baseline; (ii) Capacity Control, which adds the same correction-branch budget as GA-NAR but uses only $x$; (iii) Generic Geometry Control, which uses the same correction capacity and the same fixed NRGD information through
+\begin{equation}
+c(x)=[x,\,P_Rx,\,(I-P_R)x,\,\rho_G^\star(x),\,\boldsymbol\pi_G^\star(x)]
+\end{equation}
+inside a generic residual correction network, without layer-wise modulation, depth allocation, or scale matching; and (iv) Full GA-NAR, which uses the structured dual-subspace and layer-wise geometry modulation. Thus the comparison separates extra capacity, access to geometry information, and the GA-NAR-specific realization mechanism. All physical residuals are recomputed independently from the governing equations and are not training losses.
+
+For a metric $E$ and seed $i$, paired improvement relative to the Original Baseline is
+\begin{equation}
+\Delta_i(E)=\frac{E_{\rm base,i}-E_{\rm method,i}}{E_{\rm base,i}}.
+\label{eq:controlled-paired-improvement}
+\end{equation}
+Tables~\ref{tab:controlled-ablation-mse} and~\ref{tab:controlled-ablation-residual} report the mean $\pm$ sample SD over seeds; the second line in each non-baseline cell is the paired improvement $100\,\operatorname{mean}(\Delta_i)\pm100\,\operatorname{SD}(\Delta_i)$.
+
+\input{tables/controlled_ablation_mse.tex}
+\input{tables/controlled_ablation_residual.tex}
+
+The controls show that extra capacity is a genuine contributor: Capacity Control improves both MSE and physical residual over the Original Baseline in all seven settings. Generic access to the same NRGD information also improves the baseline in all seven settings. Crucially, however, neither factor reproduces the full pattern of the structured method. Full GA-NAR gives larger paired MSE improvements than Capacity Control in five of seven settings and than Generic Geometry Control in six of seven; the same counts hold for physical-residual improvement. The distinction is especially clear for nonlinear heat FEM with Softplus, where Full GA-NAR reaches $89.67\%$ paired MSE improvement and $67.55\%$ paired residual improvement, compared with approximately $56.4\%$ and $35.4\%$ for the two matched controls.
+
+\begin{revision}The controlled comparisons indicate that structured dual-subspace, layer-wise modulation provides additional predictive and physical-consistency gains beyond correction capacity and access to NRGD descriptors in most evaluated settings. The magnitude of this contribution depends on the physical system and activation family.\end{revision}
+
+\begin{revision}
+\input{appendix_lrkz_physical_origin_controls.tex}
+\end{revision}
+
+\begin{revision}
+\input{appendix_lrkz_local_physical_guidance.tex}
+\end{revision}
+
+\begin{revision}
+\input{appendix_lrkz_matched_descriptor_supervision.tex}
+\end{revision}
+
+\section{Reported Metrics and State-Dependence Diagnostics}
+\label{app:metrics}
+Prediction and physical consistency are evaluated on the independent supervised test set $\mathcal D_{\rm test}$. Let $m$ be the standardized output dimension and let $\widehat G$ denote the evaluated predictor, whether baseline or GA-NAR. The standardized mean-squared error averages coordinate-wise prediction error, while the sample-wise physical residual $R_{\rm phys}(x)$ uses the scaled governing residual $\bar F$ defined in Appendix~\ref{app:implementation}. Its test-set average is $\overline R_{\rm phys}$:
+\begin{gather}
+\operatorname{MSE}_{\rm std}=\frac1{|\mathcal D_{\rm test}|}\sum_{x\in\mathcal D_{\rm test}}\frac1m\|\widehat G(x)-G(x)\|_2^2, \label{eq:physicalresidual}\\[2pt]
+R_{\rm phys}(x)=\frac{\|\bar F(\widehat G(x),x)\|_2}{\sqrt m},\\[2pt]
+\overline R_{\rm phys}=\frac1{|\mathcal D_{\rm test}|}\sum_{x\in\mathcal D_{\rm test}}R_{\rm phys}(x).
+\end{gather}
+A non-finite prediction is recorded as a numerical failure and receives infinite sample-level error. The residual is a consistency diagnostic rather than a certificate of global branch membership or satisfaction of inequality constraints. Metrics specific to the independent NRGD and GANR studies are defined in their experiment protocols and table captions.
+
+\paragraph{State-dependence diagnostics.}
+The independent A/B geometry split tests whether local NRGD descriptors vary across operating states beyond stochastic-probe disagreement. For intensity, let $\rho_G^{\star,A}$ and $\rho_G^{\star,B}$ be the two split estimates and let $m_\rho$ be their mean. The quantity $\sigma_{\rho,{\rm diff}}^2$ measures split disagreement, while $\sigma_{\rho,{\rm sig}}^2$ estimates between-state signal after subtracting half of that disagreement variance; $S_\rho$ is their signal-to-disagreement ratio. For allocation, let $p_G^A=\pi_R^{\star,A}$ and $p_G^B=\pi_R^{\star,B}$ be the dominant-share estimates, with analogous quantities $m_\pi$, $\sigma_{\pi,{\rm diff}}^2$, $\sigma_{\pi,{\rm sig}}^2$, and $S_\pi$. Let $\epsilon_{64}$ denote FP64 machine epsilon. We use
+\begin{gather}
+m_\rho(x)=\frac{\rho_G^{\star,A}(x)+\rho_G^{\star,B}(x)}{2},\qquad
+\sigma_{\rho,{\rm diff}}^2=\frac12\mathbb E_x[(\rho_G^{\star,A}-\rho_G^{\star,B})^2],\\[2pt]
+\sigma_{\rho,{\rm sig}}^2=\max\!\left\{\operatorname{Var}_x(m_\rho)-\frac{\sigma_{\rho,{\rm diff}}^2}{2},0\right\},\qquad
+S_\rho=\frac{\sigma_{\rho,{\rm sig}}}{\sqrt{\sigma_{\rho,{\rm diff}}^2/2}+100\epsilon_{64}},\\[2pt]
+m_\pi(x)=\frac{p_G^A(x)+p_G^B(x)}{2},\qquad
+\sigma_{\pi,{\rm diff}}^2=\frac12\mathbb E_x[(p_G^A-p_G^B)^2],\\[2pt]
+\sigma_{\pi,{\rm sig}}^2=\max\!\left\{\operatorname{Var}_x(m_\pi)-\frac{\sigma_{\pi,{\rm diff}}^2}{2},0\right\},\qquad
+S_\pi=\frac{\sigma_{\pi,{\rm sig}}}{\sqrt{\sigma_{\pi,{\rm diff}}^2/2}+100\epsilon_{64}}.
+\end{gather}
+The geometry-resolution gate in Appendix~\ref{app:protocol} requires these state-dependence statistics to exceed their prespecified thresholds.
+
+\section{Prespecified Experimental Protocol}
+\label{app:protocol}
+
+\paragraph{Regularity, admissibility, and continuation.}
+All physical systems are solved in FP64 with damped Newton iterations and Armijo backtracking. Armijo's sufficient-decrease rule is used only as a numerical globalization mechanism \citep{armijo1966minimization}. Let $c_1$ be the Armijo constant, $\beta_{\rm ls}$ the multiplicative line-search contraction factor, $N_{\rm ls}^{\max}$ the maximum number of line-search reductions, and $N_{\rm Newton}^{\max}$ the maximum number of Newton updates. Let $\|\bar F\|_{\rm tol}$ denote the scaled-residual tolerance, let $\operatorname{rcond}_1(\bar F_y)$ denote the reciprocal 1-norm condition estimate of the state Jacobian, and let $N_{\rm cont}$ be the number of continuation substeps used for a finite-scale endpoint. Their fixed values are
+\begin{gather}
+c_1=10^{-4},\qquad \beta_{\rm ls}=0.5,\qquad N_{\rm ls}^{\max}=12,\qquad N_{\rm Newton}^{\max}=20,\\[2pt]
+\|\bar F\|_{\rm tol}=10^{-12},\qquad \operatorname{rcond}_1(\bar F_y)\ge10^{-8},\qquad N_{\rm cont}=4.
+\end{gather}
+Geometry centers are never clipped or reflected at parameter boundaries. A center--direction--scale tuple is valid only when every continuation state is finite, admissible, regular, inside the prescribed parameter domain, and connected to the center through the specified continuation path. The same rule is used in derivative certification and geometry construction.
+
+\paragraph{Derivative certification.}
+Every benchmark is certified at three frozen states before NRGD is executed. Let $\operatorname{Rel}(a,b)$ denote the symmetric relative discrepancy between two vectors. For residual derivatives, $v_y\in\mathbb R^m$ and $v_x\in\mathbb R^d$ are frozen output- and input-direction probes. Their analytic actions are $a_y$ and $a_x$, while $d_y^{(\delta)}$ and $d_x^{(\delta)}$ are centered finite-difference references at step size $\delta$. The residual finite-difference grid is denoted by $\delta_{\rm residual}$. The definitions and acceptance conditions are
+\begin{gather}
+\operatorname{Rel}(a,b)=\frac{\|a-b\|_2}{\|a\|_2+\|b\|_2+10^{-12}},\\[2pt]
+a_y=\bar F_y(y,x)v_y,\qquad d_y^{(\delta)}=\frac{\bar F(y+\delta v_y,x)-\bar F(y-\delta v_y,x)}{2\delta},\\[2pt]
+a_x=\bar F_x(y,x)v_x,\qquad d_x^{(\delta)}=\frac{\bar F(y,x+\delta v_x)-\bar F(y,x-\delta v_x)}{2\delta},\\[2pt]
+\delta_{\rm residual}\in\{10^{-4},10^{-5},10^{-6}\},\\[2pt]
+\min_\delta\operatorname{Rel}(a_y,d_y^{(\delta)})\le10^{-6},\qquad \min_\delta\operatorname{Rel}(a_x,d_x^{(\delta)})\le10^{-6}.
+\end{gather}
+The solution-map JVP is certified separately. Let $j_{\rm IFT}$ denote the implicit JVP and $j_{\rm solve}^{(\delta)}$ the centered finite-difference reference obtained from two physical solutions. The solution-level step grid is $\delta_{\rm solution}$:
+\begin{gather}
+j_{\rm IFT}=J_G(x)v_x,\qquad j_{\rm solve}^{(\delta)}=\frac{G(x+\delta v_x)-G(x-\delta v_x)}{2\delta},\\[2pt]
+\delta_{\rm solution}\in\{10^{-3},10^{-4},10^{-5}\},\\[2pt]
+\min_\delta\operatorname{Rel}(j_{\rm IFT},j_{\rm solve}^{(\delta)})\le10^{-5}.
+\end{gather}
+At least one adjacent pair of step sizes must additionally satisfy the stability tolerance of $10^{-4}$. Every finite-difference endpoint must satisfy the same admissibility checks as a geometry probe. Failed certification marks downstream geometry unresolved rather than activating an alternative derivative path. The residual-step grid and its two acceptance inequalities are stated separately for clarity.
+
+\paragraph{Finite-scale selection.}
+The candidate finite-scale set is denoted by $\mathcal H$. The training-only geometry set is divided into disjoint halves indexed by $c\in\{A,B\}$. For adjacent candidate indices $i$ and $i+1$, $\mathcal D_{i,i+1}^{c}$ is the subset of centers valid at both scales, and $f_{i,i+1}^{c}$ is its coverage fraction relative to the geometry half $\mathcal D_{\rm geo}^{c}$. The empirical response moment at scale $h$ is $\widehat S_{c,i}^{h}$. For center $x$, $s_{x,1}$ denotes its first frozen unit-sphere response direction, and $v_\ell$ denotes Hutchinson probe $\ell$. The quantity $\widehat J_{{\rm rms},c,i}^2$ measures the mean squared Jacobian-action magnitude on the same centers, and $\eta_{{\rm NL},c,i}^{h}$ is the dimensionless nonlinear-response ratio. The candidate scales, geometry-set sizes, coverage requirement, and response-signal requirement are
+\begin{gather}
+\mathcal H=\{0.02,0.01,0.005,0.0025\},\qquad N_{\rm geo}^{\rm P1}=1024,\quad N_{\rm geo}^{\rm P2}=N_{\rm geo}^{\rm P3}=512,\\[2pt]
+f_{i,i+1}^{c}=\frac{|\mathcal D_{i,i+1}^{c}|}{|\mathcal D_{\rm geo}^{c}|}\ge0.95,\qquad c\in\{A,B\},\\[2pt]
+\widehat S_{c,i}^{h}=\frac{1}{|\mathcal D_{i,i+1}^{c}|}\sum_{x\in\mathcal D_{i,i+1}^{c}}\widehat r_G^{h}(x,s_{x,1})s_{x,1}s_{x,1}^\top,\\[2pt]
+\widehat J_{{\rm rms},c,i}^2=\frac{1}{|\mathcal D_{i,i+1}^{c}|}\sum_{x\in\mathcal D_{i,i+1}^{c}}\frac{1}{K_H}\sum_{\ell=1}^{K_H}\|J_G(x)v_\ell\|_2^2,\\[2pt]
+\eta_{{\rm NL},c,i}^{h}=\frac{\operatorname{tr}(\widehat S_{c,i}^{h})}{\widehat J_{{\rm rms},c,i}^2+\epsilon_{64}}\ge10^{-8}.
+\end{gather}
+The two NRGD target families may use different selected scales because they test different aspects of finite-scale stability. For intensity, let $a_{c,i}^{h}$ be the total response magnitude and let $E_{{\rm scale,int},c}^{i,i+1}$ be its adjacent-scale relative discrepancy. For allocation, $\Gamma_{c,i}^{h}$ is the trace-normalized response moment, $C_{c,i}^{h}$ its anisotropic component after subtracting the isotropic identity term, and $E_{{\rm scale,alloc},c}^{i,i+1}$ the adjacent-scale shape discrepancy. The selection quantities are
+\begin{gather}
+a_{c,i}^{h}=\operatorname{tr}(\widehat S_{c,i}^{h}),\qquad \Gamma_{c,i}^{h}=\frac{\widehat S_{c,i}^{h}}{\operatorname{tr}(\widehat S_{c,i}^{h})},\qquad C_{c,i}^{h}=\Gamma_{c,i}^{h}-\frac{I_d}{d},\\[2pt]
+E_{{\rm scale,int},c}^{i,i+1}=\frac{2|a_{c,i}^{h_i}-a_{c,i}^{h_{i+1}}|}{a_{c,i}^{h_i}+a_{c,i}^{h_{i+1}}},\\[2pt]
+\|C_{c,i}^{h_i}\|_F+\|C_{c,i}^{h_{i+1}}\|_F>100\epsilon_{64},\\[2pt]
+E_{{\rm scale,alloc},c}^{i,i+1}=\frac{2\|C_{c,i}^{h_i}-C_{c,i}^{h_{i+1}}\|_F}{\|C_{c,i}^{h_i}\|_F+\|C_{c,i}^{h_{i+1}}\|_F},\\[2pt]
+E_{{\rm scale,int},c}^{i,i+1}\le0.25,\qquad E_{{\rm scale,alloc},c}^{i,i+1}\le0.25.
+\end{gather}
+Split A selects the first admissible adjacent-scale pair from large to small, and split B must independently confirm that pair. The larger scale in the first confirmed pair is selected for the corresponding target family. No scale is reselected after neural results are observed. \begin{revision}The $90\%$-mass rank remains the conservative resolution reference for this protocol. The distinct $80\%$-mass rule used by the additional evaluation is fixed from training geometry before its own held-out test and is specified in Appendix~\ref{app:lrkz-additional-evaluation}.\end{revision}
+
+\paragraph{Geometry-resolution gate.}
+The Geometry Resolution Gate separates numerical prerequisites from substantive repeatability and state-dependence requirements. For the global subspace, $E_{\rm proj}$ is the relative discrepancy introduced by projecting $\widehat K_G$ to $\widehat M_G$; $g_R$ is the normalized eigengap at the selected rank; $Q_{\rm sub}$ is the overlap between the independent A/B projectors $P_R^A$ and $P_R^B$; $E_{\rm sym}$, $E_{\rm idem}$, and $E_{\rm tr}$ are symmetry, idempotence, and trace-consistency diagnostics; and $f_{\rm moment}$ is the valid-center fraction used by the response moment. The global gate is
+\begin{gather}
+E_{\rm proj}=\frac{\|\widehat M_G-\widehat K_G\|_F}{\|\widehat K_G\|_F+100\epsilon_{64}}\le0.25,\\[2pt]
+1\le R<d,\qquad g_R=\frac{\gamma_R-\gamma_{R+1}}{\gamma_1+100\epsilon_{64}}\ge10^{-8},\\[2pt]
+Q_{\rm sub}=\frac1R\operatorname{tr}(P_R^AP_R^B)\ge0.90,\\[2pt]
+E_{\rm sym},E_{\rm idem},E_{\rm tr}\le10^{-10},\qquad f_{\rm moment}\ge0.95.
+\end{gather}
+Local intensity is evaluated only after the global prerequisites pass. Let $\mathcal D_\rho$ be the centers with valid intensity targets, $f_\rho$ their coverage fraction, and $Q_{\rm int}$ the mean A/B agreement of the bounded intensity target. The state-dependence statistic $S_\rho$ was defined above. The local intensity gate is
+\begin{gather}
+f_\rho=\frac{|\mathcal D_\rho|}{N_{\rm geo}},\qquad Q_{\rm int}=1-\mathbb E_{x\in\mathcal D_\rho}|\rho_G^{\star,A}(x)-\rho_G^{\star,B}(x)|,\\[2pt]
+f_\rho\ge0.95,\qquad Q_{\rm int}\ge0.90,\qquad S_\rho\ge2.
+\end{gather}
+For allocation, let $\epsilon_{\rm alloc}$ be the minimum accepted total subspace-response level, let $\mathcal D_\pi$ be the valid allocation-target set, and let $\mathcal D_\pi^{AB}$ be the subset valid in both A/B constructions. Their coverage fractions are $f_{\rm alloc}$ and $f_{\rm alloc}^{AB}$. The A/B allocation agreement is $Q_{\rm alloc}$, and $S_\pi$ is the state-dependence statistic defined above. The minimum signal ratios for intensity and allocation are denoted by $\eta_\rho^{\min}$ and $\eta_{\rm alloc}^{\min}$. The allocation and final scale checks are
+\begin{gather}
+\epsilon_{\rm alloc}=10^{-8}d\,\operatorname{tr}(\widehat S_G),\qquad \tau_{G,R}+\tau_{G,\perp}>\epsilon_{\rm alloc},\\[2pt]
+f_{\rm alloc}=\frac{|\mathcal D_\pi|}{N_{\rm geo}},\qquad f_{\rm alloc}^{AB}=\frac{|\mathcal D_\pi^{AB}|}{N_{\rm geo}},\\[2pt]
+Q_{\rm alloc}=1-\mathbb E_{x\in\mathcal D_\pi^{AB}}H^2(\boldsymbol\pi_G^{\star,A}(x),\boldsymbol\pi_G^{\star,B}(x)),\\[2pt]
+f_{\rm alloc}\ge0.95,\qquad f_{\rm alloc}^{AB}\ge0.95,\qquad Q_{\rm alloc}\ge0.90,\qquad S_\pi\ge2,\\[2pt]
+\eta_\rho^{\min}\ge10^{-8},\qquad \eta_{\rm alloc}^{\min}\ge10^{-8},\\[2pt]
+E_{\rm scale,int}^{\max}\le0.25,\qquad E_{\rm scale,alloc}^{\max}\le0.25.
+\end{gather}
+All continuous diagnostics are computed before the final binary gate. Failure of any prerequisite marks the associated geometry quantity unresolved. A failed criterion leaves the corresponding target unresolved, and thresholds are not changed after observing neural results. \begin{revision}The additional evaluation reports its $80\%$-mass numerical checks separately from the $90\%$-mass reference; a passed check under one rank rule is not assigned to the other.\end{revision}
+
+\paragraph{Data, neural optimization, and held-out geometry.}
+The supervised split and geometry-probe split are fixed before model training. For system P1, $N_{\rm train}$, $N_{\rm val}$, and $N_{\rm test}$ denote supervised training, validation, and test counts. The same symbols are used for P2 and P3 with system-specific values. The quantities $N_{\rm geo}$ and $N_{\rm probe}$ denote training-only geometry centers and disjoint held-out geometry-probe centers. Their fixed sizes are
+\begin{gather}
+(N_{\rm train},N_{\rm val},N_{\rm test})_{\rm P1}=(20000,2000,2000),\\[2pt]
+(N_{\rm train},N_{\rm val},N_{\rm test})_{\rm P2}=(N_{\rm train},N_{\rm val},N_{\rm test})_{\rm P3}=(10000,1000,1000),\\[2pt]
+(N_{\rm geo},N_{\rm probe})_{\rm P1}=(1024,512),\qquad (N_{\rm geo},N_{\rm probe})_{\rm P2}=(N_{\rm geo},N_{\rm probe})_{\rm P3}=(512,256).
+\end{gather}
+Probe centers are excluded from neural parameter fitting, early stopping, geometry scale/rank selection, and the independent supervised test set. Optimization uses AdamW \citep{loshchilov2019adamw}. Let $\beta_1$ and $\beta_2$ be its moment coefficients, $\epsilon_{\rm opt}$ its numerical stabilizer, $\operatorname{wd}$ the weight-decay coefficient, $B$ the minibatch size, $N_{\rm epoch}^{\max}$ the maximum epoch count, $\|g\|_{2,\max}$ the gradient-norm clipping threshold, $\operatorname{patience}$ the early-stopping patience, and $\mathrm{lr}_{\min}$ the minimum learning rate under cosine decay. All reported paired runs use the fixed seed set $\mathcal S=\{0,1,2\}$:
+\begin{gather}
+\beta_1=0.9,\qquad \beta_2=0.999,\qquad \epsilon_{\rm opt}=10^{-8},\qquad \operatorname{wd}=10^{-5},\\[2pt]
+ B=256,\qquad N_{\rm epoch}^{\max}=400,\qquad \|g\|_{2,\max}=1,\qquad \operatorname{patience}=50,\\[2pt]
+\mathrm{lr}_{\min}=10^{-5},\qquad \mathcal S=\{0,1,2\}.
+\end{gather}
+The maximum learning rate and other hyperparameters are selected from validation data only; the independent test set is not used for selection. Automatic mixed precision and TF32 are disabled, and the validation-selected model is evaluated in FP64.
+
+\paragraph{Randomness and run budget.}
+All stochastic components are generated deterministically from a master seed using disjoint random-number streams. Let $s_{\rm master}$ denote the master seed and $N_{\rm paired}$ the number of trainings in the paired activation--system matrix:
+\begin{equation}
+s_{\rm master}=20260924,\qquad N_{\rm paired}=6\times3\times2\times3=108.
+\end{equation}
+Dataset splits, training statistics, geometry sets, probe banks, selected scales, response rank, projector, initialization, and minibatch orders are fixed before test evaluation. No replacement seed or best-seed selection is permitted. The three-seed results are summarized descriptively without a formal significance claim.
+
+The physical solver, Jacobian actions, and NRGD target construction are used only to build training-time geometry descriptors and independent evaluation diagnostics. Inference is fully neural and does not query the physical Jacobian, JVPs, or NRGD target values.
+
+\begin{revision}
+\input{appendix_lrkz_additional_evaluation.tex}
+\end{revision}
+
+\begin{revision}
+\input{appendix_gypj_comparisons.tex}
+\end{revision}
+
+\end{document}

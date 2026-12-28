@@ -1,0 +1,140 @@
+{
+  "status": "LRKZ_V106_21_RANDOM_EXACT_UNIFORM_TRAININGS_COMPLETE",
+  "expected_jobs": 21,
+  "finished_jobs": 21,
+  "passed_jobs": 21,
+  "failed_jobs": 0,
+  "wall_sec": 912.1227135639638,
+  "source_hashes": {
+    "config": "821135bdde7883456392af70b03e48b87f892d7ea5d7a015089f5b41b98320a3",
+    "target_gate": "5f720887403993c0c5e1bf5c210c764ada1f6a3ee8e0a862d5a52bededaf836c",
+    "runner": "a4dafaefe02ecfecc4455a4b0034c0462702a7fde5840bb95842529b62ccc4fe"
+  },
+  "rows": [
+    {
+      "label": "ieee118_acpf_gelu_random_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_gelu_random_uniform_exact_0.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_random_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_gelu_random_uniform_exact_2.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_random_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_gelu_random_uniform_exact_1.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_random_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_relu_random_uniform_exact_1.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_random_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_relu_random_uniform_exact_0.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_random_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_relu_random_uniform_exact_2.log"
+    },
+    {
+      "label": "kuramoto64_relu_random_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/kuramoto64_relu_random_uniform_exact_0.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_random_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_swiglu_random_uniform_exact_1.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_random_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_swiglu_random_uniform_exact_2.log"
+    },
+    {
+      "label": "kuramoto64_relu_random_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/kuramoto64_relu_random_uniform_exact_1.log"
+    },
+    {
+      "label": "kuramoto64_gelu_random_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/kuramoto64_gelu_random_uniform_exact_0.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_random_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/ieee118_acpf_swiglu_random_uniform_exact_0.log"
+    },
+    {
+      "label": "kuramoto64_relu_random_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/kuramoto64_relu_random_uniform_exact_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_random_uniform_exact_0",
+      "exit_code": 0,
+      "status": "VERIFIED_REUSE"
+    },
+    {
+      "label": "kuramoto64_gelu_random_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/kuramoto64_gelu_random_uniform_exact_1.log"
+    },
+    {
+      "label": "kuramoto64_gelu_random_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/kuramoto64_gelu_random_uniform_exact_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_random_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/nonlinear_heat_fem_relu_random_uniform_exact_0.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_random_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/nonlinear_heat_fem_relu_random_uniform_exact_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_random_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/nonlinear_heat_fem_softplus_random_uniform_exact_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_random_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/nonlinear_heat_fem_relu_random_uniform_exact_1.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_random_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_FACTORIAL_RU_TRAIN_V106/logs/nonlinear_heat_fem_softplus_random_uniform_exact_1.log"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "status": "E06_IEEE_RESIDUAL_V9_HOLDOUT_EVALUATED_EXPLORATORY",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "standardized_mse": 4.047568901005785e-06,
+      "physical_residual_mean": 0.004418078884924176,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "standardized_mse": 4.1569275704965026e-06,
+      "physical_residual_mean": 0.0043774131317917304,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "standardized_mse": 4.050612238824995e-06,
+      "physical_residual_mean": 0.0041234298546098955,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "ganr_scale_0p005",
+      "seed": 0,
+      "standardized_mse": 4.044570481870166e-06,
+      "physical_residual_mean": 0.004417507631019362,
+      "trainable_parameters": 406917,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "ganr_scale_0p005",
+      "seed": 1,
+      "standardized_mse": 4.091363682870224e-06,
+      "physical_residual_mean": 0.004423739540886526,
+      "trainable_parameters": 406917,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "ganr_scale_0p005",
+      "seed": 2,
+      "standardized_mse": 4.073853041984946e-06,
+      "physical_residual_mean": 0.0041368466423723155,
+      "trainable_parameters": 406917,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "film",
+      "seed": 0,
+      "standardized_mse": 4.420046473210811e-06,
+      "physical_residual_mean": 0.003985886456746123,
+      "trainable_parameters": 407004,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "film",
+      "seed": 1,
+      "standardized_mse": 3.8817905246226935e-06,
+      "physical_residual_mean": 0.003941184166237875,
+      "trainable_parameters": 407004,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "film",
+      "seed": 2,
+      "standardized_mse": 4.552131404176504e-06,
+      "physical_residual_mean": 0.004011717284894438,
+      "trainable_parameters": 407004,
+      "extra_residual_calls": 0
+    },
+    {
+      "variant": "residual_control",
+      "seed": 0,
+      "standardized_mse": 4.023451509282652e-06,
+      "physical_residual_mean": 0.004217334165883077,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "residual_control",
+      "seed": 1,
+      "standardized_mse": 4.194353724786392e-06,
+      "physical_residual_mean": 0.004209136372577226,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 16000
+    },
+    {
+      "variant": "residual_control",
+      "seed": 2,
+      "standardized_mse": 4.093538494319441e-06,
+      "physical_residual_mean": 0.0040341056975889454,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 16000
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 4.085036236775761e-06,
+      "mse_sample_sd": 6.227831383700704e-08,
+      "residual_mean": 0.004306307290441934,
+      "residual_sample_sd": 0.00015967637042415915,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 0
+    },
+    "ganr_scale_0p005": {
+      "mse_mean": 4.069929068908445e-06,
+      "mse_sample_sd": 2.3642104146771786e-08,
+      "residual_mean": 0.0043260312714260675,
+      "residual_sample_sd": 0.0001638683223744068,
+      "trainable_parameters": 406917,
+      "extra_residual_calls": 0
+    },
+    "film": {
+      "mse_mean": 4.284656134003336e-06,
+      "mse_sample_sd": 3.550874986017958e-07,
+      "residual_mean": 0.003979595969292812,
+      "residual_sample_sd": 3.5684841055486966e-05,
+      "trainable_parameters": 407004,
+      "extra_residual_calls": 0
+    },
+    "residual_control": {
+      "mse_mean": 4.103781242796162e-06,
+      "mse_sample_sd": 8.591028598654338e-08,
+      "residual_mean": 0.004153525412016416,
+      "residual_sample_sd": 0.00010350170094846427,
+      "trainable_parameters": 340982,
+      "extra_residual_calls": 16000
+    }
+  },
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "manifest": "49f566c3c373c4bb4e229120ad37759cba6a89b3393f5f9f2bc045a986227916",
+    "holdout": "cd154522da690a2bb830c482b4ed3bac65c55f78f85fdaa217d54fbc204685a0",
+    "labels": "5cbf17e72166bae0784c56da89f8620d4fc5a34f1fdaa925dbeeb88968918696",
+    "validation": "d3133fed835dcda1ab30bc2cf63c66ad9e0015f12381d1ac75d667727d783d75",
+    "code": "1ed6a710b62d80ebdb8d1baa8047598935c8cfa06b2b7480704206f1f95fd547"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "status": "E06_IEEE_ALIGNED_RANDOM_V14_HOLDOUT_EVALUATED_EXPLORATORY",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 1.1781614477001684e-05,
+      "physical_residual_mean": 0.004955103869687134,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.20058108307421,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "vectors_sha256": "ee13360a727b2c90ef327d53953040d3d57b1d1bfab3831caf050031c715757c"
+    },
+    {
+      "mode": "physics",
+      "seed": 0,
+      "standardized_mse": 1.1685714864108532e-05,
+      "physical_residual_mean": 0.004968766650525942,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 233.1035150345415,
+      "checkpoint_sha256": "f2c9ca31d9ad84fdaf3419f44a92d212d80681ed62907e441cb1f9391841b598",
+      "vectors_sha256": "104383ee3a6df7d3dbd12c531f54a7a12f0baf8cf0367bc2f5fc57fb0fed0f30"
+    },
+    {
+      "mode": "aligned_random",
+      "seed": 0,
+      "standardized_mse": 1.1775158879252567e-05,
+      "physical_residual_mean": 0.00495144165466745,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 236.1921768244356,
+      "checkpoint_sha256": "8311f6c04aa1680183f81f8636fcbe58f4127693ff51dda62938c75cffe03cde",
+      "vectors_sha256": "93465d3722d98a66356c160e0cec34c4b097312bf11e8b9c7e0a9af482e9ae5c"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 1.1918894467676061e-05,
+      "physical_residual_mean": 0.0052674203126680105,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.22667359933257,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "vectors_sha256": "099d2244fab66dd2b5a44143856ecd4ec88faab0a61df9e737666c8bdb8c0ece"
+    },
+    {
+      "mode": "physics",
+      "seed": 1,
+      "standardized_mse": 1.1913849757342648e-05,
+      "physical_residual_mean": 0.005274309417215429,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 237.84066258184612,
+      "checkpoint_sha256": "06ed257a1f45054ea1591216b714ee487b16cb4867c79c1b6388fdf97ddde5fd",
+      "vectors_sha256": "f7de557e46575666b9428707d7b4dd7f72d3ff992c4868ef9b992e38bd8012a0"
+    },
+    {
+      "mode": "aligned_random",
+      "seed": 1,
+      "standardized_mse": 1.1905760958768798e-05,
+      "physical_residual_mean": 0.005267482205386279,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 237.3583660069853,
+      "checkpoint_sha256": "e58a5e54d3cd7fd09a16ad058788ce37e6c38f097fafc5d5ae699be5e35ac34f",
+      "vectors_sha256": "d49fe3e57067feed9ad47f6d69b0612827da0350b1bc8706630ef68be5a028d7"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 1.275523517257576e-05,
+      "physical_residual_mean": 0.004988574051910969,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 46.773749105632305,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "vectors_sha256": "466932940f14a9b948e0df31438676b95195863a15078db73a3f19e13861bf21"
+    },
+    {
+      "mode": "physics",
+      "seed": 2,
+      "standardized_mse": 1.2801757131951859e-05,
+      "physical_residual_mean": 0.005011811091331346,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 242.58876051940024,
+      "checkpoint_sha256": "460207c2a78324681b46d272dd08d158497ae586b9c56419bc6b18ea556cc054",
+      "vectors_sha256": "23613b0bc1ee396e8f8859995233262c05884c910458db0cbd97fbe61465ddd9"
+    },
+    {
+      "mode": "aligned_random",
+      "seed": 2,
+      "standardized_mse": 1.2765630322503924e-05,
+      "physical_residual_mean": 0.00499353389173521,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 236.71916790679097,
+      "checkpoint_sha256": "5b5cbb9a4c6c326d7547324f683882d7fb4e318759aed46b51973ee559f97c73",
+      "vectors_sha256": "8433e9fc1e016876022d5a4c3c1c580d3122038ff2d71f00656ef57e1b8c2142"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 1.2151914705751168e-05,
+      "mse_sample_sd": 5.26980206674759e-07,
+      "residual_mean": 0.0050703660780887045,
+      "residual_sample_sd": 0.00017147256864802397,
+      "trainable_parameters": 340982,
+      "mean_training_wall_sec": 49.73366792934636
+    },
+    "physics": {
+      "mse_mean": 1.2133773917801014e-05,
+      "mse_sample_sd": 5.896291742851657e-07,
+      "residual_mean": 0.005084962386357572,
+      "residual_sample_sd": 0.0001653856993275936,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 237.8443127119293
+    },
+    "aligned_random": {
+      "mse_mean": 1.214885005350843e-05,
+      "mse_sample_sd": 5.381241965941572e-07,
+      "residual_mean": 0.005070819250596313,
+      "residual_sample_sd": 0.00017161054001832844,
+      "trainable_parameters": 406917,
+      "mean_training_wall_sec": 236.75657024607062
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physics_minus_original_mse": -9.589961289315143e-08,
+      "physics_minus_aligned_random_mse": -8.944401514403419e-08,
+      "physics_minus_aligned_random_residual": 1.732499585849201e-05
+    },
+    {
+      "seed": 1,
+      "physics_minus_original_mse": -5.044710333413063e-09,
+      "physics_minus_aligned_random_mse": 8.088798573849783e-09,
+      "physics_minus_aligned_random_residual": 6.827211829150623e-06
+    },
+    {
+      "seed": 2,
+      "physics_minus_original_mse": 4.652195937609876e-08,
+      "physics_minus_aligned_random_mse": 3.6126809447934434e-08,
+      "physics_minus_aligned_random_residual": 1.8277199596136197e-05
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "source_hashes": {
+    "parent": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "manifest": "0a81989bf06f05308668757cfda5c104928f4af433ac0077eed472ca831ef78d",
+    "holdout": "1dacea6c0d00db9ab26094b212860c6a26cda5dfeb55312c65002dde79a089bc",
+    "labels": "62ffb49d73c371910a1de434aa8b0f4ff8411d7bd6ba3bf005c6dddd40004fba",
+    "validation": "07af3f02472005c6c621ae4a4e4cba681727d7c057d50d05d322753de30cc978",
+    "code": "03f95b67c9b2ddc853e764ace058ae26f38c252c09ba84364d02129b2b569c3b"
+  }
+}

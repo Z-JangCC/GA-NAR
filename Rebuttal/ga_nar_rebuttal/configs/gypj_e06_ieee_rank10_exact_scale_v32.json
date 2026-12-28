@@ -1,0 +1,13 @@
+{
+  "status": "PRESPECIFIED_POST_V21_EQUAL_GRID_RANK10_EXACT_SCALE_TEST",
+  "system": "ieee118_acpf",
+  "model_source": "frozen V21 physical/random exact-trace rank10 checkpoints and V3 original checkpoints",
+  "modes": ["original", "physical_exact10", "random_exact10"],
+  "seeds": [0, 1, 2],
+  "adapter_scales": [0.0, 0.001, 0.003, 0.005, 0.01, 0.02, 0.03, 0.05],
+  "selection_unit": "one scale per adapter arm minimizing three-seed mean original-validation MSE; ties choose smaller scale",
+  "training_or_checkpoint_reselection": false,
+  "holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "scope": "Post-V21 development test of original 90%-mass rank10 physical/random DeepONet exact-trace adapters. Both arms use identical validation-only scale grid and a fresh solver holdout locked before scanning. The submitted local intensity and Appendix J gate remain uncertified."
+}

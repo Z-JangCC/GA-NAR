@@ -1,0 +1,13 @@
+{
+  "status": "PRESPECIFIED_SOFTPLUS_SCALE_GRID",
+  "system": "ieee118_acpf",
+  "backbone": "discrete_node_DeepONet_width410_rank192_softplus",
+  "adapter_scales": [0.001, 0.003, 0.005, 0.01, 0.03, 0.1],
+  "modes": ["physics", "noaux"],
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "validation_selection": "mean validation MSE across scales before holdout access",
+  "holdout_used_for_selection": false,
+  "scope": "Same-DeepONet Softplus scale grid with equal-capacity no-auxiliary controls. Existing 0.01/0.1 jobs are reused by hash; new scales are trained under the same V3 data and optimizer budget."
+}

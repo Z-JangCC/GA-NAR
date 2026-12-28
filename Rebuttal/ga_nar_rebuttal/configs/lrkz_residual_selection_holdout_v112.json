@@ -1,0 +1,19 @@
+{
+  "protocol_id": "LRKZ_V112_MATCHED_RESIDUAL_SELECTION_FRESH_HOLDOUT",
+  "status": "LOCKED_BEFORE_V111_MODEL_AND_V112_TEST_OUTCOMES",
+  "source_training_protocol": "configs/lrkz_residual_selection_v111.json",
+  "source_model_root": "rebuttal_runs/LRKZ_RESIDUAL_SELECTION_TRAIN_V111",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 1000,
+  "test_seed_by_system": {
+    "ieee118_acpf": 2026121201,
+    "kuramoto64": 2026121202,
+    "nonlinear_heat_fem": 2026121203
+  },
+  "model_count": 63,
+  "primary_endpoint": "mean raw governing-equation residual divided by sqrt(state dimension)",
+  "secondary_endpoint": "standardized prediction MSE",
+  "test_labels_after_all_checkpoints_freeze": true,
+  "all_seven_settings_three_arms_three_seeds_reported": true,
+  "test_used_for_model_selection": false
+}

@@ -1,0 +1,87 @@
+\ifshowrevisions\addtocontents{apc}{\protect\color{revisionblue}}\fi
+\subsection{Matched Local-Descriptor Supervision}
+\label{app:matched-local-descriptor-supervision}
+\ifshowrevisions\addtocontents{apc}{\protect\color{black}}\fi
+
+We compare two versions of the same GANR model within each system to assess
+the predictive value of physical descriptor supervision. The paired models
+share the fixed physical projector, trainable intensity and allocation heads,
+layer-wise modulation, initialization, solution-state labels, and training
+budget. In both versions, the heads produce input-dependent controls and
+receive gradients from the prediction loss. \textbf{Prediction-only GANR}
+learns the controls from this loss alone. \textbf{NRGD-supervised GANR}
+also fits the physical response intensity $\rho_G^\star$ and subspace
+allocation $\boldsymbol{\pi}_G^\star$ at training points. At test time,
+both versions infer the controls from the input and are evaluated on the
+same samples.
+
+\begin{table}[!htb]
+  \centering
+  \ifshowrevisions\color{revisionblue}\fi
+  \small
+  \setlength{\tabcolsep}{4.5pt}
+  \renewcommand{\arraystretch}{1.10}
+  \caption{Standardized test MSE under matched descriptor supervision.
+  Entries are mean $\pm$ sample standard deviation over three paired seeds.
+  Reductions are relative to the prediction-only mean.}
+  \label{tab:matched-local-descriptor-supervision}
+  \smallskip
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    System & Prediction-only GANR & NRGD-supervised GANR & Reduction \\
+    \midrule
+    IEEE-118 & $(4.68250\pm0.07519)\times10^{-6}$ & $(3.77565\pm0.20360)\times10^{-6}$ & $19.37\%$ \\
+    Kuramoto-64 & $(2.35050\pm0.06054)\times10^{-4}$ & $(2.27533\pm0.05646)\times10^{-4}$ & $3.20\%$ \\
+    Heat FEM & $(2.37818\pm0.03482)\times10^{-6}$ & $(2.36088\pm0.03569)\times10^{-6}$ & $0.73\%$ \\
+    Controlled implicit system & $(1.81080\pm0.10344)\times10^{-3}$ & $(1.70073\pm0.21677)\times10^{-3}$ & $6.08\%$ \\
+    \bottomrule
+  \end{tabular*}
+
+  \par\medskip
+  \caption{Physical equation residuals on the same test sets as
+  Table~\ref{tab:matched-local-descriptor-supervision}. Entries are mean
+  $\pm$ sample standard deviation over three paired seeds. Residuals are
+  root mean square (RMS) values of the raw governing equations evaluated
+  on predictions in physical units.}
+  \label{tab:matched-local-descriptor-supervision-residual}
+  \smallskip
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    System & Prediction-only GANR & NRGD-supervised GANR & Reduction \\
+    \midrule
+    IEEE-118 & $(1.12139\pm0.01017)\times10^{-2}$ & $(1.00342\pm0.06569)\times10^{-2}$ & $10.52\%$ \\
+    Kuramoto-64 & $(1.18300\pm0.00579)\times10^{-2}$ & $(1.18234\pm0.00540)\times10^{-2}$ & $0.056\%$ \\
+    Heat FEM & $(4.20811\pm0.07194)\times10^{-5}$ & $(4.22168\pm0.05934)\times10^{-5}$ & $-0.32\%$ \\
+    Controlled implicit system & $(1.16024\pm0.03539)\times10^{-2}$ & $(1.11112\pm0.09220)\times10^{-2}$ & $4.23\%$ \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\FloatBarrier
+
+\paragraph{Prediction accuracy and equation consistency.}
+Physical descriptor supervision lowers test MSE in every paired seed across
+all four systems (Table~\ref{tab:matched-local-descriptor-supervision}).
+The largest gain is on IEEE-118 ($19.37\%$), where load changes shift the
+voltage magnitudes and phase angles that govern local power-flow response.
+On Kuramoto-64, supervision provides a further $3.20\%$ MSE reduction beyond
+the geometry shared by both models. On the controlled implicit system,
+where the local response varies across operating points, the reduction is
+$6.08\%$. Mean equation residuals also decrease on these three systems,
+with the largest reductions on IEEE-118 ($10.52\%$) and the controlled
+implicit system ($4.23\%$)
+(Table~\ref{tab:matched-local-descriptor-supervision-residual}).
+
+\paragraph{Heat FEM.}
+Steady-state diffusion smooths the temperature response to perturbations
+around a common background heat source (Appendix~\ref{app:benchmarks}).
+Both variants can capture much of this recurring response, leaving a smaller
+incremental gain from local supervision. In this matched comparison, mean
+residual RMS rises by $0.32\%$ and mean test MSE falls by $0.73\%$, with an MSE
+reduction in every paired seed. In the four-way ablation, Full GA-NAR combines
+the NRGD projector and local descriptors with dual-subspace encoding and
+layer-wise modulation. Its mean paired residual reductions relative to the
+original backbone are $17.23\%$ for ReLU and $67.55\%$ for Softplus
+(Table~\ref{tab:controlled-ablation-residual}). With the architecture and
+solution-state labels held fixed here, the physical descriptors lower test
+MSE relative to learning intensity and allocation from the prediction loss
+alone.

@@ -1,0 +1,22 @@
+protocol: exact-local-layerwise-attribution-v1
+scope: IEEE-118 AC power flow, ReLU anchor, revised exact-trace local targets
+source_bank: Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TARGETS_V97/ieee118_acpf/targets.npz
+global_projector: bank projector 0, fixed across all arms
+geometry_split: index modulo 4; 768 train centers and 256 held-out centers
+target_shuffle: joint rho/pi permutation of training-center targets only
+variants: [physical, prediction_only, shuffled, uniform, physical_mean]
+seeds: [0, 1, 2]
+anchor: frozen seed-matched pm_relu checkpoint
+model: four active anchor activation gates modulated by rho, pi, beta
+modulation_scale: 0.15
+epochs: 200
+checkpoint: fixed final epoch, no warm-anchor fallback
+optimizer: AdamW, learning rate 0.0003, cosine schedule, batch size 256
+objective: 1000 * standardized prediction MSE + rho MSE + pi Hellinger
+mechanism_endpoints:
+  - held-out rho/pi RMSE versus constant and shuffled controls
+  - four-layer modulation/base-gate RMS ratios
+  - frozen-weight test prediction change after descriptor shuffle/uniform intervention
+secondary_endpoints:
+  - validation and test standardized MSE
+  - independently evaluated AC power-flow residual RMS

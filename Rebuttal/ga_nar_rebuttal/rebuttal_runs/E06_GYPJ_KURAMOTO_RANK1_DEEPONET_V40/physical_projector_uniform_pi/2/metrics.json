@@ -1,0 +1,17 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_RANK1_DEEPONET_V40",
+  "variant": "physical_projector_uniform_pi",
+  "seed": 2,
+  "best_validation_mse": 0.01584131456911564,
+  "best_epoch": 393,
+  "epochs_completed": 400,
+  "training_wall_sec": 222.27460946142673,
+  "trainable_parameters": 45847,
+  "total_parameters": 566018,
+  "frozen_backbone_sha256": "66b2c7edac0727b507eb8845eef1569404f2b9ccf584ee92690558357209db2d",
+  "original_checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+  "manifest_sha256": "8da22878d40325cc02be8bb738eec8bfbc24b93d23f07d3e387e1f8564b75acc",
+  "checkpoint_sha256": "cfb0126097b7493316d1a57c32f75e30904c2501ead7692d10dafd9fcde483e6",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

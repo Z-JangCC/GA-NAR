@@ -1,0 +1,18 @@
+{
+  "status": "GYPJ_V58_VALIDATION_SELECTED_CHECKPOINT",
+  "system": "nonlinear_heat_fem",
+  "kind": "deeponet",
+  "variant": "original",
+  "seed": 1,
+  "best_validation_mse": 4.3779914449260104e-06,
+  "best_epoch": -1,
+  "epochs_completed": 100,
+  "physics_residual_sample_calls": 0,
+  "trainable_real_parameters": 405765,
+  "training_seconds": 25.434060169383883,
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "lock": "ad3826d91ac0e404dfc9974036917585318f4c0521422a1323d0d5be121b96c3",
+    "checkpoint": "a3f8d0b7dd78a8f9e6d4c82cbf83289b726494fb651683fc8d8c788ba6a2cdcf"
+  }
+}

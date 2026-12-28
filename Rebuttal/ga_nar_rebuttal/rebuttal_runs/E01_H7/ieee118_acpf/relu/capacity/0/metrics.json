@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "ieee118_acpf",
+  "activation": "relu",
+  "method": "Capacity Control",
+  "model": "capacity_relu",
+  "seed": 0,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/ieee118_acpf/capacity_relu/0/checkpoint.pt",
+  "checkpoint_sha256": "0b258d6b8406b61da33ec24169548d944d4b30d6ef34d89ed98f5c33bdac2a67",
+  "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+  "prediction_sha256": "906799fa6e80fa97f373cde0a6d6c9459ebdbcdc091a6ac203a8e5627b1f40d5",
+  "residual_sha256": "a966e908a850497fe9fd53affbf1808cb1e50024c96b02d2e5306da4e2be2668",
+  "replayed_mse_std": 2.5232476799227074e-06,
+  "archived_mse_std": 2.523247679922704e-06,
+  "replayed_residual_norm_mean": 0.0070432458216794095,
+  "archived_residual_norm_mean": 0.007043245821679392,
+  "replayed_residual_rms": 0.007353585876421417,
+  "archived_residual_rms": 0.007353585876421401,
+  "mse_relative_error": 1.3427662357430531e-15,
+  "residual_relative_error": 2.4629602883336245e-15
+}

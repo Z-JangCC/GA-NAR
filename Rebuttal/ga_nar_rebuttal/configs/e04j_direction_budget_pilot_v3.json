@@ -1,0 +1,17 @@
+{
+  "protocol_id": "E04J_IEEE_V2_TRAIN_DIRECTION_BUDGET_PILOT_V3",
+  "source_summary": "rebuttal_runs/E04J_IEEE_DIRECTION_BUDGET_PILOT_V2/summary.json",
+  "source_bank": "rebuttal_runs/E04J_IEEE_DIRECTION_BUDGET_PILOT_V2/response_bank.npz",
+  "state_bank": "data_store/geometry/ieee118_acpf_v2/score_bank.npz",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "center_count": 1024,
+  "prefix_directions_per_center": 64,
+  "new_directions_per_center": 192,
+  "direction_namespace": "E04J_IEEE_V2_DIRECTION_EXTENSION_192_V3",
+  "nested_direction_budgets": [64, 128, 192, 256],
+  "scale": 0.02,
+  "workers": 32,
+  "chunk_size": 8,
+  "test_data_used": false,
+  "role": "Prospectively fixed train-only sampling-resolution diagnostic; not a replacement Appendix J certificate"
+}

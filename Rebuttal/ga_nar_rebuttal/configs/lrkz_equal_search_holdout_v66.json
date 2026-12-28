@@ -1,0 +1,17 @@
+{
+  "protocol_id": "LRKZ_H7_EQUAL_SEARCH_FIVE_ARM_FRESH_HOLDOUT_V66",
+  "status": "LOCKED_BEFORE_V65_MODEL_AND_V66_LABEL_OUTCOMES",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 1000,
+  "sampler_seed_by_system": {"ieee118_acpf": 2026116601, "kuramoto64": 2026116602, "nonlinear_heat_fem": 2026116603},
+  "solver_workers": 8,
+  "physical_residual_max": 1e-8,
+  "training_protocol": "configs/lrkz_equal_search_v65.json",
+  "training_root": "rebuttal_runs/LRKZ_H7_EQUAL_SEARCH_TRAIN_V65",
+  "selection_report": "rebuttal_runs/LRKZ_H7_EQUAL_SEARCH_TRAIN_V65/selection_summary.json",
+  "training_verification": "audits/lrkz_equal_search_v65_training_verification.json",
+  "new_holdout_after_all_models_freeze": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "all_7_settings_5_arms_3_seeds_reported": true,
+  "original_appendix_j_certified": false
+}

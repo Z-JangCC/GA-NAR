@@ -1,0 +1,7 @@
+{
+  "labels": 256,
+  "seed": 0,
+  "val_mse": 0.0003135908737021964,
+  "best_epoch": 237,
+  "epochs_completed": 300
+}

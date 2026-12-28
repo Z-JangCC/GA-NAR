@@ -1,0 +1,21 @@
+{
+  "protocol_id": "E04J_IEEE_RANK_MASS_HOLDOUT_V4",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "discovery_response_bank": "rebuttal_runs/E04J_IEEE_DIRECTION_BUDGET_PILOT_V3/response_bank.npz",
+  "discovery_rank_audit": "audits/e04j_rank_sensitivity_v3.json",
+  "center_seed": 20261118,
+  "center_count": 1024,
+  "direction_namespace": "E04J_IEEE_V4_HOLDOUT_DIRECTIONS_256",
+  "hutchinson_namespace": "E04J_IEEE_V4_HOLDOUT_HUTCH_8",
+  "directions_per_center": 256,
+  "hutchinson_probes_per_center": 8,
+  "scale": 0.02,
+  "original_projected_mass_rule": 0.9,
+  "independent_hypothesis_projected_mass_rule": 0.8,
+  "E_proj_threshold": 0.25,
+  "Q_sub_threshold": 0.9,
+  "workers": 32,
+  "chunk_size": 8,
+  "test_data_used": false,
+  "role": "Independent train-center validation of a post-V3 rank hypothesis; no original Appendix J certification"
+}

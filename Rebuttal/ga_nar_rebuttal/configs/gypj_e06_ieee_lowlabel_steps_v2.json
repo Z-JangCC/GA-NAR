@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_LOW_LABEL_MATCHED_UPDATE_BUDGET_BEFORE_HOLDOUT_EVALUATION",
+  "parent_manifest": "configs/gypj_e06_ieee_lowlabel_locked_v1.json",
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "patience": 200,
+  "expected_minibatch_updates_without_early_stop": 16000,
+  "full_label_reference_updates": 15800,
+  "reason": "2000 labels produce 8 minibatches per epoch; 2000 epochs approximately match the 200-epoch full-data run's 15800 optimization steps. This update budget is fixed using train counts and validation diagnostics before the low-label holdout is evaluated.",
+  "test_or_holdout_used_for_selection": false
+}

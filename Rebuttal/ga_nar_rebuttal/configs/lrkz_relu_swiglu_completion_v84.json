@@ -1,0 +1,37 @@
+{
+  "protocol_id": "LRKZ_TEN_SYSTEM_RELU_SWIGLU_COMPLETION_V84",
+  "status": "FROZEN_BEFORE_V84_TRAINING_AND_V85_HOLDOUT",
+  "purpose": "Complete a four-activation ReLU/GELU/Softplus/SwiGLU grid across ten systems without changing prior frozen models",
+  "source_common_grid": "configs/lrkz_ten_system_common_grid_v80.json",
+  "source_v70_protocol": "configs/lrkz_calibrated_full_v70.json",
+  "source_v74_protocol": "configs/lrkz_cross_system_extension_v74.json",
+  "source_v76_protocol": "configs/lrkz_new_domains_v76.json",
+  "source_v70_training_audit": "audits/lrkz_calibrated_full_v70_training_verification.json",
+  "source_v74_training_audit": "audits/lrkz_cross_system_v74_training_verification.json",
+  "source_v76_training_audit": "audits/lrkz_new_domains_v76_training_verification.json",
+  "missing_original_settings": {
+    "kuramoto64": ["swiglu"],
+    "nonlinear_heat_fem": ["swiglu"]
+  },
+  "missing_extension_settings": {
+    "coupled_duffing": ["relu", "swiglu"],
+    "allen_cahn_2d": ["relu", "swiglu"],
+    "shallow_water_2d": ["relu", "swiglu"],
+    "nonlinear_resistor_4x4": ["relu", "swiglu"],
+    "reaction_network_8": ["relu", "swiglu"],
+    "elastic_membrane_5x5": ["relu", "swiglu"],
+    "poisson_boltzmann_6x6": ["relu", "swiglu"]
+  },
+  "common_activations": ["relu", "gelu", "softplus", "swiglu"],
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0, 1, 2],
+  "new_model_count": 144,
+  "completed_model_count_after_training": 360,
+  "use_original_v70_training_recipe": true,
+  "use_extension_v74_v76_training_recipe": true,
+  "same_architecture_capacity_and_budget_all_arms_within_setting": true,
+  "train_centers_only": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "new_holdout_after_all_models_freeze": true,
+  "submitted_architecture_unchanged": false
+}

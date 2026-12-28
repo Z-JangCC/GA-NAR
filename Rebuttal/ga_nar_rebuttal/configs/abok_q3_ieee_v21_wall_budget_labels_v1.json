@@ -1,0 +1,20 @@
+{
+  "protocol_id": "ABOK_Q3_IEEE_V21_WALL_BUDGET_LABELS_V1",
+  "system": "ieee118_acpf",
+  "source_dataset": "GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/processed/ieee118_acpf/dataset.npz",
+  "v2_geometry_dataset": "Rebuttal/ga_nar_rebuttal/data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "prior_pools": [
+    "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz",
+    "Rebuttal/ga_nar_rebuttal/rebuttal_runs/ABOK_E05_IEEE_EQUAL_CALLS_V3_LABELS/labels.npz"
+  ],
+  "v21_gate_summary": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/summary.json",
+  "label_count": 80000,
+  "sampler_seed": 20261121,
+  "solver_workers": 8,
+  "nominal_continuation_calls_per_label": 10,
+  "sampling_distribution": "scale~Uniform(0.85,1.15), epsilon~Uniform(-0.05,0.05) in 99 physical coordinates, q=scale*(1+epsilon)",
+  "output": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/ABOK_Q3_IEEE_V21_WALL_LABELS_V1",
+  "test_used_for_selection": false,
+  "paper_faithful_result": false,
+  "scope": "Fresh 80k IEEE solver labels fixed from earlier 20k/32768 cost calibration before the run. Realized wall time is reported against V21's global+allocation response stages; no exact budget equality is assumed."
+}

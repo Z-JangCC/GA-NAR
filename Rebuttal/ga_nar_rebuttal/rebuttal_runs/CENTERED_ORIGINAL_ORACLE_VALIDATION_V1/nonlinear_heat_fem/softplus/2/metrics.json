@@ -1,0 +1,67 @@
+{
+  "protocol": "CENTERED_ORIGINAL_ORACLE_VALIDATION_V1",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "seed": 2,
+  "n": 64,
+  "rho_prediction_rmse": 0.0004834301245630808,
+  "pi_prediction_rmse": 0.00012802862224241436,
+  "rho_oracle_sd": 0.0021654618171418555,
+  "pi_oracle_sd": 0.0012868197738648802,
+  "interventions": {
+    "mean": {
+      "mse": 3.1463239103111054e-06,
+      "residual_mean": 4.823275232350381e-05,
+      "cross_mse": 0.0,
+      "quadratic_mse": 0.0,
+      "beneficial_fraction": 0.0
+    },
+    "predicted": {
+      "mse": 2.4003794189650513e-06,
+      "residual_mean": 4.107899482982905e-05,
+      "cross_mse": -1.5292099978540613e-06,
+      "quadratic_mse": 7.832655065080075e-07,
+      "beneficial_fraction": 0.8125
+    },
+    "oracle": {
+      "mse": 2.431997008373169e-06,
+      "residual_mean": 4.147131269752058e-05,
+      "cross_mse": -1.53779117084081e-06,
+      "quadratic_mse": 8.234642689028739e-07,
+      "beneficial_fraction": 0.828125
+    },
+    "oracle_rho_mean_pi": {
+      "mse": 2.431997008373169e-06,
+      "residual_mean": 4.147131269752058e-05,
+      "cross_mse": -1.53779117084081e-06,
+      "quadratic_mse": 8.234642689028739e-07,
+      "beneficial_fraction": 0.828125
+    },
+    "mean_rho_oracle_pi": {
+      "mse": 3.1463239103111054e-06,
+      "residual_mean": 4.823275232350381e-05,
+      "cross_mse": 0.0,
+      "quadratic_mse": 0.0,
+      "beneficial_fraction": 0.0
+    },
+    "oracle_rho_predicted_pi": {
+      "mse": 2.431997008373169e-06,
+      "residual_mean": 4.147131269752058e-05,
+      "cross_mse": -1.53779117084081e-06,
+      "quadratic_mse": 8.234642689028739e-07,
+      "beneficial_fraction": 0.828125
+    },
+    "predicted_rho_oracle_pi": {
+      "mse": 2.4003794189650513e-06,
+      "residual_mean": 4.107899482982905e-05,
+      "cross_mse": -1.5292099978540613e-06,
+      "quadratic_mse": 7.832655065080075e-07,
+      "beneficial_fraction": 0.8125
+    }
+  },
+  "sources": {
+    "checkpoint": "d8f8a30d36fd02dd8379f9326c5dd0ccb9b29313d93c54476b609cecf8ae9065",
+    "oracle": "9f09f2b3d7270d7da973c38d69abcddfe58327c9128fcb409922d9202bce38a0",
+    "vectors": "383930f9376292b7d9a2cbf8e608d7a53d2b557443f577017cd974ccc686ed03"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "GYPJ_KURAMOTO_FNO_STRENGTH_V72_VALIDATION_SELECTED",
+  "seed": 0,
+  "best_validation_mse": 0.0073043606244027615,
+  "old_validation_mse": 0.013563814805820584,
+  "best_epoch": 80,
+  "epochs_completed": 300,
+  "training_wall_sec": 164.65391569398344,
+  "source_hashes": {
+    "lock": "3aeb1134fe32b6c94091cda4348cbc657fe371f1897c67e39d6501cf8223bf01",
+    "checkpoint": "e2fa69ece37fab92056f3acb7517de51008c58049ff799c6c09b0b8809d7baac"
+  },
+  "test_or_holdout_used_for_selection": false
+}

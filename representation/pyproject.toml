@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nonlinear-geometry-experiments"
+version = "0.2.0"
+description = "Geometry-capacity matching experiments for complex-system solution maps"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<2",
+  "scipy>=1.10",
+  "pandas>=1.5",
+  "matplotlib>=3.7",
+  "seaborn>=0.12",
+  "scikit-learn>=1.2",
+  "torch>=2.0",
+  "pandapower>=2.14",
+  "h5py>=3.8",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+nonlinear-experiments = "nonlinear_geometry.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

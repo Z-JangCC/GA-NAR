@@ -1,0 +1,23 @@
+{
+  "status": "LRKZ_V26_EXPANDED_TRAIN_ONLY_EXACT_TRACE_TARGETS",
+  "system": "kuramoto64",
+  "new_centers": 2048,
+  "old_centers": 512,
+  "rank": 3,
+  "scale": 0.02,
+  "rho_target_sd": 0.22452006471707078,
+  "pi_dominant_sd": 0.1177927539697865,
+  "max_center_physical_residual": 0.0,
+  "wall_sec": 567.5380124244839,
+  "test_data_used": false,
+  "appendix_j_certified": false,
+  "source_hashes": {
+    "config": "f36f70970a04a8966c9d005cb8eb8c54034f2ecbd20e948600e07a12ba3d0010",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "old_target": "943637ef8f12bab0fe293f39305bab8379152ad65cd05a262d2d09e3ca7430ed",
+    "old_summary": "48e60f37f220820718b7c9783dd7962494d5d797728059c0360869e8b0fe7329",
+    "new_target": "d1023cc00a89488c22a9c3113bdf693c36ec4c534d4137b530a0abb80614774f",
+    "code": "cee91bf924ae33de44039aa526d91b8868d03b7f30da433f8473accec437fff5"
+  },
+  "claim_boundary": "Additional physical target labels use only original training indices, frozen projector, frozen rho normalization and the same scale. V25 outcomes motivated this exploratory expansion; a new independent holdout is required for any developed model claim."
+}

@@ -1,0 +1,22 @@
+{
+  "protocol": "LOCAL_MEAN_MATCHED_V1",
+  "status": "VALIDATION_ONLY_BEFORE_NEW_HOLDOUT",
+  "source_training_config": "configs/lrkz_exact_trace_training_v99.json",
+  "systems": {
+    "ieee118_acpf": "relu",
+    "kuramoto64": "relu",
+    "nonlinear_heat_fem": "softplus"
+  },
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "projector_index": 0,
+  "geometry_split_rule": "V99 seed-specific 80/20 split",
+  "stage_a_epochs": 300,
+  "stage_b_epochs": 400,
+  "same_model_graph_and_parameter_count": true,
+  "loss_denominators": "physical target training-center variance in both arms",
+  "stage_b_controller_frozen": true,
+  "checkpoint_selection": "stage A descriptor-target validation; stage B prediction validation MSE",
+  "new_holdout_after_checkpoints": true,
+  "test_or_holdout_used_for_selection": false
+}

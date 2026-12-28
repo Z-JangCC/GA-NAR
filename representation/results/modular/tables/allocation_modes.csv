@@ -1,0 +1,5 @@
+system,model,mode,n,seed_count,nrmse_mean,nrmse_std,q5_q1_ratio_mean,gap_relative_mean,allocation_spearman_mean,aligned_advantage_nrmse_pct,status
+,,aligned,,,,,,,,,missing_family
+,,uniform,,,,,,,,,missing_family
+,,shuffled,,,,,,,,,missing_family
+,,reverse,,,,,,,,,missing_family

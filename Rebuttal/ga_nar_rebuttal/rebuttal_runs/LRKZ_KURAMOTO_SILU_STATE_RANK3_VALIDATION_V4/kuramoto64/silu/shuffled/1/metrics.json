@@ -1,0 +1,45 @@
+{
+  "protocol": "exact-local-layerwise-attribution-v1",
+  "system": "kuramoto64",
+  "activation": "silu",
+  "variant": "shuffled",
+  "seed": 1,
+  "epochs": 200,
+  "aux_weight": 0.1,
+  "prediction_scale": 1000.0,
+  "aux_loss_mode": "variance_normalized",
+  "learnable_layer_gain": false,
+  "adapter_kind": "full",
+  "modulation_scale": 0.02,
+  "centered_intensity_gain": 0.0,
+  "descriptor_input": "anchor_state",
+  "solution_label_count": 10000,
+  "val_mse": 0.00022463842469733208,
+  "rho_rmse_heldout": 0.30024341800130316,
+  "pi_rmse_heldout": 0.16963888839776964,
+  "rho_constant_rmse_heldout": 0.2309423436195444,
+  "pi_constant_rmse_heldout": 0.1177696869481255,
+  "modulation_gate_rms_ratio": [
+    0.017593389376997948,
+    0.00433853967115283,
+    0.008511824533343315,
+    0.0044356463477015495
+  ],
+  "target_permutation_sha256": "2434619e955927844a6e4fc10415c083d117e21b9202411fad7fb232ee66c70d",
+  "geometry_train_count": 1536,
+  "geometry_heldout_count": 512,
+  "trainable_parameters": 78471,
+  "projector_sha256": "afb6287f35574f035e0717d039df40ba5e32fa527a634d8fe8119e3fec5a1fd0",
+  "source_sha256": {
+    "bank": "d1023cc00a89488c22a9c3113bdf693c36ec4c534d4137b530a0abb80614774f",
+    "anchor": "b0085bd8e6d73255602c5c9d36b99c567a6725dc1437b638da9787beef936d85"
+  },
+  "prediction_loss_head_gradient_l2": {
+    "rho_head": 2.780814975267276e-05,
+    "pi_head": 2.483510434103664e-05
+  },
+  "heldout_output_sd": {
+    "rho": 0.1887822449207306,
+    "pi_dominant": 0.12147867679595947
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "GYPJ_KURAMOTO_ALIGNED_PHYSICAL_LABELS_VERIFIED_UNEVALUATED",
+  "count": 1000,
+  "seed": 2026111071,
+  "max_physical_label_residual": 0.0,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "prior_0": 0,
+    "prior_1": 0,
+    "prior_2": 0,
+    "prior_3": 0,
+    "prior_4": 0,
+    "prior_5": 0,
+    "prior_6": 0,
+    "prior_7": 0
+  },
+  "labels_sha256": "f38b92bca6a86e655be8778b1c320b4bca55debfd1bc0f791a6cdc7827dbcce7",
+  "manifest_sha256": "12d1d63e9352fcfb7661ad87b25bbf479f96babee771d7b0f6f587c57db5d399",
+  "model_evaluation_started": false
+}

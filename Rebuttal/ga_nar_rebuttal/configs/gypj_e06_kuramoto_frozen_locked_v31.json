@@ -1,0 +1,136 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_FROZEN_STRONG_BACKBONE_V31",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_KURAMOTO_FROZEN_STRONG_BACKBONE_AFTER_V30",
+    "system": "kuramoto64",
+    "backbone": "frozen_validation_selected_V1_joint_original_PairedDeepONet_width284_rank96_relu",
+    "bank_seeds": [
+      101,
+      202,
+      303
+    ],
+    "train_seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "original",
+      "physics",
+      "generic"
+    ],
+    "supervised_train_count": 10000,
+    "geometry_centers_per_bank": 512,
+    "epochs": 400,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "adapter_scale": 0.01,
+    "validation_selection": "original validation prediction MSE including identity epoch zero",
+    "all_banks_reported": true,
+    "backbone_frozen_in_both_adapters": true,
+    "holdout_used_for_selection": false,
+    "submitted_appendix_j_certified": false,
+    "scope": "Post-V30 development test with a nonempty, strong frozen original Kuramoto DeepONet; physical and rank-matched random GANR adapters have exactly equal trainable capacity, initialization, targets budget, optimization and validation rule. All three banks and seeds are retained. Original checkpoint is the exact frozen backbone reference."
+  },
+  "jobs": [
+    {
+      "bank": 101,
+      "seed": 0,
+      "backbone_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "backbone_state_sha256": "15d37eaf50bee9264649d40d4a7cad408ecd517e34ca04b95a9a9301427ecf26",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "7e82044ec3f27e8c09bef7b66cc163d3a6a290cc07eabe447a2da1744c9e31ea",
+      "random_target_sha256": "5e63e905d117622d1e888c85862991cd0cd9a3a4b5735e31c044d4c03045f82b"
+    },
+    {
+      "bank": 202,
+      "seed": 0,
+      "backbone_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "backbone_state_sha256": "15d37eaf50bee9264649d40d4a7cad408ecd517e34ca04b95a9a9301427ecf26",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "ea66743c1c882333edc55df11ddd4915f36d4e2f515063023c04597ea81b88aa",
+      "random_target_sha256": "d3a571fc60b18b335c181ba5e15cad529a6fc4d136c551db6e6dab44d9d8ff48"
+    },
+    {
+      "bank": 303,
+      "seed": 0,
+      "backbone_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "backbone_state_sha256": "15d37eaf50bee9264649d40d4a7cad408ecd517e34ca04b95a9a9301427ecf26",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "b72c7d43dbb3e9ff94ecc19ee2af55e6dc3a9373b53b779cc1e060a381db4c26",
+      "random_target_sha256": "dbb518880c6107d4f3e0fcb22854283018e04e62ec29f16e1c3d8373ea3ba59f"
+    },
+    {
+      "bank": 101,
+      "seed": 1,
+      "backbone_checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "backbone_state_sha256": "c31a5fffa2b3b3c0b77878259c769997afb50cbce62d8f1b68b722a95cb0af9e",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "7e82044ec3f27e8c09bef7b66cc163d3a6a290cc07eabe447a2da1744c9e31ea",
+      "random_target_sha256": "5e63e905d117622d1e888c85862991cd0cd9a3a4b5735e31c044d4c03045f82b"
+    },
+    {
+      "bank": 202,
+      "seed": 1,
+      "backbone_checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "backbone_state_sha256": "c31a5fffa2b3b3c0b77878259c769997afb50cbce62d8f1b68b722a95cb0af9e",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "ea66743c1c882333edc55df11ddd4915f36d4e2f515063023c04597ea81b88aa",
+      "random_target_sha256": "d3a571fc60b18b335c181ba5e15cad529a6fc4d136c551db6e6dab44d9d8ff48"
+    },
+    {
+      "bank": 303,
+      "seed": 1,
+      "backbone_checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "backbone_state_sha256": "c31a5fffa2b3b3c0b77878259c769997afb50cbce62d8f1b68b722a95cb0af9e",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "b72c7d43dbb3e9ff94ecc19ee2af55e6dc3a9373b53b779cc1e060a381db4c26",
+      "random_target_sha256": "dbb518880c6107d4f3e0fcb22854283018e04e62ec29f16e1c3d8373ea3ba59f"
+    },
+    {
+      "bank": 101,
+      "seed": 2,
+      "backbone_checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "backbone_state_sha256": "66b2c7edac0727b507eb8845eef1569404f2b9ccf584ee92690558357209db2d",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "7e82044ec3f27e8c09bef7b66cc163d3a6a290cc07eabe447a2da1744c9e31ea",
+      "random_target_sha256": "5e63e905d117622d1e888c85862991cd0cd9a3a4b5735e31c044d4c03045f82b"
+    },
+    {
+      "bank": 202,
+      "seed": 2,
+      "backbone_checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "backbone_state_sha256": "66b2c7edac0727b507eb8845eef1569404f2b9ccf584ee92690558357209db2d",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "ea66743c1c882333edc55df11ddd4915f36d4e2f515063023c04597ea81b88aa",
+      "random_target_sha256": "d3a571fc60b18b335c181ba5e15cad529a6fc4d136c551db6e6dab44d9d8ff48"
+    },
+    {
+      "bank": 303,
+      "seed": 2,
+      "backbone_checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "backbone_state_sha256": "66b2c7edac0727b507eb8845eef1569404f2b9ccf584ee92690558357209db2d",
+      "adapter_trainable_parameters": 45847,
+      "physical_target_sha256": "b72c7d43dbb3e9ff94ecc19ee2af55e6dc3a9373b53b779cc1e060a381db4c26",
+      "random_target_sha256": "dbb518880c6107d4f3e0fcb22854283018e04e62ec29f16e1c3d8373ea3ba59f"
+    }
+  ],
+  "source_hashes": {
+    "config": "78a2078440f7cc84070d6b9243ea411d148439675595f21f91b5046552159aa4",
+    "parent": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+    "target_audit": "fad289282fbd7838170d09eda074a9171b800e90e2ac74e0766e05102b969a03",
+    "target_summary": "5c7a6cacdfb43f4874ea49d01247428e2cf16bfc0a0073b5a3750b40aa137824",
+    "v29_summary": "102cbc6403ee1397d4596e7e8330f17b394f6dc3be6ddc377efd3ffbc6fa5c06",
+    "v30_mechanism": "9bec2457986cedc8dfc749a0d3d1ac223577cc76821ce19e6ef21732ed27a15e",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "runner": "5690dac5000029434685ab703d27157dc42239039ca9e215dcd47f93ab118ee0",
+    "wrapper": "9278d9a7d40af18ca26bc89522a8cb04f08455887831819e4676302f8c9cc238"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

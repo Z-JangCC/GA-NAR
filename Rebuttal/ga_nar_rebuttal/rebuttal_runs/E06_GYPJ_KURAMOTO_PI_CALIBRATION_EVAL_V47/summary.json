@@ -1,0 +1,161 @@
+{
+  "status": "GYPJ_KURAMOTO_PI_V47_EQUAL_GRID_HOLDOUT_EVALUATED",
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "alpha": null,
+      "standardized_mse": 0.01692423390661793,
+      "physical_residual_mean": 0.028053139245810134,
+      "checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "vectors_sha256": "d919932a5cf754be70f4cd0da7262b582b96c9c86bbfd3f6830a7b7c46d1f540"
+    },
+    {
+      "mode": "physical",
+      "seed": 0,
+      "alpha": 1.0,
+      "standardized_mse": 0.0148810137712207,
+      "physical_residual_mean": 0.028053811197881088,
+      "checkpoint_sha256": "205e7b715519073217ccddb776fbe101cd3520fc3698afa0c68f14c6cbe3cbed",
+      "vectors_sha256": "5777adc25025bb27e47ab4c70ee81779c31546a1dad04f29daabe8803ac615e5"
+    },
+    {
+      "mode": "rank_matched_random",
+      "seed": 0,
+      "alpha": 1.0,
+      "standardized_mse": 0.016917052754201245,
+      "physical_residual_mean": 0.028050559900369365,
+      "checkpoint_sha256": "91e1e0b347efd95109b11eb726e90fa43bb59467d491d5247fe6d191b5287051",
+      "vectors_sha256": "9218fbab6cd5a5c3fd83f296cc7d3592e3622dedc63447b2ebdf3e9c4dae7da3"
+    },
+    {
+      "mode": "physical_projector_uniform_pi",
+      "seed": 0,
+      "alpha": 1.0,
+      "standardized_mse": 0.014850795420606043,
+      "physical_residual_mean": 0.028053928511953867,
+      "checkpoint_sha256": "240a6d3ef49ae074eb0a64df059f641f2303a37388d863090c9afe05a41d2e01",
+      "vectors_sha256": "c4194263e7d1781b879c0ae9e741b0c2a99af8a8af9d717a073bc471d0c1834d"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "alpha": null,
+      "standardized_mse": 0.01675069726588939,
+      "physical_residual_mean": 0.02523138944770415,
+      "checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "vectors_sha256": "1da1c4b46c41b95c7541dd09f13f9bb72df4b0919fee2449136a374d7ce6f77e"
+    },
+    {
+      "mode": "physical",
+      "seed": 1,
+      "alpha": 1.0,
+      "standardized_mse": 0.014100519503572464,
+      "physical_residual_mean": 0.025224075904921425,
+      "checkpoint_sha256": "74502c94c97bd931518bf1b114f82676064edb43321fef4348cbd6e12b84d21b",
+      "vectors_sha256": "66d07df2aca734702c76a5a8f1a183a00d376e917a791ddce8dd6e5295d21f9a"
+    },
+    {
+      "mode": "rank_matched_random",
+      "seed": 1,
+      "alpha": 1.0,
+      "standardized_mse": 0.01662124690673917,
+      "physical_residual_mean": 0.025228571311947473,
+      "checkpoint_sha256": "31fc2414b177f9863feba07cffe8454f094491e0bf833af44433f44c1c32a1b6",
+      "vectors_sha256": "0a0c50cdaa84b9cca2e7167b35da34253065cffc1b78e00646308a31877df2a6"
+    },
+    {
+      "mode": "physical_projector_uniform_pi",
+      "seed": 1,
+      "alpha": 1.0,
+      "standardized_mse": 0.014076758340794212,
+      "physical_residual_mean": 0.02522402305072542,
+      "checkpoint_sha256": "63d4c893b7bae7eb13481703309dadd5b79269021c916005759ff9e26e6f0404",
+      "vectors_sha256": "23d4622ac51a85c0d7ab3013e9530ba9c45e55f727d15cf3f3a5a725f1f2535a"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "alpha": null,
+      "standardized_mse": 0.016741425486021574,
+      "physical_residual_mean": 0.0290483460330367,
+      "checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "vectors_sha256": "4f9b943c9216d673916ac821d90b79385cea19f980de6411ecff61425290552b"
+    },
+    {
+      "mode": "physical",
+      "seed": 2,
+      "alpha": 1.0,
+      "standardized_mse": 0.015765773714244303,
+      "physical_residual_mean": 0.029046092313847454,
+      "checkpoint_sha256": "4b7bdf6d37b173161047ad8221203447f0dd81ee4f5c93f81c0e17f411871c17",
+      "vectors_sha256": "b930d48ae2d91e1329f33ae8503e4b8bb141d9b69e196b88dc5f0475c61f61bb"
+    },
+    {
+      "mode": "rank_matched_random",
+      "seed": 2,
+      "alpha": 1.0,
+      "standardized_mse": 0.016732928502798762,
+      "physical_residual_mean": 0.02904873918128793,
+      "checkpoint_sha256": "1002cdb628d6ff02388476b3c7a7e7f5ee733b78444adbf4df86f2a9663c4459",
+      "vectors_sha256": "e033cf8d0f33b2143733c47b43da103d3bbb7ca782748ea92876aa9bb4ef55c7"
+    },
+    {
+      "mode": "physical_projector_uniform_pi",
+      "seed": 2,
+      "alpha": 1.0,
+      "standardized_mse": 0.015758091007928555,
+      "physical_residual_mean": 0.029046938934545467,
+      "checkpoint_sha256": "378bb92da3de6443ff24daa03111db560069b0a788c7e9395bd1d0b21d40d57b",
+      "vectors_sha256": "e303ed824de46fa3467a084cdaca16f122e28d953aeb26f0c8ab5771a12f191b"
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.01680545221950963,
+      "residual": 0.027444291575516994
+    },
+    "physical": {
+      "mse": 0.014915768996345823,
+      "residual": 0.027441326472216657
+    },
+    "rank_matched_random": {
+      "mse": 0.016757076054579725,
+      "residual": 0.027442623464534924
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 0.014895214923109603,
+      "residual": 0.027441630165741585
+    }
+  },
+  "physical_win_counts": {
+    "original": {
+      "mse": 3,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 0,
+      "residual": 2
+    }
+  },
+  "selected_alpha": {
+    "physical": 1.0,
+    "rank_matched_random": 1.0,
+    "physical_projector_uniform_pi": 1.0
+  },
+  "holdout_count": 1000,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "config": "7c1d8ce364f0d95a7d96ce942fd382142d4da2d5c51269fe94d00e36d5ade147",
+    "lock": "1b175c81119aa9e218956915972e11671175b1d3f18d7e9533948e877e5896ac",
+    "validation_scan": "6b7881b6c1cfa0f63bbba3ccf8fdffc694de8f0cb92f31ca2420c65f3b20a434",
+    "labels": "1adc8fc65b2324966d37c8cb4d3b34c8b41c79f0f54101a340f238abe57dcfcb",
+    "label_quality": "14c832a07dd6738524d1ce94197d4fb7dd033ac95d4ce143835fb5473b5180cb",
+    "evaluator": "659ab974509a9bb0d0126a80b194dec590a694a50771d9f232f7fbb85907e3ef"
+  }
+}

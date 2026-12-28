@@ -1,0 +1,45 @@
+{
+  "implementation_id": "rebuttal_eq9_14_structural_candidate_v1",
+  "protocol_id": "REBUTTAL_PAPER_FAITHFUL_CANDIDATE",
+  "source": "rebuttal/model.py",
+  "submitted_equations": ["9", "10", "11", "12", "13", "14"],
+  "status": "STRUCTURAL_PASS_SUPERVISION_NOT_CERTIFIED",
+  "implementation_verified": false,
+  "training_verified": false,
+  "train_only_prediction_path_smoke": true,
+  "gate_certified": false,
+  "prediction_path": {
+    "projector": "frozen buffer; x_R=P_R x and x_perp=(I-P_R)x",
+    "rho": "sigmoid(rho_head(controller([x,e_R,e_perp]))); scales each layer preactivation modulation",
+    "pi": "softmax(pi_head(controller)); square-root weights both branch projections at each layer",
+    "beta": "softmax(beta_head(controller)/T_beta); square-root scales each layer; no physical label",
+    "alpha": "fixed shared adapter_scale; zero gives exact same-weight backbone",
+    "gamma": "absent; no output-level correction gate",
+    "branch_projection": "fixed highway plus trainable U(V(e)) for both subspaces at every layer",
+    "swiglu": "modifies gate preactivation only; value branch unchanged",
+    "layers_affected": 4
+  },
+  "loss": {
+    "prediction": "mean standardized squared error",
+    "rho": "mean squared error on certified train-side geometry targets only",
+    "pi": "mean squared Hellinger distance on certified train-side geometry targets only",
+    "beta": "prediction loss only",
+    "uncertified_target_behavior": "nonzero rho/pi weight raises ValueError"
+  },
+  "candidate_hyperparameters": {
+    "adapter_width": 64,
+    "controller_width": 32,
+    "layers": 4,
+    "adapter_rank": 8,
+    "adapter_scale": 0.1,
+    "beta_temperature": 1.0,
+    "highway_seed": 0,
+    "status": "STRUCTURAL_SMOKE_ONLY_NOT_DEV_SELECTED"
+  },
+  "verification": {
+    "unit_tests": "tests/test_model_contract.py",
+    "real_train_input_smoke": "audits/g1_candidate_smoke.json",
+    "three_step_real_train_smoke": "audits/e02_structural_train_smoke.json",
+    "legacy_path_comparison": ["audits/legacy_main_path.json", "audits/legacy_h7_path.json"]
+  }
+}

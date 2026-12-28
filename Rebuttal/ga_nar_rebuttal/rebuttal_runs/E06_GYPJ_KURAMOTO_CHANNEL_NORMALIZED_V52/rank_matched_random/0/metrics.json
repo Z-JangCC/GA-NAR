@@ -1,0 +1,17 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_CHANNEL_NORMALIZED_V52",
+  "variant": "rank_matched_random",
+  "seed": 0,
+  "best_validation_mse": 0.01673244033008814,
+  "best_epoch": 138,
+  "epochs_completed": 400,
+  "training_wall_sec": 226.29071380384266,
+  "trainable_parameters": 45847,
+  "total_parameters": 566018,
+  "frozen_backbone_sha256": "15d37eaf50bee9264649d40d4a7cad408ecd517e34ca04b95a9a9301427ecf26",
+  "original_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+  "manifest_sha256": "17c768e4979c7831b5b2334280e62d28bba5ee67eb2e6b63c319a007a1c84efb",
+  "checkpoint_sha256": "dec47a4942741bb7c65b6fc95a6164f6fc01ef65081daa9eac596e7014851a69",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

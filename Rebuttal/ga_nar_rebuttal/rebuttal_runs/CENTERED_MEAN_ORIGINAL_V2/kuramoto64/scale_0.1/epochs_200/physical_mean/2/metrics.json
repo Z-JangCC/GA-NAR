@@ -1,0 +1,39 @@
+{
+  "protocol": "CENTERED_MEAN_ORIGINAL_V2",
+  "system": "kuramoto64",
+  "activation": "relu",
+  "variant": "physical_mean",
+  "seed": 2,
+  "scale": 0.1,
+  "epochs": 200,
+  "rho_gain": 0.1,
+  "pi_gain": 0.1,
+  "validation_mse": 0.007258514873683453,
+  "base_validation_mse": 0.007457722444087267,
+  "feature_kind": "projected",
+  "controller_gamma": 0.03796483349092494,
+  "controller_ridge": 0.1,
+  "controller_rmse": {
+    "rho": 0.21091234683990479,
+    "pi": 0.13311195373535156
+  },
+  "modulation_gate_rms_ratios": [
+    0.07538967579603195,
+    0.015624282881617546,
+    0.011616555042564869,
+    0.011228839866816998
+  ],
+  "static_gate_norm": 1.2586981058120728,
+  "rho_gate_norm": 0.0,
+  "pi_gate_norm": 0.0,
+  "trainable_parameter_count": 3072,
+  "test_access": false,
+  "sources": {
+    "config": "e55a6c30794550423233d7cb9ad06081a71b82b4f50d1f8529db825a80f75cdb",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "exact_bank": "be88fbaf15f15e68b2f331c990b44cecea609dafcf17709473ef4bca0d4cb463",
+    "base_checkpoint": "8150baa7fee665589657d829fbb098714b6198e56a0df6ef7cdba337927c46a8",
+    "checkpoint": "46dd484bd16cb3ebbaadddd1a4814d31e325469ff058925d1ebce131f3c9ce57",
+    "trainer": "b919243c185945d7f00a77ecc1998945f67f0d837fa2b152a208031f15e89ddf"
+  }
+}

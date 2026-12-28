@@ -1,0 +1,1 @@
+COMPONENT_REGISTRY={"dual_subspace":"ganar.ganr.subspace_branches.SubspaceBranch","orthogonal_embedding":"ganar.ganr.orthogonal_embedding.orthogonal_embeddings","allocation_head":"ganar.ganr.allocation_head.AllocationHead","auxiliary_injection":"ganar.ganr.auxiliary_injection.auxiliary_injection","layerwise_modulation":"ganar.ganr.layerwise_modulation.LayerwiseModulation"}

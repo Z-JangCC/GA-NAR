@@ -1,0 +1,40 @@
+{
+  "status": "LOCKED_JOINT_OPERATOR_HOLDOUT_UNEVALUATED",
+  "systems": {
+    "ieee118_acpf": {
+      "seed": 2026110920,
+      "count": 1000,
+      "sampling": "scale~U(0.85,1.15), eps~U(-0.05,0.05), q=scale*(1+eps)"
+    },
+    "kuramoto64": {
+      "seed": 2026110921,
+      "count": 1000,
+      "sampling": "theta~U(-0.3,0.3)^63, q=parameter_from_state(theta), z=theta"
+    },
+    "nonlinear_heat_fem": {
+      "seed": 2026110922,
+      "count": 1000,
+      "sampling": "q~U(-1,1)^16"
+    }
+  },
+  "workers": 8,
+  "physical_label_residual_max": 1e-08,
+  "source_hashes": {
+    "config": "d7331a09a950a13c693c4586da1d021081594515653317d483d740de82782597",
+    "training_lock": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+    "generator": "1c35adcca22ed38386cfc9bb5dec07ef763c0f242cd009e44c407793c7d03a5e",
+    "physics_code": "12bfe416fd10c4432afc988d254bc12a30991a4efdfaf5206c0ec44f474f20d7",
+    "ieee118_acpf:dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "ieee118_acpf:previous_iid": "b1c1c793df4345b1958ca96ae2adeefc88435f2e42f01255cd835bae0485acbb",
+    "ieee118_acpf:previous_stress": "a86501726d235202becc085293393cc2a8c6402082db6616efa30f54332c584d",
+    "kuramoto64:dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "kuramoto64:previous_iid": "5ca4c9742cf173a04acc12e749ead871b7a40c99407d8d00da4d282c3df65e26",
+    "kuramoto64:previous_stress": "eb6b0e2d17a7411be814e5b34db5e23e3656905a3c701a60e82262df9fd2635c",
+    "nonlinear_heat_fem:dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "nonlinear_heat_fem:previous_iid": "dab75d60339b45d1ed4aa0c410683fd1c24d2e731da0d264f05e373cfc406beb",
+    "nonlinear_heat_fem:previous_stress": "1bd44459a2aa30194a357f568529cc77fc7a218513d62f7f80e0a6f841c832d3"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "model_evaluation_started": false,
+  "scope": "Fresh split-disjoint real-physics holdout for all nine paired joint-training operator matrices; no model result may change the sampling or inclusion rule."
+}

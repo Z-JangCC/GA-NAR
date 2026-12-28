@@ -1,0 +1,37 @@
+{
+  "status": "PRESPECIFIED_GYPJ_V66_BASELINE_STRENGTH_BEFORE_NEW_TRAINING",
+  "purpose": "Validation-only audit of three short-budget GypJ model-family cells, followed by same-backbone matched physical/random retraining and a fresh physical holdout if the strengthened originals improve validation. Preserve all older results.",
+  "cells": [
+    ["ieee118_acpf", "fno1d"],
+    ["kuramoto64", "pinn"],
+    ["nonlinear_heat_fem", "pinn"]
+  ],
+  "variants": ["original", "physical", "rank_matched_random"],
+  "seeds": [0, 1, 2],
+  "train_count_by_system": {
+    "ieee118_acpf": 10000,
+    "kuramoto64": 10000,
+    "nonlinear_heat_fem": 10000
+  },
+  "epochs": 300,
+  "batch_size": 128,
+  "geometry_batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.0001,
+  "pinn_residual_weight": 0.0001,
+  "pinn_residual_batch_size": 16,
+  "candidate_selection": "compare original mean validation standardized MSE across all three seeds against the previous short-budget original; no test/holdout access",
+  "checkpoint_selection": "minimum original validation standardized MSE including epoch-zero model, same rule for all arms",
+  "all_arms_and_seeds_required_before_holdout": true,
+  "holdout_count": 1000,
+  "holdout_seed_by_system": {
+    "ieee118_acpf": 2026112166,
+    "kuramoto64": 2026112266,
+    "nonlinear_heat_fem": 2026112366
+  },
+  "holdout_generated_after_checkpoint_freeze": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_final_geometry_gate_certified": false
+}

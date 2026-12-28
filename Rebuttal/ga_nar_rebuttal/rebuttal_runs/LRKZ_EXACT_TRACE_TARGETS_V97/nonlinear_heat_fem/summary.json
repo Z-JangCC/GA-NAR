@@ -1,0 +1,76 @@
+{
+  "status": "LRKZ_V97_EXACT_DOUBLE_TRACE_TRAIN_TARGETS_BUILT",
+  "system": "nonlinear_heat_fem",
+  "center_count": 512,
+  "dimension": 16,
+  "rank": 3,
+  "response_scale": 0.02,
+  "basis_count": 2,
+  "exact_hutchinson_probes": 16,
+  "projector_rows": [
+    {
+      "projector_index": 0,
+      "basis_split_correlation": 0.9999999999999991,
+      "basis_split_rmse": 8.231175547290298e-11,
+      "basis_split_rmse_over_target_sd": 6.425913157508981e-08,
+      "pi_mean": 0.8580309751221036,
+      "pi_between_center_sd": 0.0012809347629716694
+    },
+    {
+      "projector_index": 1,
+      "basis_split_correlation": 1.0,
+      "basis_split_rmse": 9.965337385519695e-11,
+      "basis_split_rmse_over_target_sd": 2.244553207843332e-07,
+      "pi_mean": 0.1860978920824189,
+      "pi_between_center_sd": 0.0004439786658073854
+    },
+    {
+      "projector_index": 2,
+      "basis_split_correlation": 1.0,
+      "basis_split_rmse": 5.94592557180704e-11,
+      "basis_split_rmse_over_target_sd": 1.8270240853338076e-07,
+      "pi_mean": 0.1093850216912619,
+      "pi_between_center_sd": 0.000325443195825231
+    },
+    {
+      "projector_index": 3,
+      "basis_split_correlation": 0.9999999999999994,
+      "basis_split_rmse": 2.328127409055347e-10,
+      "basis_split_rmse_over_target_sd": 8.622723849651747e-07,
+      "pi_mean": 0.10096978891960123,
+      "pi_between_center_sd": 0.0002699990686990834
+    }
+  ],
+  "target_reliability_gate_pass": true,
+  "all_direction_responses_valid": true,
+  "test_or_supervised_validation_targets_used": false,
+  "wall_times": [
+    [
+      74.82799404673278,
+      73.69354949146509
+    ],
+    [
+      79.07014266774058,
+      77.77630898542702
+    ],
+    [
+      75.71845374442637,
+      73.80696877650917
+    ],
+    [
+      74.15916918590665,
+      73.62459759414196
+    ]
+  ],
+  "total_wall_sec": 602.7497091535479,
+  "source_hashes": {
+    "config": "c3c5cbd0204efdd6116757cdc3859023a4702ebb002a7209ca7fb0a4016d4fe2",
+    "training_config": "22139255198edd814dd33c3adaa21961b6db9c5d30c4f1e5ece23f46c16b4a70",
+    "dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "old_target_bank": "6ca3c001acd74c9c055e7ad74a4f31ff6a1055d1ef4f7485b1bd704a4f65290a",
+    "old_target_verification": "7af99b84fd0ada8eaa7fb751c7ff13b358e52f00f40f7531d0bdce59bbc773ab",
+    "complete_ieee_states": null,
+    "targets": "772fb23b80b21da8620f0d6719b984cff0334d1510ec08bc4e108cd2c0220cee",
+    "builder": "27faf8987ce41cd8238656d91749945606c6c534b60d627727335718dcbbbf79"
+  }
+}

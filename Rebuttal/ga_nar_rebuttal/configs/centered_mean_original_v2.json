@@ -1,0 +1,21 @@
+{
+  "protocol": "CENTERED_MEAN_ORIGINAL_V2",
+  "status": "VALIDATION_ONLY_BEFORE_FRESH_HOLDOUT",
+  "source_training_config": "configs/lrkz_exact_trace_training_v99.json",
+  "systems": {
+    "kuramoto64": {"activation": "relu", "rho_gain": 0.1, "pi_gain": 0.1},
+    "nonlinear_heat_fem": {"activation": "softplus", "rho_gain": 8.0, "pi_gain": 0.0}
+  },
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "scales": [0.05, 0.1, 0.2],
+  "epochs": [100, 200],
+  "batch_size": 256,
+  "learning_rate": 0.0003,
+  "base_predictor_frozen": true,
+  "base_rho_pi": "exact physical means of seed-specific training geometry bank",
+  "kernel_selection": "training geometry 80/20 normalized rho/pi MSE, same kernel in both arms",
+  "extra_gate_parameters": 3072,
+  "checkpoint": "fixed final epoch; no epoch-zero fallback",
+  "test_or_holdout_used_for_selection": false
+}

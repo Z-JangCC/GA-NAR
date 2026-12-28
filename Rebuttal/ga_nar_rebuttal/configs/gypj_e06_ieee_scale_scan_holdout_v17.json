@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_BEFORE_V17_SCALE_SELECTION",
+  "seed": 2026110976,
+  "count": 1000,
+  "sampler": "scale~U(0.85,1.15), eps~U(-0.05,0.05), q=scale*(1+eps)",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Fresh solver holdout for equal-search-budget physical/random DeepONet inference scales selected on original validation."
+}

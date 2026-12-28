@@ -1,0 +1,126 @@
+{
+  "template_id": "NRGD-SIX-PANEL-1.0",
+  "frozen_on": "2026-11-10",
+  "accepted_source": "nrgd_local_probes_v17",
+  "runtime_workspace": ".",
+  "reference_image": "reference/NRGD_reference.png",
+  "reference_data": "reference/local_probes.npz",
+  "panels": {
+    "a": "same-function response surface, six sampled locations A-F and their probe rings",
+    "b": "one overlaid response cloud with pointwise A-F colour/marker/name correspondence; global dominant/complement axes",
+    "c": "same A/B/E; same n and symmetric h; actual endpoint tangent planes, faint inter-point context paths; no tangent inset",
+    "d": "local intensity map for the same function with A-F",
+    "e": "dominant/complement allocation map for the same function with A-F",
+    "f": "A/B/E directional spokes with one common scale; blue/red components; brief evidence-based comparisons"
+  },
+  "visual_rules": {
+    "layout": "2 rows x 3 panels",
+    "panel_headings": "below each panel, centred",
+    "axis_and_colorbar_symbols": "retain",
+    "long_prose_and_standalone_equations": "omit",
+    "palette": "existing red/blue maps; blue dominant; red complement; same location colours and markers everywhere",
+    "legend": "below panel f and centred",
+    "minus_h_labels": "fixed accepted offsets, recheck collisions for a new function",
+    "prohibited_substitutions": [
+      "no pie charts",
+      "no separate replacement charts without user direction",
+      "no AI-painted scientific curves"
+    ]
+  },
+  "defaults": {
+    "h": 0.35,
+    "global_centres": 1024,
+    "directions_per_centre": 96,
+    "rank_mass_threshold": 0.9,
+    "location_labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "comparison_labels": [
+      "A",
+      "B",
+      "E"
+    ]
+  },
+  "data_contract": {
+    "view": "2D scalar response; original code or a declared solver-derived observable",
+    "rank": "this exact two-axis representation requires a measured 1D dominant subspace and its complement; never force the rank",
+    "recompute_after_function_change": [
+      "input/output standardisation",
+      "all heights and derivatives",
+      "global response statistic and spectrum/projector",
+      "rho and pi maps",
+      "location selection and all point values",
+      "local signed endpoints and endpoint Jacobians",
+      "tangent planes",
+      "directional rays and component lengths",
+      "comparison wording"
+    ],
+    "required_npz_fields": [
+      "comparison_components",
+      "comparison_ids",
+      "comparison_modal",
+      "comparison_pi_R",
+      "comparison_rays",
+      "comparison_rho",
+      "comparison_scale",
+      "eigenbasis",
+      "eigenvalues",
+      "endpoint_cross_f",
+      "endpoint_cross_modal",
+      "endpoint_planes_f",
+      "endpoint_planes_modal",
+      "global_n",
+      "global_r",
+      "grid_axis",
+      "grid_f",
+      "grid_pi_R",
+      "grid_rho",
+      "h",
+      "local_probe_f",
+      "local_probe_modal",
+      "local_probe_n",
+      "local_probe_steps",
+      "local_section_f",
+      "local_section_modal",
+      "locations_f",
+      "locations_modal",
+      "locations_r",
+      "locations_response_vectors",
+      "pair_f",
+      "pair_modal",
+      "ring_f",
+      "ring_modal"
+    ],
+    "metadata_fields": [
+      "npz_sha256",
+      "comparison_labels",
+      "comparison_ids",
+      "pair_names",
+      "comparison_notes",
+      "display",
+      "function",
+      "scope"
+    ]
+  },
+  "reference_hashes": {
+    "png": "fa34aaf8540a284d33aae0479ace313e5072204319971642cb1990be19eb865b",
+    "svg": "d7da929a51fadef1e5a77f4b4a970d70480172486224e4e1fd27b5c5fdda9e3a",
+    "pdf": "9dc711803817f72bede7c51069af527a129b91cd302aa61d88b623755e88c82e"
+  },
+  "reference_data_sha256": "b803b8074728a252eaef14fa39db750503f5a0baadcbdd8997f2f49d7805f13c",
+  "current_scientific_source_rule": {
+    "no_convexity_requirement": true,
+    "case_observable": "direct state response of original solved system",
+    "prohibited_shape_operations": [
+      "added negative-square or energy wrapper",
+      "output nonlinearity for appearance",
+      "affine detrending for appearance"
+    ],
+    "frozen_reference_function": "historical layout reference only"
+  }
+}

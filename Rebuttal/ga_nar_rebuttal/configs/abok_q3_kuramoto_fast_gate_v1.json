@@ -1,0 +1,16 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_FAST_GATE_V1",
+  "system": "kuramoto64",
+  "gamma_init": -1.0,
+  "physics_weight": 1.0,
+  "candidate_learning_rates": [0.002, 0.003],
+  "epoch_cap": 100,
+  "train_seeds": [0, 1, 2],
+  "geometry_construction_sec": 180.62760666757822,
+  "label_stage_sec": 211.18,
+  "max_geometry_incremental_train_sec": 30.55,
+  "selection_rule": "among candidates satisfying the mean training-time cap, lowest mean original-validation physical residual; no test selection",
+  "fresh_holdout_required": true,
+  "test_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

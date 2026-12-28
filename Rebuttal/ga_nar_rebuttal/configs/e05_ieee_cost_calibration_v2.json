@@ -1,0 +1,13 @@
+{
+  "protocol_id": "E05_IEEE_LABEL_COST_CALIBRATION_V2",
+  "system": "ieee118_acpf",
+  "output_path": "rebuttal_runs/E05_IEEE_LABEL_COST_V2",
+  "label_count": 20000,
+  "sampler_seed": 20261113,
+  "solver_workers": 8,
+  "geometry_reference_wall_sec": 120.36,
+  "calibration_source": "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/summary.json",
+  "selection_rule": "Round down the 2278-label, 13.188-second eight-worker pilot extrapolation (20780 labels) to 20000 before generating any new labels or reading training/test outcomes.",
+  "test_used_for_selection": false,
+  "role": "Prospective cost-sensitivity experiment; measured wall time determines whether the budget is comparable."
+}

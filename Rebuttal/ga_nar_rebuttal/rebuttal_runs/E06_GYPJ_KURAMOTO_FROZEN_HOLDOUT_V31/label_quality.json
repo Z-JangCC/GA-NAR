@@ -1,0 +1,23 @@
+{
+  "status": "GYPJ_KURAMOTO_FROZEN_PHYSICAL_LABELS_VERIFIED_UNEVALUATED",
+  "count": 1000,
+  "seed": 2026111083,
+  "max_physical_label_residual": 0.0,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "prior_0": 0,
+    "prior_1": 0,
+    "prior_2": 0,
+    "prior_3": 0,
+    "prior_4": 0,
+    "prior_5": 0,
+    "prior_6": 0,
+    "prior_7": 0,
+    "prior_8": 0
+  },
+  "labels_sha256": "23d96f94b4b12eaef9aea9fb7783a9df56a9f9e095881b4135104a1fb96e1572",
+  "manifest_sha256": "8836b9732520b339dba4a8b07a623fba8c6aa60d9bd1a3cfc4c71fd2a432a5ff",
+  "model_evaluation_started": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PROSPECTIVE_AFTER_V16_VALIDATION_ONLY_SCALE_SCAN",
+  "system": "ieee118_acpf",
+  "modes": ["physical", "aligned_random"],
+  "adapter_scales": [0.0, 0.001, 0.003, 0.005, 0.01, 0.02, 0.03, 0.05],
+  "seeds": [0, 1, 2],
+  "selection": "lowest mean original-validation prediction MSE per mode across three paired seeds; equal eight-candidate budget",
+  "holdout_used_for_selection": false,
+  "scope": "Post-V16 fixed-checkpoint inference-scale sensitivity. Models are not retrained. Report all validation candidates; only validation-selected scales and original operator on a new physical holdout."
+}

@@ -1,0 +1,73 @@
+{
+  "status": "PASS_GYPJ_IEEE_EXACT_TRACE_GATE_V37",
+  "protocol_id": "GYPJ_IEEE_EXACT_TRACE_GEOMETRY_GATE_V37_COMPLETE_ORTHONORMAL_CONFIRMATION",
+  "rank": 4,
+  "center_count": 1024,
+  "train_only": true,
+  "disjoint_from_previous_banks": true,
+  "global_directions_per_center": 198,
+  "exact_parameter_trace_probes": 99,
+  "allocation_directions_total": 198,
+  "values": {
+    "E_proj": 0.116218293755864,
+    "Q_sub": 0.9884444030323671,
+    "Q_int": 0.9999999999304777,
+    "Q_alloc": 1.0,
+    "S_rho": 178059.87828697235,
+    "S_pi": 62492.9340081653,
+    "f_moment": 1.0,
+    "f_alloc": 1.0,
+    "g_R": 0.12676400777807487,
+    "E_sym": 0.0,
+    "E_idem": 4.0694229760304614e-15,
+    "E_trace": 4.440892098500626e-15,
+    "source_projector_overlap": 0.9943230714187303,
+    "free_mass_selected_rank": 4
+  },
+  "passes": {
+    "E_proj": true,
+    "Q_sub": true,
+    "Q_int": true,
+    "Q_alloc": true,
+    "S_rho": true,
+    "S_pi": true,
+    "f_moment": true,
+    "f_alloc": true,
+    "g_R": true,
+    "E_sym": true,
+    "E_idem": true,
+    "E_trace": true
+  },
+  "thresholds": {
+    "E_proj_max": 0.25,
+    "Q_sub_min": 0.9,
+    "Q_int_min": 0.9,
+    "Q_alloc_min": 0.9,
+    "S_rho_min": 2.0,
+    "S_pi_min": 2.0,
+    "coverage_min": 1.0,
+    "projector_error_max": 1e-08
+  },
+  "all_numeric_pass": true,
+  "max_center_physical_residual": 9.953447420071522e-13,
+  "source_hashes": {
+    "config": "2f8c6f6b210b78fe3928a1a0e45fd57a1a55a45031b0fab9fb4105ec2b52c58e",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "source_projector": "20acf04ec4b40a657104c59b80fcb2560049c1636ed1e002bea81aaef18999b0",
+    "runner": "53368635d5ca4d389868080c9c18125d2efcaf052fd805754655fc3d3ceee5a3",
+    "global_bank": "81baaf43b1d7cc21af6a1c42ed69a1377481c7bdeff9f96b800be4b358259d8a",
+    "allocation_bank": "a1fd6a567c18fb3a0ad19ed3e36b60d3a7ec3d65116f5cdec76eaa21383583f7",
+    "excluded_banks": {
+      "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/global_bank.npz": "36bab2e36abb8f60795093397ad2a127b885b18ff640c94ee25c552d5dbb88e0",
+      "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/allocation_bank.npz": "cf06414144650a5a0be1210e23d4025a4ce9df476340b7fcd46f002d85718b11",
+      "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+      "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_TARGETS_V25/physical/targets.npz": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+      "rebuttal_runs/E06_GYPJ_IEEE_EXACT_TRACE_GATE_V35/global_exact_bank.npz": "3c88b7f7d90b47d24527c92ec262b55bbf88a35fc28a1a8e7c240e4a8facb79b",
+      "rebuttal_runs/E06_GYPJ_IEEE_EXACT_TRACE_GATE_V36/global_exact_bank.npz": "5a061ba9842a0fba90654a3be73c30f10ce017220b05d707617be76f325f0d38"
+    }
+  },
+  "test_used_for_selection": false,
+  "gate_result_used_to_select_scale_or_rank": false,
+  "original_appendix_j_certified": false,
+  "claim_boundary": "Independent complete-orthonormal-basis exact-trace confirmation of the revised GA-NAR-R4-ExactTrace geometry contract. Fresh train-only centers and two independent full bases are used; this remains a revised-method audit and cannot retroactively certify submitted Appendix J."
+}

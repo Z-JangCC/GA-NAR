@@ -1,0 +1,21 @@
+{
+  "experiment_id": "E01",
+  "protocol_id": "LEGACY_MAIN_RIDGE",
+  "system": "ieee118_acpf",
+  "activation": "softplus",
+  "variant": "legacy_baseline",
+  "seed": 1,
+  "checkpoint_path": "GA_NAR_LW_LATEST_REPRO_RELEASE/ganar_lw_independent/results/ieee118_acpf/pm_softplus/1/checkpoint.pt",
+  "checkpoint_sha256": "e658c0003ae709544729454462cf08bcd191dd1e40c9a6c718fd8b89082544dc",
+  "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+  "prediction_sha256": "e62f79de706960624595ebef9acd2524b535fd9fad639ca026940848905575f8",
+  "residual_sha256": "12f8a474ebf2bcff068bf5c1d31ab2da8aa4c61507b175252ff6453b52eac02a",
+  "replayed_mse_std": 4.516028870425747e-06,
+  "historical_mse_std": 4.516028870425746e-06,
+  "replayed_residual_norm_mean": 0.009772869966571765,
+  "replayed_residual_rms": 0.010177436725586833,
+  "historical_residual_norm_mean": 0.009772869966571755,
+  "historical_residual_rms": 0.010177436725586832,
+  "residual_relative_error": 1.0650239787762168e-15,
+  "status": "REPLAYED_MSE_AND_RESIDUAL"
+}

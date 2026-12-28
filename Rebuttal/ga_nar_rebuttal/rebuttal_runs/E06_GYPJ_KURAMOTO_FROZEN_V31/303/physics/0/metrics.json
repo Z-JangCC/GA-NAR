@@ -1,0 +1,16 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_FROZEN_STRONG_BACKBONE_V31",
+  "bank": 303,
+  "mode": "physics",
+  "seed": 0,
+  "best_validation_mse": 0.016829684376716614,
+  "best_epoch": 130,
+  "epochs_completed": 181,
+  "training_wall_sec": 104.9431050028652,
+  "trainable_parameters": 45847,
+  "backbone_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+  "manifest_sha256": "d87a70a71fec7deccbcde778e72a4d8b3b6e30c76a3578dfd91c0cebf3a0dec4",
+  "checkpoint_sha256": "6528478e2c958120018313a8fbab6f4bcb5ccddbc4795ee9e15cc6817e2fb29c",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

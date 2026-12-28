@@ -1,0 +1,19 @@
+{
+  "status": "E06_JOINT_OPERATOR_TRAINED_HOLDOUT_UNREAD_EXPLORATORY",
+  "system": "nonlinear_heat_fem",
+  "mode": "physics",
+  "seed": 2,
+  "best_validation_mse": 3.400372634132509e-06,
+  "best_epoch": 397,
+  "epochs_completed": 400,
+  "training_wall_sec": 393.63333765231073,
+  "initial_backbone_state_sha256": "33d09696873bac246f23721e52bc8ec5207093c604db471bb367c7a96ff7a55f",
+  "trainable_parameters": 422018,
+  "adapter_trainable_parameters": 7841,
+  "checkpoint_sha256": "e9e67f593319a6629213df21e60fa1df9eca66b850aee551f4a2a675732aed28",
+  "manifest_sha256": "54f3d37916191724fbaafe66c6d73d20a52ee5d03cd562d13cb78726bbbea714",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "scope": "GypJ same-FNO revised rank-3 test. All three adapter arms have equal topology, initialization, data, optimization and response budget. The original FNO is a smaller practical reference. This revised result does not certify the submitted final GA-NAR. Variant=physical; seed=2."
+}

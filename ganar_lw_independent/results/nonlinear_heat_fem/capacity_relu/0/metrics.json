@@ -1,0 +1,29 @@
+{
+  "protocol": "ganar-lw-independent-v1",
+  "protocol_hash": "ba5190a4490ba542db31e67bec5553cc181209bbe4e4e577d780b554632706e1",
+  "system": "nonlinear_heat_fem",
+  "model": "capacity_relu",
+  "seed": 0,
+  "mse_std": 1.4058393831691135e-06,
+  "best_val": 1.3848547837369551e-06,
+  "best_epoch": 393,
+  "epochs_completed": 400,
+  "wall_time": 30.82672953605652,
+  "parameter_count": 360343,
+  "total_parameter_count": 694952,
+  "status": "completed",
+  "data_manifest": {
+    "system": "nonlinear_heat_fem",
+    "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "geometry_sha256": "e2260272273dc421046d1bd33ff98e21700fb53b591b0f13f62b8d21c27c7806",
+    "geometry_meta_sha256": "ad9caabd437b89fab3d2b358a591b6f479479cdfa60a002360bc04abf84e1250",
+    "sizes": {
+      "train": 10000,
+      "validation_outer": 1000,
+      "test": 1000,
+      "geometry": 512
+    }
+  },
+  "train_order_namespace": "formal_common",
+  "ridge_adapter": false
+}

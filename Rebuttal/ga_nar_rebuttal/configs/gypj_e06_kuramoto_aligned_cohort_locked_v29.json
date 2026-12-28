@@ -1,0 +1,33 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_DEEPONET_ALIGNED_ALL_BANKS_V29",
+  "config_sha256": "6e28c4730f8c2d8ce057b4beff7af840b8c427a84e122d18cc326b097715db39",
+  "parent_sha256": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+  "target_summary_sha256": "5c7a6cacdfb43f4874ea49d01247428e2cf16bfc0a0073b5a3750b40aa137824",
+  "target_audit_sha256": "fad289282fbd7838170d09eda074a9171b800e90e2ac74e0766e05102b969a03",
+  "runner_sha256": "792f9a3d94af99f9d183d407a86189de853f03a1382b52ae502aa415141c5cd3",
+  "bank_records": [
+    {
+      "bank": 101,
+      "rank": 2,
+      "manifest_sha256": "1505dfc58124ec1e53a739cd01482c73ff9f17a2e87f895aab12697b54564250",
+      "target_physical_sha256": "7e82044ec3f27e8c09bef7b66cc163d3a6a290cc07eabe447a2da1744c9e31ea",
+      "target_random_sha256": "5e63e905d117622d1e888c85862991cd0cd9a3a4b5735e31c044d4c03045f82b"
+    },
+    {
+      "bank": 202,
+      "rank": 3,
+      "manifest_sha256": "bc2ba79693afe1c47b6265abc37c698e16494a4de1f125689a14a65f9bae7079",
+      "target_physical_sha256": "ea66743c1c882333edc55df11ddd4915f36d4e2f515063023c04597ea81b88aa",
+      "target_random_sha256": "d3a571fc60b18b335c181ba5e15cad529a6fc4d136c551db6e6dab44d9d8ff48"
+    },
+    {
+      "bank": 303,
+      "rank": 3,
+      "manifest_sha256": "a84fa6ca1983604340a29efa00f5752fc745bea123df6a55cd7f675d02b1e12f",
+      "target_physical_sha256": "b72c7d43dbb3e9ff94ecc19ee2af55e6dc3a9373b53b779cc1e060a381db4c26",
+      "target_random_sha256": "dbb518880c6107d4f3e0fcb22854283018e04e62ec29f16e1c3d8373ea3ba59f"
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

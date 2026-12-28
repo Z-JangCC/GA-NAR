@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "ieee118_acpf",
+  "activation": "swiglu",
+  "method": "Capacity Control",
+  "model": "capacity_swiglu",
+  "seed": 2,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/ieee118_acpf/capacity_swiglu/2/checkpoint.pt",
+  "checkpoint_sha256": "4428106fd88d55ae926dfa46edf2b38d47edae6d28f26c62c3e924ceb19c3bc1",
+  "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+  "prediction_sha256": "5a721b24cc1ea15141da54ee8c0a581eba2e87cb54220cda6d7609d830648cdd",
+  "residual_sha256": "6de7335beb33fe1c9800cb55f732516d0a20b295d654f2db21702386c652a2b4",
+  "replayed_mse_std": 1.5014904277265908e-06,
+  "archived_mse_std": 1.5014904277265868e-06,
+  "replayed_residual_norm_mean": 0.006369178843914982,
+  "archived_residual_norm_mean": 0.006369178843914973,
+  "replayed_residual_rms": 0.006585487964726686,
+  "archived_residual_rms": 0.0065854879647266815,
+  "mse_relative_error": 2.679608491110918e-15,
+  "residual_relative_error": 1.3618109323732825e-15
+}

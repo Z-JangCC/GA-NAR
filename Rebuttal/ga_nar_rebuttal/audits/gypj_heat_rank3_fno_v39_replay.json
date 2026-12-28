@@ -1,0 +1,143 @@
+{
+  "status": "PASS_GYPJ_HEAT_RANK3_FNO_V39_INDEPENDENT_REPLAY",
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "mse": 3.4533743057133247e-06,
+      "residual": 7.144253208074395e-05,
+      "replay_max_error": 3.1086244689504383e-15,
+      "parameters": 414177
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "mse": 3.453377384065479e-06,
+      "residual": 7.144294998306807e-05,
+      "replay_max_error": 3.1086244689504383e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "mse": 3.4526608566462585e-06,
+      "residual": 7.14450410509927e-05,
+      "replay_max_error": 3.1086244689504383e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "physical_projector_uniform_pi",
+      "seed": 0,
+      "mse": 3.453631919404152e-06,
+      "residual": 7.144354782922046e-05,
+      "replay_max_error": 3.1086244689504383e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "mse": 3.406401239608331e-06,
+      "residual": 7.011063081929031e-05,
+      "replay_max_error": 3.9968028886505635e-15,
+      "parameters": 414177
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "mse": 3.4066338162116765e-06,
+      "residual": 7.011038695881358e-05,
+      "replay_max_error": 3.9968028886505635e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "mse": 3.4061294260980048e-06,
+      "residual": 7.0108520588545e-05,
+      "replay_max_error": 3.9968028886505635e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "physical_projector_uniform_pi",
+      "seed": 1,
+      "mse": 3.4065742498992057e-06,
+      "residual": 7.01105659118609e-05,
+      "replay_max_error": 3.9968028886505635e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "mse": 3.4164735945574336e-06,
+      "residual": 7.117407491588271e-05,
+      "replay_max_error": 3.4416913763379853e-15,
+      "parameters": 414177
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "mse": 3.4161022916796285e-06,
+      "residual": 7.117338476326701e-05,
+      "replay_max_error": 3.4416913763379853e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "mse": 3.4161139678521496e-06,
+      "residual": 7.117399999086814e-05,
+      "replay_max_error": 3.4416913763379853e-15,
+      "parameters": 422018
+    },
+    {
+      "variant": "physical_projector_uniform_pi",
+      "seed": 2,
+      "mse": 3.416477563797381e-06,
+      "residual": 7.117410851141839e-05,
+      "replay_max_error": 3.4416913763379853e-15,
+      "parameters": 422018
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 3.4254163799596965e-06,
+      "residual": 7.090907927197232e-05
+    },
+    "physical": {
+      "mse": 3.425371163985595e-06,
+      "residual": 7.090890723504956e-05
+    },
+    "rank_matched_random": {
+      "mse": 3.4249680835321376e-06,
+      "residual": 7.090918721013527e-05
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 3.425561244366913e-06,
+      "residual": 7.090940741749992e-05
+    }
+  },
+  "physical_win_counts": {
+    "original": {
+      "mse": 1,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 1,
+      "residual": 2
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 2,
+      "residual": 3
+    }
+  },
+  "all_modes_and_seeds_reported": true,
+  "source_hashes": {
+    "config": "152a0f0ed3710a37bcc2dcb1078077dcd12bb30d0fd19b253cbdc79c170e1392",
+    "lock": "ef495b8fd6bfe997c9f8616b51ade1c87797bc9855a8fe9a9d558652f6181169",
+    "labels": "08c1a649862dc9c0327e7cb6750d33b6bd74bdbeadef9bc4cb5c113b3b033d1e",
+    "evaluation": "07f4509aee7524004ad78c0bed9cc85360be92e6af5c8ff0efb620bf20cea1a7",
+    "verifier": "cf38589a96d79f00d9dd207ccf434a2cf8d5b3214cae969e045c4a429ce66d84"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

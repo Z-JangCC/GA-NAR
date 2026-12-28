@@ -1,0 +1,18 @@
+{
+  "status": "JOINT_OPERATOR_REAL_PHYSICAL_LABELS_VERIFIED_UNEVALUATED",
+  "system": "nonlinear_heat_fem",
+  "count": 1000,
+  "seed": 2026110922,
+  "max_physical_label_residual": 1.7317019640625427e-16,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "previous_iid": 0,
+    "previous_stress": 0
+  },
+  "labels_sha256": "39522243a87420ec0319b8ffb74fb3b79a13547ec218e289358f98acaea7c29a",
+  "manifest_sha256": "30c9e0ca0f74b26d4bd32cab8c974b9e266213a69b22e3f2ad59eda433a69788",
+  "model_evaluation_started": false,
+  "scope": "Fresh split-disjoint real-physics holdout for all nine paired joint-training operator matrices; no model result may change the sampling or inclusion rule."
+}

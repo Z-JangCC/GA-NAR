@@ -1,0 +1,40 @@
+{
+  "status": "PRESPECIFIED_GYPJ_V56_BEFORE_NEW_HOLDOUT_GENERATION",
+  "purpose": "Prospective third-holdout confirmation of every frozen arm in the existing same-backbone IEEE, Heat and Kuramoto protocols; no retraining or model selection.",
+  "systems": {
+    "ieee118_acpf": {
+      "seed": 2026111056,
+      "count": 1000,
+      "sampler": "scale ~ Uniform(0.85,1.15); q=scale*(1+Uniform(-0.05,0.05)^99)",
+      "variants": ["original", "physical_exact4", "random_exact4"],
+      "prior_evaluation": "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_CONFIRM_EVAL_V26/summary.json",
+      "physical_label_residual_max": 1e-8
+    },
+    "nonlinear_heat_fem": {
+      "seed": 2026112056,
+      "count": 1000,
+      "sampler": "q ~ Uniform(-1,1)^16; real FEM solve",
+      "variants": ["original", "physical", "rank_matched_random", "physical_projector_uniform_pi"],
+      "prior_evaluation": "rebuttal_runs/E06_GYPJ_HEAT_RANK3_FNO_EVAL_V44/summary.json",
+      "physical_label_residual_max": 1e-8
+    },
+    "kuramoto64": {
+      "seed": 2026113056,
+      "count": 1000,
+      "sampler": "z ~ Uniform(-0.3,0.3)^63; q=parameter_from_state(z)",
+      "variants": ["original", "physical", "rank_matched_random", "physical_projector_uniform_target", "physical_projector_shuffled_target"],
+      "prior_evaluation": "rebuttal_runs/E06_GYPJ_KURAMOTO_CENTERED_PI_EVAL_V54/summary.json",
+      "physical_label_residual_max": 1e-8
+    }
+  },
+  "trained_seeds": [0, 1, 2],
+  "primary_endpoint": "mean standardized holdout MSE and paired physical-versus-original/rank-matched-random differences by trained seed",
+  "prospective_confirmation_rule": "In each system, physical mean MSE is below original and rank-matched random, with at least 2/3 paired wins against each on the new holdout; report all arms regardless of outcome.",
+  "secondary_endpoint": "mean raw physical equation residual and paired wins for every comparator; descriptive, with no pass gate",
+  "all_arms_and_seeds_required": true,
+  "model_retraining_or_reselection": false,
+  "test_or_holdout_used_for_selection": false,
+  "prior_prelocked_mechanism_failure_retained": true,
+  "submitted_final_method_or_appendix_j_certified": false,
+  "scope": "A third independent input holdout tests the same three trained seeds; it is not an independent training cohort, does not change the original V53 mechanism criterion, and cannot certify the submitted rank-10 method."
+}

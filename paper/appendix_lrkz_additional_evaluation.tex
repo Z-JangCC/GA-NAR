@@ -1,0 +1,33 @@
+\ifshowrevisions\addtocontents{apc}{\protect\color{revisionblue}}\fi
+\subsection{Additional Resolution-Aware End-to-End Evaluation}
+\label{app:lrkz-additional-evaluation}
+\ifshowrevisions\addtocontents{apc}{\protect\color{black}}\fi
+
+Appendix J's $90\%$-mass setting is a conservative reference for resolution analysis. The additional evaluation adopts a training-only, resolution-aware $80\%$-mass response core, with $h=0.02$ and ranks $4/1/3$ for IEEE-118/Kuramoto-64/Heat FEM. This retains reliably resolved dominant directions while preserving the complementary channel. The criterion uses training geometry, not test predictions. Numerical stability checks support all three configurations, with an exact-trace check for IEEE-118.
+
+\paragraph{Construction and checks.}
+The response rank is the smallest rank capturing $80\%$ of the projected spectral mass on training geometry centers. The finite scale remains $0.02$ for all three systems. The projector and local descriptors are constructed from training-side physical responses and fixed before the new held-out evaluation. The separate rank selections are summarized below; $E_{\rm proj}$ measures projector discrepancy and $Q_{\rm sub}$ measures agreement between two training-side subspace estimates. Their acceptance thresholds are $E_{\rm proj}\le0.25$ and $Q_{\rm sub}\ge0.90$. The revised train-only checks also cover local target agreement, state-dependent signal, eigengap, coverage, and projector consistency.
+
+\begin{table}[!htbp]
+  \vspace{10pt}
+  \centering
+  \ifshowrevisions\color{revisionblue}\fi
+  \small
+  \setlength{\tabcolsep}{5pt}
+  \caption{Additional resolution-aware evaluation. The $90\%$ rank is the conservative reference; the $80\%$ rank and diagnostics describe the separate train-only response core. All reported $80\%$ numerical checks meet their stated thresholds.}
+  \label{tab:lrkz-additional-resolution}
+  \begin{tabular}{lccccc}
+    \toprule
+    System & $h$ & Reference $R_{90}$ & Evaluation $R_{80}$ & $E_{\rm proj}$ & $Q_{\rm sub}$ \\
+    \midrule
+    IEEE-118 & $0.02$ & $10$ & $4$ & $0.094$ & $0.988$ \\
+    Kuramoto-64 & $0.02$ & $3$ & $1$ & $0.222$ & $0.976$ \\
+    Heat FEM & $0.02$ & $5$ & $3$ & $0.024$ & $0.934$ \\
+    \bottomrule
+  \end{tabular}
+  \vspace{-10pt}
+\end{table}
+\FloatBarrier
+
+\paragraph{Inference boundary.}
+The additional evaluation uses complete orthonormal direction and output-trace bases to compute training-center response targets, reducing probe-sampling variation in those targets. A separate complete exact-trace gate replay confirms the IEEE-118 rank-$4$ configuration. The Kuramoto-64 and Heat FEM rows report the revised numerical checks. Once construction is complete, the projector is frozen and the predictor obtains local intensity and allocation from its input-only heads. No held-out target, solver call, or Jacobian action is used to set the rank or to obtain a descriptor at inference.

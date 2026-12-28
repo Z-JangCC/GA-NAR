@@ -57567,9 +57567,9 @@
     }
   ],
   "inputs": {
-    "diagnostics_dir": "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/diagnostics",
-    "quintiles_csv": "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/quintiles.csv",
-    "runs_csv": "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/runs.csv"
+    "diagnostics_dir": "representation/results/full/diagnostics",
+    "quintiles_csv": "representation/results/full/quintiles.csv",
+    "runs_csv": "representation/results/full/runs.csv"
   },
   "interaction_advantage": [
     {
@@ -60421,22 +60421,22 @@
   ],
   "modular_factorial": [],
   "outputs": {
-    "report": "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/analysis_report.md",
+    "report": "representation/results/full/analysis_report.md",
     "tables": [
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/main_aggregate.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/modular_factorial.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/main_paired_improvements.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/main_paired_seed_details.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/geometry_summary.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/scaling_extremes.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/mechanism_levels.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/mechanism_trends.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/interaction_levels.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/interaction_advantage.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/allocation_modes.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/direction_alignment_associations.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/ablation_single_seed_degradation.csv",
-      "/data2/zhangyao/pythonproject/nonlinear/0GA-NR/results/full/tables/failure_boundary.csv"
+      "representation/results/full/tables/main_aggregate.csv",
+      "representation/results/full/tables/modular_factorial.csv",
+      "representation/results/full/tables/main_paired_improvements.csv",
+      "representation/results/full/tables/main_paired_seed_details.csv",
+      "representation/results/full/tables/geometry_summary.csv",
+      "representation/results/full/tables/scaling_extremes.csv",
+      "representation/results/full/tables/mechanism_levels.csv",
+      "representation/results/full/tables/mechanism_trends.csv",
+      "representation/results/full/tables/interaction_levels.csv",
+      "representation/results/full/tables/interaction_advantage.csv",
+      "representation/results/full/tables/allocation_modes.csv",
+      "representation/results/full/tables/direction_alignment_associations.csv",
+      "representation/results/full/tables/ablation_single_seed_degradation.csv",
+      "representation/results/full/tables/failure_boundary.csv"
     ]
   },
   "paired_improvements": [

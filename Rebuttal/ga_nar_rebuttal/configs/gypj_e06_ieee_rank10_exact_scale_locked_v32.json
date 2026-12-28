@@ -1,0 +1,99 @@
+{
+  "status": "LOCKED_GYPJ_IEEE_RANK10_EXACT_SCALE_V32_UNSCANNED",
+  "config": {
+    "status": "PRESPECIFIED_POST_V21_EQUAL_GRID_RANK10_EXACT_SCALE_TEST",
+    "system": "ieee118_acpf",
+    "model_source": "frozen V21 physical/random exact-trace rank10 checkpoints and V3 original checkpoints",
+    "modes": [
+      "original",
+      "physical_exact10",
+      "random_exact10"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "adapter_scales": [
+      0.0,
+      0.001,
+      0.003,
+      0.005,
+      0.01,
+      0.02,
+      0.03,
+      0.05
+    ],
+    "selection_unit": "one scale per adapter arm minimizing three-seed mean original-validation MSE; ties choose smaller scale",
+    "training_or_checkpoint_reselection": false,
+    "holdout_used_for_selection": false,
+    "submitted_appendix_j_certified": false,
+    "scope": "Post-V21 development test of original 90%-mass rank10 physical/random DeepONet exact-trace adapters. Both arms use identical validation-only scale grid and a fresh solver holdout locked before scanning. The submitted local intensity and Appendix J gate remain uncertified."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "mode": "original",
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "trainable_parameters": 340982
+    },
+    {
+      "seed": 0,
+      "mode": "physical_exact10",
+      "checkpoint_sha256": "42d2450b217d40fe2f5acbe86baf1758f34b2da802bc6daf371bc328680f331b",
+      "trainable_parameters": 406917
+    },
+    {
+      "seed": 0,
+      "mode": "random_exact10",
+      "checkpoint_sha256": "8c334ebd2f5c3425ae6718ec81d2aded757286d3fa5bca45fb4b17c38e73ce91",
+      "trainable_parameters": 406917
+    },
+    {
+      "seed": 1,
+      "mode": "original",
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "trainable_parameters": 340982
+    },
+    {
+      "seed": 1,
+      "mode": "physical_exact10",
+      "checkpoint_sha256": "9ed197b57ac5bdbc6e2d7a27bf6aaa5c872ec1a190a5ac208168cdbb0fdb26e5",
+      "trainable_parameters": 406917
+    },
+    {
+      "seed": 1,
+      "mode": "random_exact10",
+      "checkpoint_sha256": "89ef98b7112853e929aa8b2b629269cc33883fe541018784d31b8089d9298c1c",
+      "trainable_parameters": 406917
+    },
+    {
+      "seed": 2,
+      "mode": "original",
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "trainable_parameters": 340982
+    },
+    {
+      "seed": 2,
+      "mode": "physical_exact10",
+      "checkpoint_sha256": "78363c1f495a269218057c001f599ae53179918b5a8c024375f85ee070a643bd",
+      "trainable_parameters": 406917
+    },
+    {
+      "seed": 2,
+      "mode": "random_exact10",
+      "checkpoint_sha256": "15414eba20d6f11352e9c71c1e7394833245c259fa420b16b7024761775c83a3",
+      "trainable_parameters": 406917
+    }
+  ],
+  "source_hashes": {
+    "config": "ae0ebcc9ce8c3e6b0a3a0f608f71dd41730a63fc0c275fb0af82eeb2f89613c8",
+    "v21_summary": "44e2a4153dddb3b221a2e28a98429adcf23ea5f3ea1033802e8a8cbcf9554d1f",
+    "v21_replay": "fa512b8cff6c68f2a4acadfc54b962ec24b464532d368bc71c4abc5ee61adb14",
+    "v21_validation": "d8fdecb4881194f2dee9e7cfe2feca5a5a32ca330b77e31258d776d2ce70e431",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "code": "7804b2ca1cbad4b58ae26539910977e9903c2f1ef77026920cdf760232fb2c7e"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

@@ -1,0 +1,78 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_FNO_STRENGTH_V72_BEFORE_TRAINING",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_KURAMOTO_FNO_STRENGTH_V72_BEFORE_TRAINING",
+    "hypothesis": "The current Kuramoto index-FNO original is limited by a 2048-label, 100-epoch schedule. Train the same architecture with 10000 labels and 300 epochs, then test equal physical/random nonlinear adapters on that validation-strengthened frozen backbone.",
+    "system": "kuramoto64",
+    "family": "fno1d",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "original_training": {
+      "train_count": 10000,
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "weight_decay": 1e-05,
+      "checkpoint_rule": "minimum standardized validation MSE including epoch-zero model"
+    },
+    "adapter_training": {
+      "variants": [
+        "physical",
+        "rank_matched_random"
+      ],
+      "train_count": 10000,
+      "epochs": 300,
+      "patience": 80,
+      "batch_size": 256,
+      "geometry_batch_size": 64,
+      "learning_rate": 0.0003,
+      "weight_decay": 1e-05,
+      "adapter_scale": 0.01,
+      "rho_loss_weight": 0.001,
+      "pi_loss_weight": 1e-05,
+      "pi_sqrt_probability_floor": 1e-06,
+      "checkpoint_rule": "minimum standardized validation MSE including epoch-zero exact original"
+    },
+    "holdout_count": 1000,
+    "holdout_seed": 2026112672,
+    "holdout_generated_after_all_checkpoints_frozen": true,
+    "old_short_budget_result_retained": true,
+    "test_or_holdout_used_for_selection": false,
+    "submitted_final_geometry_gate_certified": false
+  },
+  "records": [
+    {
+      "seed": 0,
+      "initial_state_sha256": "64325912dbcaadadbddc044da233dcf910a53cd70f74dd2ad954d8948a666e01",
+      "old_validation_mse": 0.013563814805820584
+    },
+    {
+      "seed": 1,
+      "initial_state_sha256": "5d1cb8f977a99bfee12a06297656ac139a33d879676f32f10b130c33b32d21ff",
+      "old_validation_mse": 0.014874552143737674
+    },
+    {
+      "seed": 2,
+      "initial_state_sha256": "e251bf95b4a959cc1870743ac8135ad6dc7d542b642f5f0c9473acb6fd0e56e3",
+      "old_validation_mse": 0.014746610075235367
+    }
+  ],
+  "source_hashes": {
+    "config": "4a1ccc75604cbbb917be7a4a6b41877680b4b9f649b95207775aab77f4d4dc2a",
+    "trainer": "d8aea74b7537e4ed3345838d270c51231392034b7aa6fc0515c68fb69ad92227",
+    "old_config": "fac8b112e5a5a701f7890aafe26209844245019eb5e3707cd93a4f5bf506213f",
+    "old_trainer": "1415f0790c2e9ccb9ac357b4878f277625ad4287172dab91d5d17ea632ad7abd",
+    "model": "9684d1ab13e9551134eea20670d755b037a033debd306edb893a3033edc38c3b",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "old_metrics:0": "f56369fe6a22203990820d8e49493d8dd61cf432813189a1d1ceec2b9d2c7fa3",
+    "old_checkpoint:0": "6bf5e00fa9c96d834d6e29e2223c3742234fcb6c90f94e6171b9d65904e7a937",
+    "old_metrics:1": "c186b54b8148c52c9df8fcc17bfce751248b5d79496392e4bdf1919fb729cf59",
+    "old_checkpoint:1": "7ccf14088f6507e9cabd36a74ab6ca75ee52a8f86e72ae0b5a4de635bbd35902",
+    "old_metrics:2": "505d45a0404590c98611f803dfcfbef3812c237c3d5e0e3aed5dbf3288ac67bb",
+    "old_checkpoint:2": "400c40c809d92247ce6fbc5003cf19aa4a8af301702b6538bf9b2fc0a0cc8383"
+  },
+  "holdout_used_for_selection": false
+}

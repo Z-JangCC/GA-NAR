@@ -1,0 +1,38 @@
+{
+  "status": "PASS_GYPJ_KURAMOTO_PINN_FROZEN_V68_ALL_ARM_REPLAY",
+  "jobs": 9,
+  "max_replay_error": 3.6637359812630166e-15,
+  "means": {
+    "original": {
+      "mse": 0.0017371572988565476,
+      "residual": 0.039017981623821765
+    },
+    "physical": {
+      "mse": 0.0010884540493780973,
+      "residual": 0.033197246272804785
+    },
+    "rank_matched_random": {
+      "mse": 0.0010893210233781966,
+      "residual": 0.03315375210450836
+    }
+  },
+  "physical_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 3
+    },
+    "rank_matched_random": {
+      "mse": 2,
+      "residual": 0
+    }
+  },
+  "submitted_final_geometry_gate_certified": false,
+  "source_hashes": {
+    "config": "6c388e4881d6ec0b6bf44abf74c15902e4add137c0c076953026e2efb6756bbc",
+    "train_lock": "d8c89e727f6d5e6e62287ce718679a0f72e3116e5fa471d5ee0ffed570058023",
+    "model_lock": "ebc4ad0130dc7f18b90eb1f9b584400e64eed62d1655791759c0a8cb88702504",
+    "labels": "ad068df7f1e2eef0ff47d677ad070081b2697372ca3d7437c361e5113ebe8ab9",
+    "evaluation": "4d2e45cd7cc619d8cd71b6707eab927cf7a64291c20d656ca86993dc8404b984",
+    "verifier": "745e16c3988d3f222724c2a1725da9b41ee8fa86fd41cf721824546d005cea55"
+  }
+}

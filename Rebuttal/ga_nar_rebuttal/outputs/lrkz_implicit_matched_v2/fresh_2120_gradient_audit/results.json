@@ -1,0 +1,110 @@
+{
+  "protocol": "LRKZ_IMPLICIT_MATCHED_SUPERVISION_V2",
+  "fresh_input_seed": 2120,
+  "fresh_input_count": 1000,
+  "low_response_threshold": 0.33520648720064206,
+  "low_response_count": 265,
+  "rows": [
+    {
+      "variant": "physical",
+      "seed": 0,
+      "full_mse": 0.0015055383976394366,
+      "low_response_mse": 0.0025409429117405694,
+      "full_equation_residual_rms": 0.01032248432630361,
+      "rho_output_sd": 0.10202751961206702,
+      "pi_dominant_output_sd": 0.04029606365748187,
+      "prediction_loss_head_gradient_l2": {
+        "rho_head": 0.0010693358395707363,
+        "pi_head": 0.004023787987250983
+      },
+      "checkpoint_sha256": "263ff0d387968a636365f0af3273680a0684324d9fc106d85c4fc7ffa1473167",
+      "anchor_sha256": "7f6e2df5379bcea22e8ff0c491bb0b9963cd3e75cb683e00fc7fc5cdd6ac75fc"
+    },
+    {
+      "variant": "prediction_only",
+      "seed": 0,
+      "full_mse": 0.001796146331834268,
+      "low_response_mse": 0.0030106245136138515,
+      "full_equation_residual_rms": 0.011705360532154362,
+      "rho_output_sd": 0.0013932859936734373,
+      "pi_dominant_output_sd": 0.0030306329475745628,
+      "prediction_loss_head_gradient_l2": {
+        "rho_head": 0.0012470809897387786,
+        "pi_head": 0.0006264677735378857
+      },
+      "checkpoint_sha256": "e1d6ec26497d80c3ac088a5f342c4c649657f6e2158a1d5a957de085f0236620",
+      "anchor_sha256": "7f6e2df5379bcea22e8ff0c491bb0b9963cd3e75cb683e00fc7fc5cdd6ac75fc"
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "full_mse": 0.0017865864779212778,
+      "low_response_mse": 0.002562752849497093,
+      "full_equation_residual_rms": 0.011498286437280177,
+      "rho_output_sd": 0.10442803970903111,
+      "pi_dominant_output_sd": 0.04102163260354834,
+      "prediction_loss_head_gradient_l2": {
+        "rho_head": 0.0013451496768492166,
+        "pi_head": 0.001916167920110977
+      },
+      "checkpoint_sha256": "df28a683da509a7835f1ff92327ad5785ab4372ade850b3e4ef15a961bf4480a",
+      "anchor_sha256": "0d8eb240e46ad1647b5aa03fcebdf391e9d00b6a99adbd153f6ec6468669f7a6"
+    },
+    {
+      "variant": "prediction_only",
+      "seed": 1,
+      "full_mse": 0.001837534877627385,
+      "low_response_mse": 0.002864236268020195,
+      "full_equation_residual_rms": 0.011656921456684467,
+      "rho_output_sd": 0.0014285835481120193,
+      "pi_dominant_output_sd": 0.005859331214231908,
+      "prediction_loss_head_gradient_l2": {
+        "rho_head": 0.00022651064781166577,
+        "pi_head": 0.0002475812745846299
+      },
+      "checkpoint_sha256": "2bba83a9c376671c7776c697004c8098a90f81a4c39649b44fdf5bc01b1c93f3",
+      "anchor_sha256": "0d8eb240e46ad1647b5aa03fcebdf391e9d00b6a99adbd153f6ec6468669f7a6"
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "full_mse": 0.0019774748240736044,
+      "low_response_mse": 0.003015425773274017,
+      "full_equation_residual_rms": 0.012025161894062308,
+      "rho_output_sd": 0.10215345974456402,
+      "pi_dominant_output_sd": 0.03987826856433693,
+      "prediction_loss_head_gradient_l2": {
+        "rho_head": 0.0019813484040471824,
+        "pi_head": 0.002659882794114844
+      },
+      "checkpoint_sha256": "497622990868d410ed79bdcf6436bbe800e67e29e57b12e7dd79f0508e5fd8c9",
+      "anchor_sha256": "efa921e202518af20319b521f9e2c6f08cc0ee82b28672ca9b8222ec5bc7f2db"
+    },
+    {
+      "variant": "prediction_only",
+      "seed": 2,
+      "full_mse": 0.002005968362387197,
+      "low_response_mse": 0.0030159611531924415,
+      "full_equation_residual_rms": 0.012241985500225996,
+      "rho_output_sd": 0.025695624537143948,
+      "pi_dominant_output_sd": 0.003343215795867564,
+      "prediction_loss_head_gradient_l2": {
+        "rho_head": 0.0013909274107474843,
+        "pi_head": 0.002200956848268025
+      },
+      "checkpoint_sha256": "9fd5a6c30002825efe8c0f8a52f2b566313d925cbbf311c907df0d9d126544b5",
+      "anchor_sha256": "efa921e202518af20319b521f9e2c6f08cc0ee82b28672ca9b8222ec5bc7f2db"
+    }
+  ],
+  "paired_full_mse_delta": [
+    -0.0002906079341948313,
+    -5.0948399706107284e-05,
+    -2.849353831359258e-05
+  ],
+  "physical_mse_seed_wins": 3,
+  "sources": {
+    "training_data": "9a929f2f070699a9d5c71a277ce2f1a2a08b37054aab7ca5ffcf2ca3b7018755",
+    "evaluator": "213d693ad9037ac5bae0e367f4edc9920b62acdc9e97b9ccb2238766a9149e48",
+    "fresh_inputs": "097f719fa9c660559e36bcd1494d76e9564be8f7b3f06d9c41c2bf116142016d"
+  }
+}

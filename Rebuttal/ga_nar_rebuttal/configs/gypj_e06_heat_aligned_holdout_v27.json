@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_BEFORE_HEAT_FNO_ALIGNED_RANDOM_TRAINING_OUTCOMES",
+  "seed": 2026111051,
+  "count": 1000,
+  "sampler": "q~Uniform(-1,1)^16; states solved by the archived nonlinear heat FEM solver",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Fresh real nonlinear Heat FEM holdout shared across three bank-by-seed same-FNO comparisons."
+}

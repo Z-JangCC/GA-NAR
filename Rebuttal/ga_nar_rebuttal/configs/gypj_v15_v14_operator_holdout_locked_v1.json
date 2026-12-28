@@ -1,0 +1,30 @@
+{
+  "status": "GYPJ_V15_PRELOCKED_V14_OPERATOR_HOLDOUT",
+  "protocol_id": "GYPJ_V15_V14_REVISED_OPERATOR_REAL_IEEE_HOLDOUT",
+  "sampler_seed": 2026110804,
+  "count": 2000,
+  "solver_workers": 8,
+  "source_hashes": {
+    "config": "da22546e3e97e7899669863d1da6ced8bafba6d5095a843eab28d970f887b10f",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "v14_manifest": "b63da12725e169503dc89bc142fbec6ca3d38ee0b49781f0b3b7db77642b5701",
+    "v14_verification": "0a61aa0ff7d015caee4ff7615f6f3f6ff1d88e856c35c4ac7345853fce3a8260",
+    "v14_targets": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "v15_code": "136182505279fbed6ce0c37acec7f06011ff58e7ed71a00412b79cff1b65acba",
+    "model_code": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+    "previous_0": "253c27b1e0d1c03cc9e55dbe9944eafad0c4cead2ded508d606cfa7613f72520",
+    "previous_1": "daee8cdf040aa9656ba9f2f50e4f7d5ddf0e082125c7fdcba6fbc0dcf926ffcc",
+    "pool_0": "e980fa427e07610e9fb2795ddd74261db1ae51f69f52302d430b9c36078a774d",
+    "pool_1": "9c2d2f73751561d71ea53d8fdceedd04061dac185c08ff49043ca624567e75ef",
+    "v14_checkpoint_0": "9042f5585ee7792e44c05f7eac0ebad4a9f34116a5e426097e554e720d8fc373",
+    "deeponet_checkpoint_0": "84d123088cbb003142bb699ca60ba614eb481d44df53d8dae5b87e64309b2f83",
+    "v14_checkpoint_1": "cc22444575eb6fbca2e4d1657e22d2fde951e59f50573a07bcdc68475ca0fc0f",
+    "deeponet_checkpoint_1": "9e1e5ec4f5d8d1a839a2da4c6fd3dfcd0b58a418040a164339c15acce28659e5",
+    "v14_checkpoint_2": "5481c5258f7a40ae33a907cd0ef1e9cc727a6f63832b26b08f6724ff75985168",
+    "deeponet_checkpoint_2": "e572aba41ae5ae2a8524986042f65d574b9b30ff157cecfce2809df48de48ec1"
+  },
+  "test_used_for_training_or_selection": false,
+  "holdout_used_for_training_or_selection": false,
+  "geometry_gate_certified": false,
+  "claim_boundary": "Independent holdout for revised V14 layer-wise candidate versus existing capacity-matched discrete DeepONet; no holdout outcome is used for selection."
+}

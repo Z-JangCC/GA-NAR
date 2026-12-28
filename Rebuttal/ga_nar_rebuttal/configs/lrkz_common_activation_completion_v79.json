@@ -1,0 +1,35 @@
+{
+  "protocol_id": "LRKZ_COMMON_GELU_SOFTPLUS_COMPLETION_V79",
+  "status": "FROZEN_BEFORE_V79_TRAINING_AND_V80_HOLDOUT",
+  "purpose": "Complete the same GELU/Softplus activation grid for the original three systems using the V70 revised architecture",
+  "source_protocol": "configs/lrkz_equal_search_v65.json",
+  "matched_training_reference": "configs/lrkz_calibrated_full_v70.json",
+  "systems": {
+    "ieee118_acpf": ["softplus"],
+    "kuramoto64": ["softplus"],
+    "nonlinear_heat_fem": ["gelu"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0, 1, 2],
+  "initial_temperature_by_system": {
+    "ieee118_acpf": 2.0,
+    "kuramoto64": 1.0,
+    "nonlinear_heat_fem": 1.0
+  },
+  "epochs": 400,
+  "batch_size": 256,
+  "auxiliary_center_batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "adapter_scale": 0.1,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.0001,
+  "checkpoint_selection": "minimum validation standardized prediction MSE over 400 epochs",
+  "all_27_models_required_before_new_holdout": true,
+  "same_architecture_capacity_and_budget_all_arms": true,
+  "train_centers_only": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "original_appendix_j_certified": false,
+  "submitted_architecture_unchanged": false
+}

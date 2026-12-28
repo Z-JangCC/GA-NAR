@@ -1,0 +1,28 @@
+protocol: ganar-layerwise-v1
+parent_protocol: ganar-optimized-final-v1
+description: Layer-wise GA-NAR with internal SwiGLU gate modulation.
+locked_candidate: O03
+seeds: [0, 1, 2]
+hidden_dim: 128
+branch_width: 8
+blocks: 4
+ff_width: 256
+layerwise:
+  n_layers: 4
+  beta_head: softmax
+  beta_supervision: none
+  fixed_gate_lift: [identity, identity]
+controls: [ganar_uniformdepth, ganar_prebackbone]
+training:
+  warmup_epochs: 50
+  lambda_int_final: 0.5
+  lambda_alloc_final: 0.5
+  ramp_epochs: 50
+  epochs: 400
+  patience: 50
+  batch_size: 256
+  lr_max: 0.001
+  lr_min: 0.00001
+  weight_decay: 0.00001
+  branch_output_scale: 0.1
+neural_run_budget: 42

@@ -1,0 +1,57 @@
+{
+  "status": "LOCKED_EXPLORATORY_HEAT_FNO_NOT_PAPER_FAITHFUL",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "source_root": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE",
+  "workspace": "Rebuttal/ga_nar_rebuttal",
+  "code_sha256": "eaf8d592c75768dea69ef13926bfc50b7ee101ca5107ff5c27ce8293c7461a5c",
+  "fno_code_sha256": "d1c003c5f9f695b63d4690589552dab16fbc2a180692d05c709cde26fecc17da",
+  "epochs": 400,
+  "patience": 50,
+  "batch_size": 256,
+  "optimizer": "AdamW",
+  "lr_max": 0.001,
+  "lr_min": 1e-05,
+  "order_namespace": "formal_common",
+  "validation": "outer_val_MSE",
+  "input_representation": "analytic Heat source field from q plus grid coordinates",
+  "additional_physics_calls": 0,
+  "test_used_for_selection": false,
+  "jobs": [
+    {
+      "seed": 0,
+      "width": 20,
+      "real_trainable_parameters": 414177,
+      "legacy_trainable_parameters": 406010,
+      "relative_parameter_gap": 0.020115268096844906,
+      "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+      "warm_checkpoint_sha256": "9ae2825a6d36e477b4e1a93f936bc42715fb899d5007b021a4c4d0d13cef2588",
+      "reference_metrics_sha256": "a1eb94a62d49cd3a958941f1dec3380bf27131cbb44c038fc0bce62f9cd5092c"
+    },
+    {
+      "seed": 1,
+      "width": 20,
+      "real_trainable_parameters": 414177,
+      "legacy_trainable_parameters": 406010,
+      "relative_parameter_gap": 0.020115268096844906,
+      "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+      "warm_checkpoint_sha256": "51626d924f933ff95b01e3d1896971c2141840d153f25f927b253103d88ac7af",
+      "reference_metrics_sha256": "ac8e0ab8f80e3765a93e0092369046265f85dc15743b008b172926360237f364"
+    },
+    {
+      "seed": 2,
+      "width": 20,
+      "real_trainable_parameters": 414177,
+      "legacy_trainable_parameters": 406010,
+      "relative_parameter_gap": 0.020115268096844906,
+      "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+      "warm_checkpoint_sha256": "1da81719467c6b0b22515690311d8085e943026a2f5671da4cf3a214cf23b106",
+      "reference_metrics_sha256": "84a27dc09a54ae6feda96a1ac3d8510404a8d963c5619c4705f5f3d8db2f6eef"
+    }
+  ]
+}

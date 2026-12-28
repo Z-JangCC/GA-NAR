@@ -1,0 +1,20 @@
+{
+  "status": "GYPJ_V16_CROSS_SYSTEM_LAYERWISE_EXPLORATORY_TRAINED",
+  "system": "kuramoto64",
+  "activation": "relu",
+  "seed": 2,
+  "best_validation_mse": 0.017919160425662994,
+  "best_epoch": 23,
+  "epochs_completed": 74,
+  "training_wall_sec": 91.11278081871569,
+  "train_count": 10000,
+  "validation_count": 1000,
+  "test_count": 1000,
+  "trainable_parameters": 315558,
+  "test_used_for_selection": false,
+  "paper_faithful_result": false,
+  "geometry_gate_certified": false,
+  "manifest_sha256": "8bd1db86b116bbf6b202951072a64ab7a0a8e63c3fe89851db954cf3e8d64487",
+  "checkpoint_sha256": "c56e1e1b290b69fb2664fa5cda1b3a876d0993708a53e4b81f393754e38c79ef",
+  "claim_boundary": "Cross-system exploratory layer-wise candidate using archived train-only geometry targets whose Appendix J gates are unresolved; direct comparison is descriptive and not a final Full GA-NAR claim."
+}

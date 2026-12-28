@@ -1,0 +1,25 @@
+{
+  "protocol_id": "ABOK_E04R_FIXED_ARCHIVED_RANK_EXPLORATORY_V1",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "rank_source": "GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/geometry/<system>/geometry.json",
+  "fixed_rank": {
+    "ieee118_acpf": 10,
+    "kuramoto64": 3,
+    "nonlinear_heat_fem": 5
+  },
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "activation": {
+    "ieee118_acpf": "relu",
+    "kuramoto64": "relu",
+    "nonlinear_heat_fem": "softplus"
+  },
+  "epochs": 400,
+  "batch_size": 256,
+  "adapter_scale": 0.1,
+  "data_split": "unchanged from E04_R_EXPLORATORY_MSE",
+  "projector_rule": "top R eigenvectors of the same projected response moment, with R fixed from the archived geometry JSON before this run",
+  "selection_note": "The rank source predates the new center-bank outcomes. This diagnostic was defined after observing variable ranks in the first E04-R matrix; it is exploratory and cannot certify the submitted Appendix J gate.",
+  "test_used_for_selection": false,
+  "paper_faithful_claim_allowed": false
+}

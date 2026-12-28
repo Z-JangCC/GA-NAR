@@ -1,0 +1,28 @@
+{
+  "status": "LOCKED_AUTHOR_REVIEW_REVISED_METHOD_CONTRACT_V37",
+  "method_name": "GA-NAR-R4-ExactTrace-Ortho",
+  "system_scope": "IEEE-118 parameter-to-state maps; transfer to other systems remains unproven",
+  "backbone_scope": "same-backbone insertion with independent PINN transfer",
+  "projector_rule": "train-only response moment, fixed rank-4 projector under 80%-mass source rule",
+  "trace_rule": "two complete orthonormal direction bases with exact 99-parameter traces per center",
+  "allocation_rule": "two complete orthonormal bases in rank-4 dominant and rank-95 complement subspaces",
+  "geometry_centers": 1024,
+  "direction_bases": 2,
+  "exact_parameter_trace_probes": 99,
+  "supervised_train_count": 2000,
+  "holdout_used_for_selection": false,
+  "appendix_j_certified": false,
+  "source_artifacts": {
+    "gate_summary": "rebuttal_runs/E06_GYPJ_IEEE_EXACT_TRACE_GATE_V37/summary.json",
+    "gate_replay": "audits/gypj_ieee_exact_trace_gate_v37_replay.json",
+    "operator_v25_holdout": "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_EVAL_V25/summary.json",
+    "operator_v26_holdout": "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_CONFIRM_EVAL_V26/summary.json",
+    "operator_v25_replay": "audits/gypj_stable_rank4_v25_holdout_verification.json",
+    "operator_v26_replay": "audits/gypj_stable_rank4_v26_holdout_verification.json",
+    "pinn_v22_holdout": "rebuttal_runs/E06_GYPJ_PINN_EXACT_RANK5_EVAL_V22/summary.json",
+    "pinn_v23_holdout": "rebuttal_runs/E06_GYPJ_PINN_EXACT_RANK5_CONFIRM_EVAL_V23/summary.json",
+    "pinn_capacity_control": "audits/gypj_pinn_capacity_control_v34_holdout.json",
+    "submitted_gate_audit": "audits/gypj_v24_revised_gate_contract.json"
+  },
+  "claim_scope": "The V37 contract certifies a revised IEEE R4 exact-trace geometry protocol and binds it to repeated V25/V26 same-backbone prediction gains against equal-capacity random controls, with independent PINN transfer evidence. It does not certify the submitted rank-10 Appendix J implementation, cross-system generality, or final SOTA."
+}

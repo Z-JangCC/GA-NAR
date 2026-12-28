@@ -1,0 +1,21 @@
+{
+  "protocol_id": "LRKZ_H7_CALIBRATED_THREE_ARM_FRESH_HOLDOUT_V71",
+  "status": "LOCKED_BEFORE_V70_MODEL_AND_V71_LABEL_OUTCOMES",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 1000,
+  "sampler_seed_by_system": {
+    "ieee118_acpf": 2026117101,
+    "kuramoto64": 2026117102,
+    "nonlinear_heat_fem": 2026117103
+  },
+  "solver_workers": 8,
+  "physical_residual_max": 1e-8,
+  "training_protocol": "configs/lrkz_calibrated_full_v70.json",
+  "training_root": "rebuttal_runs/LRKZ_CALIBRATED_FULL_TRAIN_V70",
+  "training_verification": "audits/lrkz_calibrated_full_v70_training_verification.json",
+  "new_holdout_after_all_models_freeze": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "all_7_settings_3_arms_3_seeds_reported": true,
+  "original_appendix_j_certified": false,
+  "submitted_architecture_unchanged": false
+}

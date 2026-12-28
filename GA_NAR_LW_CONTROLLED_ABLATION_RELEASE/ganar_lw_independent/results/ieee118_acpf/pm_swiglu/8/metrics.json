@@ -1,0 +1,27 @@
+{
+  "protocol": "ganar-lw-independent-v1",
+  "protocol_hash": "bffdf1db689ace306e1e037ebe6a6e86f6fea1ae505030b95268248b942b562a",
+  "system": "ieee118_acpf",
+  "model": "pm_swiglu",
+  "seed": 8,
+  "mse_std": 1.9353011615538005e-06,
+  "best_val": 1.9304695086930224e-06,
+  "best_epoch": 394,
+  "epochs_completed": 400,
+  "wall_time": 198.05988883972168,
+  "parameter_count": 432437,
+  "status": "completed",
+  "data_manifest": {
+    "system": "ieee118_acpf",
+    "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+    "geometry_sha256": "4361713d2b55b467b5cf70296cb626344533dee8747c6ee847c98fc3db0825e2",
+    "geometry_meta_sha256": "91dba64db6ca36c6860f9c27c2002a6e94dcd46704c2d76c3038390345fdde79",
+    "sizes": {
+      "train": 20000,
+      "validation_outer": 2000,
+      "test": 2000,
+      "geometry": 1024
+    }
+  },
+  "train_order_namespace": "formal_common"
+}

@@ -1,0 +1,20 @@
+{
+  "protocol_id": "LRKZ_H7_SHUFFLED_TARGET_EXTERNAL_HOLDOUT_V31",
+  "status": "LOCKED_BEFORE_V30_MODEL_COMPLETION_AND_V31_LABELS",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 1000,
+  "sampler_seed_by_system": {
+    "ieee118_acpf": 2026110971,
+    "kuramoto64": 2026110972,
+    "nonlinear_heat_fem": 2026110973
+  },
+  "physical_residual_max": 1e-8,
+  "solver_workers": 8,
+  "candidate_source": "rebuttal_runs/LRKZ_H7_SHUFFLED_TRAIN_V30",
+  "reference_source": "rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23",
+  "variants_to_evaluate": ["physics_true", "projector_random", "allocation_uniform", "targets_shuffled"],
+  "models_frozen_before_holdout_generation": true,
+  "test_used_for_selection": false,
+  "appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

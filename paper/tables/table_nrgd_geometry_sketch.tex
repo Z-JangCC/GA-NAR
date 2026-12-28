@@ -1,0 +1,69 @@
+\begin{table}[t]
+\caption{Extended NRGD interface-fidelity results under the input-only and directional-sketch settings. Values are mean$\pm$standard deviation over three training seeds. Allocation and total-response MSE are in units of $10^{-3}$; fraction NMSE is dimensionless. The directional sketch provides additional finite local-response measurements but not the exact retained-direction strengths, complement strength, or exact target trace. \textcolor{revisionblue}{Best and second-best results are indicated within each system and metric. The training-mean control yields identical values under both input settings because its predictions are independent of the input.}}
+\label{tab:app-nrgd-interface-extended}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+System & Input setting / method & allocation MSE $\downarrow$ & total-response MSE $\downarrow$ & total-response $R^2$ $\uparrow$ & fraction NMSE $\downarrow$ & fraction corr. $\uparrow$ \\
+\midrule
+Synthetic & NRGD (input-only) & 1.901\,$\pm$\,0.014 & 7.707\,$\pm$\,0.090 & 0.595\,$\pm$\,0.005 & \textbf{\underline{0.890\,$\pm$\,0.037}} & \underline{0.081\,$\pm$\,0.017} \\
+ & NRGD + directional sketch & \textbf{\underline{0.241\,$\pm$\,0.002}} & \underline{0.736\,$\pm$\,0.004} & \underline{0.961\,$\pm$\,0.000} & \underline{1.000\,$\pm$\,0.015} & \textbf{\underline{0.101\,$\pm$\,0.014}} \\
+ & Raw-input control (input-only) & 4.848\,$\pm$\,0.056 & 19.735\,$\pm$\,0.393 & -0.038\,$\pm$\,0.021 & 2.507\,$\pm$\,0.414 & -0.004\,$\pm$\,0.021 \\
+ & Raw-input control + sketch & \underline{0.275\,$\pm$\,0.008} & 0.852\,$\pm$\,0.005 & 0.955\,$\pm$\,0.000 & 1.019\,$\pm$\,0.019 & 0.050\,$\pm$\,0.025 \\
+ & Random-projector control (input-only) & 4.781\,$\pm$\,0.141 & 18.645\,$\pm$\,0.196 & 0.019\,$\pm$\,0.010 & 2.720\,$\pm$\,0.253 & -0.013\,$\pm$\,0.010 \\
+ & Random-projector control + sketch & 0.276\,$\pm$\,0.007 & 0.836\,$\pm$\,0.012 & 0.956\,$\pm$\,0.001 & 1.055\,$\pm$\,0.018 & 0.011\,$\pm$\,0.016 \\
+ & Intensity-only control (input-only) & 22.995\,$\pm$\,0.356 & 18.515\,$\pm$\,1.245 & 0.026\,$\pm$\,0.066 & 319.281\,$\pm$\,15.640 & 0.007\,$\pm$\,0.006 \\
+ & Intensity-only control + sketch & 20.414\,$\pm$\,0.000 & \textbf{\underline{0.730\,$\pm$\,0.001}} & \textbf{\underline{0.962\,$\pm$\,0.000}} & 105.897\,$\pm$\,0.000 & 0.020\,$\pm$\,0.029 \\
+ & Training-mean control (input-only) & 4.723\,$\pm$\,0.000 & 19.054\,$\pm$\,0.000 & -0.003\,$\pm$\,0.000 & 1.006\,$\pm$\,0.000 & 0.000\,$\pm$\,0.000 \\
+ & Training-mean control + sketch & 4.723\,$\pm$\,0.000 & 19.054\,$\pm$\,0.000 & -0.003\,$\pm$\,0.000 & 1.006\,$\pm$\,0.000 & 0.000\,$\pm$\,0.000 \\
+\midrule
+IEEE-118 & NRGD (input-only) & 0.669\,$\pm$\,0.011 & 3.355\,$\pm$\,0.042 & 0.682\,$\pm$\,0.004 & 1.068\,$\pm$\,0.040 & -0.026\,$\pm$\,0.005 \\
+ & NRGD + directional sketch & \textbf{\underline{0.168\,$\pm$\,0.000}} & \underline{0.487\,$\pm$\,0.003} & \underline{0.954\,$\pm$\,0.000} & \textbf{\underline{0.952\,$\pm$\,0.004}} & \textbf{\underline{0.145\,$\pm$\,0.016}} \\
+ & Raw-input control (input-only) & 0.908\,$\pm$\,0.020 & 4.044\,$\pm$\,0.168 & 0.617\,$\pm$\,0.016 & 2.218\,$\pm$\,0.157 & 0.026\,$\pm$\,0.023 \\
+ & Raw-input control + sketch & \underline{0.176\,$\pm$\,0.004} & 0.510\,$\pm$\,0.003 & 0.952\,$\pm$\,0.000 & \underline{0.979\,$\pm$\,0.030} & \underline{0.089\,$\pm$\,0.010} \\
+ & Random-projector control (input-only) & 0.880\,$\pm$\,0.008 & 4.358\,$\pm$\,0.032 & 0.587\,$\pm$\,0.003 & 1.254\,$\pm$\,0.056 & -0.009\,$\pm$\,0.017 \\
+ & Random-projector control + sketch & 0.205\,$\pm$\,0.013 & 0.552\,$\pm$\,0.057 & 0.948\,$\pm$\,0.005 & 1.108\,$\pm$\,0.051 & 0.064\,$\pm$\,0.026 \\
+ & Intensity-only control (input-only) & 14.914\,$\pm$\,0.037 & 3.800\,$\pm$\,0.177 & 0.640\,$\pm$\,0.017 & 155.312\,$\pm$\,14.930 & -0.003\,$\pm$\,0.012 \\
+ & Intensity-only control + sketch & 14.147\,$\pm$\,0.000 & \textbf{\underline{0.471\,$\pm$\,0.001}} & \textbf{\underline{0.955\,$\pm$\,0.000}} & 175.048\,$\pm$\,0.000 & -0.003\,$\pm$\,0.011 \\
+ & Training-mean control (input-only) & 2.157\,$\pm$\,0.000 & 10.577\,$\pm$\,0.000 & -0.002\,$\pm$\,0.000 & 1.008\,$\pm$\,0.000 & 0.000\,$\pm$\,0.000 \\
+ & Training-mean control + sketch & 2.157\,$\pm$\,0.000 & 10.577\,$\pm$\,0.000 & -0.002\,$\pm$\,0.000 & 1.008\,$\pm$\,0.000 & 0.000\,$\pm$\,0.000 \\
+\midrule
+Duffing & NRGD (input-only) & 0.248\,$\pm$\,0.003 & 1.544\,$\pm$\,0.034 & 0.131\,$\pm$\,0.019 & 1.008\,$\pm$\,0.002 & 0.013\,$\pm$\,0.002 \\
+ & NRGD + directional sketch & \textbf{\underline{0.132\,$\pm$\,0.000}} & 0.281\,$\pm$\,0.005 & 0.842\,$\pm$\,0.003 & \textbf{\underline{0.855\,$\pm$\,0.000}} & \textbf{\underline{0.383\,$\pm$\,0.003}} \\
+ & Raw-input control (input-only) & 0.267\,$\pm$\,0.004 & 1.597\,$\pm$\,0.022 & 0.100\,$\pm$\,0.012 & 1.116\,$\pm$\,0.014 & -0.016\,$\pm$\,0.017 \\
+ & Raw-input control + sketch & \underline{0.134\,$\pm$\,0.001} & 0.284\,$\pm$\,0.006 & 0.840\,$\pm$\,0.004 & \underline{0.859\,$\pm$\,0.006} & \underline{0.374\,$\pm$\,0.004} \\
+ & Random-projector control (input-only) & 0.264\,$\pm$\,0.011 & 1.624\,$\pm$\,0.082 & 0.085\,$\pm$\,0.046 & 1.087\,$\pm$\,0.036 & -0.003\,$\pm$\,0.012 \\
+ & Random-projector control + sketch & 0.153\,$\pm$\,0.001 & \underline{0.275\,$\pm$\,0.007} & \underline{0.845\,$\pm$\,0.004} & 1.016\,$\pm$\,0.004 & 0.064\,$\pm$\,0.004 \\
+ & Intensity-only control (input-only) & 0.720\,$\pm$\,0.008 & 1.839\,$\pm$\,0.230 & -0.036\,$\pm$\,0.129 & 4.892\,$\pm$\,0.249 & 0.000\,$\pm$\,0.000 \\
+ & Intensity-only control + sketch & 0.615\,$\pm$\,0.000 & \textbf{\underline{0.265\,$\pm$\,0.000}} & \textbf{\underline{0.851\,$\pm$\,0.000}} & 4.685\,$\pm$\,0.000 & -0.000\,$\pm$\,0.002 \\
+ & Training-mean control (input-only) & 0.266\,$\pm$\,0.000 & 1.776\,$\pm$\,0.000 & -0.000\,$\pm$\,0.000 & 1.004\,$\pm$\,0.000 & 0.000\,$\pm$\,0.000 \\
+ & Training-mean control + sketch & 0.266\,$\pm$\,0.000 & 1.776\,$\pm$\,0.000 & -0.000\,$\pm$\,0.000 & 1.004\,$\pm$\,0.000 & 0.000\,$\pm$\,0.000 \\
+\midrule
+Allen--Cahn & NRGD (input-only) & 0.079\,$\pm$\,0.001 & 0.776\,$\pm$\,0.011 & 0.948\,$\pm$\,0.001 & 1.074\,$\pm$\,0.039 & -0.006\,$\pm$\,0.003 \\
+ & NRGD + directional sketch & \textbf{\underline{0.033\,$\pm$\,0.000}} & \underline{0.150\,$\pm$\,0.003} & \underline{0.990\,$\pm$\,0.000} & \textbf{\underline{0.993\,$\pm$\,0.003}} & \textbf{\underline{0.055\,$\pm$\,0.007}} \\
+ & Raw-input control (input-only) & 0.109\,$\pm$\,0.002 & 1.056\,$\pm$\,0.029 & 0.929\,$\pm$\,0.002 & 1.800\,$\pm$\,0.235 & -0.001\,$\pm$\,0.003 \\
+ & Raw-input control + sketch & \underline{0.033\,$\pm$\,0.000} & 0.159\,$\pm$\,0.004 & 0.989\,$\pm$\,0.000 & 1.004\,$\pm$\,0.014 & \underline{0.051\,$\pm$\,0.007} \\
+ & Random-projector control (input-only) & 0.115\,$\pm$\,0.009 & 1.109\,$\pm$\,0.081 & 0.926\,$\pm$\,0.005 & 1.240\,$\pm$\,0.047 & -0.018\,$\pm$\,0.022 \\
+ & Random-projector control + sketch & 0.043\,$\pm$\,0.002 & 0.169\,$\pm$\,0.008 & 0.989\,$\pm$\,0.001 & 1.319\,$\pm$\,0.038 & 0.010\,$\pm$\,0.013 \\
+ & Intensity-only control (input-only) & 7.740\,$\pm$\,0.168 & 1.135\,$\pm$\,0.051 & 0.924\,$\pm$\,0.003 & 398.857\,$\pm$\,7.798 & -0.001\,$\pm$\,0.004 \\
+ & Intensity-only control + sketch & 7.593\,$\pm$\,0.000 & \textbf{\underline{0.140\,$\pm$\,0.000}} & \textbf{\underline{0.991\,$\pm$\,0.000}} & 391.275\,$\pm$\,0.000 & -0.001\,$\pm$\,0.001 \\
+ & Training-mean control (input-only) & 1.498\,$\pm$\,0.000 & 15.007\,$\pm$\,0.000 & -0.003\,$\pm$\,0.000 & \underline{1.002\,$\pm$\,0.000} & 0.000\,$\pm$\,0.000 \\
+ & Training-mean control + sketch & 1.498\,$\pm$\,0.000 & 15.007\,$\pm$\,0.000 & -0.003\,$\pm$\,0.000 & \underline{1.002\,$\pm$\,0.000} & 0.000\,$\pm$\,0.000 \\
+\midrule
+Shallow-water & NRGD (input-only) & 0.030\,$\pm$\,0.000 & 0.278\,$\pm$\,0.005 & 0.947\,$\pm$\,0.001 & 1.080\,$\pm$\,0.020 & 0.015\,$\pm$\,0.014 \\
+ & NRGD + directional sketch & \textbf{\underline{0.021\,$\pm$\,0.000}} & \underline{0.110\,$\pm$\,0.001} & \underline{0.979\,$\pm$\,0.000} & \textbf{\underline{0.927\,$\pm$\,0.001}} & \textbf{\underline{0.117\,$\pm$\,0.004}} \\
+ & Raw-input control (input-only) & 0.042\,$\pm$\,0.002 & 0.328\,$\pm$\,0.015 & 0.937\,$\pm$\,0.003 & 1.754\,$\pm$\,0.024 & 0.000\,$\pm$\,0.007 \\
+ & Raw-input control + sketch & \underline{0.022\,$\pm$\,0.000} & 0.121\,$\pm$\,0.004 & 0.977\,$\pm$\,0.001 & \underline{0.940\,$\pm$\,0.007} & \underline{0.085\,$\pm$\,0.007} \\
+ & Random-projector control (input-only) & 0.038\,$\pm$\,0.002 & 0.331\,$\pm$\,0.032 & 0.937\,$\pm$\,0.006 & 1.309\,$\pm$\,0.026 & -0.006\,$\pm$\,0.005 \\
+ & Random-projector control + sketch & 0.032\,$\pm$\,0.001 & 0.138\,$\pm$\,0.003 & 0.974\,$\pm$\,0.001 & 1.602\,$\pm$\,0.034 & 0.038\,$\pm$\,0.011 \\
+ & Intensity-only control (input-only) & 6.774\,$\pm$\,0.028 & 0.332\,$\pm$\,0.022 & 0.936\,$\pm$\,0.004 & 503.327\,$\pm$\,22.674 & -0.001\,$\pm$\,0.002 \\
+ & Intensity-only control + sketch & 6.663\,$\pm$\,0.000 & \textbf{\underline{0.108\,$\pm$\,0.000}} & \textbf{\underline{0.979\,$\pm$\,0.000}} & 478.460\,$\pm$\,0.000 & -0.002\,$\pm$\,0.005 \\
+ & Training-mean control (input-only) & 0.447\,$\pm$\,0.000 & 5.233\,$\pm$\,0.000 & -0.002\,$\pm$\,0.000 & 1.002\,$\pm$\,0.000 & -0.000\,$\pm$\,0.000 \\
+ & Training-mean control + sketch & 0.447\,$\pm$\,0.000 & 5.233\,$\pm$\,0.000 & -0.002\,$\pm$\,0.000 & 1.002\,$\pm$\,0.000 & -0.000\,$\pm$\,0.000 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

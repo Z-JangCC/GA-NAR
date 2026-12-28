@@ -1,0 +1,21 @@
+{
+  "protocol_id": "ABOK_Q3_FIXED_VOLUME_V1",
+  "source_protocol": "ABOK_Q3_EFFICIENCY_FRONTIER_V1",
+  "centers": 24,
+  "systems": [
+    "shallow_water_2d",
+    "nonlinear_resistor_4x4",
+    "allen_cahn_2d",
+    "reaction_transport_5x5",
+    "hydraulic_pipe_8x8"
+  ],
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "fixed_label_seed": 8301,
+  "label_pool_policy": "fixed_volume_replacement",
+  "base_labels_used": 750,
+  "extra_labels_used": 750,
+  "train_examples_per_epoch": 1500,
+  "optimizer_steps_per_epoch": 12,
+  "test_used_for_selection": false
+}

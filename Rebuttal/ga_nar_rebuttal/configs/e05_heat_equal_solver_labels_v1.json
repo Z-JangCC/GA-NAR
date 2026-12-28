@@ -1,0 +1,13 @@
+{
+  "protocol_id": "E05_HEAT_EQUAL_SOLVER_CALL_LABELS_V1",
+  "system": "nonlinear_heat_fem",
+  "geometry_cost_report": "rebuttal_runs/E05_HEAT_FRESH_GEOMETRY_V1/cost_summary.json",
+  "output": "rebuttal_runs/E05_HEAT_EQUAL_SOLVER_LABELS_V1",
+  "sampler_seed": 20261114,
+  "solver_workers": 16,
+  "continuation_calls_per_label": 4,
+  "count_rule": "geometry_nominal_continuation_solver_calls / continuation_calls_per_label",
+  "primary_budget_unit": "nominal_continuation_solver_calls",
+  "test_used_for_count_or_hyperparameters": false,
+  "role": "Prospectively fixed second-system extra-label pool for E05"
+}

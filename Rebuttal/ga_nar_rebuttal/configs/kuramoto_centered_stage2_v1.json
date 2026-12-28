@@ -1,0 +1,19 @@
+{
+  "protocol": "KURAMOTO_CENTERED_STAGE2_V1",
+  "status": "VALIDATION_ONLY_BEFORE_FRESH_HOLDOUT",
+  "system": "kuramoto64",
+  "activation": "relu",
+  "source_stage1": "rebuttal_runs/CENTERED_MEAN_ORIGINAL_V2/kuramoto64/scale_0.1/epochs_100/physical_mean",
+  "source_exact_targets": "rebuttal_runs/LRKZ_EXACT_TRACE_TARGETS_V97/kuramoto64/targets.npz",
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "stage2_epochs": [100, 200],
+  "batch_size": 256,
+  "learning_rate": 0.0003,
+  "same_stage1_checkpoint_within_pair": true,
+  "same_kernel_support_and_hyperparameters_within_pair": true,
+  "stage2_trainable_parameters": 3072,
+  "stage2_objective": "prediction MSE only; static and centered dynamic gate directions",
+  "model_selection": "paired validation MSE only",
+  "test_or_holdout_used_for_selection": false
+}

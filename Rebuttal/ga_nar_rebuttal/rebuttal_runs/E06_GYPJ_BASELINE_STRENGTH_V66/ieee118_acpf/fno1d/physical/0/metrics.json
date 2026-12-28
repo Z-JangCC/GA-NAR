@@ -1,0 +1,17 @@
+{
+  "status": "GYPJ_V66_VALIDATION_SELECTED_CHECKPOINT",
+  "system": "ieee118_acpf",
+  "kind": "fno1d",
+  "variant": "physical",
+  "seed": 0,
+  "best_validation_mse": 1.089122429220879e-05,
+  "best_epoch": 290,
+  "epochs_completed": 300,
+  "pinn_residual_sample_calls": 0,
+  "training_wall_sec": 436.3342887442559,
+  "source_hashes": {
+    "lock": "f0af8ac8cd72e6ac2ea40c0dc2c52b4e964c1a5bb6bb26432d0f3a8efc51478a",
+    "checkpoint": "6ad7691c0e22a2b2557c0ac55359abf040f9dd642cd6637cfd7f3aaf2f9907fe"
+  },
+  "test_or_holdout_used_for_selection": false
+}

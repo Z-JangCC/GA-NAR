@@ -1,0 +1,160 @@
+{
+  "status": "PASS_GYPJ_CENTERED_PI_V54_FROZEN_CONFIRMATION_REPLAY",
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "mse": 0.017663561538454463,
+      "residual": 0.028410139218326563,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "mse": 0.016283672680063047,
+      "residual": 0.028408927964174695,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "mse": 0.017611511055145204,
+      "residual": 0.028407237545918042,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 0,
+      "mse": 0.015504131198614214,
+      "residual": 0.028410722740952247,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 0,
+      "mse": 0.016881940707435903,
+      "residual": 0.02840935690156644,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "mse": 0.017558434441065755,
+      "residual": 0.025192772598560245,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "mse": 0.016448800432554783,
+      "residual": 0.025189854378410557,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "mse": 0.017685225346771687,
+      "residual": 0.025189901495936477,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 1,
+      "mse": 0.014794789285750549,
+      "residual": 0.02518442020279737,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 1,
+      "mse": 0.015524807637595502,
+      "residual": 0.025185993866178803,
+      "max_replay_error": 3.3306690738754696e-15
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "mse": 0.017708920571754282,
+      "residual": 0.029098325125315305,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "mse": 0.017194210174143548,
+      "residual": 0.029096655549383513,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "mse": 0.017673531518656912,
+      "residual": 0.029097295659892403,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 2,
+      "mse": 0.016705690512164837,
+      "residual": 0.029096410980308577,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 2,
+      "mse": 0.017345977741738974,
+      "residual": 0.029098257013689496,
+      "max_replay_error": 2.886579864025407e-15
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.017643638850424834,
+      "residual": 0.027567078980734037
+    },
+    "physical": {
+      "mse": 0.016642227762253794,
+      "residual": 0.02756514596398959
+    },
+    "rank_matched_random": {
+      "mse": 0.0176567559735246,
+      "residual": 0.027564811567248975
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0.015668203665509868,
+      "residual": 0.0275638513080194
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 0.01658424202892346,
+      "residual": 0.027564535927144914
+    }
+  },
+  "physical_win_counts": {
+    "original": {
+      "mse": 3,
+      "residual": 3
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    },
+    "physical_projector_uniform_target": {
+      "mse": 0,
+      "residual": 1
+    },
+    "physical_projector_shuffled_target": {
+      "mse": 2,
+      "residual": 2
+    }
+  },
+  "source_hashes": {
+    "config": "02dff6fd50292d79f060fd2974d17efda4168c3971be506b089a1a02c23efece",
+    "lock": "b69545ef5ea6fe0d3775567ee25adc13b93a7c1b0accf93ceb92b9cddd477dcd",
+    "labels": "720f9cd2dd5e0fe547a57c6d9d86c55f553407fc4c9f109450d968fd4fccff38",
+    "evaluation": "1efec18e4bd94c0adeab71c1a258801b3c5fdb0f9dddb4406fdccbf7c7e96eea",
+    "verifier": "a767629371a5a6e19ac8f816b4920d58e38899c25644decbe5a8c5417c7dbea7"
+  },
+  "same_frozen_v53_models": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "method": "Generic Geometry Control",
+  "model": "generic_geometry_softplus",
+  "seed": 0,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/nonlinear_heat_fem/generic_geometry_softplus/0/checkpoint.pt",
+  "checkpoint_sha256": "83398544ec719bdafb75455673a31909d5bb175c0d957f6515aa5b1b87e5d2f8",
+  "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+  "prediction_sha256": "fc8a0a4b715567c32af62dd9bd54f168f58f3a6384a6e2bed2bdbc68c304ea88",
+  "residual_sha256": "9aeb501d0f93155b666a644891160ed6a7105308dc088300df851118c35e3d23",
+  "replayed_mse_std": 1.9703233289850654e-06,
+  "archived_mse_std": 1.9703233289850654e-06,
+  "replayed_residual_norm_mean": 4.671176541435557e-05,
+  "archived_residual_norm_mean": 4.67117654143554e-05,
+  "replayed_residual_rms": 5.03418773817913e-05,
+  "archived_residual_rms": 5.0341877381791336e-05,
+  "mse_relative_error": 0.0,
+  "residual_relative_error": 3.626636414790657e-15
+}

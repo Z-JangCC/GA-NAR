@@ -1,0 +1,19 @@
+{
+  "status": "E06_JOINT_OPERATOR_TRAINED_HOLDOUT_UNREAD_EXPLORATORY",
+  "system": "nonlinear_heat_fem",
+  "mode": "physics",
+  "seed": 2,
+  "best_validation_mse": 3.399046249796811e-06,
+  "best_epoch": 397,
+  "epochs_completed": 400,
+  "training_wall_sec": 410.0584093686193,
+  "initial_backbone_state_sha256": "33d09696873bac246f23721e52bc8ec5207093c604db471bb367c7a96ff7a55f",
+  "trainable_parameters": 422018,
+  "adapter_trainable_parameters": 7841,
+  "checkpoint_sha256": "c7d7d6421ccbcf6cb0b0d9b6d6c8e2bebf5fe6e3808f19d8d12689711940f025",
+  "manifest_sha256": "fcf437a748dcdfcc4672b682ef33274c7e19fd20a7f66b0c7d98cbca8998b135",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "scope": "GypJ second-system same-backbone FNO test across all three pre-existing Heat geometry banks. Physical/random adapters have equal capacity and initial weights; all three original checkpoints are reused. Geometry resolution remains exploratory. No bank or seed selection after outcomes. Bank=101."
+}

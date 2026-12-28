@@ -1,0 +1,94 @@
+% Place beside ganar_iclr2027_submission.tex. Insert the following after
+% the revision block that inputs appendix_lrkz_physical_origin_controls.tex,
+% before the section titled Reported Metrics and State-Dependence Diagnostics.
+% \begin{revision}
+% \input{appendix_lrkz_local_physical_guidance.tex}
+% \end{revision}
+%
+% Suggested final sentence for the controlled-attribution paragraph in Sec. 5.4:
+% Appendix~\ref{app:lrkz-local-physical-guidance} holds the global projector fixed
+% and tests the contribution of operating-point-specific response descriptors
+% to layer-wise preactivation modulation.
+
+\ifshowrevisions\addtocontents{apc}{\protect\color{revisionblue}}\fi
+\subsection{Local Physical Guidance of Layer-Wise Modulation}
+\label{app:lrkz-local-physical-guidance}
+\ifshowrevisions\addtocontents{apc}{\protect\color{black}}\fi
+
+\paragraph{Matched local-descriptor comparison.}
+We test the preactivation modulation in Equation~\ref{eq:ganr_modulation}
+with a matched frozen-backbone adapter. For each seed on the three physical
+benchmarks, both arms share the frozen pretrained predictor, global projector
+$P_R$, four-layer preactivation adapter architecture, prediction labels, prediction
+loss, and training budget. The NRGD arm uses operating-point-specific estimates of the
+local response intensity $\rho_G^\star$ and dominant/complement allocation
+$\boldsymbol{\pi}_G^\star$ in the active modulation channels
+(Equations~\ref{eq:nrgd_intensity} and~\ref{eq:nrgd_allocation}). The mean
+control replaces each descriptor input with its training-center mean at every
+operating point during training and evaluation. The projector ranks are fixed
+at $4$, $1$, and $3$ for IEEE-118, Kuramoto-64, and Heat FEM, respectively,
+matching the response-core dimensions in Appendix~\ref{app:lrkz-additional-evaluation}.
+
+\begin{table}[!htbp]
+  \centering
+  \ifshowrevisions\color{revisionblue}\fi
+  \small
+  \renewcommand{\arraystretch}{1.12}
+
+  \caption{Three-seed mean standardized MSE. The three benchmarks use
+  independent replication sets on the input distributions in
+  Appendix~\ref{app:benchmarks}. The controlled implicit system uses its
+  low-intensity confirmation subset.}
+  \label{tab:lrkz-local-physical-guidance}
+  \smallskip
+  \begin{tabular*}{0.86\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    System & NRGD & Mean & Reduction \\
+    \midrule
+    IEEE-118 & $3.45351\times10^{-6}$ & $3.85073\times10^{-6}$ & $10.32\%$ \\
+    Kuramoto-64 & $7.04030\times10^{-3}$ & $7.05976\times10^{-3}$ & $0.276\%$ \\
+    Nonlinear Heat FEM & $1.94967\times10^{-6}$ & $2.06943\times10^{-6}$ & $5.79\%$ \\
+    Controlled implicit system & $3.38638\times10^{-3}$ & $3.68621\times10^{-3}$ & $8.13\%$ \\
+    \bottomrule
+  \end{tabular*}
+
+  \par\medskip
+  \caption{Three-seed mean governing-equation residual on the evaluation
+  sets in Table~\ref{tab:lrkz-local-physical-guidance}.}
+  \label{tab:lrkz-local-physical-guidance-residual}
+  \smallskip
+  \begin{tabular*}{0.86\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    System & NRGD & Mean & Reduction \\
+    \midrule
+    IEEE-118 & $6.37099\times10^{-3}$ & $6.67912\times10^{-3}$ & $4.61\%$ \\
+    Kuramoto-64 & $1.30872\times10^{-2}$ & $1.30909\times10^{-2}$ & $0.028\%$ \\
+    Nonlinear Heat FEM & $3.80367\times10^{-5}$ & $3.85804\times10^{-5}$ & $1.41\%$ \\
+    Controlled implicit system & $1.44370\times10^{-2}$ & $1.46535\times10^{-2}$ & $1.48\%$ \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\FloatBarrier
+
+\paragraph{Evidence for local physical guidance.}
+NRGD lowers MSE in all three seeds on both test sets for each benchmark,
+including the replications in Table~\ref{tab:lrkz-local-physical-guidance}.
+Replacing the descriptors with their means or shuffling them across operating
+points raises MSE with all learned weights fixed. In the controlled implicit
+system, the shuffled-target control preserves the joint descriptor distribution
+and uses the same prediction loss. Correctly paired targets
+reduce MSE by $17.77\%$ and $14.85\%$ relative to shuffled targets on the two
+low-intensity test sets, with gains in every seed. These controls show that
+operating-point-specific local physical response information guides the
+preactivation modulation.
+
+\begin{samepage}
+\paragraph{Kuramoto-64.}
+In the sampled small-phase regime, the fixed graph dominates the
+phase-to-frequency Jacobian, with operating-point variation entering through
+coupled cosine edge weights. Descriptor prediction errors are comparable to
+the physical descriptors' variation. Exact descriptor injection reduces
+validation MSE by $0.98\%$ relative to mean injection under the same weights,
+consistent with a small incremental gain in this regime.
+\par
+\end{samepage}

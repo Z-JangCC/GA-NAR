@@ -1,0 +1,23 @@
+{
+  "protocol_id": "E04J_IEEE_REVISED_RANK_ALLOCATION_DIRECTION_V6",
+  "source_bank": "rebuttal_runs/E04J_IEEE_ALLOCATION_RANK_V5/response_bank.npz",
+  "source_verification": "audits/e04j_allocation_rank_v5_verification.json",
+  "projector_bank": "rebuttal_runs/E04J_IEEE_RANK_HOLDOUT_V4/response_bank.npz",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "center_count": 256,
+  "rank_mass_rule": 0.8,
+  "existing_allocation_directions": 8,
+  "new_dominant_latent_directions": 28,
+  "new_complement_latent_directions": 28,
+  "dominant_latent_namespace": "E04J_IEEE_V6_DOMINANT_LATENT_28",
+  "complement_latent_namespace": "E04J_IEEE_V6_COMPLEMENT_LATENT_28",
+  "nested_allocation_direction_budgets": [8, 16, 32, 64],
+  "hutchinson_probes_per_center": 64,
+  "scale": 0.02,
+  "Q_alloc_threshold": 0.9,
+  "S_pi_threshold": 2.0,
+  "workers": 32,
+  "chunk_size": 8,
+  "test_data_used": false,
+  "role": "Train-only allocation-direction resolution pilot for independently evaluated 80%-mass projector"
+}

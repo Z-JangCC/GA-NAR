@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "method": "Capacity Control",
+  "model": "capacity_softplus",
+  "seed": 1,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/nonlinear_heat_fem/capacity_softplus/1/checkpoint.pt",
+  "checkpoint_sha256": "f9b39c95e7c37fa0e79001c14b8725fe7cab5849eae9ef378562c5407efee6a1",
+  "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+  "prediction_sha256": "440b8b7c91300fe67a2b4fa507123da5e88bbf7def959ac64849b1fecc1adf0e",
+  "residual_sha256": "e84362aeada152c759c970c9420f3413985aa21930bd3444c658ac24dc9db86c",
+  "replayed_mse_std": 1.9511004711557532e-06,
+  "archived_mse_std": 1.951100471155749e-06,
+  "replayed_residual_norm_mean": 4.6608636270145334e-05,
+  "archived_residual_norm_mean": 4.660863627014548e-05,
+  "replayed_residual_rms": 4.9901114286222307e-05,
+  "archived_residual_rms": 4.9901114286222435e-05,
+  "mse_relative_error": 2.170654355776343e-15,
+  "residual_relative_error": 3.198501622160668e-15
+}

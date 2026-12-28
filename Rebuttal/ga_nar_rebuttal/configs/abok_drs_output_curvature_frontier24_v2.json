@@ -1,0 +1,20 @@
+{
+  "protocol_id": "ABOK_DRS_OUTPUT_CURVATURE_FRONTIER24_V2",
+  "finite_scale_h": 0.02,
+  "new_systems": ["shallow_water_2d", "nonlinear_resistor_4x4", "allen_cahn_2d", "reaction_transport_5x5", "hydraulic_pipe_8x8"],
+  "new_system_geometry_model_protocol": "ABOK_Q3_EFFICIENCY_FRONTIER_V1",
+  "new_system_labels_model_protocol": "ABOK_Q3_EFFICIENCY_FRONTIER_V1",
+  "new_system_physical_directions_protocol": "ABOK_Q3_ACTIVE_MODULATION_V3_METRICS",
+  "heat_system": "nonlinear_heat_fem",
+  "heat_model_protocol": "ABOK_Q2_HEAT_ATTRIBUTION_V1",
+  "heat_physical_directions_protocol": "ABOK_HEAT_GANAR_MECHANISM_V2",
+  "new_system_test_inputs": 24,
+  "heat_test_inputs": 16,
+  "directions_per_subspace": 4,
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "branches": ["training_physical_P_R", "training_physical_P_C"],
+  "metrics": ["relative_finite_scale_output_curvature_rmse", "absolute_finite_scale_output_curvature_rmse", "physical_curvature_rms"],
+  "selection_rule": "all five original 24-center budget systems and controls plus original Heat matched controls; same locked directions as V1; no subset selection",
+  "test_used_for_selection": false
+}

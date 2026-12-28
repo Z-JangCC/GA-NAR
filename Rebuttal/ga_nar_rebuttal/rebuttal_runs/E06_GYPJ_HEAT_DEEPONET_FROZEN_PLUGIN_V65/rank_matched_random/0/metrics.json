@@ -1,0 +1,15 @@
+{
+  "status": "GYPJ_V65_HEAT_PLUGIN_VALIDATION_SELECTED",
+  "variant": "rank_matched_random",
+  "seed": 0,
+  "best_validation_mse": 4.297158966437564e-06,
+  "best_epoch": 399,
+  "epochs_completed": 400,
+  "adapter_parameters": 55987,
+  "training_wall_sec": 269.75403383001685,
+  "source_hashes": {
+    "lock": "00e28505e48a3c43e9a891a2a264c84dff00e38a47e506621403494d288b03ac",
+    "checkpoint": "f32af0eb7e7bb09d87cd6b49af2e7d43e7e2ac5bd957c319e713281ad8f976a6"
+  },
+  "holdout_used_for_selection": false
+}

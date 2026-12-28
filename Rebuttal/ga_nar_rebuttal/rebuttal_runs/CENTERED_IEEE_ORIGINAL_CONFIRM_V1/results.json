@@ -1,0 +1,221 @@
+{
+  "protocol": "CENTERED_IEEE_ORIGINAL_CONFIRM_V1",
+  "test_count": 1000,
+  "truth_residual_max": 9.817047302981636e-13,
+  "rows": [
+    {
+      "variant": "physical",
+      "seed": 0,
+      "validation_mse": 2.9026568881818093e-06,
+      "checkpoint_sha256": "87c128fcaacd80ef06f65ad90d23e8c91544bf4fc5684fec0bc6971e966f43b8",
+      "interventions": {
+        "natural": {
+          "mse": 2.9154363420207713e-06,
+          "residual_mean": 0.006982589657731762,
+          "cross_mse": -3.2589765209741044e-06,
+          "quadratic_mse": 1.650272072415803e-06,
+          "beneficial_fraction": 0.847
+        },
+        "mean": {
+          "mse": 4.524140790579072e-06,
+          "residual_mean": 0.007402048148233353,
+          "cross_mse": 0.0,
+          "quadratic_mse": 0.0,
+          "beneficial_fraction": 0.0
+        },
+        "rho_only": {
+          "mse": 3.8134556281870354e-06,
+          "residual_mean": 0.008606153808366162,
+          "cross_mse": -1.741826412211217e-06,
+          "quadratic_mse": 1.031141249819179e-06,
+          "beneficial_fraction": 0.78
+        },
+        "pi_only": {
+          "mse": 3.888263619781944e-06,
+          "residual_mean": 0.008567794823475115,
+          "cross_mse": -1.5108884110516402e-06,
+          "quadratic_mse": 8.750112402545116e-07,
+          "beneficial_fraction": 0.722
+        },
+        "sample_shuffled": {
+          "mse": 5.902223696766181e-06,
+          "residual_mean": 0.007718114092492982,
+          "cross_mse": -4.343294750908639e-08,
+          "quadratic_mse": 1.4215158536961949e-06,
+          "beneficial_fraction": 0.368
+        },
+        "sample_channel_swapped": {
+          "mse": 0.005189253128785321,
+          "residual_mean": 0.17338465288589056,
+          "cross_mse": -1.625941305472786e-05,
+          "quadratic_mse": 0.00520098840104947,
+          "beneficial_fraction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "physical_mean",
+      "seed": 0,
+      "validation_mse": 3.2521113553229952e-06,
+      "checkpoint_sha256": "8c0806e8486c58f6651628182814b0b17feac8048d46c0efb3cb7d85f79d35b5",
+      "interventions": {
+        "natural": {
+          "mse": 3.265164930023851e-06,
+          "residual_mean": 0.007408759275779748,
+          "cross_mse": 0.0,
+          "quadratic_mse": 0.0,
+          "beneficial_fraction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "validation_mse": 3.0846729259792482e-06,
+      "checkpoint_sha256": "1d6793c968d3320fa9417407ece3e6615ccf8388e6a7ea4161392c7a1574e169",
+      "interventions": {
+        "natural": {
+          "mse": 3.090973840862889e-06,
+          "residual_mean": 0.005589283140220452,
+          "cross_mse": -2.9356011271667883e-06,
+          "quadratic_mse": 1.4674558536095035e-06,
+          "beneficial_fraction": 0.854
+        },
+        "mean": {
+          "mse": 4.559119114420174e-06,
+          "residual_mean": 0.006223637077662163,
+          "cross_mse": 0.0,
+          "quadratic_mse": 0.0,
+          "beneficial_fraction": 0.0
+        },
+        "rho_only": {
+          "mse": 4.772624374425507e-06,
+          "residual_mean": 0.008080204763274108,
+          "cross_mse": -1.1811894559861981e-06,
+          "quadratic_mse": 1.394694715991531e-06,
+          "beneficial_fraction": 0.43
+        },
+        "pi_only": {
+          "mse": 4.485842616682865e-06,
+          "residual_mean": 0.007640011652108502,
+          "cross_mse": -1.7355766331689274e-06,
+          "quadratic_mse": 1.6623001354316183e-06,
+          "beneficial_fraction": 0.591
+        },
+        "sample_shuffled": {
+          "mse": 6.097352295791939e-06,
+          "residual_mean": 0.006925126984339286,
+          "cross_mse": -7.291804230053883e-08,
+          "quadratic_mse": 1.6111512236723037e-06,
+          "beneficial_fraction": 0.381
+        },
+        "sample_channel_swapped": {
+          "mse": 0.00981443320720129,
+          "residual_mean": 0.37071078844181127,
+          "cross_mse": -1.2623807093510313e-05,
+          "quadratic_mse": 0.00982249789518038,
+          "beneficial_fraction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "physical_mean",
+      "seed": 1,
+      "validation_mse": 3.4209674595331308e-06,
+      "checkpoint_sha256": "fab7431ff8cd2f00bb58d375574d68cdb06dabe08b0fd4a0eb9c44b7d1b82aa7",
+      "interventions": {
+        "natural": {
+          "mse": 3.4012455281414385e-06,
+          "residual_mean": 0.005818996071402411,
+          "cross_mse": 0.0,
+          "quadratic_mse": 0.0,
+          "beneficial_fraction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "validation_mse": 4.123181952309096e-06,
+      "checkpoint_sha256": "9d7b51f31d391fa9030b9109b4a642e6abe59710e0b806266d2ec50092f99dd2",
+      "interventions": {
+        "natural": {
+          "mse": 4.226570524537164e-06,
+          "residual_mean": 0.006341209152563691,
+          "cross_mse": -4.228455176162929e-06,
+          "quadratic_mse": 2.107932103319093e-06,
+          "beneficial_fraction": 0.85
+        },
+        "mean": {
+          "mse": 6.347093597381001e-06,
+          "residual_mean": 0.006686669089591553,
+          "cross_mse": 0.0,
+          "quadratic_mse": 0.0,
+          "beneficial_fraction": 0.0
+        },
+        "rho_only": {
+          "mse": 5.0154299108031725e-06,
+          "residual_mean": 0.006794235413305598,
+          "cross_mse": -2.0929669110124646e-06,
+          "quadratic_mse": 7.613032244346376e-07,
+          "beneficial_fraction": 0.842
+        },
+        "pi_only": {
+          "mse": 4.9994762256372074e-06,
+          "residual_mean": 0.006716607087887674,
+          "cross_mse": -2.1202614113160404e-06,
+          "quadratic_mse": 7.72644039572248e-07,
+          "beneficial_fraction": 0.852
+        },
+        "sample_shuffled": {
+          "mse": 8.095773656247269e-06,
+          "residual_mean": 0.007639164985161614,
+          "cross_mse": -1.388346956059597e-07,
+          "quadratic_mse": 1.8875147544722292e-06,
+          "beneficial_fraction": 0.37
+        },
+        "sample_channel_swapped": {
+          "mse": 0.008086760626283447,
+          "residual_mean": 0.23811907506048766,
+          "cross_mse": -3.1379158146100776e-06,
+          "quadratic_mse": 0.008083551448500675,
+          "beneficial_fraction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "physical_mean",
+      "seed": 2,
+      "validation_mse": 4.605304638971575e-06,
+      "checkpoint_sha256": "80df165f10a11ed90af42b19ae8faa9daa9d60eaf00a968061cdf8464c91123a",
+      "interventions": {
+        "natural": {
+          "mse": 4.7301935600228135e-06,
+          "residual_mean": 0.006640687822896181,
+          "cross_mse": 0.0,
+          "quadratic_mse": 0.0,
+          "beneficial_fraction": 0.0
+        }
+      }
+    }
+  ],
+  "mse_deltas_physical_minus_mean": [
+    -3.4972858800307956e-07,
+    -3.1027168727854945e-07,
+    -5.036230354856493e-07
+  ],
+  "residual_deltas_physical_minus_mean": [
+    -0.00042616961804798573,
+    -0.00022971293118195877,
+    -0.00029947867033248976
+  ],
+  "mse_seed_wins": 3,
+  "residual_seed_wins": 3,
+  "success_rule_pass": true,
+  "sources": {
+    "config": "d5e9c00d94d43548d2067d0106b0c91027bdccd46525372658f62ff247d295e0",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "exact_bank": "44902b6200faff35c94b21f039d0972635b9bff952b030cdaa9a5ed62146401a",
+    "vectors": "403df1b0a3ce5d5be3e8c226e3db2d519bfe851e3b982a3963cd90a45292f616"
+  }
+}

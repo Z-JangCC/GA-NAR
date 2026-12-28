@@ -1,0 +1,18 @@
+{
+  "protocol_id": "LRKZ_KURAMOTO_FIXED_EPOCH_REAL_PHYSICS_HOLDOUT_V60",
+  "status": "LOCKED_BEFORE_V59_MODEL_COMPLETION_AND_V60_LABELS",
+  "system": "kuramoto64",
+  "count": 1000,
+  "sampler_seed": 2026116091,
+  "sampler": "theta~U(-0.3,0.3)^63; q=parameter_from_state(theta); z=theta",
+  "model_source": "rebuttal_runs/LRKZ_KURAMOTO_FIXED_EPOCH_TRAIN_V59_RETRY",
+  "training_protocol": "configs/lrkz_kuramoto_fixed_epoch_v59.json",
+  "prior_holdout": "rebuttal_runs/LRKZ_KURAMOTO_STRONGER_HOLDOUT_V56/labels.npz",
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "activations": ["relu", "gelu", "silu", "mish", "softplus", "swiglu"],
+  "seeds": [0, 1, 2],
+  "physical_residual_max": 1e-8,
+  "models_frozen_before_holdout_generation": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "original_appendix_j_certified": false
+}

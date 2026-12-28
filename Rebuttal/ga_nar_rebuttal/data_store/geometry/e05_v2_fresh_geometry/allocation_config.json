@@ -1,0 +1,9 @@
+{
+  "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+  "score_bank_sha256": "f18ec76e612f46d99aecce1da7fb561140f43e8ea538f105af4388d02275398b",
+  "code_sha256": "160e3a105636f6f98bf6871b2fef38bb492e5104cf0fc800925751d976aa62a4",
+  "projector_sha256": "77740d702fea9901d36b6c9635658c0ab7781f15a320c10f89c1b1f5e95e4185",
+  "selected_scale": 0.02,
+  "rank": 10,
+  "chunk_size": 16
+}

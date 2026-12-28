@@ -1,0 +1,67 @@
+{
+  "protocol": "CENTERED_ORIGINAL_ORACLE_VALIDATION_V1",
+  "system": "kuramoto64",
+  "activation": "relu",
+  "seed": 1,
+  "n": 64,
+  "rho_prediction_rmse": 0.24833153850673267,
+  "pi_prediction_rmse": 0.14013480598940364,
+  "rho_oracle_sd": 0.22947729771602005,
+  "pi_oracle_sd": 0.12370858642135193,
+  "interventions": {
+    "mean": {
+      "mse": 0.011062723474105238,
+      "residual_mean": 0.013189606490780534,
+      "cross_mse": 0.0,
+      "quadratic_mse": 0.0,
+      "beneficial_fraction": 0.0
+    },
+    "predicted": {
+      "mse": 0.011081129405845202,
+      "residual_mean": 0.01318777430168419,
+      "cross_mse": 1.7513813698155997e-05,
+      "quadratic_mse": 8.921180418088022e-07,
+      "beneficial_fraction": 0.546875
+    },
+    "oracle": {
+      "mse": 0.011095782091617643,
+      "residual_mean": 0.01317969897677412,
+      "cross_mse": 3.021244292534067e-05,
+      "quadratic_mse": 2.846174587063774e-06,
+      "beneficial_fraction": 0.4375
+    },
+    "oracle_rho_mean_pi": {
+      "mse": 0.011092770137868913,
+      "residual_mean": 0.013192356104297531,
+      "cross_mse": 2.8806150182790105e-05,
+      "quadratic_mse": 1.2405135808872329e-06,
+      "beneficial_fraction": 0.484375
+    },
+    "mean_rho_oracle_pi": {
+      "mse": 0.011064829914824097,
+      "residual_mean": 0.013182649445461565,
+      "cross_mse": 1.2887684278107676e-06,
+      "quadratic_mse": 8.176722910491734e-07,
+      "beneficial_fraction": 0.515625
+    },
+    "oracle_rho_predicted_pi": {
+      "mse": 0.011087865215823327,
+      "residual_mean": 0.01318674831380375,
+      "cross_mse": 2.3434828877527846e-05,
+      "quadratic_mse": 1.7069128405632571e-06,
+      "beneficial_fraction": 0.546875
+    },
+    "predicted_rho_oracle_pi": {
+      "mse": 0.011088707162395399,
+      "residual_mean": 0.013187663051672823,
+      "cross_mse": 2.4617032937343637e-05,
+      "quadratic_mse": 1.3666553528187986e-06,
+      "beneficial_fraction": 0.453125
+    }
+  },
+  "sources": {
+    "checkpoint": "3c3129939897f555ec043ae560285e1edb14ae4c72ec5ab93e1cff965b792ea6",
+    "oracle": "40f971d0cf615327d9b020795148838a8cab6f1ff1281b7155f83d64afbfb988",
+    "vectors": "6b5f17cab5413da7f6d5cff6c48918cba4a4c60d4315bc3bdddd95a09dfc1755"
+  }
+}

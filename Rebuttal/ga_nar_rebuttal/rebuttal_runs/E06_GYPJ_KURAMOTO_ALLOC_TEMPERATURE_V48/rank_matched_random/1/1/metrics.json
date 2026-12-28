@@ -1,0 +1,16 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_ALLOC_TEMPERATURE_V48",
+  "arm": "rank_matched_random",
+  "index": 1,
+  "seed": 1,
+  "candidate_value": 0.65,
+  "best_validation_mse": 0.01650331635028124,
+  "best_epoch": 34,
+  "epochs_completed": 400,
+  "training_wall_sec": 234.00195419415832,
+  "trainable_parameters": 45847,
+  "total_parameters": 566018,
+  "manifest_sha256": "b211b92edbad8bc1a4218f204b9f85b7baa4ccb5fc2c68055f804b13c7d842b3",
+  "checkpoint_sha256": "233d0c098794cf3c5315f208d3917d3be7b5f4f1ad795afd918ecee793a76bcb",
+  "test_or_holdout_used_for_selection": false
+}

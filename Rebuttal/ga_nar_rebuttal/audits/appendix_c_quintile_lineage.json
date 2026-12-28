@@ -1,0 +1,574 @@
+{
+  "status": "PASS_100_FROZEN_PDF_POINTS_MATCH_300_ORIGINAL_QUINTILE_ROWS",
+  "systems": 5,
+  "models": 4,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "quintiles": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5"
+  ],
+  "source_rows": 300,
+  "source_jobs": 60,
+  "pdf_curve_points": 100,
+  "max_pdf_vs_csv_mean_abs_difference": 1.8099183792322227e-09,
+  "source_quintiles_sha256": "dd8c8855363e345c526e5b07020773522dea53dad9bafbebae5ecfe5f0d01f86",
+  "ganar_frozen_copy_sha256": "dd8c8855363e345c526e5b07020773522dea53dad9bafbebae5ecfe5f0d01f86",
+  "table2_lineage_sha256": "e924249d65289a8924408af6154fa0cdb27652c18d36e66c0e74e346840e16ac",
+  "frozen_appendix_zip_sha256": "a440d084de23c2fe37341486e830553a986d2961702d2e756487fba7f6e7ab9d",
+  "submitted_zip_sha256": "d496fe74f1e6c3866a44d14ed5558d056c93a570b7f79c13cc58fee4406453b7",
+  "frozen_pdf_member_sha256": "decc9e4b1be694f60142f2e646c913a9b3caa1b8874511b3c701665a715b88d3",
+  "pdf_points_csv_sha256": "6bfdb10377d6d8d2664aeb263bfb23b229ae158aabf28d447169743ccabf0825",
+  "job_bindings": [
+    {
+      "job_id": "all_physics_factorial-allen_cahn-fourier-physics-s11-a71bade925",
+      "system": "allen_cahn",
+      "model": "fourier",
+      "seed": 11,
+      "job_sha256": "b70adc67775ed7e46318c68a2d4f5a9c83f31e16c0eb442d7cd8cc70c2218ac7",
+      "checkpoint_sha256": "228ad23bd8de5a8377b2ed01c053bd657450373fc1ae8870c9f82725715de405",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-fourier-physics-s29-b35f790a0f",
+      "system": "allen_cahn",
+      "model": "fourier",
+      "seed": 29,
+      "job_sha256": "387ad7ace0c54d72e960401eda23288fdd4f687416fcba18ff2c015c929c4069",
+      "checkpoint_sha256": "af2c9e07c8297113fc0539d1b2c739c544f3323b1b2bf5c373e3f8daaed9e9ab",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-fourier-physics-s47-9c2db71e80",
+      "system": "allen_cahn",
+      "model": "fourier",
+      "seed": 47,
+      "job_sha256": "930b564b173921ee1a02cd17e4f1315dc861b71ab9fcb8f2ec91176d46293152",
+      "checkpoint_sha256": "6f0fe7b37e0fa2173ee5e5cdcc926dfd16aa08e4d7a157d8f7e4f80c9e0d29cb",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-ganr-physics-s11-f36d395226",
+      "system": "allen_cahn",
+      "model": "ganr",
+      "seed": 11,
+      "job_sha256": "b096eea26f1eacc0152fa0cd8aeb97fa9e903a5a6186eb11ebf79c161d8c4a08",
+      "checkpoint_sha256": "1e2e02f517f34b33dbb313bf34df187c9a625417d2aead7cf2db664309ed8931",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-ganr-physics-s29-2a3225e8b3",
+      "system": "allen_cahn",
+      "model": "ganr",
+      "seed": 29,
+      "job_sha256": "c28dc9328ca326367623177b11c2cb816c597103eb312c1a37411609f7771736",
+      "checkpoint_sha256": "f3b2c48477ed565eb2bbd6ae40f5f4c9a6f95eb40f8fc5d4a4eed277da53df28",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-ganr-physics-s47-08858678bf",
+      "system": "allen_cahn",
+      "model": "ganr",
+      "seed": 47,
+      "job_sha256": "90209d1d2d2b28a7553b534672b9c30fc21d0c9ed3629c9ca52c70d77bca6f3f",
+      "checkpoint_sha256": "4c0e18b6c4261cd682d93d6ae9638c0cac1db03c761c80233c9ebabaa117e64a",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-silu-physics-s11-2c1a1cdc58",
+      "system": "allen_cahn",
+      "model": "silu",
+      "seed": 11,
+      "job_sha256": "9de8c37a264945f0249ca88f64d23caca349546c9e871e8ed9bd3f03c879e78f",
+      "checkpoint_sha256": "bc15ff0b3afbd8c9575a7ed3add1ed1d1a7520935351b44adaf3a69698d1e93c",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-silu-physics-s29-4c17cc5ffc",
+      "system": "allen_cahn",
+      "model": "silu",
+      "seed": 29,
+      "job_sha256": "f6bbf9207265b229675628fc0f036ee1fef5320d4278d869b25c8270b4547c77",
+      "checkpoint_sha256": "3ea70c532034a66ca60df1bd2313b881b25764fa01ab5293deb2e9783c2de1f2",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-silu-physics-s47-fbb5d90d31",
+      "system": "allen_cahn",
+      "model": "silu",
+      "seed": 47,
+      "job_sha256": "7d8a68139dd59ebcdb454b4dea3b8f024d247a0abb90081133bd8c00e037e302",
+      "checkpoint_sha256": "03c1fc8c2a8ae1e6af81d9b305223db157cb56bae6a649ea8615171101c08d86",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-swiglu-physics-s11-f7eb42e62b",
+      "system": "allen_cahn",
+      "model": "swiglu",
+      "seed": 11,
+      "job_sha256": "4553634ae0fb566f50a4f05ea2283d418ee8d424faeab2ff48fdb7fdb443fbd0",
+      "checkpoint_sha256": "751b4f427ba72190dbc59cfa45d8827cab80d5afcddcc58a8b64581c47bfc903",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-swiglu-physics-s29-62758f59a5",
+      "system": "allen_cahn",
+      "model": "swiglu",
+      "seed": 29,
+      "job_sha256": "410e645484921a003225ea3557a48391fbac8f6406adbfbe90782ae11925a6ec",
+      "checkpoint_sha256": "b83612770b14550d9bb7317379434b97f7ab1744e6107956282dbb1fd57bb874",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-allen_cahn-swiglu-physics-s47-aea997a05e",
+      "system": "allen_cahn",
+      "model": "swiglu",
+      "seed": 47,
+      "job_sha256": "9644a2bba568a16c19931210be9cd5147da86f9f719a6a6eb2233552729b009c",
+      "checkpoint_sha256": "2ff5e2771ac0cbb766dc294722e3d06ddb3997e4610d04e65e7e5d1137b1520d",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-fourier-physics-s11-2a4f096c61",
+      "system": "controlled",
+      "model": "fourier",
+      "seed": 11,
+      "job_sha256": "44014f3ca3af430706fec159b3d2f92e75acd0a8604f3ce848920934ec4596b5",
+      "checkpoint_sha256": "3304f0312c97e85f64313ae737567d35815774d7205665657d3a36656604c9f1",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-fourier-physics-s29-9c8123895d",
+      "system": "controlled",
+      "model": "fourier",
+      "seed": 29,
+      "job_sha256": "11e7c9a521d3d2fc1cd3493233d6befa2758849b4cf06e598de7ff8ae496f4cc",
+      "checkpoint_sha256": "ef293af49484efa08e06a06ae4b74b521a1750fdb1a0b8e1b1e3e99bebc220ad",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-fourier-physics-s47-5dc129dadc",
+      "system": "controlled",
+      "model": "fourier",
+      "seed": 47,
+      "job_sha256": "007ac66a1db4e590a7f8aabf896386975cc6118f9f583278ac5c999ae652bb03",
+      "checkpoint_sha256": "a9b5d7f9d7868a7226f0ccdf475c5af18931e4a6aafe73e0594c27c91e137371",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-ganr-physics-s11-81af9b4553",
+      "system": "controlled",
+      "model": "ganr",
+      "seed": 11,
+      "job_sha256": "925f332b9a651e55c4aa63b2ff77785b02eddf90d4e6903076d5cdcfc8b31856",
+      "checkpoint_sha256": "478ff22c87b12fbb856cfd5ffdb27e3e11a841621d309cf41907e4701e46c75d",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-ganr-physics-s29-fc72ad83cb",
+      "system": "controlled",
+      "model": "ganr",
+      "seed": 29,
+      "job_sha256": "065eece0e5edc53d843bee57646ce9e2757d7f6c820d1afe975449ea4ffecfe4",
+      "checkpoint_sha256": "c5100ccf12b58c7680a1862ee534756be82b2bbcf64e35547523f51360185389",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-ganr-physics-s47-86bb7fc230",
+      "system": "controlled",
+      "model": "ganr",
+      "seed": 47,
+      "job_sha256": "8bb92a822bf3575a97c9432221efbb2efdefd4c6b4f3be78430958eaf3e6f660",
+      "checkpoint_sha256": "e3eb67726a1d481db68ab03f1f664a40c02b566d4b30ac1d525cc6bf2bc884c9",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-silu-physics-s11-fe0370e131",
+      "system": "controlled",
+      "model": "silu",
+      "seed": 11,
+      "job_sha256": "cbc2c9d56d03569c4bd467728c2ce7dacd5276fa119774a46226a2e0d7c24c72",
+      "checkpoint_sha256": "53ae9d73f3f9eaddb7808a759e2f12d4fd2f92a05a38d6db4678dcb8ea63d1f5",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-silu-physics-s29-b1c027a2eb",
+      "system": "controlled",
+      "model": "silu",
+      "seed": 29,
+      "job_sha256": "3af7357de33de54dd7a7930f484d5b11bce7bb7b0154059e457f295c37d7525f",
+      "checkpoint_sha256": "b9394fd020c85e896998fec6cbab8c8d34a6dfe79bf0f8142ad501aa311d4091",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-silu-physics-s47-63731e0ed2",
+      "system": "controlled",
+      "model": "silu",
+      "seed": 47,
+      "job_sha256": "0229eac9f91e79b169044ee576365c4ed98d62e9d00b11d9defc9001f506d176",
+      "checkpoint_sha256": "d84d6934cef5c6b18476df5ca4e32925fb60d84dce672bf5796f7ef26728e02b",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-swiglu-physics-s11-011b3cf098",
+      "system": "controlled",
+      "model": "swiglu",
+      "seed": 11,
+      "job_sha256": "f6f9543e7d81b02b4e0ae7c796bc2e3955f0f7049b2355232fc3756f3b75c50f",
+      "checkpoint_sha256": "697cd1c1891ef7599529510395989c5560b54efecddb5c9ff542b329e4cf63f9",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-swiglu-physics-s29-5f857ec659",
+      "system": "controlled",
+      "model": "swiglu",
+      "seed": 29,
+      "job_sha256": "f7324a1960e0680ed82f80d0cfae6d06fbc3227ca19fd8f4c54b21c12e2cba94",
+      "checkpoint_sha256": "bc30d4fbe886a2310403f991a53b6926cfbb3b9627b744c8206984f0be71121e",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-controlled-swiglu-physics-s47-c7df09cb8f",
+      "system": "controlled",
+      "model": "swiglu",
+      "seed": 47,
+      "job_sha256": "c192af689a437ad6320f3ee38070b5dabd356832d9397f89974c6c20b38799e9",
+      "checkpoint_sha256": "c5fe8c646609d6a179b7381dcd04a9ec32f1eb93d14204324a6ca6a97ed52c6a",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-fourier-physics-s11-cbc11ce752",
+      "system": "duffing",
+      "model": "fourier",
+      "seed": 11,
+      "job_sha256": "b27282b6e339037899190768e1515bcbf1757d822f3269bcfa8eae2d3018d9a5",
+      "checkpoint_sha256": "b123d556182f138f3139049afbbf1ed47cbe1a4ec95a458d1d0bb7b345ee136e",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-fourier-physics-s29-46def16ca4",
+      "system": "duffing",
+      "model": "fourier",
+      "seed": 29,
+      "job_sha256": "ffed229fe994211a55a6ea4c406b74840ae1687ed758cb98a9000e542749fe58",
+      "checkpoint_sha256": "702955858f22e56487eda80ae844e0b211b71c26ed996ef827ddd80adbe51d24",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-fourier-physics-s47-df6963bfcb",
+      "system": "duffing",
+      "model": "fourier",
+      "seed": 47,
+      "job_sha256": "666a6e1c5c3036f5764efe3b04edf20cda85dbcf65003fe8076eac0c859bd4cf",
+      "checkpoint_sha256": "cd78a04fb351732f4dffdf2a259147341266a4ddc7ae78896f6d1a650c99b414",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-ganr-physics-s11-929cadacff",
+      "system": "duffing",
+      "model": "ganr",
+      "seed": 11,
+      "job_sha256": "6413daff39bfd09948392fcb96838dd79c96d9ca0aad6b970333b6ac4e90602a",
+      "checkpoint_sha256": "2a72a65aacbacb74c07ffc284ce6fef33487a8bf6d84f7b57dc7941654955a7c",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-ganr-physics-s29-a767dc0697",
+      "system": "duffing",
+      "model": "ganr",
+      "seed": 29,
+      "job_sha256": "db88affdc544b7aac34a28e7a46b22cccdfc24f894326e0674af5ddc3808a61c",
+      "checkpoint_sha256": "bc2c316bc2ce3371ba87026150b83d84452c7484ee2ab48c38dbc37e803e7902",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-ganr-physics-s47-07f615e421",
+      "system": "duffing",
+      "model": "ganr",
+      "seed": 47,
+      "job_sha256": "ff3aadceb6e69d2cf0ceb408e844f48777cba94dda98ee773165cfea062fe027",
+      "checkpoint_sha256": "da46f35cf8bb2c06b2bec0ed4b92c4dcd6e5d1550942d6c2760f8c2a636b853b",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-silu-physics-s11-565c5d1e16",
+      "system": "duffing",
+      "model": "silu",
+      "seed": 11,
+      "job_sha256": "cc4c3f9556f1f3fa22f6884fc695581bfde75a28018d93e05f51522c81c0db04",
+      "checkpoint_sha256": "7bd9651f8d8ca89577123345606ec4fa8e180c9eb5e6e30f7d37dc87e631c03c",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-silu-physics-s29-8d533a9999",
+      "system": "duffing",
+      "model": "silu",
+      "seed": 29,
+      "job_sha256": "dd03fa52a4e35828502884aff1d96ec79aea3c8aa7f6eca745db7c19d63346ba",
+      "checkpoint_sha256": "39138ebfa14bce5e6d65e73745ce584d737eb94ff81278ca95b4ec846400b90e",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-silu-physics-s47-5b2c8118a9",
+      "system": "duffing",
+      "model": "silu",
+      "seed": 47,
+      "job_sha256": "8e29963e5848243e8b4ae75948cf5d954062704fb6da027834595e84499f048c",
+      "checkpoint_sha256": "20f35b5c2c686fa375f4c251f69c42faed05c7f74752e58f87844fa3e617f006",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-swiglu-physics-s11-9973cf6ba7",
+      "system": "duffing",
+      "model": "swiglu",
+      "seed": 11,
+      "job_sha256": "e2e43ee47524860414d13d31f783afff5e01f0ad053067d5df071b0c2eaafbf6",
+      "checkpoint_sha256": "c1e847400ca192604917525ecd30bfbb972473281ba3113ebdac59e326576f5e",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-swiglu-physics-s29-a6fd54d00d",
+      "system": "duffing",
+      "model": "swiglu",
+      "seed": 29,
+      "job_sha256": "7791fb2d17ee5f4ef5baf128d06ade2cedb33fc079cebd81052388e97ce85ad1",
+      "checkpoint_sha256": "23dc2f6dba4f49d39dba8736514d756355d4d18c260c76961627161b0715f50d",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-duffing-swiglu-physics-s47-0570c8f9d2",
+      "system": "duffing",
+      "model": "swiglu",
+      "seed": 47,
+      "job_sha256": "4483f039b282d5e224c7ea30a304b6f8c7f0b11e7bb7d29431b5dfd8a63425c1",
+      "checkpoint_sha256": "c148fbed80772cf36c5722f739a1179d90376bfcba1830fd138e9b2ae597b5d8",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-fourier-physics-s11-24cec447b1",
+      "system": "ieee118",
+      "model": "fourier",
+      "seed": 11,
+      "job_sha256": "68b8f5e2eb20ff56e8f94923df5e687df9e5873cad317b07a8261f9d5894e70d",
+      "checkpoint_sha256": "6176bc35cd61baed53484a73d9b29ee6bfe6b3150fe78decb2cad9a8eb6623c2",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-fourier-physics-s29-eed5143f94",
+      "system": "ieee118",
+      "model": "fourier",
+      "seed": 29,
+      "job_sha256": "4bfc3113a03a8653496fec4a066c38453f75bb28a45a9d0c8c25c228497b1bce",
+      "checkpoint_sha256": "69a86fbff1aad6abb8bef69188628c08c0fc85f07925e8fe1a96d38257a9dedb",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-fourier-physics-s47-ce5f62e6e1",
+      "system": "ieee118",
+      "model": "fourier",
+      "seed": 47,
+      "job_sha256": "aaeef014b29eafe380d3f5a38d2bf3aa6fee075ea107d99e9d00af96782d923a",
+      "checkpoint_sha256": "8c485e28f0a9d4371ca1907366193c550f315ff52dd9f74ca75a8de620f8e37b",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-ganr-physics-s11-b49a86d61c",
+      "system": "ieee118",
+      "model": "ganr",
+      "seed": 11,
+      "job_sha256": "21078be0a9504fc5604c960168e7e8c293c1619e827844bae46f14af01b36d33",
+      "checkpoint_sha256": "b96e8c6b077f74583a06b2de4c407e266c8b1d7b2a9e2e8c4afff2d10107064b",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-ganr-physics-s29-c05351f2b9",
+      "system": "ieee118",
+      "model": "ganr",
+      "seed": 29,
+      "job_sha256": "f119b0219d1a8906b995a3ace9d413cc081d0aa6912a597aaf099e0e0753e1ae",
+      "checkpoint_sha256": "ee55e91ff805167efc47b0aa529c4961100c63227ddc81225a27934526188215",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-ganr-physics-s47-ad5aa0c7d0",
+      "system": "ieee118",
+      "model": "ganr",
+      "seed": 47,
+      "job_sha256": "d712b79a27602d34ee0c93d9fb8c4aa92a80d8cebe8d2e858fdcedb08722fb75",
+      "checkpoint_sha256": "7d25934ffaacc3a8e61c7d39d9b9e5ccd06150979aec7d4f905fb3da1ce0de0e",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-silu-physics-s11-35b74542a0",
+      "system": "ieee118",
+      "model": "silu",
+      "seed": 11,
+      "job_sha256": "75fcfdd169ff81a4e66952007f9c436487b65c80f3d13841e321919cef7c83a1",
+      "checkpoint_sha256": "594ac45a700b52e8c928085dd11f74c5f2585806b996e525809514113c6360db",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-silu-physics-s29-8ff0c252bf",
+      "system": "ieee118",
+      "model": "silu",
+      "seed": 29,
+      "job_sha256": "aa3c02c1cbb3a924c3c0fa56615d3a08b22a4ada6bb315d0e7ccdef5b48fb5c3",
+      "checkpoint_sha256": "d4ec16e5df8664a4c2f27b6332beab87091614f4d859c6bef96448949e825b9d",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-silu-physics-s47-b46bc4757f",
+      "system": "ieee118",
+      "model": "silu",
+      "seed": 47,
+      "job_sha256": "3b8bb7b0bb32094771d9a5a2e79ed295df88b1e6f2f4a8dbf630d07a40a02906",
+      "checkpoint_sha256": "0270b787849b2da19edc3aeb2c642347c16db8a70464d4809c9d80da0cc5f68e",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-swiglu-physics-s11-738dc6423a",
+      "system": "ieee118",
+      "model": "swiglu",
+      "seed": 11,
+      "job_sha256": "4904b685d92398355922ca453ab32dc953d78412e33614c127cf257c4dcbed09",
+      "checkpoint_sha256": "e17faf85a976f8f212019b0dc67649df4b4cd20b00f4cfe6e27f0bff5d7b39a6",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-swiglu-physics-s29-a8d625506f",
+      "system": "ieee118",
+      "model": "swiglu",
+      "seed": 29,
+      "job_sha256": "73148d10b7291bb1062fa18e3d31e1028f294abcbdd12d1acf1501e353634e17",
+      "checkpoint_sha256": "fc511d3d93d6ab14ca8995542f4b9be5efa909e91d2e1402c585f13b9a68971a",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-ieee118-swiglu-physics-s47-590469616e",
+      "system": "ieee118",
+      "model": "swiglu",
+      "seed": 47,
+      "job_sha256": "9a465faef93b5165ad0b9d67631fda0996fb87aca18be8815a87e517b0d8648a",
+      "checkpoint_sha256": "23c8291b62b369f4fcc96af2c4ec0fd1ee73ffe3f59f0bec50594fe182d45bc7",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-fourier-physics-s11-06a36e70e8",
+      "system": "shallow_water",
+      "model": "fourier",
+      "seed": 11,
+      "job_sha256": "d190288468b1359d07ae704d760ea5e32b956213f740747e65ec9f154bba1226",
+      "checkpoint_sha256": "e528d195a59bd420c51b5137094f2500badef31a88ea182a1871097d65214311",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-fourier-physics-s29-4dfc64c6ad",
+      "system": "shallow_water",
+      "model": "fourier",
+      "seed": 29,
+      "job_sha256": "018f856bb15940ebc20c042204b6e26fbbba747bdec6e775245ace63e27d920e",
+      "checkpoint_sha256": "7d8c106b279ceacc770ed82bad7fee8b21487347805aa6b4fcb2f1af669e8e08",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-fourier-physics-s47-fe9f6d84e8",
+      "system": "shallow_water",
+      "model": "fourier",
+      "seed": 47,
+      "job_sha256": "90f8b028dd90f18b257dcdf749167d95e15ebf5d85e745c3380a5dd75c00fdb8",
+      "checkpoint_sha256": "0d36d65d4ea15a35d8b1cbe543502f773427676010d8e6144c7d5918bfe3300a",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-ganr-physics-s11-4a7a709559",
+      "system": "shallow_water",
+      "model": "ganr",
+      "seed": 11,
+      "job_sha256": "eb4ab9ebb6ef7282b2b5db185f92a059a4695a9c711e998964212101fad480d1",
+      "checkpoint_sha256": "a0b3feca3e49de6062373242f17ec89a5eed0b6743ce259afedd860863bf3ae6",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-ganr-physics-s29-37256d6920",
+      "system": "shallow_water",
+      "model": "ganr",
+      "seed": 29,
+      "job_sha256": "df469150f455b281f3fd665c59736b36ad38a25ab9baa845a41df61bef9e1254",
+      "checkpoint_sha256": "81f3d63f59a18a94372c60d517adfa8beb9889d61a9ae87fb1fa82e74a9132c9",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-ganr-physics-s47-df8a1b5216",
+      "system": "shallow_water",
+      "model": "ganr",
+      "seed": 47,
+      "job_sha256": "c6d6320ab3e39d9903567cc8051042bbcca86325cd8baf71ff04956239731b91",
+      "checkpoint_sha256": "634950f97fb132cc7eda9d67f4b1e4fedddc31849f468f3e3ac7488bbc66844a",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-silu-physics-s11-1e700666f9",
+      "system": "shallow_water",
+      "model": "silu",
+      "seed": 11,
+      "job_sha256": "9fcbb013d660c42030e44f91de05eb6c7a4406f3da9e00b4cca40ab88680c999",
+      "checkpoint_sha256": "4ae044505e66d32b5dc5e9cca36e10551144ee70360da4fb85846eb5298516a5",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-silu-physics-s29-23fecbf883",
+      "system": "shallow_water",
+      "model": "silu",
+      "seed": 29,
+      "job_sha256": "0e58b5f4c5b16d267fd72e23173434c5e7d203bfc58bbfcbef47245ddeb86451",
+      "checkpoint_sha256": "3537cd7240c2b9b93346ce121c5b32903e0998d64e536ebdf978a40ccaaae79f",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-silu-physics-s47-afd43bc509",
+      "system": "shallow_water",
+      "model": "silu",
+      "seed": 47,
+      "job_sha256": "a1ec2aa11ff01617b6833e953aed48cc6ba17b66d92f1d5937bf4a6762094f05",
+      "checkpoint_sha256": "d4e34982bbaa1f9a1e96908aad6280b1eb7a1719af1bca465dc5dbc2113b14ab",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-swiglu-physics-s11-75a9a4c0d4",
+      "system": "shallow_water",
+      "model": "swiglu",
+      "seed": 11,
+      "job_sha256": "85ba3ae23f52405a5644677b2a706c16049f4f5f1608b3db878b85e3f408db40",
+      "checkpoint_sha256": "ee1cc88a76a4633051729d05a72a976321c476643d6fafebde8f4410e2cde04a",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-swiglu-physics-s29-7dbb76d391",
+      "system": "shallow_water",
+      "model": "swiglu",
+      "seed": 29,
+      "job_sha256": "5278e26c4c6dcd5f3afadb0f367cd14a647a33c25ccb574d9dfb9702566a00b7",
+      "checkpoint_sha256": "6973e64cb2c54f1eecf24203cf35daebf0a307fe674d1d1b6ce33935a24803e7",
+      "quintile_rows_verified": 5
+    },
+    {
+      "job_id": "all_physics_factorial-shallow_water-swiglu-physics-s47-e882bf673b",
+      "system": "shallow_water",
+      "model": "swiglu",
+      "seed": 47,
+      "job_sha256": "2e4029ecf1f8652c15333cc50b61e6b136188ed9b76ba9f885e74b551cb06b94",
+      "checkpoint_sha256": "21e9587cfcd405b85efc275e0ee12f8cc9639ccb540b69a427b5701e16644e93",
+      "quintile_rows_verified": 5
+    }
+  ],
+  "protocol": "HISTORICAL_ALL_PHYSICS_FACTORIAL_PHYSICS_ONLY",
+  "final_nrgd_target_equivalence": false,
+  "independent_per_sample_curvature_recomputed": false,
+  "scope": "Frozen vector PDF path coordinates match three-seed means from 60 original job JSONs and 300 quintile CSV rows. Per-sample curvature proxy and physics solutions were not independently recomputed."
+}

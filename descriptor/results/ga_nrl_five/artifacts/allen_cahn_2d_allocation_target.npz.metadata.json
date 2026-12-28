@@ -1,0 +1,24 @@
+{
+  "allocation_protocol": "GA-NRL-18.0-FIVE-BENCHMARKS",
+  "arrays": {
+    "basis": "e5d06c2e199bf9d8e5a19251bf73f344e7195e2e5cbd9d7be694f5ef87851485",
+    "complement_strength": "209e0c20c88f0eab1177c7f916c5ad718dc65153609c19e2ede4408f895b94c9",
+    "mode_fractions": "bc80b1ad1fa9a3a3f3a48e4ae90d962523cc11f3290e8bb9ada78c886463c1c4",
+    "mode_strengths": "865795532501bbf49717ca07b8445f5e406f26cdea1c7ee460ffb382409a400b",
+    "standardized_inputs": "3bce1c252e1e66ffec83888bee6d993fbef8d5effd72bffa222478dfd8548103",
+    "standardized_states": "285faaca2ba76506439f80135576fd140d7d0b36cd32345ae70269ca324e966d",
+    "total_capacity": "a7a47ca1ea59a835991ffee91fa6a65a6d1dfe952189e39d64301395ee24c1a4",
+    "total_strength": "f524a573378b6248a33d6d86081a1318eb88c7ae9587909be32297e231aee759",
+    "valid_centers": "4fd49f9bdb750657b15e232707d8a60711b26d00a9875aa77faf67a6480fa8ea",
+    "weights": "64e57bde6e4d18169a6a0d9a90ecb40e853ef22f3b05747dcd0e062202eef01f"
+  },
+  "artifact_sha256": "61ecdc5906a7e0845014dbb49ba2b336a85b26bb4a6af5558665e8678404fb71",
+  "benchmark": "allen_cahn_2d",
+  "epsilon": 1e-12,
+  "formal_flag": true,
+  "mean_strength": 0.0002518189788273206,
+  "population": "1536_centers_x_12_directions",
+  "protocol": "GA-NRL-18.0-FIVE-BENCHMARKS-LEAKAGE-FIXED",
+  "scale": 0.02,
+  "standardized_states": "train_only_standardized_center_states"
+}

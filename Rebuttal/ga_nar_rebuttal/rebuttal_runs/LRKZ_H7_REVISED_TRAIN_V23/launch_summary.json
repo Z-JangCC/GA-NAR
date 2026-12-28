@@ -1,0 +1,652 @@
+{
+  "status": "LRKZ_H7_V23_MATRIX_PROCESSES_COMPLETE",
+  "expected_jobs": 63,
+  "finished_jobs": 63,
+  "passed_processes": 63,
+  "failed_processes": 0,
+  "devices": [
+    "0",
+    "1",
+    "2",
+    "5",
+    "6",
+    "7"
+  ],
+  "wall_sec": 2282.294612566009,
+  "config_sha256": "af7e10220df22655dd99cc7f9c59ae8301b231277bc9d1865df0a51e6e816ef6",
+  "training_code_sha256": "c993a5c69d505d30f8715b1e225cae562f5dd1c54d96a66878bb65667af9c399",
+  "test_used_for_selection": false,
+  "appendix_j_certified": false,
+  "rows": [
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_physics_true_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_physics_true_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_projector_random_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "7",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_projector_random_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_physics_true_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_projector_random_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_allocation_uniform_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "7",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_physics_true_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_physics_true_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_allocation_uniform_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_physics_true_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_relu_allocation_uniform_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_projector_random_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "allocation_uniform",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_allocation_uniform_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "7",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_projector_random_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_projector_random_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "allocation_uniform",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_allocation_uniform_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "allocation_uniform",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_gelu_allocation_uniform_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "physics_true",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_physics_true_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "physics_true",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_physics_true_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "physics_true",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "7",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_physics_true_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "projector_random",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_projector_random_0.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "projector_random",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_projector_random_1.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_physics_true_0.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_physics_true_1.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_projector_random_0.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_physics_true_2.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_projector_random_1.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_allocation_uniform_0.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_projector_random_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "projector_random",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_projector_random_2.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_allocation_uniform_1.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_relu_allocation_uniform_2.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_physics_true_0.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_physics_true_2.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_physics_true_1.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_projector_random_0.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_projector_random_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "allocation_uniform",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_allocation_uniform_0.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_projector_random_2.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "allocation_uniform",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_allocation_uniform_0.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "allocation_uniform",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_allocation_uniform_1.log"
+    },
+    {
+      "system": "kuramoto64",
+      "activation": "gelu",
+      "variant": "allocation_uniform",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/kuramoto64_gelu_allocation_uniform_2.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "allocation_uniform",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_allocation_uniform_1.log"
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "swiglu",
+      "variant": "allocation_uniform",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "7",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/ieee118_acpf_swiglu_allocation_uniform_2.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_physics_true_1.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_physics_true_0.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_projector_random_0.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_projector_random_1.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "projector_random",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "7",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_projector_random_2.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "physics_true",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_physics_true_2.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_allocation_uniform_2.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_allocation_uniform_0.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "variant": "allocation_uniform",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_relu_allocation_uniform_1.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "physics_true",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_physics_true_0.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "projector_random",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_projector_random_0.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "physics_true",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_physics_true_2.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "physics_true",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "7",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_physics_true_1.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "allocation_uniform",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "5",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_allocation_uniform_1.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "projector_random",
+      "seed": 1,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "2",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_projector_random_1.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "allocation_uniform",
+      "seed": 0,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "1",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_allocation_uniform_0.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "projector_random",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "6",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_projector_random_2.log"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "variant": "allocation_uniform",
+      "seed": 2,
+      "status": "PROCESS_PASS",
+      "exit_code": 0,
+      "device": "0",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23/logs/nonlinear_heat_fem_softplus_allocation_uniform_2.log"
+    }
+  ]
+}

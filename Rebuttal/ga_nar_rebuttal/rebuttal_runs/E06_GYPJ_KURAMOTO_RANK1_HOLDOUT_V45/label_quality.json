@@ -1,0 +1,28 @@
+{
+  "status": "PASS_GYPJ_KURAMOTO_V45_STATE_FIRST_LABELS_UNEVALUATED",
+  "count": 1000,
+  "max_physical_label_residual": 0.0,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "rebuttal_runs/E06_GYPJ_JOINT_HOLDOUT_V1/kuramoto64/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_KURAMOTO_ALIGNED_HOLDOUT_V29/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_KURAMOTO_FROZEN_HOLDOUT_V31/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_KURAMOTO_RANK1_HOLDOUT_V40/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_KURAMOTO_RANK1_HOLDOUT_V43/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_HOLDOUT_V1/kuramoto64/labels.npz": 0,
+    "rebuttal_runs/E06_GYPJ_SAME_BACKBONE_STRESS_V1/kuramoto64/labels.npz": 0,
+    "rebuttal_runs/LRKZ_FULL18_HOLDOUT_V33/kuramoto64/labels.npz": 0,
+    "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V22/kuramoto64/labels.npz": 0,
+    "rebuttal_runs/LRKZ_H7_INDEPENDENT_HOLDOUT_V24/kuramoto64/labels.npz": 0,
+    "rebuttal_runs/LRKZ_H7_SHUFFLED_HOLDOUT_V31/kuramoto64/labels.npz": 0,
+    "rebuttal_runs/LRKZ_KURAMOTO_FIXED_EPOCH_HOLDOUT_V60/labels.npz": 0,
+    "rebuttal_runs/LRKZ_KURAMOTO_REVISED_HOLDOUT_V54/labels.npz": 0,
+    "rebuttal_runs/LRKZ_KURAMOTO_STRONGER_HOLDOUT_V56/labels.npz": 0,
+    "rebuttal_runs/LRKZ_V29_REAL_SOLVER_HOLDOUT/kuramoto64/labels.npz": 0
+  },
+  "labels_sha256": "b77013875eb567d0751c80eb3caca9b2f665aff19cce5d0cb3adb5b871132481",
+  "lock_sha256": "3abaf86f88d76c59c8bf63cb69cf4ff2669f92179ac82ce1d88fbb2cf04bcc3c",
+  "model_evaluation_started": false
+}

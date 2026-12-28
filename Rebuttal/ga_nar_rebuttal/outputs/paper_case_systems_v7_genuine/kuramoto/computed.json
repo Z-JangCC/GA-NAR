@@ -1,0 +1,508 @@
+{
+  "name": "Kuramoto-64",
+  "equation": "(87)–(90)",
+  "physical_input_dimension": 63,
+  "physical_state_dimension": 63,
+  "section": "first frequency drive = L*(amplitude 0.65 sinusoidal linear-phase pattern with theta_1=0); second drive =0.01v*e1; raw theta_1",
+  "scalar_output": "phase theta_1 (radians)",
+  "output_index": 0,
+  "input_domain_u_v": [
+    -1,
+    1
+  ],
+  "graph": "Watts–Strogatz(64,6,0.2), seed=0 from supplied registered residual; K=1",
+  "source_files": [
+    "ganar_reproducibility\\src\\ganar_lw_independent\\physics_satisfaction.py"
+  ],
+  "input_matrix": [
+    [
+      -0.5501536522165065,
+      0.01
+    ],
+    [
+      -0.32672631366853433,
+      0.0
+    ],
+    [
+      1.2761066024362504,
+      0.0
+    ],
+    [
+      -0.43927929986460623,
+      0.0
+    ],
+    [
+      0.7527517481932393,
+      0.0
+    ],
+    [
+      0.2949731398284057,
+      0.0
+    ],
+    [
+      0.05069379747934266,
+      0.0
+    ],
+    [
+      0.05784517068270301,
+      0.0
+    ],
+    [
+      0.06442165259176447,
+      0.0
+    ],
+    [
+      0.9572955171364244,
+      0.0
+    ],
+    [
+      0.6863308158403087,
+      0.0
+    ],
+    [
+      0.08008055209951426,
+      0.0
+    ],
+    [
+      -0.013107110825002266,
+      0.0
+    ],
+    [
+      0.08662762478462493,
+      0.0
+    ],
+    [
+      1.1231830506895442,
+      0.0
+    ],
+    [
+      1.265681648786673,
+      0.0
+    ],
+    [
+      0.5481702443764829,
+      0.0
+    ],
+    [
+      0.08446226305285287,
+      0.0
+    ],
+    [
+      0.8818302966964704,
+      0.0
+    ],
+    [
+      0.08530503436520664,
+      0.0
+    ],
+    [
+      1.3845003286128374,
+      0.0
+    ],
+    [
+      0.07793458763446992,
+      0.0
+    ],
+    [
+      0.4008209690533264,
+      0.0
+    ],
+    [
+      1.6823142462530416,
+      0.0
+    ],
+    [
+      0.5122218486767858,
+      0.0
+    ],
+    [
+      0.9938702005083963,
+      0.0
+    ],
+    [
+      0.49283121634917904,
+      0.0
+    ],
+    [
+      0.19913352854894162,
+      0.0
+    ],
+    [
+      1.480433750777155,
+      0.0
+    ],
+    [
+      0.20074654589084312,
+      0.0
+    ],
+    [
+      0.6308106216358826,
+      0.0
+    ],
+    [
+      0.00448568659448742,
+      0.0
+    ],
+    [
+      -0.03680496120231519,
+      0.0
+    ],
+    [
+      0.33414422313850245,
+      0.0
+    ],
+    [
+      -0.8744187100532811,
+      0.0
+    ],
+    [
+      -0.03077877244280325,
+      0.0
+    ],
+    [
+      0.08258644250346636,
+      0.0
+    ],
+    [
+      -0.9763945943816951,
+      0.0
+    ],
+    [
+      -0.0543370292891594,
+      0.0
+    ],
+    [
+      -0.8464391054892895,
+      0.0
+    ],
+    [
+      0.2433914431668045,
+      0.0
+    ],
+    [
+      -1.3137284747994014,
+      0.0
+    ],
+    [
+      -0.7888219143018396,
+      0.0
+    ],
+    [
+      0.012253968135610194,
+      0.0
+    ],
+    [
+      -0.08530503436520709,
+      0.0
+    ],
+    [
+      -0.08773484527959408,
+      0.0
+    ],
+    [
+      -0.08929270788502874,
+      0.0
+    ],
+    [
+      -0.9974632669968244,
+      0.0
+    ],
+    [
+      -0.8458557306334789,
+      0.0
+    ],
+    [
+      -1.3933082996593669,
+      0.0
+    ],
+    [
+      -1.2475999864854732,
+      0.0
+    ],
+    [
+      -0.6270179286329323,
+      0.0
+    ],
+    [
+      -0.1417889158299952,
+      0.0
+    ],
+    [
+      -0.6946661722172924,
+      0.0
+    ],
+    [
+      -0.1081842696184887,
+      0.0
+    ],
+    [
+      -1.5662590730337347,
+      0.0
+    ],
+    [
+      -0.057845170682701674,
+      0.0
+    ],
+    [
+      -0.5373998769455337,
+      0.0
+    ],
+    [
+      -0.19748697245643065,
+      0.0
+    ],
+    [
+      -0.14863109875867442,
+      0.0
+    ],
+    [
+      -1.2338254346280337,
+      0.0
+    ],
+    [
+      -0.42084016641715694,
+      0.0
+    ],
+    [
+      -0.48833474082624473,
+      0.0
+    ]
+  ],
+  "reference_parameter": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "population_note": "Structured affine frequency excitation of the unchanged oscillator graph. Not the submitted independent phase-sampling population.",
+  "output_transform": "none",
+  "equation_coefficients_changed": false,
+  "display_z_label": "$\\theta_{1}$",
+  "linear_response_at_observed_node_for_first_control": 3.314366141556889e-16,
+  "input_design_note": "The first forcing mode fixes the observed component in the linearized phase pattern. Any measured raw phase there is generated by original sine coupling, not by subtracting a linear output.",
+  "evaluations": 40652,
+  "maximum_equation_residual": 1.9989669641784502e-12,
+  "seconds": 8.076499223709106,
+  "maximum_edge_phase_evaluated": 1.4601330105913681,
+  "maximum_absolute_phase_evaluated": 0.7731690438870001,
+  "jacobian_vs_original_graph_formula_max_error": 1.7763568394002505e-15,
+  "section_implementation_sha256": "6a4cbcb4878ebdd022475c640408cf60df1fef3a9d471b0db92681b0aa09547e",
+  "case": "kuramoto",
+  "function": "Original full-dimensional implicit equation restricted to declared two-input section; scalar output is the named state coordinate.",
+  "scope": "2D scalar mechanism section of the paper system; not the original full-dimensional NRGD spectrum or benchmark replication.",
+  "paper_pdf": ".\\materials\\submission.pdf",
+  "paper_pages": [
+    31,
+    32,
+    33
+  ],
+  "h": 0.35,
+  "h_note": "Illustrative two-input section uses frozen-template h=0.35; paper Table 8 full-dimensional benchmark uses 0.02.",
+  "geometry_centres": 256,
+  "angular_directions": 16,
+  "angular_rule": "uniform 2D spherical quadrature; antipodal response identity used exactly",
+  "display_domain": [
+    -0.8,
+    0.8
+  ],
+  "physical_section_coordinate_domain": [
+    -1,
+    1
+  ],
+  "geometry_population": "uniform over this declared two-dimensional section; not the paper full-dimensional training population",
+  "rank_used": 1,
+  "eigenvalues": [
+    1.0,
+    0.0
+  ],
+  "comparison_labels": [
+    "A",
+    "B",
+    "E"
+  ],
+  "comparison_ids": [
+    0,
+    1,
+    4
+  ],
+  "comparison_notes": [
+    "Reference",
+    "Higher intensity",
+    "State E"
+  ],
+  "pair_names": [
+    "A-B",
+    "A-E",
+    "E-B"
+  ],
+  "display": {
+    "t_label": "$u$",
+    "s_label": "$v$",
+    "z_label": "$\\theta_{1}$",
+    "t_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "s_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "z_ticks": [
+      -0.00962,
+      0.0,
+      0.00962
+    ],
+    "response_ticks": [
+      -10.0,
+      0,
+      10.0
+    ],
+    "auto_probe_labels": true
+  },
+  "rho_range": [
+    0.0,
+    0.8985874355016271
+  ],
+  "pi_R_range": [
+    0.9999953729471698,
+    0.9999999996207523
+  ],
+  "allocation_undefined_at_zero_response": true,
+  "allocation_undefined_grid_count": 1,
+  "allocation_undefined_display": "masked grey, never assigned an invented fraction",
+  "locations": {
+    "A": {
+      "u_v": [
+        -0.16000000000000003,
+        0.24
+      ],
+      "value": 0.0006773061111318716,
+      "rho": 0.03661931691702051,
+      "pi_R": 0.9999997760102007
+    },
+    "B": {
+      "u_v": [
+        0.52,
+        0.28
+      ],
+      "value": 0.0024936907980129303,
+      "rho": 0.44516017671394204,
+      "pi_R": 0.999999941915028
+    },
+    "C": {
+      "u_v": [
+        -0.44000000000000006,
+        0.48
+      ],
+      "value": 0.0004769615450274949,
+      "rho": 0.3116457393117044,
+      "pi_R": 0.9999999004096551
+    },
+    "D": {
+      "u_v": [
+        -0.48000000000000004,
+        -0.4
+      ],
+      "value": -0.002481437818175215,
+      "rho": 0.376670047284135,
+      "pi_R": 0.999999923286126
+    },
+    "E": {
+      "u_v": [
+        0.15999999999999992,
+        -0.44000000000000006
+      ],
+      "value": -0.0012781636452071595,
+      "rho": 0.036506819450233874,
+      "pi_R": 0.9999997721670002
+    },
+    "F": {
+      "u_v": [
+        -0.48000000000000004,
+        0.07999999999999996
+      ],
+      "value": -0.001035113385222928,
+      "rho": 0.376044636308357,
+      "pi_R": 0.9999999219792521
+    }
+  },
+  "point_selection": "Data-selected A/B/E separated by >0.55 section units, remaining locations spread by >0.31; maps/operator unchanged.",
+  "independent_solver_or_original_residual_max_value_error": 3.5561831257524545e-17,
+  "independent_gradient_max_error": 1.1462997195657137e-15,
+  "gradient_finite_difference_max_error": 9.201073930542591e-12,
+  "npz_sha256": "9f1598bc86219893cc97d86646491aab2fee4c84686f0f290d99f7749ff1258b",
+  "generator_sha256": "4b96996b793445684fbfabdf0b08c67e54403372106ebba1ce5ee6e5772a1d98",
+  "adapter_sha256": "576989963e10fd7278f4df520c8f7c0cf7f4c561229ae9a2a4a046c0797f9305",
+  "original_source_hashes": {
+    "ganar_reproducibility\\src\\ganar_lw_independent\\physics_satisfaction.py": "69de3b6f6921bc9b51c4da4d29a2e360421f56344dd144d41a1d0dd953bb0df4"
+  },
+  "point_spreading_previous_npz_sha256": "7b4af557277291556694ab374e0c45434391159bfbea6ba8a486b452df105800",
+  "point_spreading_script_sha256": "134e02752b0d01fc84d9e7bb0514ee911d17980eb1fdb4b4a42d802a62fb0374",
+  "point_spreading_independent_max_error": 1.1397133237167623e-15,
+  "previous_npz_sha256": "1c9f8ee13533a344cb694db959b84388a1e416f01ced8006062f204b28dc5bac",
+  "displayed_location_direction_count": 96,
+  "profile_refinement": "96 actual solver-evaluated local directions; global and heatmap quadrature remains unchanged",
+  "profile_refinement_script_sha256": "2a7be482456d6ee9fa8707f61a822c0d6b9182478d49a14a69188592ec02da9b",
+  "profile_refinement_source_residual": 1.6927492393903343e-12
+}

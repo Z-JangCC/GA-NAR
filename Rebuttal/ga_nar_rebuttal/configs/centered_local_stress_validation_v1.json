@@ -1,0 +1,21 @@
+{
+  "protocol": "CENTERED_LOCAL_STRESS_VALIDATION_V1",
+  "status": "VALIDATION_ONLY_BEFORE_NEW_TEST",
+  "systems": {
+    "kuramoto64": {"activation": "relu", "rho_gain": 0.1, "pi_gain": 0.1},
+    "nonlinear_heat_fem": {"activation": "softplus", "rho_gain": 8.0, "pi_gain": 0.0},
+    "ieee118_acpf": {"activation": "relu", "rho_gain": 1.0, "pi_gain": 1.0}
+  },
+  "scale_grid": [0.02, 0.05, 0.1, 0.2],
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "same_frozen_anchor_and_kernel_basis_within_pair": true,
+  "trainable_gate_parameters": 3072,
+  "dynamic_controls": "(rho-rho_train_mean)/rho_train_sd and (pi0-pi0_train_mean)/pi0_train_sd",
+  "injection": "four activation preactivations only, no output skip",
+  "epochs": 300,
+  "batch_size": 64,
+  "learning_rate": 0.0003,
+  "selection": "paired validation MSE and frozen dynamic-branch activity before external test",
+  "test_data_access": false
+}

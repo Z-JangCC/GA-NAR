@@ -1,0 +1,31 @@
+{
+  "status": "PASS_V21_INDEPENDENT_PHYSICAL_GATE_REPLAY",
+  "numeric_gate_pass": true,
+  "rank": 4,
+  "values": {
+    "E_proj": 0.09393747184810645,
+    "Q_sub": 0.9882285146061057,
+    "Q_int": 0.99193088886894,
+    "Q_alloc": 0.9999818614657594,
+    "S_rho": 6.636065316346701,
+    "S_pi": 12.771117972658484,
+    "f_moment": 1.0,
+    "f_alloc": 1.0,
+    "g_R": 0.12075665231367519,
+    "E_sym": 0.0,
+    "E_idem": 2.79341448563449e-15,
+    "E_trace": 8.881784197001252e-16
+  },
+  "physical_spot_max_abs_error": 0.0,
+  "center_overlap_with_previous_banks": 0,
+  "test_used_for_selection": false,
+  "original_appendix_j_certified": false,
+  "source_sha256": {
+    "config": "32b57f7c2741de3ff1edb9849e68cebb8c978286f65fdfdc6b30af51e674174e",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "summary": "b388f5314b958d8ee7f6ee887cd48281a60d81c114dfc390c1c7a9742e588d71",
+    "global_bank": "36bab2e36abb8f60795093397ad2a127b885b18ff640c94ee25c552d5dbb88e0",
+    "allocation_bank": "cf06414144650a5a0be1210e23d4025a4ce9df476340b7fcd46f002d85718b11",
+    "code": "a3b071d2834ad79a44b28c59cd7ce882df6106f04963e5871b156baf34e901cf"
+  }
+}

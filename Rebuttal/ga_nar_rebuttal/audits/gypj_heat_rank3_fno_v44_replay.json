@@ -1,0 +1,131 @@
+{
+  "status": "PASS_GYPJ_HEAT_RANK3_FNO_V44_INDEPENDENT_CONFIRMATION_REPLAY",
+  "rows": [
+    {
+      "seed": 0,
+      "variant": "original",
+      "mse": 3.5703090100126066e-06,
+      "residual": 7.213268663408521e-05,
+      "max_replay_error": 3.219646771412954e-15
+    },
+    {
+      "seed": 0,
+      "variant": "physical",
+      "mse": 3.3759672076328087e-06,
+      "residual": 7.206484912395369e-05,
+      "max_replay_error": 3.219646771412954e-15
+    },
+    {
+      "seed": 0,
+      "variant": "rank_matched_random",
+      "mse": 3.4139997049809464e-06,
+      "residual": 7.204324772950739e-05,
+      "max_replay_error": 3.219646771412954e-15
+    },
+    {
+      "seed": 0,
+      "variant": "physical_projector_uniform_pi",
+      "mse": 3.3837780558260518e-06,
+      "residual": 7.203638716165367e-05,
+      "max_replay_error": 3.219646771412954e-15
+    },
+    {
+      "seed": 1,
+      "variant": "original",
+      "mse": 3.5136004185579785e-06,
+      "residual": 7.13333232238728e-05,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "seed": 1,
+      "variant": "physical",
+      "mse": 3.359657837935074e-06,
+      "residual": 7.117783819566243e-05,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "seed": 1,
+      "variant": "rank_matched_random",
+      "mse": 3.3747980382490202e-06,
+      "residual": 7.118566784869864e-05,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "seed": 1,
+      "variant": "physical_projector_uniform_pi",
+      "mse": 3.383075990483033e-06,
+      "residual": 7.119118083966577e-05,
+      "max_replay_error": 2.886579864025407e-15
+    },
+    {
+      "seed": 2,
+      "variant": "original",
+      "mse": 3.5044310630431127e-06,
+      "residual": 7.166529808369019e-05,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "seed": 2,
+      "variant": "physical",
+      "mse": 3.2912093571883707e-06,
+      "residual": 7.155212565627439e-05,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "seed": 2,
+      "variant": "rank_matched_random",
+      "mse": 3.3701584541289593e-06,
+      "residual": 7.158734152302246e-05,
+      "max_replay_error": 2.6645352591003757e-15
+    },
+    {
+      "seed": 2,
+      "variant": "physical_projector_uniform_pi",
+      "mse": 3.3118656588371415e-06,
+      "residual": 7.156356725660115e-05,
+      "max_replay_error": 2.6645352591003757e-15
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 3.5294468305378993e-06,
+      "residual": 7.17104359805494e-05
+    },
+    "physical": {
+      "mse": 3.3422781342520845e-06,
+      "residual": 7.15982709919635e-05
+    },
+    "rank_matched_random": {
+      "mse": 3.3863187324529753e-06,
+      "residual": 7.160541903374283e-05
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 3.359573235048742e-06,
+      "residual": 7.159704508597353e-05
+    }
+  },
+  "physical_win_counts": {
+    "original": {
+      "mse": 3,
+      "residual": 3
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    },
+    "physical_projector_uniform_pi": {
+      "mse": 3,
+      "residual": 2
+    }
+  },
+  "source_hashes": {
+    "config": "9870556e696f9bc0c8c2c036d814c1c23702901f41c903838e7057199546758e",
+    "lock": "9d732038c6f9e17a931b26eb49e6daf0fe127517a4beb8868cee0453609a91f5",
+    "labels": "38b0b5561c02cefc14be519a99a490c2ea08f4ee12aac0f4146400e55d07cfbc",
+    "evaluation": "aa2fc2960eb8fd2bd3ad51c081bbcb817da486662ee560bcab9cd8001dea6559",
+    "verifier": "51e7d041f696a6549951894f5e1f79541fcb502c00faef4869f52292cbe2fde3"
+  },
+  "same_frozen_v42_models": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

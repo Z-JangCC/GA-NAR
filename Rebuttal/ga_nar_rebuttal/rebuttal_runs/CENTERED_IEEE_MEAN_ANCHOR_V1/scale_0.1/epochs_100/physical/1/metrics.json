@@ -1,0 +1,34 @@
+{
+  "protocol": "CENTERED_IEEE_MEAN_ANCHOR_V1",
+  "variant": "physical",
+  "seed": 1,
+  "scale": 0.1,
+  "epochs": 100,
+  "validation_mse": 3.0846729259792482e-06,
+  "base_validation_mse": 4.122474820178468e-06,
+  "controller_geometry_rmse": {
+    "rho": 0.00023172778310254216,
+    "pi": 0.00014214903058018535
+  },
+  "controller_gamma": 0.02082043601992126,
+  "controller_ridge": 0.0001,
+  "modulation_gate_rms_ratios": [
+    0.010189265012741089,
+    0.008391725830733776,
+    0.00613198708742857,
+    0.003745449474081397
+  ],
+  "static_gate_norm": 0.20329788327217102,
+  "rho_gate_norm": 0.9078843593597412,
+  "pi_gate_norm": 0.9490580558776855,
+  "trainable_parameter_count": 3072,
+  "test_access": false,
+  "sources": {
+    "config": "4a05059606bcf49a095afda01427b9cdcb51bdfeda82d7d2110efa11688627ac",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "exact_bank": "44902b6200faff35c94b21f039d0972635b9bff952b030cdaa9a5ed62146401a",
+    "base_checkpoint": "ee720882ac354619971eb60cda4b7e48423a49d17074d77b40f540d42c82db13",
+    "checkpoint": "1d6793c968d3320fa9417407ece3e6615ccf8388e6a7ea4161392c7a1574e169",
+    "trainer": "9118ac15174cd23c2cf0c2133b3339c85b3a80a9df04aae945af1573ef0828d1"
+  }
+}

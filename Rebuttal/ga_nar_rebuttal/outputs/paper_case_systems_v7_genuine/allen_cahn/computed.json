@@ -1,0 +1,508 @@
+{
+  "name": "Allen–Cahn",
+  "equation": "(79)",
+  "physical_input_dimension": 64,
+  "physical_state_dimension": 64,
+  "section": "q=3.0u*1+0.8v*cos(pi*grid_x); unchanged original raw state",
+  "scalar_output": "z_28",
+  "output_index": 27,
+  "input_domain_u_v": [
+    -1,
+    1
+  ],
+  "population_note": "Extended deterministic forcing section of the original equation, outside the submitted training sampling design. Numerical model solution, not experimental measurement.",
+  "source_files": [
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\field_equilibria.py"
+  ],
+  "input_matrix": [
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.8
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.7207750943219353
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.4987918414869869
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      0.17801674716505156
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.17801674716505148
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.4987918414869865
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.7207750943219353
+    ],
+    [
+      3.0,
+      -0.8
+    ],
+    [
+      3.0,
+      -0.8
+    ],
+    [
+      3.0,
+      -0.8
+    ],
+    [
+      3.0,
+      -0.8
+    ],
+    [
+      3.0,
+      -0.8
+    ],
+    [
+      3.0,
+      -0.8
+    ],
+    [
+      3.0,
+      -0.8
+    ],
+    [
+      3.0,
+      -0.8
+    ]
+  ],
+  "reference_parameter": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "output_transform": "none",
+  "equation_coefficients_changed": false,
+  "display_z_label": "$z_{28}$",
+  "evaluations": 40654,
+  "maximum_equation_residual": 1.9977353105105067e-12,
+  "seconds": 9.53350043296814,
+  "minimum_water_depth_evaluated": null,
+  "section_implementation_sha256": "6a4cbcb4878ebdd022475c640408cf60df1fef3a9d471b0db92681b0aa09547e",
+  "case": "allen_cahn",
+  "function": "Original full-dimensional implicit equation restricted to declared two-input section; scalar output is the named state coordinate.",
+  "scope": "2D scalar mechanism section of the paper system; not the original full-dimensional NRGD spectrum or benchmark replication.",
+  "paper_pdf": ".\\materials\\submission.pdf",
+  "paper_pages": [
+    31,
+    32,
+    33
+  ],
+  "h": 0.35,
+  "h_note": "Illustrative two-input section uses frozen-template h=0.35; paper Table 8 full-dimensional benchmark uses 0.02.",
+  "geometry_centres": 256,
+  "angular_directions": 16,
+  "angular_rule": "uniform 2D spherical quadrature; antipodal response identity used exactly",
+  "display_domain": [
+    -0.8,
+    0.8
+  ],
+  "physical_section_coordinate_domain": [
+    -1,
+    1
+  ],
+  "geometry_population": "uniform over this declared two-dimensional section; not the paper full-dimensional training population",
+  "rank_used": 1,
+  "eigenvalues": [
+    0.9536813511686286,
+    0.04631864883137138
+  ],
+  "comparison_labels": [
+    "A",
+    "B",
+    "E"
+  ],
+  "comparison_ids": [
+    0,
+    1,
+    4
+  ],
+  "comparison_notes": [
+    "Reference",
+    "Higher intensity",
+    "State E"
+  ],
+  "pair_names": [
+    "A-B",
+    "A-E",
+    "E-B"
+  ],
+  "display": {
+    "t_label": "$u$",
+    "s_label": "$v$",
+    "z_label": "$z_{28}$",
+    "t_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "s_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "z_ticks": [
+      -1.34,
+      0.0,
+      1.34
+    ],
+    "response_ticks": [
+      -1.0,
+      0,
+      1.0
+    ],
+    "auto_probe_labels": true
+  },
+  "rho_range": [
+    0.0,
+    0.7568776317143074
+  ],
+  "pi_R_range": [
+    0.1613960402654016,
+    0.9999989201679723
+  ],
+  "allocation_undefined_at_zero_response": true,
+  "allocation_undefined_grid_count": 1,
+  "allocation_undefined_display": "masked grey, never assigned an invented fraction",
+  "locations": {
+    "A": {
+      "u_v": [
+        -0.44000000000000006,
+        0.3599999999999999
+      ],
+      "value": -0.9199824977878545,
+      "rho": 0.3449846232989666,
+      "pi_R": 0.9999857048229894
+    },
+    "B": {
+      "u_v": [
+        0.15999999999999992,
+        0.3999999999999999
+      ],
+      "value": 0.5217721559329639,
+      "rho": 0.7483205503895956,
+      "pi_R": 0.9999243464391884
+    },
+    "C": {
+      "u_v": [
+        -0.16000000000000003,
+        0.52
+      ],
+      "value": -0.39245785589988935,
+      "rho": 0.7219119679846975,
+      "pi_R": 0.9999423187259477
+    },
+    "D": {
+      "u_v": [
+        -0.48000000000000004,
+        -0.4
+      ],
+      "value": -1.023117191121624,
+      "rho": 0.22144433729665,
+      "pi_R": 0.9999943849095515
+    },
+    "E": {
+      "u_v": [
+        0.43999999999999995,
+        -0.36000000000000004
+      ],
+      "value": 0.9199824977878542,
+      "rho": 0.3449846232989672,
+      "pi_R": 0.9999857048229894
+    },
+    "F": {
+      "u_v": [
+        -0.48000000000000004,
+        0.039999999999999925
+      ],
+      "value": -0.9932893181317041,
+      "rho": 0.25199801834471997,
+      "pi_R": 0.9999970203937786
+    }
+  },
+  "point_selection": "Data-selected A/B/E separated by >0.55 section units, remaining locations spread by >0.31; maps/operator unchanged.",
+  "independent_solver_or_original_residual_max_value_error": 1.5701329125761276e-13,
+  "independent_gradient_max_error": 3.019806626980426e-13,
+  "gradient_finite_difference_max_error": 6.206626324001263e-09,
+  "npz_sha256": "d9c0e83cb98e3f148de9fe7894cd080f4a947a7e24bcf6bff7f4a57b3cc4c790",
+  "generator_sha256": "4b96996b793445684fbfabdf0b08c67e54403372106ebba1ce5ee6e5772a1d98",
+  "adapter_sha256": "576989963e10fd7278f4df520c8f7c0cf7f4c561229ae9a2a4a046c0797f9305",
+  "original_source_hashes": {
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\field_equilibria.py": "58a7a70ffd681455fd3fbd40844d5d207d49e84454d8ad8483e6e0c0dae7eb85"
+  },
+  "point_spreading_previous_npz_sha256": "d72822e07bc28715b3a39b95d2b0ff59b9668bc5c9873810d462f2ea2b2d2602",
+  "point_spreading_script_sha256": "134e02752b0d01fc84d9e7bb0514ee911d17980eb1fdb4b4a42d802a62fb0374",
+  "point_spreading_independent_max_error": 2.842170943040401e-14,
+  "previous_npz_sha256": "c14edb1deb2130a5e49ab6258e6bde9653a446681cf7728f23af0500506e46b3",
+  "displayed_location_direction_count": 96,
+  "profile_refinement": "96 actual solver-evaluated local directions; global and heatmap quadrature remains unchanged",
+  "profile_refinement_script_sha256": "2a7be482456d6ee9fa8707f61a822c0d6b9182478d49a14a69188592ec02da9b",
+  "profile_refinement_source_residual": 1.8323120798413584e-12
+}

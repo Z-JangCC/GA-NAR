@@ -1,0 +1,65 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_THREE_WAY_V13",
+  "config": {
+    "status": "PRESPECIFIED_PINN_THREE_WAY_PAIR",
+    "system": "ieee118_acpf",
+    "modes": [
+      "original",
+      "physical",
+      "random_projector"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "supervised_train_count": 2000,
+    "epochs": 2000,
+    "patience": 200,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "physics_loss_weight": 0.0001,
+    "adapter_scale": 0.005,
+    "lambda_rho": 0,
+    "lambda_pi": 0,
+    "selection": "validation prediction MSE including epoch zero",
+    "holdout_used_for_selection": false,
+    "scope": "One PINN backbone per seed; physical/random adapters share identical initialization, architecture, parameters, batches and residual calls. Original has fewer parameters."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "0eabb87b25a51f3b062a3f489092c95e10912524f6294140ee1ee64be5d05628",
+      "initial_adapter_sha256": "9e4a2f1de1c747419ea5d58a2ed8f1febbd033d71a995ba81f93eaf0872bd550",
+      "original_parameters": 340646,
+      "augmented_parameters": 429881
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "f9e6b9926b64b920f9bf46033c0ac3aed76333ee2136fa42576cf99efeb8d001",
+      "initial_adapter_sha256": "26e31b4fd527fae650eb9745fa015d7c22e2a4b12229d9dfe94c56f7ad349b2e",
+      "original_parameters": 340646,
+      "augmented_parameters": 429881
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "6e33234ee71d85bc2ed94c8e3d1bb8ac2bcc62da3146df7800bf0923001ab107",
+      "initial_adapter_sha256": "729ce097975a7fcbead9ec846a1814fc09b5bee8662f713e47da93dd4e50cb2c",
+      "original_parameters": 340646,
+      "augmented_parameters": 429881
+    }
+  ],
+  "source_hashes": {
+    "config": "316de90ae8673d4df8566386f0affaffaa2ca9c033307fa41837dfff2c2c3ee5",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "0b1c5502915cb566becb3631b0a93cbc3c35501f91846f360447686bec00211d",
+    "model": "2f6f40dff3e02bc20d7d7bff45fc2f10b635544c5fb5c41e65f75c6479f0aaec",
+    "modulator": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c",
+    "residual": "3a7987ede2df97ddd054c9ef004e4bfc115ea7d99e8214fa3667655d1a2cae8d"
+  },
+  "test_or_holdout_used_for_selection": false
+}

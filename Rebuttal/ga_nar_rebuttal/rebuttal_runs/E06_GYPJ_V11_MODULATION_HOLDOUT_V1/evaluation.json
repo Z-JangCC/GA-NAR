@@ -1,0 +1,99 @@
+{
+  "status": "GYPJ_V11_FRESH_IEEE_HOLDOUT_ALPHA_INTERVENTION_EVALUATED",
+  "holdout_count": 2000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rows": [
+    {
+      "seed": 0,
+      "adapter_scale": 0.0,
+      "mse_std": 2.6471050707495685e-05,
+      "physical_residual_mean": 0.014782063185311816,
+      "physical_residual_sample_sd": 0.004451231478889139,
+      "checkpoint_sha256": "802a656913b2b2abf8498ab7bbea9a842cb1b0188922fe4d7b48f6097ce9cfa2",
+      "vectors_sha256": "363dc1452e034f7193527522107d5b4db4f17ba3dd259de55050ceac2d0284a5"
+    },
+    {
+      "seed": 0,
+      "adapter_scale": 0.01,
+      "mse_std": 1.519131539724074e-05,
+      "physical_residual_mean": 0.013244412049516197,
+      "physical_residual_sample_sd": 0.004425649219552242,
+      "checkpoint_sha256": "802a656913b2b2abf8498ab7bbea9a842cb1b0188922fe4d7b48f6097ce9cfa2",
+      "vectors_sha256": "623fdaf55d75b4a8b998ccf35f156eabc7bec68ed9c52b9594f2df954a617c15"
+    },
+    {
+      "seed": 1,
+      "adapter_scale": 0.0,
+      "mse_std": 2.89411288319241e-05,
+      "physical_residual_mean": 0.012487882112855437,
+      "physical_residual_sample_sd": 0.002599638184658971,
+      "checkpoint_sha256": "d490656712a05dc1cf1746c76a74ecc16cf4d66eff431eaba2d3ad1c9c6a1ef0",
+      "vectors_sha256": "2116270199c3b6b2096d48a31c0068aa0b47e6dd68dcad4fbe6d51ffda1de6cb"
+    },
+    {
+      "seed": 1,
+      "adapter_scale": 0.01,
+      "mse_std": 2.0822982936173408e-05,
+      "physical_residual_mean": 0.010356904532620639,
+      "physical_residual_sample_sd": 0.002238303018914959,
+      "checkpoint_sha256": "d490656712a05dc1cf1746c76a74ecc16cf4d66eff431eaba2d3ad1c9c6a1ef0",
+      "vectors_sha256": "657ddde71106995ea6ee76b82e4702c98eab1bade826da9441354fbd813914a8"
+    },
+    {
+      "seed": 2,
+      "adapter_scale": 0.0,
+      "mse_std": 2.653522962839033e-05,
+      "physical_residual_mean": 0.011463278040726806,
+      "physical_residual_sample_sd": 0.0030696131492307394,
+      "checkpoint_sha256": "0673cc47834686ee898cd187d7cd41d6d5c4ae835e9cae47ea00f710ddf1e5d9",
+      "vectors_sha256": "7923dc84123090db8c9197ed6db84f281abef01f66ced1f99d51e9171ebf76fc"
+    },
+    {
+      "seed": 2,
+      "adapter_scale": 0.01,
+      "mse_std": 1.7637497904308434e-05,
+      "physical_residual_mean": 0.009433755298662045,
+      "physical_residual_sample_sd": 0.0027071777610107894,
+      "checkpoint_sha256": "0673cc47834686ee898cd187d7cd41d6d5c4ae835e9cae47ea00f710ddf1e5d9",
+      "vectors_sha256": "c6a1a33d3bc4a325952e8dde5020fe54f8a4346222a1ef299c998b7ff5963f5e"
+    }
+  ],
+  "paired": [
+    {
+      "seed": 0,
+      "on_minus_off_mse": -1.1279735310254945e-05,
+      "on_minus_off_residual": -0.0015376511357956188
+    },
+    {
+      "seed": 1,
+      "on_minus_off_mse": -8.11814589575069e-06,
+      "on_minus_off_residual": -0.0021309775802347986
+    },
+    {
+      "seed": 2,
+      "on_minus_off_mse": -8.897731724081896e-06,
+      "on_minus_off_residual": -0.002029522742064761
+    }
+  ],
+  "alpha_on_mse_mean": 1.788393207924086e-05,
+  "alpha_zero_mse_mean": 2.7315803055936706e-05,
+  "alpha_on_residual_mean": 0.01101169062693296,
+  "alpha_zero_residual_mean": 0.01291107444629802,
+  "alpha_on_mse_wins": 3,
+  "alpha_on_residual_wins": 3,
+  "fixed_checkpoint_intervention_only": true,
+  "test_used_for_training_or_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "source_hashes": {
+    "manifest": "4a869f7d2b8a6dc8f5d738cc57d2254914c3d75f5fc87ddceed49dd0c18e308b",
+    "quality": "346a1b7d9fbfa89d65722f4300a671795ead871322086b2688e36c7f33446175",
+    "labels": "daee8cdf040aa9656ba9f2f50e4f7d5ddf0e082125c7fdcba6fbc0dcf926ffcc",
+    "code": "cdc11a1aa5786460e7b92cdc35d313ccf4105a2ae2d2f66ed7985c2b640b94dc"
+  },
+  "claim_boundary": "Fixed-weight alpha intervention only. The revised rank-5 geometry targets remain uncertified; this does not compare independently retrained models or establish a final Full GA-NAR advantage."
+}

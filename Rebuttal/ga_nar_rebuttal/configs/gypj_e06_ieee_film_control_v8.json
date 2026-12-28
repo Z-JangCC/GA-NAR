@@ -1,0 +1,14 @@
+{
+  "status": "PRESPECIFIED_SAME_SOFTPLUS_DEEPONET_FILM_CONTROL",
+  "system": "ieee118_acpf",
+  "backbone": "discrete_node_DeepONet_width410_rank192_softplus",
+  "control": "input-conditioned_FiLM_preactivation_adapter",
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "geometry_center_count": 1024,
+  "epochs": 2000,
+  "batch_size": 256,
+  "validation_selection": "original validation MSE only",
+  "holdout_used_for_selection": false,
+  "scope": "Explicit generic FiLM adapter on the same Softplus DeepONet. The FiLM adapter has 66,020 trainable parameters versus 65,935 for the GA-NAR adapter, a 0.13% gap, and receives no physical auxiliary targets."
+}

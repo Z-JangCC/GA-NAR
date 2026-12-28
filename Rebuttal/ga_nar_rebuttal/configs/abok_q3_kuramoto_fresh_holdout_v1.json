@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_FRESH_HOLDOUT_V1",
+  "system": "kuramoto64",
+  "holdout_seed": 20261113,
+  "holdout_count": 5000,
+  "selected_geometry_gamma_init": -1.0,
+  "selected_geometry_physics_weight": 1.0,
+  "geometry_selection_audit": "audits/abok_q3_kuramoto_gate_refine_v1.json",
+  "geometry_protocol": "ABOK_Q3_KURAMOTO_GATE_REFINE_V1_GAMMA-1",
+  "label_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "training_seeds": [0, 1, 2],
+  "selection_rule": "models and geometry hyperparameters frozen before this holdout was generated",
+  "holdout_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

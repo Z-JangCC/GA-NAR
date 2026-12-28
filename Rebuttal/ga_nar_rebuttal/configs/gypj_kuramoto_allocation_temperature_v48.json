@@ -1,0 +1,39 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_ALLOCATION_TEMPERATURE_V48_BEFORE_TRAINING",
+  "system": "kuramoto64",
+  "source_v43_config": "configs/gypj_kuramoto_rank1_deeponet_v43.json",
+  "source_v43_lock": "configs/gypj_kuramoto_rank1_deeponet_locked_v43.json",
+  "source_v43_replay": "audits/gypj_kuramoto_rank1_deeponet_v43_replay.json",
+  "source_v47_replay": "audits/gypj_kuramoto_pi_calibration_v47_replay.json",
+  "source_targets": "rebuttal_runs/LRKZ_KURAMOTO_REVISED_TARGETS_V53/targets.npz",
+  "arms": ["physical", "rank_matched_random", "physical_projector_constant_pi"],
+  "seeds": [0, 1, 2],
+  "temperature_grid_physical_and_random": [0.35, 0.65, 1.0],
+  "constant_pi_grid": [0.5, 0.7, 0.9],
+  "temperature_rule": "pi_T = pi^T / sum(pi^T) per input, preserving the physical/random ordering across centers",
+  "candidate_selection": "separate three-seed mean original-validation standardized MSE per arm; ties select lower grid index",
+  "reused_v43_candidates": {
+    "physical": 2,
+    "rank_matched_random": 2,
+    "physical_projector_constant_pi": 0
+  },
+  "training": {
+    "epochs": 400,
+    "patience": 400,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "adapter_scale": 0.1,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001
+  },
+  "holdout_seed": 2026111048,
+  "holdout_count": 1000,
+  "holdout_state_sampler": "z ~ Uniform(-0.3,0.3)^63; q = parameter_from_state(z)",
+  "holdout_max_physical_residual": 1e-8,
+  "all_candidates_and_seeds_must_be_reported": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "scope": "Post-V43/V47 train-time rank-1 allocation calibration. Physical and random receive symmetric temperature search and real input-aligned targets; same-projector constant controls receive an equal three-candidate validation search. All arms share capacity, initialization, labels, optimizer and training budget. No negative predecessor is removed."
+}

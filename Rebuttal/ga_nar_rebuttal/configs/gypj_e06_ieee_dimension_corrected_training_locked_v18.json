@@ -1,0 +1,109 @@
+{
+  "status": "LOCKED_E06_IEEE_DIMENSION_CORRECTED_TRAINING_V18",
+  "config": {
+    "status": "LOCKED_LOW_LABEL_OPERATOR_COMPARISON_BEFORE_TRAINING",
+    "system": "ieee118_acpf",
+    "backbone": "discrete_node_DeepONet_width410_rank192",
+    "supervised_train_count": 2000,
+    "supervised_subset_seed": 2026110961,
+    "geometry_centers": 1024,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "original",
+      "physical_corrected",
+      "random_corrected"
+    ],
+    "epochs": 2000,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 200,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "physics_loss_weight": 0.0,
+    "validation_selection": "original 2000-sample validation MSE, including epoch-0 function",
+    "test_or_holdout_used_for_selection": false,
+    "geometry_gate_certified": false,
+    "scope": "Corrects V14 allocation to the manuscript's dimension-weighted trace-mass definition using the actual rank-10 model projector. The source allocation diagnostic incorrectly labels this projector rank 5; its rank-5 numeric gate is invalid for these model artifacts. Reuses real train-only responses without new solver calls; random controls receive the same shared global intensity and their own dimension-corrected allocation. Submitted Appendix J still fails subspace stability."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "d469eff7cb091bb10b8921b7aa1f309dae58679ed9bd605bd329609c6f51c198",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "3a24d9b6f63af8e20deb4e2427b044f5c9c84e0a96b83bed5be60ff1f21b4e98",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "b510cf39067094fc94732edc681f1b1bbbbf5be5d6057603f5ee9448c7d4e8ae",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    }
+  ],
+  "source_hashes": {
+    "config": "6eafb35ab8abaee996da15a5b845ca8f1f954989d50f8879ce0c5199481d8a6d",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "1061e09b311b0c9219225abb5cad1e23e9b72b0c263c94525e98663d8737bb38",
+    "joint_model_factory": "c2d827fd7cd1f8011712948bde75168a3e508d1f40b4ce08a02aae7401373219",
+    "wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "Prospective exploratory data-efficiency test of a common strong DeepONet architecture. Physical geometry targets use additional train-only solver information and their offline cost must be disclosed.",
+  "parent_manifest_sha256": "80b266462564f92daae8a01c1a90f838aee984120fa0b85ae9af5e467cd24fdd",
+  "holdout_manifest_sha256": "fced1ecb18f437a4a8ebc8a858435589a6ffbb5c23ca178ab0fbe33fcba547c9",
+  "v3_lock_script_sha256": "9371af00b13a76118d4bbd0a842a1b28c7422219a4c53b3a5833e7f22e4d64c1",
+  "all_geometry_centers_supervised": true,
+  "additional_noncenter_train_labels": 976,
+  "v18_config_sha256": "a1a1fafc516386dd1ce6e6b9ddec475a99450e2a5c1af56a5e8e8e218d6b7419",
+  "parent_v3_sha256": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+  "target_lock_sha256": "94b504cce4d2ba91fdff06b05414d6ca2b3c938712a30f63804480dcab6c7fad",
+  "target_summary_sha256": "5a7f4e21ae0b68aef07576ebd4f4e5812637995f766fa6b82eda68b780633da2",
+  "v18_wrapper_sha256": "e2d5b48023870cf9c9a969e2a442f6333b39718993be6fd2117d20b45c363196",
+  "v18_jobs": [
+    {
+      "seed": 0,
+      "target_hashes": {
+        "original": "5f8820daa895c80494e47c8fa7d0cd163bafd8fb5160f43f393c875c5f222210",
+        "physical_corrected": "681201489d66abf571df84df388136f5366c471fe2e7213b51cf907678e71912",
+        "random_corrected": "5f8820daa895c80494e47c8fa7d0cd163bafd8fb5160f43f393c875c5f222210"
+      },
+      "initial_backbone_sha256": "d469eff7cb091bb10b8921b7aa1f309dae58679ed9bd605bd329609c6f51c198",
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 1,
+      "target_hashes": {
+        "original": "475b8a62517455eed5260d7375c6f4aeb9530d0d250637b2c77afeb8ad30f2ec",
+        "physical_corrected": "681201489d66abf571df84df388136f5366c471fe2e7213b51cf907678e71912",
+        "random_corrected": "475b8a62517455eed5260d7375c6f4aeb9530d0d250637b2c77afeb8ad30f2ec"
+      },
+      "initial_backbone_sha256": "3a24d9b6f63af8e20deb4e2427b044f5c9c84e0a96b83bed5be60ff1f21b4e98",
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 2,
+      "target_hashes": {
+        "original": "ad7755f046d83740605e3659e50264f576f71a867d1ab27c7375920830123565",
+        "physical_corrected": "681201489d66abf571df84df388136f5366c471fe2e7213b51cf907678e71912",
+        "random_corrected": "ad7755f046d83740605e3659e50264f576f71a867d1ab27c7375920830123565"
+      },
+      "initial_backbone_sha256": "b510cf39067094fc94732edc681f1b1bbbbf5be5d6057603f5ee9448c7d4e8ae",
+      "adapter_parameters": 65935
+    }
+  ]
+}

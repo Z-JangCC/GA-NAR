@@ -1,0 +1,43 @@
+{
+  "kuramoto": {
+    "control_box": [
+      -1,
+      1
+    ],
+    "grid_points": 625,
+    "max_edge_phase": 1.5654429246795991,
+    "stability_limit": 1.5707963267948966,
+    "min_jacobian_eigenvalue": 0.06334185389876029,
+    "max_residual": 8.028491066403021e-13,
+    "observed_raw_phase_range": [
+      -0.021378640439630305,
+      0.021378640439630305
+    ],
+    "linear_first_control_gain_at_observed_node": 3.314366141556889e-16,
+    "note": "Original sine-coupled graph, stable branch. First mode has a null linear response at this raw state; no output subtraction."
+  },
+  "shallow_water": {
+    "control_box": [
+      -1,
+      1
+    ],
+    "grid_points": 625,
+    "minimum_depth": 0.04711331925744622,
+    "max_residual": 1.9996226896523694e-12
+  },
+  "heat": {
+    "control_box": [
+      -1,
+      1
+    ],
+    "grid_points": 625,
+    "max_residual": 1.6474877018168854e-12,
+    "positive_source_factor_lower_bound": 0.1,
+    "temperature_range": [
+      0.6453275374078868,
+      2.201527377160177
+    ],
+    "initializer_only_interpolated": true,
+    "final_states_exact_original_equation": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "protocol_id": "ABOK_Q1_HEAT_LEGACY_PROTOCOL_DIAGNOSTIC_V1",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "model": "ganar_softplus",
+  "training_seed": 0,
+  "initialization_seeds": [11, 29],
+  "protocols": {
+    "main_script": {
+      "release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+      "lambda_rho": 0.5,
+      "lambda_pi": 0.5
+    },
+    "h7_script": {
+      "release": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE",
+      "lambda_rho": 0.0,
+      "lambda_pi": 0.0
+    }
+  },
+  "epochs": 400,
+  "gamma_init": -8.0,
+  "anchor_features": false,
+  "ridge_adapter": true,
+  "physics_weight": 0.0,
+  "test_used_for_selection": false,
+  "selection_note": "The two auxiliary-loss settings are taken from the frozen release launcher scripts; the two initialization seeds are fixed before these new runs and have no link to legacy test outcomes.",
+  "historical_command_proven": false
+}

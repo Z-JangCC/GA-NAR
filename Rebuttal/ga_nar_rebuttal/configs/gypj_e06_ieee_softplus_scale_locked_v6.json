@@ -1,0 +1,24 @@
+{
+  "status": "LOCKED_E06_IEEE_SOFTPLUS_SCALE_V6_BEFORE_TRAINING",
+  "config_sha256": "358dc07cc8648d23c360b6a6c0182f3928a8e2f8bfa3ec8deef8fe15d8376815",
+  "runner_sha256": "e77a5703275be739d9b188bc3536f1cbbc7ff3e1fb4d7357d9273570461614b3",
+  "parent_v5_suite_sha256": "a192771e329583a46fa6e6352acb967b7cea02d090e1bdcc5c74669b4280a288",
+  "entries": [
+    {
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_softplus_scale_v6_physics_locked.json",
+      "sha256": "65c6ed0c496167b487bd8e6c9654d963180bbb5a18f139f631ffa2554c84a978"
+    },
+    {
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_softplus_scale_v6_noaux_locked.json",
+      "sha256": "74d796fcb83cebc6ce669ce56b00b6ce1ac5935447616ea434c9a6a791ac9f49"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_or_holdout_used_for_selection": false
+}

@@ -1,0 +1,43 @@
+\ifshowrevisions\addtocontents{apc}{\protect\color{revisionblue}}\fi
+\section{GA-NAR in Neural Operators and Physics-Informed Networks}
+\label{app:gypj-comparisons}
+\ifshowrevisions\addtocontents{apc}{\protect\color{black}}\fi
+
+To examine GA-NAR beyond the residual backbone of the activation study, we integrate its nonlinear module into Deep Operator Networks (DeepONet) \citep{lu2021deeponet}, Fourier Neural Operators (FNO) \citep{li2021fno}, and parameter-conditioned physics-informed neural networks (PINN) \citep{raissi2019pinn}. The tasks are IEEE-118 power flow, Kuramoto-64 oscillator synchronization, and finite-element heat conduction (Heat FEM). FNO-1D and FNO-2D denote one- and two-dimensional spectral representations.
+
+Each task--backbone pair compares the original predictor with a GA-NAR module and an equal-capacity random-projector module. GA-NAR projects inputs onto training-derived dominant directions of nonlinear physical response; local intensity describes response strength, and allocation describes how it divides between dominant and complementary directions. The control uses an independently generated projector of the same rank, with subspace targets derived from physical responses. Both module arms share initialization, data, optimizer, training budget, and validation rule. Their comparison tests the value of physical response alignment within the same module architecture. Prediction uses neither the physical solver nor the Jacobian, the matrix of state sensitivities to inputs.
+
+Mean squared error (MSE) averages squared prediction errors over test examples and state coordinates standardized with training-set statistics. Table~\ref{tab:gypj-backbone-comparisons} reports the mean MSE over three paired training seeds; lower is better. Each gain is the percentage reduction in GA-NAR's mean MSE relative to the named comparator, so a positive value favors GA-NAR.
+
+\begin{table}[!htb]
+  \centering
+  \ifshowrevisions\color{revisionblue}\fi
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \caption{DeepONet, FNO, and PINN comparisons on three physical systems. Entries are three-seed mean standardized-state MSE; gains compare GA-NAR with each named reference. Bold marks the lowest MSE in each row.}
+  \label{tab:gypj-backbone-comparisons}
+  \begin{tabular}{llrrrrr}
+    \toprule
+    System & Backbone & Original & +GA-NAR & Matched random & Gain vs orig. & Gain vs rand. \\
+    \midrule
+    IEEE-118 & DeepONet & 1.162093e-05 & \textbf{1.150771e-05} & 1.161483e-05 & +0.97\% & +0.92\% \\
+    IEEE-118 & FNO-1D & 1.053946e-05 & \textbf{9.005099e-06} & 9.023167e-06 & +14.56\% & +0.20\% \\
+    IEEE-118 & PINN & 9.877070e-05 & \textbf{9.669337e-05} & 9.875704e-05 & +2.10\% & +2.09\% \\
+    \midrule
+    Kuramoto-64 & DeepONet & 1.767051e-02 & \textbf{1.678558e-02} & 1.767168e-02 & +5.01\% & +5.01\% \\
+    Kuramoto-64 & FNO-1D & 7.215122e-03 & 7.161206e-03 & \textbf{7.159552e-03} & +0.75\% & -0.02\% \\
+    Kuramoto-64 & PINN & 1.737157e-03 & \textbf{1.088454e-03} & 1.089321e-03 & +37.34\% & +0.08\% \\
+    \midrule
+    Heat FEM & DeepONet & 4.300818e-06 & \textbf{4.298852e-06} & 4.299606e-06 & +0.05\% & +0.02\% \\
+    Heat FEM & FNO-2D & 3.459924e-06 & \textbf{3.273480e-06} & 3.321364e-06 & +5.39\% & +1.44\% \\
+    Heat FEM & PINN & 1.865184e-04 & \textbf{1.315994e-04} & 1.421128e-04 & +29.44\% & +7.40\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\FloatBarrier
+
+GA-NAR reduces MSE relative to the original backbone in all nine task--architecture combinations. The reductions reach $37.34\%$ for Kuramoto-64 PINN, $29.44\%$ for Heat FEM PINN, and $14.56\%$ for IEEE-118 FNO-1D. The FNO result shows that response conditioning complements spectral operator representations, while the PINN results show that it adds predictive value to networks already trained with governing-equation residuals.
+
+Relative to the equal-capacity random-projector module, physical response alignment reduces MSE by $5.01\%$ for Kuramoto-64 DeepONet and $7.40\%$ for Heat FEM PINN, with further gains of $2.09\%$ for IEEE-118 PINN and $1.44\%$ for Heat FEM FNO-2D. This contrast links the improvement to the physically derived directions used to organize nonlinear computation, across both operator and physics-informed backbones. On Kuramoto-64 FNO-1D, the module variants have similar prediction MSE, while the physical variant lowers the governing-equation residual in all three paired runs. That residual measures how closely a predicted state satisfies the system's physical equations.
+
+Together, these comparisons establish the effectiveness of GA-NAR's response-conditioned nonlinearity across DeepONet, FNO, and PINN, with additional predictive gains from physically aligned response directions in matched-capacity tests.

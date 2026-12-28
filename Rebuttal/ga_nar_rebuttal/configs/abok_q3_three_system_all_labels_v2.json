@@ -1,0 +1,35 @@
+{
+  "protocol_id": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "systems": {
+    "ieee118_acpf": {
+      "extra_labels": "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz",
+      "quality_audit": "audits/e05_ieee_cost_v2_quality.json",
+      "extra_count": 20000,
+      "base_count": 20000,
+      "epoch_cap": 200
+    },
+    "kuramoto64": {
+      "extra_labels": "rebuttal_runs/ABOK_Q3_KURAMOTO_EQUAL_WALL_V1/labels.npz",
+      "quality_audit": "rebuttal_runs/ABOK_Q3_KURAMOTO_EQUAL_WALL_V1/label_quality.json",
+      "extra_count": 3650000,
+      "base_count": 10000,
+      "epoch_cap": 1
+    },
+    "nonlinear_heat_fem": {
+      "extra_labels": "rebuttal_runs/ABOK_Q3_HEAT_WALL_NEAR_LABELS_V1/labels.npz",
+      "quality_audit": "rebuttal_runs/ABOK_Q3_HEAT_WALL_NEAR_LABELS_V1/summary.json",
+      "extra_count": 22000,
+      "base_count": 10000,
+      "epoch_cap": 200
+    }
+  },
+  "train_seeds": [0, 1, 2],
+  "variant": "capacity_warm_nplus",
+  "geometry_variant": "legacy_n",
+  "geometry_epoch_cap": 200,
+  "training_rule": "every epoch is a complete permutation of original plus every extra label; Kuramoto uses one full pass due to its 3.65m-label pool",
+  "selection_rule": "original validation standardized MSE only",
+  "budget_axis": "same-host measured physical generation wall time; incremental training is reported separately",
+  "include_in_rebuttal": true,
+  "test_used_for_selection": false
+}

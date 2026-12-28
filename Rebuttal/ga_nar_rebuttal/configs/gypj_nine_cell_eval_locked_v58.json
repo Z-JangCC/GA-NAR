@@ -1,0 +1,730 @@
+{
+  "status": "LOCKED_GYPJ_NINE_CELL_V58_HOLDOUT_UNGENERATED",
+  "records": [
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 340982,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 406917,
+      "checkpoint_sha256": "d5dbb25145d49ee2426a3e70f3b76b75f9756f81522ebf22e8514a10c5bddd62"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 406917,
+      "checkpoint_sha256": "9be1ac7ac9d2660472632454ae3e00034925c650bffe4b45e4e1753d303d342b"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 340982,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 406917,
+      "checkpoint_sha256": "aa46f2f2b97f59f546eac76a84ffdc425905ad1466e0c1cebaffad105a2e2379"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 406917,
+      "checkpoint_sha256": "82968971a9d1e5568d35d700ced94c388ad0908e47d26e5ecb43d62ac36d6e46"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 340982,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 406917,
+      "checkpoint_sha256": "32340ac885334bf90018fe0962f40f20d7dc1c6563fd91a819f76ab11878564d"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 406917,
+      "checkpoint_sha256": "aa6c9b6e39a584bc85e954c00a704723b7d93890d2e58aeb2d280e2447e534d2"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 138657,
+      "checkpoint_sha256": "82e4be5d95b9e585746a08688d981b87e8c69dd0aa62f309ddbbee7e5919acd4"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 156842,
+      "checkpoint_sha256": "8ba50e836d72244bf1e3fcc428bb52028887ee72c428769cb2041c8e48c1d259"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 156842,
+      "checkpoint_sha256": "1dd6317f7549aa4221318cbb8e4a7451dc750f1a9a4ec3656b433c4fa9e3b8e3"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 138657,
+      "checkpoint_sha256": "8f8ff436ae284c9252a0136804832078ebdf1ef221db2d5116348759b28ce024"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 156842,
+      "checkpoint_sha256": "9b06a4ac5758d8f5ad5911190a0a23e8714adc1075b0821149a36743875e3047"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 156842,
+      "checkpoint_sha256": "b3edc7ae1e23cc85e82e0d2f4a98a8ef04a85d5963c2b751c0984e687a15ec9d"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 138657,
+      "checkpoint_sha256": "41a6ea65ad294439609613c1ed6cb643b251448e29fcbdfc9721751be2eca905"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 156842,
+      "checkpoint_sha256": "cadd0b0cb0e0c83ebebb90642cea6977db3a2bd46334e41865de9e56c5fa87f3"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 156842,
+      "checkpoint_sha256": "2586e08de7a189bece1fcecf2225468e45dae74f124ae596e4b6a259e5d03fd7"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 340646,
+      "checkpoint_sha256": "388d0bb6531871e99d47971441d0eb22b565495a74168ff6e0c717edf1497d29"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 429881,
+      "checkpoint_sha256": "f5499138f682ad775f61666e433fc24859de3385e184abd009e348ebeb2ac8ae"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 429881,
+      "checkpoint_sha256": "64ee27e144b6d7e0ad96853a9c45c0cb861aedc8c303b39eb4f7e783364851d8"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 340646,
+      "checkpoint_sha256": "fcc283e5aeeef90913c5794d3ed90846a6a9a04df531e5219d01551766ff2f61"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 429881,
+      "checkpoint_sha256": "04c0d557b1278fb4fd71b405129961c7a1ffc799999573be371d65089ee03c82"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 429881,
+      "checkpoint_sha256": "7f32d774f60d7698eedfecb5d599466092a761c2711989baef17282b00884cd0"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 340646,
+      "checkpoint_sha256": "5942e476f286f9667b13fcf7594715dc00e3a8f2374772b43d7dc8d9b189f11e"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 429881,
+      "checkpoint_sha256": "6795d9b90b9f81d4166661d7f335217fc31a5265a4d15bcaa954806b7688a3e7"
+    },
+    {
+      "system": "ieee118_acpf",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 429881,
+      "checkpoint_sha256": "919092c99ed400495290b2c0a359d8c3486403059ae4ca5d97d90e4dc6076efe"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 239660,
+      "checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 45851,
+      "checkpoint_sha256": "ef43b760a9f61bc4b245eebef0683a83710de8c1f58b7c7165d34dd52cb7c6b4"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 45851,
+      "checkpoint_sha256": "a48c954c8df6761d7759164851006623f02540dcb450fabccec879f059b4d361"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 239660,
+      "checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 45851,
+      "checkpoint_sha256": "8477c9c1b1dc1396fbc72481c7638df9d90ae1e1e8980f00499f31e33f70149b"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 45851,
+      "checkpoint_sha256": "0e71a019238a31568abb468a1344d8f0f98cb037620c1e38d9341061a6b84049"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 239660,
+      "checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 45851,
+      "checkpoint_sha256": "8d35385ddb2cf1d60cb1507db8ff14da2c1da268894d5d6781600411b784696b"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 45851,
+      "checkpoint_sha256": "d2c68f24e92323d4cc058e81171be9364184a7d9b4b55e9c8b2e951680e07c6a"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 110721,
+      "checkpoint_sha256": "6bf5e00fa9c96d834d6e29e2223c3742234fcb6c90f94e6171b9d65904e7a937"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 125450,
+      "checkpoint_sha256": "bf863fcab44544c39926c2854ac01ba48c3653d8509a037e816746c6776f6e70"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 125450,
+      "checkpoint_sha256": "cf686a70e12b803a448aceeb5d5d435a4485cc14717723370c9c9f36b3e6c35d"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 110721,
+      "checkpoint_sha256": "7ccf14088f6507e9cabd36a74ab6ca75ee52a8f86e72ae0b5a4de635bbd35902"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 125450,
+      "checkpoint_sha256": "9f9a4f94659b8b14ac893830c3ac84774e4290f95acd5e0b34ddabc5ccb257a4"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 125450,
+      "checkpoint_sha256": "c1752d8a76d3c41206b6f6673f76fe6a30e702fa3cad6863710ab98eea33b968"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 110721,
+      "checkpoint_sha256": "400c40c809d92247ce6fbc5003cf19aa4a8af301702b6538bf9b2fc0a0cc8383"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 125450,
+      "checkpoint_sha256": "f0682de04a8d6747acc3ac6e23b049587b882c6e6812345b1f6cf4a52466fa47"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 125450,
+      "checkpoint_sha256": "4c001603fc8c2a76006a754408687fba8f384beda095d2bb78b62e5b64cb4440"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 65855,
+      "checkpoint_sha256": "65bd5f928ae51212932411bee0652a9e6ecedc47ea0c4e662acbd147bcde0e5f"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 108074,
+      "checkpoint_sha256": "95b4b47bdf37f43cd8c112bff58d09d39802d9814bffecdb6eabb7d596a39a21"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 108074,
+      "checkpoint_sha256": "4b8e7eb859d1443bf57f22ff36ce0cc5e89757806fb7f6ef94eddcd7d88b2827"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 65855,
+      "checkpoint_sha256": "c407c76af0ade3b85e944c293cc0c215125fd1cd897ba6f2dcbff35abc41da0c"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 108074,
+      "checkpoint_sha256": "9a81c407862a5994f344e1bf46e7f55762d073db1fe789d234f2ef02c45abfb6"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 108074,
+      "checkpoint_sha256": "80862a309d3265f9806e396141d18ca2ce170709c4ee3c5f65ca72456d806d68"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 65855,
+      "checkpoint_sha256": "4e0d3d0890d0862da8ae70ec072e0d58558ad62b24f84b7aa87864b3abd9d1dd"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 108074,
+      "checkpoint_sha256": "51b770b886e2ac0e36fd1e4a5b2b6dbcfe72399340a535b4ac12ce64e0ec1f99"
+    },
+    {
+      "system": "kuramoto64",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 108074,
+      "checkpoint_sha256": "4392270be7affb4fbcdf12abc8d08d08b01c1b64b57eb0bbc8a6c7592881f0b2"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 405765,
+      "checkpoint_sha256": "a7f78f3b5481c4b97472d57df13552a3aacca2b00ce3cb6b1e916d39b8462819"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 461752,
+      "checkpoint_sha256": "c98929d1fbe2b3c955d582ba9f032dc63df9cbcaafe8f0733f0c58ea59671ace"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 461752,
+      "checkpoint_sha256": "4bb9c199395b722876fecd4c011793c9951fdf9a6123c48c7c6c5f27bf620bdd"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 405765,
+      "checkpoint_sha256": "a3f8d0b7dd78a8f9e6d4c82cbf83289b726494fb651683fc8d8c788ba6a2cdcf"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 461752,
+      "checkpoint_sha256": "fef419bacc883605ac6dfcc584805f75919fa28dcb7cbc9227ea2f3020f351ac"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 461752,
+      "checkpoint_sha256": "c7aec81e46428578a284285b109c9e07d65abb272a245b904803aa10cd3a04ce"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 405765,
+      "checkpoint_sha256": "ef1555ebdcd52a09deea1c1f5c149c9395b5c3dabb82e740fd75864df5d8afe1"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 461752,
+      "checkpoint_sha256": "9c8fb65cb76473a6dda4bce472648f412d33e15c9c187a7bf9c507514fc33c3a"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "deeponet",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 461752,
+      "checkpoint_sha256": "8439a67e7aff4f02da39a26fd8e3a320d1f180b850b57605dbbf671a73a67d5e"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 414177,
+      "checkpoint_sha256": "8d45d926cc4dc203719adcc09ebeded9c4bbd4b862a87318e261704f6f29bae4"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 422018,
+      "checkpoint_sha256": "dd3a254e2c1b2b96f5e27af5f668f80585ecd48d0d71b96983d876cc3f8ddb2c"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 422018,
+      "checkpoint_sha256": "982ca6b117fa7bedb82414b7d3268069ebd8b1b5cfe865dc7758389ef7936d81"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 414177,
+      "checkpoint_sha256": "951f94b0417025689564824c2f4d3e5deb42d25c7590025640bdd850b1ef2ff1"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 422018,
+      "checkpoint_sha256": "428eb4090b81ee0d35b1dcb4a4530fdc7392284274d1ccc6669e8a83e815da19"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 422018,
+      "checkpoint_sha256": "5268bfb46b293519483b4ddbe20c2d2b63485f80605ef766e5938a85eac3cc54"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 414177,
+      "checkpoint_sha256": "09094c7d0788a594321dc2cac96093529dc6e62f283367ef4f25011609f83f33"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 422018,
+      "checkpoint_sha256": "9e0116fbc790a796a786f7a75de2781925c008a0686c6fcfd46775b5dab24631"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "fno1d",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 422018,
+      "checkpoint_sha256": "81b77eca6ed75fd0bc7ad0bfe97917d79fa03b77508693f9919bb2c9cf306735"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 0,
+      "parameters": 119953,
+      "checkpoint_sha256": "13ac34fcace4c8582463cd80152799f876553c16b66c0e11870231f8bb089b57"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 0,
+      "parameters": 157660,
+      "checkpoint_sha256": "e4974bb3a234074a936fc517ef0c625989a1b7f1ae2126503d5eeece1962dbbd"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "parameters": 157660,
+      "checkpoint_sha256": "83c02ad2c3af1399a0377218b541b8d20997db0c8e801528b52dfb68266fec3e"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 1,
+      "parameters": 119953,
+      "checkpoint_sha256": "d8ab84568070f0cf3305512d894535c01e34f7fe288f013ee16a35f72bee68c8"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 1,
+      "parameters": 157660,
+      "checkpoint_sha256": "f44c8db7c12fba4e7edaf319f8ffa1b613dba0a446b6ae973db7a65ea1718877"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "parameters": 157660,
+      "checkpoint_sha256": "dc3e636c725467673db886df806308dc82348daebd4b52becc0f0504aa647a72"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "original",
+      "seed": 2,
+      "parameters": 119953,
+      "checkpoint_sha256": "b3a72fb7ed5180384fcfcf6454bf6028e60330930eb911bb6760ed9e42022aee"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "physical",
+      "seed": 2,
+      "parameters": 157660,
+      "checkpoint_sha256": "56ac30eff7802d6f8afe5139a5a9e5548f96f44946af1492cc61d50903220928"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "kind": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "parameters": 157660,
+      "checkpoint_sha256": "3a54b8316ce3111396644576310e312780c9abcc7ada45e4d49adf6b883d08b5"
+    }
+  ],
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_V58_BEFORE_TRAINING_AND_HOLDOUT",
+    "scope": "Complete the missing cells of a 3 systems x 3 network-family comparison. Within each cell compare original, GA-NAR physical, and equal-capacity rank-matched random geometry. Report every cell and seed regardless of direction.",
+    "cells": [
+      [
+        "nonlinear_heat_fem",
+        "deeponet"
+      ],
+      [
+        "ieee118_acpf",
+        "fno1d"
+      ],
+      [
+        "kuramoto64",
+        "fno1d"
+      ],
+      [
+        "nonlinear_heat_fem",
+        "pinn"
+      ],
+      [
+        "kuramoto64",
+        "pinn"
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "training": {
+      "train_count": 2048,
+      "epochs": 100,
+      "batch_size": 128,
+      "geometry_batch_size": 32,
+      "learning_rate": 0.001,
+      "weight_decay": 1e-05,
+      "rho_loss_weight": 0.01,
+      "pi_loss_weight": 0.0001,
+      "pinn_residual_weight": 0.0001,
+      "pinn_collocation_batch_size": 16,
+      "validation_rule": "minimum standardized validation MSE including epoch zero",
+      "adapter_scale_deeponet": 0.1,
+      "adapter_scale_fno1d": 0.1,
+      "adapter_scale_pinn": 0.005
+    },
+    "architectures": {
+      "fno1d": "four spectral/local blocks on a learned 1D parameter field with fixed output index coordinates; modes=12, channels=32",
+      "pinn": "four-hidden-layer width-128 Tanh MLP with differentiable physical residual loss",
+      "deeponet": "existing Heat width-395 rank-96 DeepONet with common frozen PM anchor"
+    },
+    "holdout": {
+      "count": 1000,
+      "seed_by_system": {
+        "ieee118_acpf": 2026111158,
+        "kuramoto64": 2026111258,
+        "nonlinear_heat_fem": 2026111358
+      },
+      "generated_after_all_checkpoints_frozen": true,
+      "all_arms_seeds_and_cells_required": true
+    },
+    "fno_ieee_limitation": "Fourier modes act on the archived bus-state index order, which is not a physical regular grid; this is a controlled 1D spectral surrogate stress test, not a canonical spatial FNO for the IEEE network.",
+    "cross_family_absolute_rank_allowed": false,
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_method_certified": false
+  },
+  "source_hashes": {
+    "config": "fac8b112e5a5a701f7890aafe26209844245019eb5e3707cd93a4f5bf506213f",
+    "training_lock": "ad3826d91ac0e404dfc9974036917585318f4c0521422a1323d0d5be121b96c3",
+    "evaluator": "ea96a7e010f3843f4a8c826be734d941c92cdff799156ef1a90afe395a9dcbc1"
+  },
+  "holdout_used_for_selection": false
+}

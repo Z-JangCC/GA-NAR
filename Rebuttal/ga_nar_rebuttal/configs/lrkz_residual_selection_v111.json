@@ -1,0 +1,27 @@
+{
+  "protocol_id": "LRKZ_V111_MATCHED_RESIDUAL_CHECKPOINT_SELECTION",
+  "status": "LOCKED_BEFORE_V111_TRAINING_AND_NEW_TEST_LABELS",
+  "development_history": "V100 unfavorable IEEE/SwiGLU and Heat/ReLU residual outcomes were observed. This is an exploratory optimization of a validation-MSE checkpoint selection mismatch, applied identically to P/R/exact-U; V100 remains reported.",
+  "source_training_protocol": "configs/lrkz_exact_trace_training_v99.json",
+  "source_model_root": "rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99",
+  "source_model_audit": "audits/lrkz_exact_trace_training_v99_verification.json",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform_exact"],
+  "seeds": [0, 1, 2],
+  "finetune_epochs": 80,
+  "batch_size": 256,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "validation_physics_count": 128,
+  "validation_interval_epochs": 10,
+  "validation_mse_tolerance_vs_source": 1.05,
+  "selection": "lowest mean governing-equation residual on the first 128 original validation inputs, subject to whole-validation standardized MSE <= 1.05 times the source checkpoint; source epoch 0 is eligible",
+  "same_budget_all_arms": true,
+  "test_inputs_or_labels_used_for_selection": false,
+  "new_test_labels_after_all_checkpoints_freeze": true
+}

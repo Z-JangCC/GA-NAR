@@ -1,0 +1,32 @@
+protocol: ganar-lw-local-controlled-v1
+purpose: controlled attribution of local physical response supervision in layer-wise modulation
+systems:
+  - ieee118_acpf
+  - kuramoto64
+  - nonlinear_heat_fem
+settings:
+  - [ieee118_acpf, relu]
+  - [ieee118_acpf, gelu]
+  - [ieee118_acpf, swiglu]
+  - [kuramoto64, relu]
+  - [kuramoto64, gelu]
+  - [nonlinear_heat_fem, relu]
+  - [nonlinear_heat_fem, softplus]
+variants:
+  physical_local: real train-center rho/pi targets from NRGD
+  prediction_only: same projector and architecture, lambda_rho=lambda_pi=0
+  shuffled_local: fixed registered joint permutation of rho/pi targets
+  uniform_local: constant rho mean and pi=(0.5,0.5)
+projector: frozen true global response projector in all four arms
+anchor: activation-matched PM anchor, no ridge adapter in v3
+seeds: [0, 1, 2]
+epochs: 400
+selection: validation prediction MSE, with explicit local-gain activation audit
+primary_mechanism_metrics:
+  - rho_rmse_vs_physical
+  - pi_rmse_vs_physical
+  - pi_hellinger_vs_physical
+  - local_gain_std
+secondary_metrics:
+  - mse_std
+  - mean_physical_residual_rms

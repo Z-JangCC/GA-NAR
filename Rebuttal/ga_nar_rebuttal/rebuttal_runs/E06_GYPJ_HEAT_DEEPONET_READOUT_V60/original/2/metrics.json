@@ -1,0 +1,15 @@
+{
+  "status": "GYPJ_V60_READOUT_TRAINED_VALIDATION_SELECTED",
+  "variant": "original",
+  "seed": 2,
+  "best_validation_mse": 4.416610977386881e-06,
+  "best_epoch": -1,
+  "epochs_completed": 80,
+  "trainable_parameters": 47009,
+  "training_wall_sec": 24.897770427167416,
+  "source_hashes": {
+    "lock": "b15f0e66f279c6211c693cb3cdbd11d456a9999f757ca1d786d25dbd7cc884cc",
+    "checkpoint": "8cbf0cf65b5ab544cb4549001a962a275f183486bca79760e34d6673a0f65df5"
+  },
+  "holdout_used_for_selection": false
+}

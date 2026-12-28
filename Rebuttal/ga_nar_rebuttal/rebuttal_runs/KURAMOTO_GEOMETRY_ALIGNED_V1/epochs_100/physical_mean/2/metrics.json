@@ -1,0 +1,39 @@
+{
+  "protocol": "KURAMOTO_GEOMETRY_ALIGNED_V1",
+  "variant": "physical_mean",
+  "seed": 2,
+  "epochs": 100,
+  "validation_mse": 0.007259378209710121,
+  "stage1_validation_mse": 0.007264152634888887,
+  "feature_kind": "projected",
+  "controller_gamma": 0.03796483349092494,
+  "controller_ridge": 0.1,
+  "rho_scalar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "pi_scalar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "modulation_gate_rms_ratios": [
+    0.07583960145711899,
+    0.015409436076879501,
+    0.011614414863288403,
+    0.011200794950127602
+  ],
+  "trainable_parameter_count": 1032,
+  "test_access": false,
+  "sources": {
+    "config": "74ffae069a6bf6650685d3ebbe2ad298b251f86d77db790900c3bd651cc5c16e",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "targets": "be88fbaf15f15e68b2f331c990b44cecea609dafcf17709473ef4bca0d4cb463",
+    "stage1_checkpoint": "bb04647d74bed582c54ed8daa4fdc7e9fc9cf0aa411f3150251b7c78fdd19809",
+    "checkpoint": "f27196ec6d47e44622ad9f52dd36370a06e4ac68bc796866768f3df80db12d39",
+    "trainer": "9522cdf828277da4637421d016dcd5b18f84d6f67eb1cecaf5d16fac5103b2d7"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_AFTER_V27_OUTCOME_BEFORE_SCALE_SCAN",
+  "seed": 2026111061,
+  "count": 1000,
+  "sampler": "q~Uniform(-1,1)^16; states solved by the archived nonlinear heat FEM solver",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "New Heat FEM solver holdout for frozen V27 FNO equal-grid validation-selected inference scale, all three banks."
+}

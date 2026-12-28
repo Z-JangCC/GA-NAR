@@ -1,0 +1,374 @@
+{
+  "name": "IEEE-118 rich",
+  "equation": "(81); common AC equations of P1",
+  "physical_input_dimension": 36,
+  "physical_state_dimension": 180,
+  "section": "all regional load multipliers = 1+0.45u; first shunt =1.2v; other controls at reference",
+  "scalar_output": "voltage magnitude at bus 68",
+  "output_index": 154,
+  "input_domain_u_v": [
+    -1,
+    1
+  ],
+  "deduplication_note": "One IEEE-118 figure, using E.1 rich-control parameterization, not claiming the P1 load-only parameterization is identical.",
+  "source_files": [
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\power_flow\\rich_power_flow.py",
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\power_flow\\equations.py"
+  ],
+  "input_matrix": [
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.45,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.2
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "reference_parameter": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "population_note": "Disclosed operating section of the original rich-control equation, not the original independent-control training population.",
+  "output_transform": "none",
+  "equation_coefficients_changed": false,
+  "display_z_label": "$V_{68}$",
+  "evaluations": 40653,
+  "maximum_equation_residual": 9.998818311733516e-11,
+  "seconds": 1122.7167444229126,
+  "minimum_vm_evaluated": 0.9280266060444297,
+  "maximum_vm_evaluated": 1.0247768869171796,
+  "section_implementation_sha256": "d2b8eac268e14cfce3d38261ac87c272e0d632277373b8e738a1009efb8e75f6",
+  "case": "ieee118",
+  "function": "Original full-dimensional implicit equation restricted to declared two-input section; scalar output is the named state coordinate.",
+  "scope": "2D scalar mechanism section of the paper system; not the original full-dimensional NRGD spectrum or benchmark replication.",
+  "paper_pdf": ".\\materials\\submission.pdf",
+  "paper_pages": [
+    31,
+    32,
+    33
+  ],
+  "h": 0.35,
+  "h_note": "Illustrative two-input section uses frozen-template h=0.35; paper Table 8 full-dimensional benchmark uses 0.02.",
+  "geometry_centres": 256,
+  "angular_directions": 16,
+  "angular_rule": "uniform 2D spherical quadrature; antipodal response identity used exactly",
+  "display_domain": [
+    -0.8,
+    0.8
+  ],
+  "physical_section_coordinate_domain": [
+    -1,
+    1
+  ],
+  "geometry_population": "uniform over this declared two-dimensional section; not the paper full-dimensional training population",
+  "rank_used": 1,
+  "eigenvalues": [
+    1.0,
+    0.0
+  ],
+  "comparison_labels": [
+    "A",
+    "B",
+    "E"
+  ],
+  "comparison_ids": [
+    0,
+    1,
+    4
+  ],
+  "comparison_notes": [
+    "Reference",
+    "Higher intensity",
+    "State E"
+  ],
+  "pair_names": [
+    "A-B",
+    "A-E",
+    "E-B"
+  ],
+  "display": {
+    "t_label": "$u$",
+    "s_label": "$v$",
+    "z_label": "$V_{68}$",
+    "t_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "s_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "z_ticks": [
+      0.9992,
+      1.0013,
+      1.0033
+    ],
+    "response_ticks": [
+      -4.0,
+      0,
+      4.0
+    ],
+    "auto_probe_labels": true,
+    "z_no_offset": true,
+    "precision_note": "Tick precision adapted to the raw voltage range; no data scaling or output transformation."
+  },
+  "rho_range": [
+    0.3232522642917103,
+    0.7294371980930928
+  ],
+  "pi_R_range": [
+    0.9999930048375021,
+    0.999999998468946
+  ],
+  "allocation_undefined_at_zero_response": true,
+  "allocation_undefined_grid_count": 0,
+  "allocation_undefined_display": "masked grey, never assigned an invented fraction",
+  "locations": {
+    "A": {
+      "u_v": [
+        -0.20000000000000007,
+        0.24
+      ],
+      "value": 1.0027941231342132,
+      "rho": 0.3901046592029275,
+      "pi_R": 0.9999994279381889
+    },
+    "B": {
+      "u_v": [
+        0.48,
+        0.28
+      ],
+      "value": 1.002454170942437,
+      "rho": 0.5851159605955318,
+      "pi_R": 0.9999994540765726
+    },
+    "C": {
+      "u_v": [
+        -0.44000000000000006,
+        0.48
+      ],
+      "value": 1.0017541760824675,
+      "rho": 0.35412112077578933,
+      "pi_R": 0.9999977573770694
+    },
+    "D": {
+      "u_v": [
+        -0.52,
+        -0.4
+      ],
+      "value": 1.001289287852972,
+      "rho": 0.34503440579800904,
+      "pi_R": 0.9999979508530639
+    },
+    "E": {
+      "u_v": [
+        -0.20000000000000007,
+        -0.44000000000000006
+      ],
+      "value": 1.0027944844846186,
+      "rho": 0.3901369094615026,
+      "pi_R": 0.9999988258338021
+    },
+    "F": {
+      "u_v": [
+        -0.48000000000000004,
+        0.07999999999999996
+      ],
+      "value": 1.0015278659967692,
+      "rho": 0.34937620139719766,
+      "pi_R": 0.9999984003040874
+    }
+  },
+  "point_selection": "Data-selected A/B/E separated by >0.55 section units, remaining locations spread by >0.31; maps/operator unchanged.",
+  "independent_solver_or_original_residual_max_value_error": 0.0,
+  "independent_gradient_max_error": 0.0,
+  "gradient_finite_difference_max_error": 6.905605143585418e-12,
+  "npz_sha256": "bbb9c0197e4ee0b07429049c60b5a6481556199ff770210bb5a14a6674a89efd",
+  "generator_sha256": "7fa9a0922cc1ace31e8d3da1dcdcf8697d17b1a6d6cc94096dff72dbf07cdbe6",
+  "adapter_sha256": "576989963e10fd7278f4df520c8f7c0cf7f4c561229ae9a2a4a046c0797f9305",
+  "original_source_hashes": {
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\power_flow\\rich_power_flow.py": "c11cbc1d88af44958cd8b4a6dc807a884b7647ee67dbc1051b0d9a0e07f2d442",
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\power_flow\\equations.py": "de0f00f23bd3811f306514db0ef97122c505f56fb194e2f3a392b5a79d8de596"
+  },
+  "point_spreading_previous_npz_sha256": "a9f447839ecd831a25e7a4a998bd6a9ca8f647530d5c32fd42959bf2842ba111",
+  "point_spreading_script_sha256": "abfeeb308809fad8587179a46506649dc9179b350eea177d942c6dde0c54d778",
+  "point_spreading_independent_max_error": 0.0,
+  "previous_npz_sha256": "f0edf6e8bd93fc4b94a43efb44db09a2f1150f42af0224aa2964b726d7cdb341",
+  "displayed_location_direction_count": 96,
+  "profile_refinement": "96 actual solver-evaluated local directions; global and heatmap quadrature remains unchanged",
+  "profile_refinement_script_sha256": "41824b121f58847a2cfed4d83f4c24cbd174248d16fa47fc09216302fa0e6ead",
+  "profile_refinement_source_residual": 9.205431520479584e-11
+}

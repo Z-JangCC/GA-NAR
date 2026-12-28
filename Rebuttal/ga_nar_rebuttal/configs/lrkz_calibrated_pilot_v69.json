@@ -1,0 +1,30 @@
+{
+  "protocol_id": "LRKZ_LEARNED_CALIBRATION_DEVELOPMENT_PILOT_V69",
+  "status": "FROZEN_BEFORE_V69_TRAINING",
+  "development_only": true,
+  "source_protocol": "configs/lrkz_equal_search_v65.json",
+  "source_pilot": "rebuttal_runs/LRKZ_BRANCH_BALANCE_PILOT_V68/launch_summary.json",
+  "systems": {
+    "ieee118_acpf": ["gelu"],
+    "kuramoto64": ["gelu"],
+    "nonlinear_heat_fem": ["softplus"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0],
+  "initial_temperature_by_system": {
+    "ieee118_acpf": 2.0,
+    "kuramoto64": 1.0,
+    "nonlinear_heat_fem": 1.0
+  },
+  "epochs": 400,
+  "batch_size": 256,
+  "auxiliary_center_batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "adapter_scale": 0.1,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.0001,
+  "checkpoint_selection": "minimum validation standardized prediction MSE over 400 epochs",
+  "test_or_holdout_used": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "LOCKED_CENTER_INCLUDED_LOW_LABEL_COMPARISON_BEFORE_HOLDOUT_EVALUATION",
+  "supervised_train_count": 2000,
+  "geometry_center_count": 1024,
+  "additional_train_label_seed": 2026110961,
+  "epochs": 2000,
+  "patience": 200,
+  "modes": ["original", "physics", "generic"],
+  "seeds": [0, 1, 2],
+  "reason": "All geometry-center physical states are also supervised labels in every variant; 976 additional train-only labels are sampled once. This removes the extra-state-label imbalance in the earlier random 2000-label subset, while retaining the same offline geometry JVP cost and approximately matched optimizer update count.",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false
+}

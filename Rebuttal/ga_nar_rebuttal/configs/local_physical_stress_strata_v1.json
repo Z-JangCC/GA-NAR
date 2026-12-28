@@ -1,0 +1,9 @@
+{
+  "protocol": "LOCAL_PHYSICAL_STRESS_STRATA_V1",
+  "status": "VALIDATION_STRATA_DEFINED_BEFORE_STRATIFIED_RESULTS",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "definitions": ["rho_below_train_q25", "rho_above_train_q75", "rho_deviation_above_train_q75", "pi_deviation_above_train_q75", "joint_standardized_deviation_above_train_q75"],
+  "threshold_source": "512 exact train-geometry targets, never validation or test outcomes",
+  "minimum_validation_samples": 16,
+  "no_test_inputs_or_labels": true
+}

@@ -1,0 +1,41 @@
+{
+  "status": "PASS_GYPJ_V66_STRONGER_BASELINE_ALL_ARM_REPLAY",
+  "system": "nonlinear_heat_fem",
+  "family": "pinn",
+  "jobs": 9,
+  "max_replay_error": 2.6645352591003757e-15,
+  "means": {
+    "original": {
+      "mse": 0.00018651844208896734,
+      "residual": 3.488167976047912e-05
+    },
+    "physical": {
+      "mse": 0.00013159940393368146,
+      "residual": 3.352284447086639e-05
+    },
+    "rank_matched_random": {
+      "mse": 0.0001421127588571723,
+      "residual": 3.4639543083706354e-05
+    }
+  },
+  "physical_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 2,
+      "residual": 2
+    }
+  },
+  "new_original_validation_better_than_old": true,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_final_geometry_gate_certified": false,
+  "source_hashes": {
+    "config": "de1fc36bb58bf06f45896095b5448e5511d616c2425f053fb2d02cb536dba65a",
+    "model_lock": "fc8caf1daaf432e3373a149622697154e304074b03db7b5cf2b1c7c1860b20bc",
+    "labels": "fc18034ebba1f81b34029906a6852d6a973a5b097acc1218126863530df06822",
+    "evaluation": "dc8b7d08835600af02941bd62711b04ca0a7c67a046f565434d9c67d0fe3a715",
+    "verifier": "be7e056fca585d27a5db75114764c2db34aab3a02f42779ff1d781038d4ba7b3"
+  }
+}

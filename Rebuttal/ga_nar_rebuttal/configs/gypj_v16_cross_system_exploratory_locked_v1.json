@@ -1,0 +1,38 @@
+{
+  "status": "GYPJ_V16_PRELOCKED_CROSS_SYSTEM_EXPLORATORY",
+  "source_hashes": {
+    "kuramoto64:config": "2c4859abdeed7e70d7d287c11d379dfd5a823f20b13b0aea494d5f727164883c",
+    "kuramoto64:dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "kuramoto64:geometry": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+    "kuramoto64:geometry_meta": "23fa220155c71124a6cee8bd5790cca797fed49664962fc72b47c609f2d72bc1",
+    "kuramoto64:model_code": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+    "kuramoto64:runner": "75ff652b8d366ef80db430722479eea6ef85ba4ca5c222c36e1edad8cbd9ce6c",
+    "nonlinear_heat_fem:config": "2c4859abdeed7e70d7d287c11d379dfd5a823f20b13b0aea494d5f727164883c",
+    "nonlinear_heat_fem:dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "nonlinear_heat_fem:geometry": "e2260272273dc421046d1bd33ff98e21700fb53b591b0f13f62b8d21c27c7806",
+    "nonlinear_heat_fem:geometry_meta": "ad9caabd437b89fab3d2b358a591b6f479479cdfa60a002360bc04abf84e1250",
+    "nonlinear_heat_fem:model_code": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+    "nonlinear_heat_fem:runner": "75ff652b8d366ef80db430722479eea6ef85ba4ca5c222c36e1edad8cbd9ce6c"
+  },
+  "systems": {
+    "kuramoto64": {
+      "activation": "relu",
+      "geometry_centers": 512,
+      "epochs": 400
+    },
+    "nonlinear_heat_fem": {
+      "activation": "softplus",
+      "geometry_centers": 512,
+      "epochs": 400
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "claim_boundary": "Cross-system exploratory layer-wise candidate using archived train-only geometry targets whose Appendix J gates are unresolved; direct comparison is descriptive and not a final Full GA-NAR claim."
+}

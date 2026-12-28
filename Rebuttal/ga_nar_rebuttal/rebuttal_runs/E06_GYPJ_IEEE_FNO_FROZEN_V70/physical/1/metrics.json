@@ -1,0 +1,15 @@
+{
+  "status": "GYPJ_IEEE_FNO_FROZEN_V70_VALIDATION_SELECTED",
+  "variant": "physical",
+  "seed": 1,
+  "best_validation_mse": 5.884731251626363e-06,
+  "best_epoch": 299,
+  "epochs_completed": 300,
+  "adapter_trainable_parameters": 18191,
+  "training_wall_sec": 200.18589531071484,
+  "source_hashes": {
+    "lock": "22a5d16e9f2960d2abf5c4762473b42ff01dee04552613fe89f7de8e930bcd75",
+    "checkpoint": "afc91e3fd5810cc0b7810e0cc71cdec2348804519a9a3c6b1e6ecd0f1767afbe"
+  },
+  "test_or_holdout_used_for_selection": false
+}

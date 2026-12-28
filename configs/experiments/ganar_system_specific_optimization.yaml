@@ -1,0 +1,9 @@
+protocol: ganar-system-specific-optimization-v1
+parent_protocol: ganar-optimized-final-v1
+systems: [kuramoto64, nonlinear_heat_fem]
+candidate_set: [O01, O02, O03, O04, O06, O10]
+seeds: [0, 1, 2]
+selection: validation_prediction_mse_mean_over_seeds
+test_access_during_selection: false
+primary_comparator: pm_swiglu
+success: GA-NAR_less_than_PM-SwiGLU_for_all_three_seeds_per_system

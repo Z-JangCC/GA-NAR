@@ -1,0 +1,67 @@
+{
+  "status": "LOCKED_GYPJ_V65_NONZERO_READOUT_PLUGINS_UNTRAINED",
+  "config": {
+    "status": "PRESPECIFIED_POST_V64_HEAT_NONZERO_READOUT_PLUGIN_BEFORE_NEW_HOLDOUT",
+    "hypothesis": "The V64 trained readout is nonzero and improves the original DeepONet, but low-rate joint training leaves GA-NAR modulation nearly unchanged. Freeze the same trained V64 original per seed, then train physical and rank-matched random modulators only with an equal higher-rate budget; include the exact backbone identity as epoch-zero validation candidate.",
+    "system": "nonlinear_heat_fem",
+    "backbone": "V64 seed-matched validation-selected original Heat DeepONet with nonzero final branch readout",
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "train_count": 10000,
+    "epochs": 400,
+    "patience": 80,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "adapter_scale": 0.5,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "pi_sqrt_probability_floor": 1e-06,
+    "checkpoint_rule": "minimum original validation standardized MSE including exact epoch-zero frozen backbone",
+    "holdout_seed": 2026112065,
+    "holdout_count": 1000,
+    "holdout_generated_after_all_checkpoints_frozen": true,
+    "all_arms_seeds_required": true,
+    "v58_v59_v60_v64_outcomes_retained": true,
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_method_certified": false
+  },
+  "records": [
+    {
+      "seed": 0,
+      "backbone_sha256": "6ec5f74f73209d8ee016a727b7d9f6dae4f0966ad1b9ba2066a912a441060bd5",
+      "adapter_parameters": 55987
+    },
+    {
+      "seed": 1,
+      "backbone_sha256": "d27b727005e9dcca3d146e7e76c1c81c4735c3b0b2d89e92b183e28e2c262233",
+      "adapter_parameters": 55987
+    },
+    {
+      "seed": 2,
+      "backbone_sha256": "86390a1cf829d450a52ddb18b3b222f4a8924ea357c7a60d6dace82bb2dedf60",
+      "adapter_parameters": 55987
+    }
+  ],
+  "source_hashes": {
+    "config": "d4cc0d687f3b8b105270639bf2586972cded74d24c2b5d5aa3c96e92d6ebfc70",
+    "runner": "fa0cc0798cef4f663a6556fd5d6084f12a52f6da1d8c6ed1798460797f898245",
+    "wrapper": "9278d9a7d40af18ca26bc89522a8cb04f08455887831819e4676302f8c9cc238",
+    "v64_network": "fdfb8bd7c9926bcd1866cd00ec379f4f6479624c2801b106ae6ab3b289006789",
+    "data": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "targets": "6ca3c001acd74c9c055e7ad74a4f31ff6a1055d1ef4f7485b1bd704a4f65290a",
+    "original_0": "54fcb07c56affd9901250409170f892c766087332e96480a7a9774f0a39f05e7",
+    "original_1": "1a182cd0e7ed140654a5bfaf1582c064e4a99a53f9be30adbd86e6d88e4aaa22",
+    "original_2": "bd9491c1f634568e76a875ba07a4cc8ccf91f612c7e8ac913b6602adcdbb04ce"
+  },
+  "holdout_used_for_selection": false
+}

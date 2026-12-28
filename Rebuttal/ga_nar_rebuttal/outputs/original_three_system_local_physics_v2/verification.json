@@ -1,0 +1,56 @@
+{
+  "status": "PASS_ORIGINAL_THREE_SYSTEM_LOCAL_PHYSICS_V2",
+  "systems": 3,
+  "test_banks": 6,
+  "paired_checkpoints": 18,
+  "records": [
+    {
+      "system": "ieee118_acpf",
+      "bank": "CENTERED_IEEE_ORIGINAL_CONFIRM_V1",
+      "count": 1000,
+      "mse_wins": 3,
+      "residual_wins": 3,
+      "vectors_sha256": "403df1b0a3ce5d5be3e8c226e3db2d519bfe851e3b982a3963cd90a45292f616"
+    },
+    {
+      "system": "ieee118_acpf",
+      "bank": "CENTERED_IEEE_ORIGINAL_EXTERNAL_V1",
+      "count": 2000,
+      "mse_wins": 3,
+      "residual_wins": 3,
+      "vectors_sha256": "bca539f4636bc4389f3bc607c67d6dfa392cb5ba74ae3cac5b16af3dd241ce1e"
+    },
+    {
+      "system": "kuramoto64",
+      "bank": "KURAMOTO_GEOMETRY_ALIGNED_CONFIRM_V1",
+      "count": 1000,
+      "mse_wins": 3,
+      "residual_wins": 2,
+      "vectors_sha256": "7f709634a8704111b179e70007b885606dfb91689d3af3f4e2868c51117f404e"
+    },
+    {
+      "system": "kuramoto64",
+      "bank": "KURAMOTO_GEOMETRY_ALIGNED_EXTERNAL_V1",
+      "count": 2000,
+      "mse_wins": 3,
+      "residual_wins": 2,
+      "vectors_sha256": "09b1d1f484d81743545dd023e9cdfb4900fab0253e7a61b29882f8dc8b9ff719"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "bank": "CENTERED_HEAT_ORIGINAL_CONFIRM_V1",
+      "count": 1000,
+      "mse_wins": 3,
+      "residual_wins": 3,
+      "vectors_sha256": "60cec92f75aa051d981244f16cb206d3e59e376e7a46d46ecc101d8990e55636"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "bank": "CENTERED_HEAT_ORIGINAL_EXTERNAL_V1",
+      "count": 2000,
+      "mse_wins": 3,
+      "residual_wins": 3,
+      "vectors_sha256": "beb782ee2925870a4b5f271eca878a7aaa50ad85c2bfcfcfa37c2b80452251f1"
+    }
+  ]
+}

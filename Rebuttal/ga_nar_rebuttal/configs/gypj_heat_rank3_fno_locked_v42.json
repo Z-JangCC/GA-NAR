@@ -1,0 +1,82 @@
+{
+  "status": "LOCKED_GYPJ_HEAT_RANK3_FNO_V42",
+  "config": {
+    "status": "LOCKED_GYPJ_HEAT_RANK3_FNO_V42_STRONGER_SCALE_BEFORE_MODEL_OUTCOMES",
+    "system": "nonlinear_heat_fem",
+    "backbone": "PairedHeatFNO_width20_with_same_frozen_PM_anchor",
+    "geometry": "independently_passed_revised_rank3_V50_V51",
+    "modes": [
+      "original",
+      "physical",
+      "rank_matched_random",
+      "physical_projector_uniform_pi"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 400,
+    "patience": 50,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "adapter_scale": 0.1,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "validation_selection": "minimum original validation standardized MSE including epoch zero",
+    "primary_endpoint": "standardized MSE on fresh real-solver holdout",
+    "secondary_endpoint": "mean raw physical equation residual on the same holdout",
+    "holdout_seed": 2026111042,
+    "holdout_count": 1000,
+    "holdout_sampler": "q ~ Uniform(-1,1)^16",
+    "holdout_max_physical_residual": 1e-08,
+    "source_targets": "rebuttal_runs/LRKZ_HEAT_REVISED_TARGETS_V51/targets.npz",
+    "source_target_audit": "audits/lrkz_heat_revised_targets_v51_verification.json",
+    "source_gate": "rebuttal_runs/LRKZ_OTHER_SYSTEMS_GATE_V50/nonlinear_heat_fem/summary.json",
+    "source_parent": "configs/gypj_e06_joint_operator_locked_v1.json",
+    "source_original": "rebuttal_runs/E06_GYPJ_JOINT_OPERATOR_V1/nonlinear_heat_fem/original",
+    "test_or_holdout_used_for_training_or_selection": false,
+    "all_modes_and_seeds_must_be_reported": true,
+    "submitted_appendix_j_certified": false,
+    "development_history": "V39 passed revised rank-3 geometry yet physical adapter output modulation was only 1.62e-5 to 1.95e-5 RMS; the validation-selected checkpoints reached epochs 397-399. V42 raises the adapter training scale symmetrically for all three arms while preserving the same rank-3 targets, backbone, labels and loss weights. V39 negative outcome remains reported.",
+    "scope": "GypJ same-FNO revised rank-3 scale-0.1 test. All three adapter arms have equal topology, initialization, data, optimization and response budget. A new holdout is required after all models freeze. This revised result does not certify the submitted final GA-NAR."
+  },
+  "records": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "ad058dafff7ddcc4ebe305c6668044e815c5575b4bfac3573f34b8ac7a8c226b",
+      "original_checkpoint_sha256": "8d45d926cc4dc203719adcc09ebeded9c4bbd4b862a87318e261704f6f29bae4",
+      "original_parameters": 414177,
+      "adapter_parameters": 7841
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "4faebffba69e54f0cbe5cef922ae18d8fbe0707eebe81aeb7785ceacba8df58d",
+      "original_checkpoint_sha256": "951f94b0417025689564824c2f4d3e5deb42d25c7590025640bdd850b1ef2ff1",
+      "original_parameters": 414177,
+      "adapter_parameters": 7841
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "33d09696873bac246f23721e52bc8ec5207093c604db471bb367c7a96ff7a55f",
+      "original_checkpoint_sha256": "09094c7d0788a594321dc2cac96093529dc6e62f283367ef4f25011609f83f33",
+      "original_parameters": 414177,
+      "adapter_parameters": 7841
+    }
+  ],
+  "source_hashes": {
+    "config": "f893f69972516ad754f2254302872d4d0cf8610dd3bb4fd732d1d48c7015cfb5",
+    "parent": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+    "targets": "6ca3c001acd74c9c055e7ad74a4f31ff6a1055d1ef4f7485b1bd704a4f65290a",
+    "target_audit": "7af99b84fd0ada8eaa7fb751c7ff13b358e52f00f40f7531d0bdce59bbc773ab",
+    "gate": "6f7485842b9a795dc1eb505616ba713a43d3fcf6c6d59da780597599f070677e",
+    "dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "runner": "831ac9eaa61b744d22daab56162a49679b951f66a4ab9bd88759b0d55e30a4a5",
+    "wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

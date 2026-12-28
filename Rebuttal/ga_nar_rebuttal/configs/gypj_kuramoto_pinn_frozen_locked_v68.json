@@ -1,0 +1,88 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_PINN_FROZEN_V68_BEFORE_TRAINING",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_KURAMOTO_PINN_FROZEN_V68_BEFORE_TRAINING",
+    "hypothesis": "The jointly trained modulation gate saturates and its backbone no longer matches the stronger original. Test the incremental response-conditioned module with a frozen, validation-strengthened PINN backbone, equal physical/random capacity, weaker auxiliary weights and an epoch-zero identity checkpoint rule.",
+    "system": "kuramoto64",
+    "family": "pinn",
+    "original_source": "E06_GYPJ_BASELINE_STRENGTH_V66",
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "train_count": 10000,
+    "epochs": 300,
+    "patience": 80,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-05,
+    "adapter_scale": 0.005,
+    "rho_loss_weight": 0.001,
+    "pi_loss_weight": 1e-05,
+    "pi_sqrt_probability_floor": 1e-06,
+    "pinn_residual_weight": 0.0001,
+    "pinn_residual_batch_size": 16,
+    "checkpoint_rule": "minimum standardized validation MSE including epoch-zero exact original",
+    "holdout_seed": 2026112468,
+    "holdout_count": 1000,
+    "all_arms_and_seeds_required_before_holdout": true,
+    "holdout_generated_after_checkpoint_freeze": true,
+    "previous_adverse_result_retained": true,
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_geometry_gate_certified": false
+  },
+  "records": [
+    {
+      "seed": 0,
+      "original_checkpoint_sha256": "eff3ed9c78e793ac8b71da46adb55f597b6aabfe4e5a57c125006f2f9dcbc2a7",
+      "original_validation_mse": 0.0017523301066830754,
+      "frozen_backbone_state_sha256": "586bcefb63a127d1f8f0e95fb76cc626cc33cab89c2a2d6875e6c52fa45e6823",
+      "original_parameters": 65855,
+      "adapted_parameters": 42219,
+      "adapter_trainable_parameters": 42219
+    },
+    {
+      "seed": 1,
+      "original_checkpoint_sha256": "dd9d0aa8e7a02cd3eb3e6ca0a296387057f9affbffe8b41c4c94bf9d636721af",
+      "original_validation_mse": 0.001766304369084537,
+      "frozen_backbone_state_sha256": "9cf943fc4bbfd0452690140b2fac3f30eecec87eed202a004975b2618398e569",
+      "original_parameters": 65855,
+      "adapted_parameters": 42219,
+      "adapter_trainable_parameters": 42219
+    },
+    {
+      "seed": 2,
+      "original_checkpoint_sha256": "336ab23d30ca7925b5f3e5c7bf495e253398463fd341b45529063f0338b5ec40",
+      "original_validation_mse": 0.001694151374977082,
+      "frozen_backbone_state_sha256": "fddbccdc693f4a7f8c89c0e4d440b5549ae982a55ad932eac198735139432289",
+      "original_parameters": 65855,
+      "adapted_parameters": 42219,
+      "adapter_trainable_parameters": 42219
+    }
+  ],
+  "source_hashes": {
+    "config": "6c388e4881d6ec0b6bf44abf74c15902e4add137c0c076953026e2efb6756bbc",
+    "runner": "5b2e1862ce671318c74d23cd8c18a004c27c30c7502f1fc6403b90ebf0fef07c",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "targets": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "model": "9684d1ab13e9551134eea20670d755b037a033debd306edb893a3033edc38c3b",
+    "modulator": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c",
+    "v58_trainer": "1415f0790c2e9ccb9ac357b4878f277625ad4287172dab91d5d17ea632ad7abd",
+    "v66_trainer": "b07ad56c424e58f774bd4b0db55b117c09a9ce6b2bd9d84939c911cc77912951",
+    "v66_train_lock": "f0af8ac8cd72e6ac2ea40c0dc2c52b4e964c1a5bb6bb26432d0f3a8efc51478a",
+    "original_checkpoint:0": "eff3ed9c78e793ac8b71da46adb55f597b6aabfe4e5a57c125006f2f9dcbc2a7",
+    "original_metrics:0": "e0bf8b5988d5cec3cf738c9f2d06a6d16f70e0954303306730f13997639a2e8b",
+    "original_checkpoint:1": "dd9d0aa8e7a02cd3eb3e6ca0a296387057f9affbffe8b41c4c94bf9d636721af",
+    "original_metrics:1": "bbc9906b7cea6ba046df9e89b3290330cf77110dc36e7adbf8f66380634c09f8",
+    "original_checkpoint:2": "336ab23d30ca7925b5f3e5c7bf495e253398463fd341b45529063f0338b5ec40",
+    "original_metrics:2": "f49ae63ccf8fda0c3549d0a95f1ffa271b829de97142419566c47ad2dbf0c57b"
+  },
+  "holdout_used_for_selection": false
+}

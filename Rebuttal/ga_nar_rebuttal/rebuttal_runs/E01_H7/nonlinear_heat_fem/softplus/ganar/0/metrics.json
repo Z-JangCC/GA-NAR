@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "method": "Full GA-NAR",
+  "model": "ganar_softplus",
+  "seed": 0,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/nonlinear_heat_fem/ganar_softplus/0/checkpoint.pt",
+  "checkpoint_sha256": "0805fbebd6c2e8990ef1d6147337529a13d4a51db9312518e9f68d76e768374f",
+  "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+  "prediction_sha256": "f39d0d8e44714e70134dcc9d2c758e5415529023b3900affc7fb0255059b0b8c",
+  "residual_sha256": "906992496d6e61a4fe04d2514f2ad38fd861c97fc1a09e7af68664c1f562e943",
+  "replayed_mse_std": 4.3869866468054873e-07,
+  "archived_mse_std": 4.386986646805455e-07,
+  "replayed_residual_norm_mean": 2.2959439774473004e-05,
+  "archived_residual_norm_mean": 2.2959439774472916e-05,
+  "replayed_residual_rms": 2.4095127627077135e-05,
+  "archived_residual_rms": 2.40951276270771e-05,
+  "mse_relative_error": 7.361119081040656e-15,
+  "residual_relative_error": 3.8368282231516066e-15
+}

@@ -1,0 +1,29 @@
+{
+  "status": "LOCKED_AUTHOR_REVIEW_REVISED_METHOD_CONTRACT_V33",
+  "method_name": "GA-NAR-R4-ExactTrace",
+  "system_scope": "IEEE-118 parameter-to-state maps; transfer to other systems is unproven",
+  "backbone_scope": "same-backbone insertion only",
+  "projector_rule": "train-only response moment, 80%-mass rank-4 projector",
+  "allocation_rule": "pi_R = 4 * mean_response_R / (4 * mean_response_R + 95 * mean_response_complement)",
+  "rho_rule": "full-direction exact total response at h_pi=0.02, normalized by train-center mean; no separate h_rho claim",
+  "direction_budget": 99,
+  "exact_parameter_trace_probes": 99,
+  "geometry_centers": 1024,
+  "supervised_train_count": 2000,
+  "model_variants": ["original", "physical_exact4", "random_exact4"],
+  "adapter_parameters": 65935,
+  "original_backbone_parameters": 340982,
+  "validation_selection": "original validation MSE including epoch-zero function",
+  "holdout_used_for_selection": false,
+  "appendix_j_certified": false,
+  "claim_scope": "The revised contract supports a repeated IEEE same-backbone prediction gain against equal-capacity random geometry on V25/V26 and transfers to the independent PINN V22/V23 protocol. It does not support submitted-method SOTA, cross-system generality, or Appendix J certification.",
+  "source_artifacts": {
+    "operator_holdout_v25": "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_EVAL_V25/summary.json",
+    "operator_holdout_v26": "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_CONFIRM_EVAL_V26/summary.json",
+    "operator_replay_v25": "audits/gypj_stable_rank4_v25_holdout_verification.json",
+    "operator_replay_v26": "audits/gypj_stable_rank4_v26_holdout_verification.json",
+    "pinn_holdout_v22": "rebuttal_runs/E06_GYPJ_PINN_EXACT_RANK5_EVAL_V22/summary.json",
+    "pinn_holdout_v23": "rebuttal_runs/E06_GYPJ_PINN_EXACT_RANK5_CONFIRM_EVAL_V23/summary.json",
+    "local_gate_audit": "audits/gypj_v24_revised_gate_contract.json"
+  }
+}

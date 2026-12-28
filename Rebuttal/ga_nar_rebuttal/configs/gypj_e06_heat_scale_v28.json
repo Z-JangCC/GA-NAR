@@ -1,0 +1,15 @@
+{
+  "status": "PRESPECIFIED_VALIDATION_ONLY_HEAT_FNO_SCALE_DEVELOPMENT_AFTER_V27",
+  "system": "nonlinear_heat_fem",
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "adapter_scales": [0.0, 0.003, 0.01, 0.03, 0.1, 0.3],
+  "selection_unit": "one scale per bank and variant, minimizing three-seed mean original-validation MSE; ties choose smaller scale",
+  "variants": ["physics", "generic"],
+  "original_reference": "same three original FNO checkpoints as V27",
+  "checkpoints_frozen": true,
+  "training_or_checkpoint_reselection": false,
+  "holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "scope": "Post-V27 exploratory inference-scale test of frozen same-FNO physical and input-aligned random adapters. All banks, seeds and candidate scales remain visible. Fresh holdout is locked before scanning; no test-based selection."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "LOCKED_UNLABELED_CAPACITY_CONTROLS_BEFORE_NEW_HOLDOUT_EVALUATION",
+  "parent_physics_protocol": "configs/gypj_e06_ieee_lowlabel_centers_locked_v3.json",
+  "modes": ["true_projector_no_aux", "random_projector_no_aux"],
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "patience": 200,
+  "lambda_rho": 0.0,
+  "lambda_pi": 0.0,
+  "seeds": [0, 1, 2],
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Equal-capacity operator adapters without noisy auxiliary labels, using the same center-included 2000 supervised states, paired initial weights, optimizer schedule and validation selection as V3."
+}

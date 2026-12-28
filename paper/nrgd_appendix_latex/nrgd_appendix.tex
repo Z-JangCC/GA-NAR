@@ -1,0 +1,33 @@
+\providecommand{\NRGDFigureDir}{nrgd_appendix_latex/figures/nrgd}
+\newcommand{\NRGDSectionFigure}[3]{%
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.99\linewidth,height=0.81\textheight,keepaspectratio]{\NRGDFigureDir/#1.pdf}
+\begin{revision}
+\caption{#2}
+\label{#3}
+\end{revision}
+\end{figure}}
+
+\ifshowrevisions\addtocontents{apc}{\protect\color{revisionblue}}\fi
+\subsection{Nonlinear-Response Geometry on Parameter Sections}
+\label{app:nrgd-direct-state-sections}
+\ifshowrevisions\addtocontents{apc}{\protect\color{black}}\fi
+
+Finite-scale nonlinear-response geometry varies with operating conditions even when the physical state changes only slightly. Figure~\ref{fig:app-local} characterizes this dependence across the original benchmarks, while Figures~\ref{fig:app-nrgd-synthetic}--\ref{fig:app-nrgd-heat} examine two-dimensional parameter sections of seven physical systems. The sections display the physical state alongside directional Jacobian variation, local nonlinear-response intensity $\rho_G^\star$, and dominant-response share $\pi_R^\star$. For this sectional analysis, the finite-scale response is evaluated at $h=0.35$ in the standardized coordinates of each section.
+
+The state surfaces and response descriptors convey different aspects of the parameter-to-solution map. In the synthetic implicit system, $z_4$ varies while $q_4=0$, reflecting the influence of coupled parameters on the state (Figure~\ref{fig:app-nrgd-synthetic}). In IEEE-118, operating points A and B have voltage magnitudes differing by only $3.40\times10^{-4}$, whereas their local response intensities are $0.390$ and $0.585$ (Figure~\ref{fig:app-nrgd-ieee118}). A corresponding distinction appears in nonlinear heat conduction: A has a higher temperature than B ($1.802$ versus $1.304$) but a lower nonlinear-response intensity ($0.195$ versus $0.664$; Figure~\ref{fig:app-nrgd-heat}). Thus, neither a small difference in state value nor a larger state magnitude uniquely characterizes the local variation of the solution Jacobian.
+
+Response intensity and directional allocation also exhibit distinct state dependence. In Duffing, the intensity increases from $0.261$ at A to $0.799$ at B, accompanied by a change in dominant share from $0.815$ to $0.998$ (Figure~\ref{fig:app-nrgd-duffing}). By contrast, shallow-water intensity changes from $0.026$ to $0.400$ while the dominant share remains above $0.999999$ at both points (Figure~\ref{fig:app-nrgd-shallow-water}). Allen--Cahn similarly shows an intensity change from $0.345$ to $0.748$ with response concentrated along the dominant direction (Figure~\ref{fig:app-nrgd-allen-cahn}). These contrasting patterns distinguish variation in the overall magnitude of nonlinear response from variation in its distribution across dominant and complementary directions.
+
+The Kuramoto-64 section further reveals finite-scale phase response in a regime where the first control has negligible first-order gain at the reference point (Figure~\ref{fig:app-nrgd-kuramoto}). Across the seven systems, the directional-response maps visualize $\sqrt{r_G^h(x,n)}\,n$ and the corresponding dominant and complementary response magnitudes. Synthetic and Duffing exhibit appreciable complementary contributions, whereas the other illustrated sections show stronger concentration along the dominant direction. The combination of recurring directional structure and state-dependent response magnitude provides the physical basis for NRGD's global subspace, local intensity, and dominant/complement allocation descriptors.
+
+\NRGDSectionFigure{synthetic}{Synthetic implicit system. The state coordinate $z_4$ varies on a section with $q_4=0$, revealing nonlinear response through implicit parameter coupling.}{fig:app-nrgd-synthetic}
+\NRGDSectionFigure{ieee118}{IEEE-118 AC power flow. Voltage magnitude $V_{68}$ under regional load and shunt controls; local nonlinear-response intensity differs between operating points with similar voltage values.}{fig:app-nrgd-ieee118}
+\NRGDSectionFigure{duffing}{Coupled Duffing system. State $z_6$ under mean and spatial forcing, with operating-point variation in both nonlinear-response intensity and dominant/complement allocation.}{fig:app-nrgd-duffing}
+\NRGDSectionFigure{shallow_water}{Shallow-water system. Water-level coordinate $\eta_{28}$ on a positive-depth section; substantial intensity variation occurs alongside strongly dominant response allocation.}{fig:app-nrgd-shallow-water}
+\NRGDSectionFigure{kuramoto}{Kuramoto-64. Phase $\theta_1$ under structured frequency forcing with a fixed phase reference, showing nonlinear phase response over the parameter section.}{fig:app-nrgd-kuramoto}
+\NRGDSectionFigure{allen_cahn}{Allen--Cahn system. State $z_{28}$ under mean and spatial forcing, with variation in local intensity and consistently dominant response orientation at the illustrated operating points.}{fig:app-nrgd-allen-cahn}
+\NRGDSectionFigure{heat}{Nonlinear heat conduction. Center temperature $T(0.5,0.5)$ under positive-source forcing; the higher-temperature operating point exhibits lower nonlinear-response intensity.}{fig:app-nrgd-heat}
+
+\FloatBarrier

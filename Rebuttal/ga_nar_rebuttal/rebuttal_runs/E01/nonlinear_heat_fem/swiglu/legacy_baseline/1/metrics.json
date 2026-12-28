@@ -1,0 +1,21 @@
+{
+  "experiment_id": "E01",
+  "protocol_id": "LEGACY_MAIN_RIDGE",
+  "system": "nonlinear_heat_fem",
+  "activation": "swiglu",
+  "variant": "legacy_baseline",
+  "seed": 1,
+  "checkpoint_path": "GA_NAR_LW_LATEST_REPRO_RELEASE/ganar_lw_independent/results/nonlinear_heat_fem/pm_swiglu/1/checkpoint.pt",
+  "checkpoint_sha256": "56d088680e989f60bc0ffdbac567a663c1aad9bc75245a2c11a7505e4340b285",
+  "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+  "prediction_sha256": "bbfdbbf7c03ed1f8cacb907d6382c39ca8d4b3e70b328e348a065e9e40e02f3f",
+  "residual_sha256": "0e0bdd833d3145361eb5c5fb3ac3ca6e3052a797065247439632570af9d3ba93",
+  "replayed_mse_std": 1.6932285556506525e-06,
+  "historical_mse_std": 1.6932285556506506e-06,
+  "replayed_residual_norm_mean": 3.723311974255755e-05,
+  "replayed_residual_rms": 3.940705468500282e-05,
+  "historical_residual_norm_mean": 3.723311974255743e-05,
+  "historical_residual_rms": 3.940705468500263e-05,
+  "residual_relative_error": 3.2759206117558956e-15,
+  "status": "REPLAYED_MSE_AND_RESIDUAL"
+}

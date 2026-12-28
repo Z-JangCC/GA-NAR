@@ -1,0 +1,20 @@
+{
+  "status": "PROSPECTIVE_AFTER_V14_PROJECTOR_TARGET_FACTORIAL",
+  "system": "ieee118_acpf",
+  "factors": {"projector": ["physical", "rank_matched_random"], "response_targets": ["physical", "same_seed_random"]},
+  "new_modes": ["physical_projector_random_targets", "random_projector_physical_targets"],
+  "reused_modes": ["physical_projector_physical_targets", "random_projector_random_targets"],
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "batch_size": 256,
+  "geometry_batch_size": 64,
+  "patience": 200,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "lr_min": 0.00001,
+  "lambda_rho": 0.01,
+  "lambda_pi": 0.0001,
+  "holdout_used_for_selection": false,
+  "scope": "Post-V14 mechanism diagnostic: physical/random projector crossed with physically computed, input-aligned rho/pi targets. Cross cells intentionally break descriptor/projector semantic match; report interaction and all seeds, not a standalone fair baseline."
+}

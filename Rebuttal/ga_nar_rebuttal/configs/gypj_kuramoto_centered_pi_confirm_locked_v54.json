@@ -1,0 +1,116 @@
+{
+  "status": "LOCKED_GYPJ_CENTERED_PI_V54_FROZEN_MODELS_HOLDOUT_UNREAD",
+  "config": {
+    "status": "LOCKED_GYPJ_CENTERED_PI_V54_CONFIRMATION_BEFORE_V53_OUTCOMES",
+    "source_v53_config": "configs/gypj_kuramoto_centered_pi_v53.json",
+    "source_v53_lock": "configs/gypj_kuramoto_centered_pi_locked_v53.json",
+    "seed": 2026111054,
+    "count": 1000,
+    "sampler": "z ~ Uniform(-0.3,0.3)^63; q=parameter_from_state(z)",
+    "physical_label_residual_max": 1e-08,
+    "all_arms_and_seeds_required": true,
+    "model_retraining_or_reselection": false,
+    "test_or_holdout_used_for_selection": false,
+    "scope": "Second independent state-first Kuramoto physical holdout using exactly the frozen V53 original and four matched adapter arms. Its seed and sampler were fixed before the V53 first-holdout outcomes."
+  },
+  "records": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "validation_selected_epoch": 4
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "checkpoint_sha256": "ef43b760a9f61bc4b245eebef0683a83710de8c1f58b7c7165d34dd52cb7c6b4",
+      "validation_selected_epoch": 399
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "checkpoint_sha256": "a48c954c8df6761d7759164851006623f02540dcb450fabccec879f059b4d361",
+      "validation_selected_epoch": 24
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 0,
+      "checkpoint_sha256": "20aaf3e0e25745991c9ebdfe09e0f2274ef0878b79da8d62a2ae63531a198772",
+      "validation_selected_epoch": 394
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 0,
+      "checkpoint_sha256": "90188261d5beeb4d9336b50c1aef7fbed1c6cf2eb943dbc8514eede812999678",
+      "validation_selected_epoch": 399
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "validation_selected_epoch": 5
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "checkpoint_sha256": "8477c9c1b1dc1396fbc72481c7638df9d90ae1e1e8980f00499f31e33f70149b",
+      "validation_selected_epoch": 399
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "checkpoint_sha256": "0e71a019238a31568abb468a1344d8f0f98cb037620c1e38d9341061a6b84049",
+      "validation_selected_epoch": 63
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 1,
+      "checkpoint_sha256": "9d0d535b5b3c7dad65862b4e923edfe70f150af0f67c3a463d8dea0581557b6d",
+      "validation_selected_epoch": 386
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 1,
+      "checkpoint_sha256": "905e398e32fed968f299f3ca885c7bc72c9007ea909f0a2c311062a404972640",
+      "validation_selected_epoch": 399
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "validation_selected_epoch": 3
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "checkpoint_sha256": "8d35385ddb2cf1d60cb1507db8ff14da2c1da268894d5d6781600411b784696b",
+      "validation_selected_epoch": 395
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "checkpoint_sha256": "d2c68f24e92323d4cc058e81171be9364184a7d9b4b55e9c8b2e951680e07c6a",
+      "validation_selected_epoch": 40
+    },
+    {
+      "variant": "physical_projector_uniform_target",
+      "seed": 2,
+      "checkpoint_sha256": "67b581f5d179bf496f579320f4ca841e73e176dff215de86aab695c27b391c2e",
+      "validation_selected_epoch": 381
+    },
+    {
+      "variant": "physical_projector_shuffled_target",
+      "seed": 2,
+      "checkpoint_sha256": "bb38f6eaf95e931e88dd95fcf9430d1053b308e78ff75c881da6ef588dc918bc",
+      "validation_selected_epoch": 374
+    }
+  ],
+  "source_hashes": {
+    "config": "02dff6fd50292d79f060fd2974d17efda4168c3971be506b089a1a02c23efece",
+    "v53_config": "83e1aad5f6be0822b4f9499b045c843d3988a41a2c197dbc17ebea190803940c",
+    "v53_lock": "50db77b9508123baf7fa6bd722acc473fcca278e11d5b31de91a86053e0024cf",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "code": "343d2e252b7e3610d8316cb2efa4abf8ac9752093ef2d28cffb982d245ec9fd4"
+  },
+  "test_or_holdout_used_for_selection": false
+}

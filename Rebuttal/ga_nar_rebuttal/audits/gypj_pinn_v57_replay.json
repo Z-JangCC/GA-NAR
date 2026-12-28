@@ -1,0 +1,46 @@
+{
+  "status": "PASS_GYPJ_PINN_V57_ALL_ARMS_INDEPENDENT_REPLAY",
+  "jobs": 12,
+  "max_replay_error": 2.886579864025407e-15,
+  "means": {
+    "original": {
+      "mse": 0.00010993174000190012,
+      "residual": 0.019336604250295736
+    },
+    "physical_exact5": {
+      "mse": 0.00010594324800633083,
+      "residual": 0.01898217473408787
+    },
+    "random_exact5": {
+      "mse": 0.00010862765909376339,
+      "residual": 0.01911710216927522
+    },
+    "capacity_matched_no_geometry": {
+      "mse": 0.00010671804036387617,
+      "residual": 0.018593949723019705
+    }
+  },
+  "physical_paired_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 3
+    },
+    "random_exact5": {
+      "mse": 3,
+      "residual": 2
+    },
+    "capacity_matched_no_geometry": {
+      "mse": 2,
+      "residual": 0
+    }
+  },
+  "prospective_complete_capacity_rule_pass": true,
+  "source_hashes": {
+    "config": "2c79a27fa4246d4a4fe2d24840c03958bb684c625ac17cab52c2a210678ebbab",
+    "lock": "4a21cc092d95906c9517204cd6d9817955fcb1cdb3ef93d0ef7bf3b0f61489ea",
+    "labels": "8e2dc9686da10d6562fa275c1ed26218687f514e84d2015b18e07aeded3cf535",
+    "evaluation": "b5f833db511f213f60922e4fefa3c79b2600127727e6e269fa4a3ddcb650c2de",
+    "verifier": "1db320886f2d96bf34b57c87ffcfa7c01b6364fd74017b3b1b85ce844cea397b"
+  },
+  "submitted_final_method_or_appendix_j_certified": false
+}

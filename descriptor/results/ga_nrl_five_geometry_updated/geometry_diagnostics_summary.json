@@ -1,0 +1,15 @@
+[
+  {
+    "benchmark": "shallow_water_2d",
+    "centers": 1280,
+    "diagnostic_centers": [
+      964,
+      1194,
+      1170
+    ],
+    "directions_per_center": 16,
+    "r90": 44,
+    "rank": 16,
+    "selected_scale": 0.02
+  }
+]

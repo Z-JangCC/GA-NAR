@@ -1,0 +1,16 @@
+{
+  "status": "GYPJ_KURAMOTO_PINN_FROZEN_V68_VALIDATION_SELECTED",
+  "variant": "physical",
+  "seed": 0,
+  "best_validation_mse": 0.0010942096705548465,
+  "best_epoch": 296,
+  "epochs_completed": 300,
+  "pinn_residual_sample_calls": 192000,
+  "adapter_trainable_parameters": 42219,
+  "training_wall_sec": 159.9926266092807,
+  "source_hashes": {
+    "lock": "d8c89e727f6d5e6e62287ce718679a0f72e3116e5fa471d5ee0ffed570058023",
+    "checkpoint": "34e12551eb96d6a54a87b8aca1dcf51d22a5d7f0204f628adae55d0865a875d7"
+  },
+  "test_or_holdout_used_for_selection": false
+}

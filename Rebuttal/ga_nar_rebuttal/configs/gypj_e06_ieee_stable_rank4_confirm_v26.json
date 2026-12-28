@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_AFTER_V25_OUTCOME_BEFORE_FROZEN_CONFIRMATION",
+  "seed": 2026111037,
+  "count": 1000,
+  "sampler": "scale~U(0.85,1.15), eps~U(-0.05,0.05), q=scale*(1+eps)",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Second disjoint IEEE solver holdout of frozen V25 stable-rank4 DeepONet checkpoints; no retraining or reselection."
+}

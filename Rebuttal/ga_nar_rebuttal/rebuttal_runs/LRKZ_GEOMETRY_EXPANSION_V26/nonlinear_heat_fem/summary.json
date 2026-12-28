@@ -1,0 +1,23 @@
+{
+  "status": "LRKZ_V26_EXPANDED_TRAIN_ONLY_EXACT_TRACE_TARGETS",
+  "system": "nonlinear_heat_fem",
+  "new_centers": 2048,
+  "old_centers": 512,
+  "rank": 5,
+  "scale": 0.02,
+  "rho_target_sd": 0.002169717220998496,
+  "pi_dominant_sd": 0.0011367875449338415,
+  "max_center_physical_residual": 9.99911040062721e-13,
+  "wall_sec": 198.64687993563712,
+  "test_data_used": false,
+  "appendix_j_certified": false,
+  "source_hashes": {
+    "config": "f36f70970a04a8966c9d005cb8eb8c54034f2ecbd20e948600e07a12ba3d0010",
+    "dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "old_target": "e6bb00e9b6337d31caf5364bcef9c173cef069c4e075946396ff2eb65ff789f7",
+    "old_summary": "2442a099f7f99560821d2fa80e1a66be75b057e848934fe773114bc7306d5be1",
+    "new_target": "7452e4e9f96e1079425713c0aafbaab52a9eab1f570eb7d6d3ef13387bf44d11",
+    "code": "cee91bf924ae33de44039aa526d91b8868d03b7f30da433f8473accec437fff5"
+  },
+  "claim_boundary": "Additional physical target labels use only original training indices, frozen projector, frozen rho normalization and the same scale. V25 outcomes motivated this exploratory expansion; a new independent holdout is required for any developed model claim."
+}

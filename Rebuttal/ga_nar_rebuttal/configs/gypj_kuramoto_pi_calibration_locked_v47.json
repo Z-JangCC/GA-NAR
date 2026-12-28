@@ -1,0 +1,101 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_PI_V47_GRID_HOLDOUT_UNREAD",
+  "config": {
+    "status": "LOCKED_GYPJ_KURAMOTO_PI_CALIBRATION_V47_BEFORE_VALIDATION_SCAN",
+    "source_training_config": "configs/gypj_kuramoto_rank1_deeponet_v43.json",
+    "source_training_lock": "configs/gypj_kuramoto_rank1_deeponet_locked_v43.json",
+    "source_training_replay": "audits/gypj_kuramoto_rank1_deeponet_v43_replay.json",
+    "modes": [
+      "physical",
+      "rank_matched_random",
+      "physical_projector_uniform_pi"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "pi_blend_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "pi_rule": "pi_used = alpha * learned_pi + (1-alpha) * [0.5,0.5]",
+    "selection_rule": "separately for each arm, minimize three-seed mean standardized MSE on original validation split; tie selects smaller alpha",
+    "holdout_seed": 2026111047,
+    "holdout_count": 1000,
+    "holdout_sampler": "z ~ Uniform(-0.3,0.3)^63; q = parameter_from_state(z)",
+    "holdout_max_physical_residual": 1e-08,
+    "model_retraining_or_checkpoint_reselection": false,
+    "test_or_holdout_used_for_selection": false,
+    "submitted_appendix_j_certified": false,
+    "scope": "Equal-budget validation-only pi-strength calibration of the frozen V43 rank-1 Kuramoto DeepONet physical, random and uniform arms. Source V43/V45 negative uniform outcomes remain reported. New holdout is generated after the scan lock and is never used for selection."
+  },
+  "checkpoints": [
+    {
+      "mode": "physical",
+      "seed": 0,
+      "checkpoint_sha256": "205e7b715519073217ccddb776fbe101cd3520fc3698afa0c68f14c6cbe3cbed",
+      "best_epoch": 373
+    },
+    {
+      "mode": "physical",
+      "seed": 1,
+      "checkpoint_sha256": "74502c94c97bd931518bf1b114f82676064edb43321fef4348cbd6e12b84d21b",
+      "best_epoch": 388
+    },
+    {
+      "mode": "physical",
+      "seed": 2,
+      "checkpoint_sha256": "4b7bdf6d37b173161047ad8221203447f0dd81ee4f5c93f81c0e17f411871c17",
+      "best_epoch": 384
+    },
+    {
+      "mode": "rank_matched_random",
+      "seed": 0,
+      "checkpoint_sha256": "91e1e0b347efd95109b11eb726e90fa43bb59467d491d5247fe6d191b5287051",
+      "best_epoch": 47
+    },
+    {
+      "mode": "rank_matched_random",
+      "seed": 1,
+      "checkpoint_sha256": "31fc2414b177f9863feba07cffe8454f094491e0bf833af44433f44c1c32a1b6",
+      "best_epoch": 37
+    },
+    {
+      "mode": "rank_matched_random",
+      "seed": 2,
+      "checkpoint_sha256": "1002cdb628d6ff02388476b3c7a7e7f5ee733b78444adbf4df86f2a9663c4459",
+      "best_epoch": 150
+    },
+    {
+      "mode": "physical_projector_uniform_pi",
+      "seed": 0,
+      "checkpoint_sha256": "240a6d3ef49ae074eb0a64df059f641f2303a37388d863090c9afe05a41d2e01",
+      "best_epoch": 382
+    },
+    {
+      "mode": "physical_projector_uniform_pi",
+      "seed": 1,
+      "checkpoint_sha256": "63d4c893b7bae7eb13481703309dadd5b79269021c916005759ff9e26e6f0404",
+      "best_epoch": 399
+    },
+    {
+      "mode": "physical_projector_uniform_pi",
+      "seed": 2,
+      "checkpoint_sha256": "378bb92da3de6443ff24daa03111db560069b0a788c7e9395bd1d0b21d40d57b",
+      "best_epoch": 384
+    }
+  ],
+  "source_hashes": {
+    "config": "7c1d8ce364f0d95a7d96ce942fd382142d4da2d5c51269fe94d00e36d5ade147",
+    "training_config": "ccfeb99ca7e973c68baee56fe1f10d8f38a18db479e1c4d17018a4ce8b34669e",
+    "training_lock": "fa66e441f8c7cdbe8af0a13ff80b5cf26c876e68d5d9ac7a4ec78604175c162f",
+    "source_replay": "7a57ad3d3830e7c33cf10553a637fd5c9ed8a4f899686b2328db20d768b84811",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "runner": "659ab974509a9bb0d0126a80b194dec590a694a50771d9f232f7fbb85907e3ef"
+  },
+  "test_or_holdout_used_for_selection": false
+}

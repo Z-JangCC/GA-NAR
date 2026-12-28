@@ -1,0 +1,18 @@
+{
+  "system": "ieee118",
+  "status": "passed",
+  "grid_points": 81,
+  "continuation_steps_per_point": 8,
+  "direct_vs_continuation_max_state_error": 6.617317804824552e-12,
+  "minimum_jacobian_singular_value": 0.1442040725208472,
+  "minimum_vm": 0.9281822691722273,
+  "maximum_vm": 1.024775339336341,
+  "chosen_config": {
+    "key": "ieee_load_shunt",
+    "system": "ieee118",
+    "mode": "load_shunt",
+    "section": "all regional load multipliers = 1+0.45u; first shunt =1.2v; other controls at reference",
+    "output_index": 154,
+    "scalar_output": "voltage magnitude at bus 68"
+  }
+}

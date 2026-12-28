@@ -1,0 +1,32 @@
+{
+  "protocol_id": "ABOK_Q3_CROSS_SAMPLE_V1",
+  "test_count": 512,
+  "sample_seed": 20271111,
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "scenarios": {
+    "forcing_1p5": {
+      "control_gain": 1.5,
+      "systems": ["shallow_water_2d", "nonlinear_resistor_4x4", "allen_cahn_2d", "reaction_transport_5x5", "hydraulic_pipe_8x8"]
+    },
+    "regional_parameter_0p9": {
+      "dominant_group_absolute_value": 0.9,
+      "systems": ["nonlinear_resistor_4x4", "reaction_transport_5x5", "hydraulic_pipe_8x8"]
+    },
+    "combined_1p5_0p9": {
+      "control_gain": 1.5,
+      "dominant_group_absolute_value": 0.9,
+      "systems": ["nonlinear_resistor_4x4", "reaction_transport_5x5", "hydraulic_pipe_8x8"]
+    }
+  },
+  "system_protocols": {
+    "shallow_water_2d": "ABOK_SHALLOW_WATER_EXTENSION_V1",
+    "nonlinear_resistor_4x4": "ABOK_NONLINEAR_RESISTOR_EXTENSION_V1",
+    "allen_cahn_2d": "ABOK_ALLEN_CAHN_EXTENSION_V1",
+    "reaction_transport_5x5": "ABOK_REACTION_TRANSPORT_EXTENSION_V1",
+    "hydraulic_pipe_8x8": "ABOK_HYDRAULIC_PIPE_EXTENSION_V1"
+  },
+  "selection_rule": "all predeclared scenarios, systems, banks and seeds are reported; no test-based model or scenario selection",
+  "primary_outcomes": ["standardized_test_mse", "physical_residual_rms_mean"],
+  "test_used_for_selection": false
+}

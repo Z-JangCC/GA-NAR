@@ -1,0 +1,30 @@
+{
+  "status": "E04J_IEEE_V8_EXACT_TRACE_TRAIN_TARGETS_EXPLORATORY",
+  "centers": 1024,
+  "reused_prefix_centers": 32,
+  "rank": 5,
+  "rank_mass_rule": 0.8,
+  "rho_mean": 0.49857210502980986,
+  "rho_sample_sd": 0.02655445337391484,
+  "pi_dominant_mean": 0.8600917369584661,
+  "pi_dominant_sample_sd": 0.0074007006925048075,
+  "pi_dominant_min": 0.8478615866256829,
+  "pi_dominant_max": 0.875051600270591,
+  "new_response_calls": 98208,
+  "new_wall_sec": 76.5103010777384,
+  "test_data_used": false,
+  "paper_faithful_targets_certified": false,
+  "full_appendix_j_certified": false,
+  "source_hashes": {
+    "config": "87b55634d7ad5afb660fb6ae1ec14b6bbb7d392ee0aeb4ad6d2a7e7138af6bf1",
+    "source_bank": "89877da91f57be4fc663a7fdbb9368122d14c6c8d37c1f89d9b971490b7659f4",
+    "source_verification": "c72b7c47ae97aabfbb5868584301cc3d1949054c1f4927b91a422cd766a6d61e",
+    "pilot_bank": "690c23e689e3adb0fb37ebddab6ee8452c9119ceb39efd0c664c8d006816557d",
+    "pilot_verification": "8f6bf74f12628fa909404423df10e8dd7273d7555d20f387fb6fe53acb68cb08",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "response_bank": "d35c963178ea6e3a6cee2a06cfd2cab3809fbc1fcbc84fe085bae9f26573371e",
+    "geometry_targets": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+    "code": "c9c53de4d427e4107f47aca1697bb898a945bb7d14feed125519e933fb1c75e8"
+  },
+  "scope": "Full Frobenius-trace rho/pi targets on 1024 train-only centers under the revised 80%-mass projector; V7's first 32 physical responses are reused exactly. These are exploratory targets and cannot be called Appendix J-certified or submitted Full GANR supervision."
+}

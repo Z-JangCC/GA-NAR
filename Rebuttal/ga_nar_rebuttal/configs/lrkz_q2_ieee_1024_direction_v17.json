@@ -1,0 +1,16 @@
+{
+  "protocol_id": "LRKZ_Q2_IEEE_1024_DIRECTION_DIAGNOSTIC_V17",
+  "status": "LOCKED_BEFORE_1024_DIRECTION_BANK",
+  "source_state_bank": "data_store/geometry/ieee118_acpf_v2/score_bank.npz",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "center_count": 1024,
+  "directions_per_center": 1024,
+  "nested_direction_budgets": [256, 512, 768, 1024],
+  "scale": 0.02,
+  "hutchinson_probes_per_center": 8,
+  "direction_namespace": "LRKZ_Q2_IEEE_1024_DIRECTION_V17",
+  "workers": 32,
+  "test_data_used": false,
+  "appendix_j_certified": false,
+  "model_training_started": false
+}

@@ -1,0 +1,69 @@
+{
+  "status": "LOCKED_GYPJ_V62_FNO1D_PLUGINS_UNTRAINED",
+  "config": {
+    "status": "PRESPECIFIED_POST_V61_NUMERIC_REPAIR_BEFORE_NEW_HOLDOUT",
+    "hypothesis": "V61 random-adapter training encountered a nonfinite loss. Use a strictly positive clamp in the Hellinger pi loss, lower the common learning rate and adapter scale for both physical/random arms, and retain the same frozen original FNO-1D plus validation-only epoch-zero identity rule.",
+    "system": "kuramoto64",
+    "backbone": "same V58 validation-selected original FNO-1D checkpoints, all backbone weights frozen",
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "train_count": 10000,
+    "epochs": 400,
+    "patience": 80,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-05,
+    "adapter_scale": 0.01,
+    "rho_loss_weight": 0.001,
+    "pi_loss_weight": 1e-05,
+    "pi_sqrt_probability_floor": 1e-06,
+    "allocation_map": "same bounded centered-pi modulator for physical and random, each using its own train-only mean target",
+    "checkpoint_rule": "minimum original validation standardized MSE including exact epoch-zero original FNO",
+    "holdout_seed": 2026111862,
+    "holdout_count": 1000,
+    "holdout_generated_after_all_checkpoints_frozen": true,
+    "all_arms_seeds_required": true,
+    "previous_v58_result_retained": true,
+    "v61_failure_retained": true,
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_method_certified": false
+  },
+  "records": [
+    {
+      "seed": 0,
+      "frozen_backbone_sha256": "0472243062940d24c03bd96cd85d3375e86b835be70e710b04172b2288f32261",
+      "adapter_trainable_parameters": 14735
+    },
+    {
+      "seed": 1,
+      "frozen_backbone_sha256": "4d2e9a8ec0de07a0ab422c73f000749b182edcb1250bdd8b909c44ea9d8df8b9",
+      "adapter_trainable_parameters": 14735
+    },
+    {
+      "seed": 2,
+      "frozen_backbone_sha256": "627b5ecf9fe0a0de1b17965ba563b0e9371df27f5d5a7442859b61cd6b2d71fd",
+      "adapter_trainable_parameters": 14735
+    }
+  ],
+  "source_hashes": {
+    "config": "aa7a4a1f3150da8710de4a2c50e24117cc4e249140767cf554b89ac16dcb0ade",
+    "runner": "81802746e84dfa23e5c0af3b947d00da3bae9e22935012df8300a52067ccdf5b",
+    "fno_model": "9684d1ab13e9551134eea20670d755b037a033debd306edb893a3033edc38c3b",
+    "centered_modulator": "a128de84f473ecc8a9b7a88ce942a926a238161ecf94224ea3b48539970f8e01",
+    "targets": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "original_0": "6bf5e00fa9c96d834d6e29e2223c3742234fcb6c90f94e6171b9d65904e7a937",
+    "original_1": "7ccf14088f6507e9cabd36a74ab6ca75ee52a8f86e72ae0b5a4de635bbd35902",
+    "original_2": "400c40c809d92247ce6fbc5003cf19aa4a8af301702b6538bf9b2fc0a0cc8383"
+  },
+  "holdout_used_for_selection": false
+}

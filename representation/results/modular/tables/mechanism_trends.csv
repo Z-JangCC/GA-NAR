@@ -1,0 +1,1 @@
+factor,family,system,model,metric,n_levels,n_observations,spearman_rho,spearman_pvalue,linear_slope_per_unit,standardized_slope,low_level,high_level,low_mean,high_mean,extreme_relative_change_pct,extreme_log_ratio,cohen_d_high_vs_low,status

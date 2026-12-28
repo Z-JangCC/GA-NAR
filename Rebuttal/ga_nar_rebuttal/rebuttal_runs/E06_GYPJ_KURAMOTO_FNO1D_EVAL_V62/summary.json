@@ -1,0 +1,107 @@
+{
+  "status": "GYPJ_V62_KURAMOTO_FNO1D_ALL_ARMS_EVALUATED",
+  "rows": [
+    {
+      "variant": "original",
+      "seed": 0,
+      "mse": 0.014110094064533465,
+      "residual": 0.02808456923228232,
+      "checkpoint_sha256": "6bf5e00fa9c96d834d6e29e2223c3742234fcb6c90f94e6171b9d65904e7a937",
+      "vector_sha256": "c18f949060ad69fd900d48f12efc5a7622d4a731f7818ece866027f37ad5ea68"
+    },
+    {
+      "variant": "physical",
+      "seed": 0,
+      "mse": 0.013458350886066507,
+      "residual": 0.028127856079048344,
+      "checkpoint_sha256": "354de22535dee2a9a72090800bbd6182d78c1232e476c1e187f648146578ef41",
+      "vector_sha256": "330077116ef3ea6795c000239a9e87c3652ea4e50dd7d0cdd0c4e5f7aa92702a"
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "mse": 0.013949267860236658,
+      "residual": 0.02797898869824741,
+      "checkpoint_sha256": "a6ea6ae729d668a71465e5070e0c95d3424907b68b00599b7017a6fd3490934f",
+      "vector_sha256": "70a47b921af5a231e768a8c5a30d9a4269e7adabeab95762f4489ac7463fbc87"
+    },
+    {
+      "variant": "original",
+      "seed": 1,
+      "mse": 0.014810126414435095,
+      "residual": 0.030563621092822024,
+      "checkpoint_sha256": "7ccf14088f6507e9cabd36a74ab6ca75ee52a8f86e72ae0b5a4de635bbd35902",
+      "vector_sha256": "eb9c776d6d52c728f76aada0d2eae365a8c8881e78373bdf4fc6e231bd3a9345"
+    },
+    {
+      "variant": "physical",
+      "seed": 1,
+      "mse": 0.012509662500040982,
+      "residual": 0.03066522707019185,
+      "checkpoint_sha256": "e8d10f9e0d0ba950225efed12e8abf8d47f96d77483fa8343ebc7c73ebc8de88",
+      "vector_sha256": "dd424876a5310afd15f44775621a5456855a78e21d0e162f5a162d49255a6489"
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "mse": 0.014615532821403312,
+      "residual": 0.03055138347969895,
+      "checkpoint_sha256": "3b4611a36bef3076ebf7d0b22d81dc9e6eac7a1b080441d33e414f06a20c54a9",
+      "vector_sha256": "e5899948fbd74efb4659131d09d821efc0b81150fd12600f8cb9363092a59dfe"
+    },
+    {
+      "variant": "original",
+      "seed": 2,
+      "mse": 0.014621548159499636,
+      "residual": 0.028262160575811032,
+      "checkpoint_sha256": "400c40c809d92247ce6fbc5003cf19aa4a8af301702b6538bf9b2fc0a0cc8383",
+      "vector_sha256": "f7671a463a6e27df9d4cf9ba9bc200c5d598b4690e1ab44b8fa278183547a8de"
+    },
+    {
+      "variant": "physical",
+      "seed": 2,
+      "mse": 0.013934132081811016,
+      "residual": 0.028301573514783785,
+      "checkpoint_sha256": "334046e3414d0fc79e22ee0401a878ef24218f3f807ddb94bc7c22c68c2ae17b",
+      "vector_sha256": "fddc9681c2d6f626c813f141b3f93308199f464cca100ffdd0cd182c95ee4998"
+    },
+    {
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "mse": 0.014361115299475804,
+      "residual": 0.028282939364523484,
+      "checkpoint_sha256": "b8df01ad8d5d6bdd56a9abc97addea21a488141765ffe8c57930c753555bbd2b",
+      "vector_sha256": "825a6d98179e9878cc16ccb1a75a68bb378e78ca18ca9b2ab4b99c8aed539d41"
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.014513922879489398,
+      "residual": 0.02897011696697179
+    },
+    "physical": {
+      "mse": 0.013300715155972835,
+      "residual": 0.029031552221341326
+    },
+    "rank_matched_random": {
+      "mse": 0.014308638660371924,
+      "residual": 0.028937770514156615
+    }
+  },
+  "physical_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 0
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 0
+    }
+  },
+  "source_hashes": {
+    "holdout_lock": "c1270f9a3d3a015d1d6c3fd15975fee559d6aeed1829741166f61ffbd8fa9c0b",
+    "labels": "c9e6a80d5357c2c61207dbe1c32f73dd2c86c0839c71b7bbe4096b21dc0494ca",
+    "code": "81802746e84dfa23e5c0af3b947d00da3bae9e22935012df8300a52067ccdf5b"
+  },
+  "submitted_final_method_certified": false
+}

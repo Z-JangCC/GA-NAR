@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "replayed_checkpoints": 210,
+  "pdf_cells": 70,
+  "max_nrmse_abs_error_from_vectors": 0.0,
+  "max_pointwise_abs_error_from_vectors": 0.0,
+  "pdf_cells_matching_display": 70,
+  "replay_protocol": "CUDA float32 matmul_precision=high",
+  "original_source": "representation"
+}

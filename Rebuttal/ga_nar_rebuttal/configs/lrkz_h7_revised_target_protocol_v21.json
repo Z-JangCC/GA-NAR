@@ -1,0 +1,40 @@
+{
+  "protocol_id": "LRKZ_H7_REVISED_EXACT_TRACE_V21",
+  "status": "LOCKED_BEFORE_H7_TARGET_CONSTRUCTION",
+  "scope": "Seven Appendix H settings under an active Eq9-14 candidate; revised exploratory protocol, not submitted Appendix J",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "seeds": [0, 1, 2],
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "ieee_dataset": "Rebuttal/ga_nar_rebuttal/data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "ieee_physical_targets": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz",
+  "ieee_random_targets": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_Q4_RANDOM_PROJECTOR_TARGETS_V14/random_projector_targets.npz",
+  "center_count": {"ieee118_acpf": 1024, "kuramoto64": 512, "nonlinear_heat_fem": 512},
+  "scale": 0.02,
+  "rank_source": "frozen archived train-only DRS projector for P2/P3; revised verified V8 rank-5 projector for P1",
+  "target_estimator": "full standardized parameter Frobenius trace on orthonormal dominant/complement basis",
+  "random_projector_seed_rule": "sha256(protocol_id|system|seed), first eight bytes little endian",
+  "rho_target": "physical-basis total trace normalized by physical training-center mean, shared across variants",
+  "pi_target": "physical basis, seed-specific random basis, or fixed (0.5,0.5)",
+  "training": {
+    "epochs": 200,
+    "batch_size": 256,
+    "auxiliary_center_batch_size": 64,
+    "patience": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "adapter_scale": 0.01,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "checkpoint_selection": "minimum validation prediction MSE only"
+  },
+  "test_used_for_selection": false,
+  "geometry_centers_train_only": true,
+  "paper_faithful_submitted_claim": false,
+  "appendix_j_certified": false
+}

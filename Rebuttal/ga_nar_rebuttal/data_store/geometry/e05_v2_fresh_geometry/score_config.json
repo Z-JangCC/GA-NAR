@@ -1,0 +1,21 @@
+{
+  "protocol": "REBUTTAL_IEEE_OUTPUT_V2_GEOMETRY_CANDIDATE",
+  "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+  "code_sha256": "b97a8a1a8f59ee6d5b5941ac18afcf07542e06ab0a0a6ab5190c53ec5e69756d",
+  "response_code_sha256": "03946eed8cd5513b6eed0d4424127666618f6f80eb0964dcaa9f2fb2b090c7a8",
+  "centers": 1024,
+  "center_indices_sha256": "75bf2de9923ea0f7d513572bd6a964546f5360445f806af45fc2222df197f99d",
+  "q_sha256": "0ce65b8b3ff439eb6fc738a74e4a7816061fafec56fdf0cc41e555f5752a5acd",
+  "z_sha256": "2b89da1876ccd25fdfc3d65337c456629eeebbc647b7457305e1f71cbd2d0ff6",
+  "direction_sha256": "b1da04dc7b94b87202c0024f8744fc32de5f79198d0e04261a6c5bd60728e6f2",
+  "hutchinson_sha256": "e2d855de89078ec5c7766c63fe0495a2996792dc514f85f891a46536bef13ed0",
+  "candidate_scales": [
+    0.02,
+    0.01,
+    0.005,
+    0.0025
+  ],
+  "output_dimension": 180,
+  "geometry_gate_certified": false,
+  "scientific_performance_result": false
+}

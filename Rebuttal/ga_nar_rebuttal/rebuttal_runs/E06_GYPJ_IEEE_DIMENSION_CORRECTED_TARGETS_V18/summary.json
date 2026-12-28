@@ -1,0 +1,53 @@
+{
+  "status": "E06_IEEE_DIMENSION_CORRECTED_V18_TARGETS_READY",
+  "rows": [
+    {
+      "variant": "physical",
+      "seed": null,
+      "targets_sha256": "681201489d66abf571df84df388136f5366c471fe2e7213b51cf907678e71912",
+      "rho_mean": 0.49167944447374756,
+      "rho_sample_sd": 0.06408346787676351,
+      "pi_dominant_mean": 0.7196884969377761,
+      "pi_dominant_sample_sd": 0.07840523599382526
+    },
+    {
+      "variant": "random",
+      "seed": 0,
+      "targets_sha256": "5f8820daa895c80494e47c8fa7d0cd163bafd8fb5160f43f393c875c5f222210",
+      "rho_mean": 0.49167944447374756,
+      "rho_sample_sd": 0.06408346787676351,
+      "pi_dominant_mean": 0.1291430740584356,
+      "pi_dominant_sample_sd": 0.04910513885136326
+    },
+    {
+      "variant": "random",
+      "seed": 1,
+      "targets_sha256": "475b8a62517455eed5260d7375c6f4aeb9530d0d250637b2c77afeb8ad30f2ec",
+      "rho_mean": 0.49167944447374756,
+      "rho_sample_sd": 0.06408346787676351,
+      "pi_dominant_mean": 0.10050692408357428,
+      "pi_dominant_sample_sd": 0.037113505568250105
+    },
+    {
+      "variant": "random",
+      "seed": 2,
+      "targets_sha256": "ad7755f046d83740605e3659e50264f576f71a867d1ab27c7375920830123565",
+      "rho_mean": 0.49167944447374756,
+      "rho_sample_sd": 0.06408346787676351,
+      "pi_dominant_mean": 0.09201864274479264,
+      "pi_dominant_sample_sd": 0.03629696627743675
+    }
+  ],
+  "physical_response_calls": 8192,
+  "random_response_calls_per_seed": 8192,
+  "rho_source_rule": "shared dimension-weighted total from physical bank; same rho targets for both projectors",
+  "actual_projector_rank": 10,
+  "source_rank5_gate_valid_for_this_projector": false,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "94b504cce4d2ba91fdff06b05414d6ca2b3c938712a30f63804480dcab6c7fad",
+    "physical_bank": "19104f05b560be953ee8a4a1f33a5c2573c8128167914ff15d33ac1cc23727e1",
+    "builder": "f03855e8c29b5dfd73d29dae534cda85c1c95e842d0a3e3266ba4c408f57c3ce"
+  }
+}

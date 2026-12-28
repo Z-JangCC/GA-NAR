@@ -1,0 +1,151 @@
+{
+  "status": "GYPJ_PINN_EXACT_RANK5_V23_FROZEN_CONFIRMATION_EVALUATED",
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 0.00010357841654174445,
+      "physical_residual_mean": 0.019453419867092175,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "388d0bb6531871e99d47971441d0eb22b565495a74168ff6e0c717edf1497d29",
+      "vectors_sha256": "dc405d46f80202dd1300f3020dd0bad137fdb7af34c3305e9399bd62788d22cd"
+    },
+    {
+      "mode": "physical_exact5",
+      "seed": 0,
+      "standardized_mse": 0.0001034731109653997,
+      "physical_residual_mean": 0.019351859567264124,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "f5499138f682ad775f61666e433fc24859de3385e184abd009e348ebeb2ac8ae",
+      "vectors_sha256": "d8d1b7e03ea4e5a343a1dcd3bc346d0546bcb2b28e988c86ccd816e663a6421c"
+    },
+    {
+      "mode": "random_exact5",
+      "seed": 0,
+      "standardized_mse": 0.00010571645922061777,
+      "physical_residual_mean": 0.019172509241258243,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "64ee27e144b6d7e0ad96853a9c45c0cb861aedc8c303b39eb4f7e783364851d8",
+      "vectors_sha256": "bc8e7f24e37707b9ab39495d6cc34bd5af5b439376189319c43345f6bc8f5f2a"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 0.00010012592751085169,
+      "physical_residual_mean": 0.019515727917485164,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "fcc283e5aeeef90913c5794d3ed90846a6a9a04df531e5219d01551766ff2f61",
+      "vectors_sha256": "6e44322d04fd0abb9fb1f115ae10a4ff64105e77125a6df4736badbab08ae70c"
+    },
+    {
+      "mode": "physical_exact5",
+      "seed": 1,
+      "standardized_mse": 9.856676913013239e-05,
+      "physical_residual_mean": 0.018748823716518485,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "04c0d557b1278fb4fd71b405129961c7a1ffc799999573be371d65089ee03c82",
+      "vectors_sha256": "3de9a500c06d89b0a6714161163cdfc7a68ad42cbc07179d9d50692c868dd9f2"
+    },
+    {
+      "mode": "random_exact5",
+      "seed": 1,
+      "standardized_mse": 0.0001000087050785624,
+      "physical_residual_mean": 0.01931981181956559,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "7f32d774f60d7698eedfecb5d599466092a761c2711989baef17282b00884cd0",
+      "vectors_sha256": "7a941afb16d891bc1196790b3626c64a803e7358355d9338c14677369ec73686"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 9.855688935314259e-05,
+      "physical_residual_mean": 0.01915583648342149,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "5942e476f286f9667b13fcf7594715dc00e3a8f2374772b43d7dc8d9b189f11e",
+      "vectors_sha256": "a482dd184fca66d6b0f0c5376d3e8021b6fcb556d3dc502db9084bc62b8f4a3f"
+    },
+    {
+      "mode": "physical_exact5",
+      "seed": 2,
+      "standardized_mse": 9.59622573324174e-05,
+      "physical_residual_mean": 0.01882451949135821,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "6795d9b90b9f81d4166661d7f335217fc31a5265a4d15bcaa954806b7688a3e7",
+      "vectors_sha256": "97c4860a635cdd89ab6b39752181d663ec965e61d5c0bc2ab5e8b23269d8d8a5"
+    },
+    {
+      "mode": "random_exact5",
+      "seed": 2,
+      "standardized_mse": 9.706208765379198e-05,
+      "physical_residual_mean": 0.0189338683196162,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000,
+      "checkpoint_sha256": "919092c99ed400495290b2c0a359d8c3486403059ae4ca5d97d90e4dc6076efe",
+      "vectors_sha256": "1929074c35b1d9db8268713a142ed70d8b21552cee66a5cd52a594fd320d7905"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 0.00010075374446857957,
+      "mse_sample_sd": 2.568958821346685e-06,
+      "residual_mean": 0.01937499475599961,
+      "residual_sample_sd": 0.00019233651399438716,
+      "trainable_parameters": 340646,
+      "extra_residual_calls": 16000
+    },
+    "physical_exact5": {
+      "mse_mean": 9.93340458093165e-05,
+      "mse_sample_sd": 3.813760047621727e-06,
+      "residual_mean": 0.018975067591713607,
+      "residual_sample_sd": 0.0003284990216295828,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    },
+    "random_exact5": {
+      "mse_mean": 0.00010092908398432405,
+      "mse_sample_sd": 4.399984068357397e-06,
+      "residual_mean": 0.019142063126813345,
+      "residual_sample_sd": 0.00019476478301245887,
+      "trainable_parameters": 429881,
+      "extra_residual_calls": 16000
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physical_minus_original_mse": -1.0530557634474535e-07,
+      "physical_minus_random_mse": -2.243348255218065e-06,
+      "physical_minus_random_residual": 0.00017935032600588027
+    },
+    {
+      "seed": 1,
+      "physical_minus_original_mse": -1.5591583807192958e-06,
+      "physical_minus_random_mse": -1.4419359484300074e-06,
+      "physical_minus_random_residual": -0.000570988103047107
+    },
+    {
+      "seed": 2,
+      "physical_minus_original_mse": -2.59463202072518e-06,
+      "physical_minus_random_mse": -1.0998303213745743e-06,
+      "physical_minus_random_residual": -0.00010934882825799214
+    }
+  ],
+  "holdout_count": 1000,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "b9f41a9ee8e920806d954f486f04c2fdd065267ea346ec0d82a9ad2f162b1efb",
+    "labels": "2316c1efa3818fc6df3edf92884b9615cad093c64ec4c19f98ed929b7573a3ef",
+    "training_lock": "b5c4bff6f41c77acf5526c4f1d9d80e3595d366b5ea927cd4a937e093ca1e716",
+    "v22": "dd75356dea56eb0f1fa437c546ac5c5f848d3b7f6ab6a2bd591d463e2a484f86",
+    "code": "2ae9cfa43c3476a73240aa9562716232bef61d6aa6be2dae9256cb66f4907abb"
+  }
+}

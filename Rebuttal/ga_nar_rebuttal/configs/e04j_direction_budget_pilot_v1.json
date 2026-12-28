@@ -1,0 +1,16 @@
+{
+  "protocol_id": "E04J_IEEE_V2_TRAIN_DIRECTION_BUDGET_PILOT_V1",
+  "source_bank": "data_store/geometry/ieee118_acpf_v3_4096/score_bank.npz",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "center_count": 256,
+  "base_directions_per_center": 8,
+  "new_directions_per_center": 56,
+  "nested_direction_budgets": [8, 16, 32, 64],
+  "scale": 0.02,
+  "hutchinson_probes_per_center": 8,
+  "direction_namespace": "ieee118_acpf_e04j_direction_extension_v1",
+  "workers": 8,
+  "chunk_size": 16,
+  "test_data_used": false,
+  "claim_boundary": "New train-only direction-budget diagnostic; not the prespecified full Appendix J certificate."
+}

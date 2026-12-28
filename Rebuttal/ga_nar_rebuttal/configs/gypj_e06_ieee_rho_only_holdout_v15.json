@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_AFTER_V14_BEFORE_RHO_ONLY_OUTCOMES",
+  "seed": 2026110974,
+  "count": 1000,
+  "sampler": "scale~U(0.85,1.15), eps~U(-0.05,0.05), q=scale*(1+eps)",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Fresh IEEE solver holdout for post-V14 rho-only physical versus valid random geometry."
+}

@@ -1,0 +1,21 @@
+{
+  "experiment_id": "E01",
+  "protocol_id": "LEGACY_MAIN_RIDGE",
+  "system": "ieee118_acpf",
+  "activation": "silu",
+  "variant": "legacy_baseline",
+  "seed": 0,
+  "checkpoint_path": "GA_NAR_LW_LATEST_REPRO_RELEASE/ganar_lw_independent/results/ieee118_acpf/pm_silu/0/checkpoint.pt",
+  "checkpoint_sha256": "570644862f40b5b89c219ea281c4909c6832bed18a901078cced21983590a5df",
+  "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+  "prediction_sha256": "d4b0c8d3c648dedbd42aa7f7ad7d1f065c8d60e72e836fd2e4494f6ad5fe59e1",
+  "residual_sha256": "816e064dca0b868439f7ca8b768232680cff990bba5af709493d62f4f6e64a8d",
+  "replayed_mse_std": 4.491292200428139e-06,
+  "historical_mse_std": 4.491292200428135e-06,
+  "replayed_residual_norm_mean": 0.011689898452820768,
+  "replayed_residual_rms": 0.012093002182472577,
+  "historical_residual_norm_mean": 0.011689898452820773,
+  "historical_residual_rms": 0.012093002182472563,
+  "residual_relative_error": 4.451852553667526e-16,
+  "status": "REPLAYED_MSE_AND_RESIDUAL"
+}

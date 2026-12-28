@@ -1,0 +1,17 @@
+{
+  "protocol": "CENTERED_LOCAL_IEEE_CONFIRM_V1",
+  "status": "LOCKED_BEFORE_FRESH_TEST_INPUTS_AND_LABELS",
+  "systems": {
+    "ieee118_acpf": {"activation": "relu", "scale": 0.1, "rho_gain": 1.0, "pi_gain": 1.0, "fresh_test_seed": 2026111904}
+  },
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "fresh_test_count": 512,
+  "primary_endpoint": "full-test standardized-state MSE physical versus physical_mean",
+  "success_rule": "physical lower in all three paired seeds",
+  "secondary_endpoints": ["independent AC power-flow residual mean", "frozen same-weight rho/pi interventions", "per-sample error decomposition"],
+  "validation_search": "fixed scale 0.1 passed three-seed full-validation comparison",
+  "new_test_generated_after_all_six_checkpoints": true,
+  "test_used_for_training_or_selection": false,
+  "same_as_original_distribution": false
+}

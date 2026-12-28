@@ -1,0 +1,17 @@
+{
+  "protocol_id": "ABOK_HEAT_GANAR_MECHANISM_V2",
+  "source_protocol": "ABOK_Q2_HEAT_ATTRIBUTION_V1",
+  "source_physics_probe_protocol": "ABOK_HEAT_PHYSICAL_CONTROL_METRICS_V1",
+  "system": "nonlinear_heat_fem",
+  "bank_seeds": [101, 202, 303],
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "train_seeds": [0, 1, 2],
+  "heldout_probe_count": 16,
+  "response_scale": 0.02,
+  "response_directions": 8,
+  "hutchinson_probes": 8,
+  "subspace_jvp_directions_per_input": 4,
+  "random_seed": 20271130,
+  "selection_rule": "all predeclared banks, variants and seeds; no test-based choice",
+  "test_used_for_selection": false
+}

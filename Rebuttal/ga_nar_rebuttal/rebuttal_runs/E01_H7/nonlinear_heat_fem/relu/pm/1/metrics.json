@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "nonlinear_heat_fem",
+  "activation": "relu",
+  "method": "Original Baseline",
+  "model": "pm_relu",
+  "seed": 1,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/nonlinear_heat_fem/pm_relu/1/checkpoint.pt",
+  "checkpoint_sha256": "9dfca50a130003e419a9877388eceb9a9d736915c3e73a4cdd863d16dc604b14",
+  "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+  "prediction_sha256": "035ddb895e931c917c3c2eea9326fe794fc9431a9f2ad6694c4791b255757e3b",
+  "residual_sha256": "eaeb5b8e75d5d42d3069a51f9eebc0f22695f75ee8bfe79c65ccaa4c51684d0f",
+  "replayed_mse_std": 2.348919936602501e-06,
+  "archived_mse_std": 2.3489199366025034e-06,
+  "replayed_residual_norm_mean": 3.933654609358915e-05,
+  "archived_residual_norm_mean": 3.9336546093589156e-05,
+  "replayed_residual_rms": 4.1950032175223494e-05,
+  "archived_residual_rms": 4.1950032175223474e-05,
+  "mse_relative_error": 1.0818158602026967e-15,
+  "residual_relative_error": 1.722638170090576e-16
+}

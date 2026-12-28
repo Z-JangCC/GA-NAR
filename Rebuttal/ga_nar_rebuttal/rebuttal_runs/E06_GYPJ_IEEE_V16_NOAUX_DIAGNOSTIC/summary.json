@@ -1,0 +1,102 @@
+{
+  "status": "E06_IEEE_V16_NOAUX_POSTHOC_DIAGNOSTIC",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "seed": 0,
+      "mode": "true_projector_no_aux",
+      "standardized_mse": 1.192629901664403e-05,
+      "physical_residual_mean": 0.005052139648442432,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "35844a6c3df4ccc957d9f80ba68285e06235533f8536ac07b51784b0f5f2c0e4",
+      "vectors_sha256": "f983dba050cf066e2d90ad32192193679417edce99869b0b40badc016b61c8e9"
+    },
+    {
+      "seed": 0,
+      "mode": "random_projector_no_aux",
+      "standardized_mse": 1.1515598355399143e-05,
+      "physical_residual_mean": 0.004982892362811191,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "b619559c87511454378b513ec05e634647b71749229d68db7f4b2fa36d32ff60",
+      "vectors_sha256": "8a77a2dc88df6ba99064378191d43ea012ddae8baa25d0712f8bf45825d2eca1"
+    },
+    {
+      "seed": 1,
+      "mode": "true_projector_no_aux",
+      "standardized_mse": 1.1606165257684577e-05,
+      "physical_residual_mean": 0.0051375210402481815,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "1ec97e2b743173a5637ea10ed4415252555a3fd19e883a3fa65f9463e4995064",
+      "vectors_sha256": "02c3354eeff3c9b60a9b63ef64674ab0d518a3a9c0e4b645d48d2bcafcfd18cb"
+    },
+    {
+      "seed": 1,
+      "mode": "random_projector_no_aux",
+      "standardized_mse": 1.147081107522998e-05,
+      "physical_residual_mean": 0.005125236922835149,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "00185af3f468717bf6c843fb797c8fdc28b876ca560fe63a08c823eb43e1bdcc",
+      "vectors_sha256": "816ccae3adc32d94a1f4b272d0e0a33c491065bb64d32e5a2271d31554aa5854"
+    },
+    {
+      "seed": 2,
+      "mode": "true_projector_no_aux",
+      "standardized_mse": 1.2226587264843413e-05,
+      "physical_residual_mean": 0.005014679145153876,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "a0fc8b5f616dfc517e6d24dfdf9db8de5775ba20906dab26c110b87e831a9b6f",
+      "vectors_sha256": "9e8b25f36ef72ee9949347e81c22d354b6f801013ca6cf0998a76cfe26743362"
+    },
+    {
+      "seed": 2,
+      "mode": "random_projector_no_aux",
+      "standardized_mse": 1.2276568583388792e-05,
+      "physical_residual_mean": 0.005039108376469864,
+      "trainable_parameters": 406917,
+      "checkpoint_sha256": "4d2436e86459fee612b4a437d4baacae83a19262201f6ef4b03c7fe74ab24cee",
+      "vectors_sha256": "e90797a509866521eb65e8d55d2fa527a0ec421723c9f066ac7bf05541b3e092"
+    }
+  ],
+  "summaries": {
+    "true_projector_no_aux": {
+      "mse_mean": 1.1919683846390673e-05,
+      "mse_sample_sd": 3.1026389912437523e-07,
+      "residual_mean": 0.005068113277948164,
+      "residual_sample_sd": 6.295951419189836e-05,
+      "trainable_parameters": 406917
+    },
+    "random_projector_no_aux": {
+      "mse_mean": 1.1754326004672638e-05,
+      "mse_sample_sd": 4.5282939213826567e-07,
+      "residual_mean": 0.005049079220705401,
+      "residual_sample_sd": 7.169418904751304e-05,
+      "trainable_parameters": 406917
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physical_minus_random_mse": 4.107006612448873e-07,
+      "physical_minus_random_residual": 6.924728563124146e-05
+    },
+    {
+      "seed": 1,
+      "physical_minus_random_mse": 1.3535418245459626e-07,
+      "physical_minus_random_residual": 1.2284117413032848e-05
+    },
+    {
+      "seed": 2,
+      "physical_minus_random_mse": -4.998131854537883e-08,
+      "physical_minus_random_residual": -2.442923131598749e-05
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "posthoc_after_v16_outcome": true,
+  "source_hashes": {
+    "v4_manifest": "3cf97b74549bd5f4ff90308af4027352d67e8bca6c7eaad0229059264284e87f",
+    "v4_validation": "e29c9cc17ddc9eedc8ebc1e672270649cf1377be0456bf2ba86e28683915a11c",
+    "v16_evaluation": "fc8a82ca00f18be61a8e9f7f431895649589af9ac9c91e937d67a00c16c324f9",
+    "labels": "b2b7cee6a0e98067624d6b644dc6049bd5476e9a6b877f97d818aa67f2780db0",
+    "code": "984bb0f3f44765f49b6e6f9d622c30121328540d496ac46af4f8240cfeac4a01"
+  }
+}

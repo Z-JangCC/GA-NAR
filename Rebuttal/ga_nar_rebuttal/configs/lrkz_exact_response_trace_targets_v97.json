@@ -1,0 +1,23 @@
+{
+  "protocol_id": "LRKZ_TRAIN_ONLY_EXACT_DOUBLE_TRACE_TARGETS_V97",
+  "status": "LOCKED_BEFORE_V97_TARGET_AND_FUTURE_TEST_OUTCOMES",
+  "development_history": "V92 end-to-end results, V95 direction-split noise, and V96 Heat orthonormal-basis/Hutchinson-split diagnostics were observed. V97 computes both direction and Hutchinson traces with complete orthonormal bases; no future test labels or outcomes are used for target construction or selection.",
+  "source_training_protocol": "configs/lrkz_fair_controls_v91.json",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "rank_by_system": {"ieee118_acpf": 4, "kuramoto64": 1, "nonlinear_heat_fem": 3},
+  "response_scale": 0.02,
+  "basis_count": 2,
+  "basis_seed": 2026119600,
+  "hutchinson_basis": "sqrt(input_dimension) times the canonical identity basis, giving the exact Frobenius trace",
+  "workers": 24,
+  "chunk_size": 4,
+  "projectors_per_system": 4,
+  "center_source": "verified V91 train-only centers, physical DRS and three independent rank-matched QR projectors",
+  "allocation_rule": "ratio of complete dominant and complement finite-scale response traces, averaged over two independent orthonormal bases per projector",
+  "intensity_rule": "full response trace averaged over all projectors and both bases, shared among P/R/U",
+  "gate_basis_split_correlation_min": 0.9,
+  "gate_basis_split_rmse_over_target_sd_max": 0.1,
+  "gate_all_direction_responses_valid": true,
+  "test_or_supervised_validation_targets_used": false,
+  "physical_test_inputs_queried": false
+}

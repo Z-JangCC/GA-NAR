@@ -1,0 +1,97 @@
+{
+  "strict_all_combination_superiority": false,
+  "total_combinations": 18,
+  "failures": [
+    {
+      "system": "kuramoto64",
+      "activation": "softplus",
+      "endpoint": "residual_norm_p95",
+      "reason": "not all seeds lower",
+      "delta": -0.00014417657104740084
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "endpoint": "residual_norm_mean",
+      "reason": "not all seeds lower",
+      "delta": 6.954700917877049e-08
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "endpoint": "residual_norm_p95",
+      "reason": "not all seeds lower",
+      "delta": 9.944391983732513e-08
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "relu",
+      "endpoint": "high_nonlinearity_residual_mean",
+      "reason": "not all seeds lower",
+      "delta": 8.279194913257596e-08
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "gelu",
+      "endpoint": "residual_norm_p95",
+      "reason": "not all seeds lower",
+      "delta": 2.1629304919591156e-07
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "silu",
+      "endpoint": "residual_norm_p95",
+      "reason": "not all seeds lower",
+      "delta": -7.366476908838914e-07
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "mish",
+      "endpoint": "residual_norm_p95",
+      "reason": "not all seeds lower",
+      "delta": 7.303111243326064e-08
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "endpoint": "residual_norm_mean",
+      "reason": "not all seeds lower",
+      "delta": 4.489314425635717e-05
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "endpoint": "residual_norm_p95",
+      "reason": "not all seeds lower",
+      "delta": 6.284816378308417e-05
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "softplus",
+      "endpoint": "high_nonlinearity_residual_mean",
+      "reason": "not all seeds lower",
+      "delta": 5.5747497576066246e-05
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "swiglu",
+      "endpoint": "residual_norm_mean",
+      "reason": "not all seeds lower",
+      "delta": 8.986905196263683e-08
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "swiglu",
+      "endpoint": "residual_norm_p95",
+      "reason": "not all seeds lower",
+      "delta": -8.717898622407028e-08
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "activation": "swiglu",
+      "endpoint": "high_nonlinearity_residual_mean",
+      "reason": "not all seeds lower",
+      "delta": 6.705602470975576e-08
+    }
+  ]
+}

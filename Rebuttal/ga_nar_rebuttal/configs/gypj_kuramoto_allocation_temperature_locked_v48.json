@@ -1,0 +1,136 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_ALLOC_TEMPERATURE_V48",
+  "config": {
+    "status": "LOCKED_GYPJ_KURAMOTO_ALLOCATION_TEMPERATURE_V48_BEFORE_TRAINING",
+    "system": "kuramoto64",
+    "source_v43_config": "configs/gypj_kuramoto_rank1_deeponet_v43.json",
+    "source_v43_lock": "configs/gypj_kuramoto_rank1_deeponet_locked_v43.json",
+    "source_v43_replay": "audits/gypj_kuramoto_rank1_deeponet_v43_replay.json",
+    "source_v47_replay": "audits/gypj_kuramoto_pi_calibration_v47_replay.json",
+    "source_targets": "rebuttal_runs/LRKZ_KURAMOTO_REVISED_TARGETS_V53/targets.npz",
+    "arms": [
+      "physical",
+      "rank_matched_random",
+      "physical_projector_constant_pi"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "temperature_grid_physical_and_random": [
+      0.35,
+      0.65,
+      1.0
+    ],
+    "constant_pi_grid": [
+      0.5,
+      0.7,
+      0.9
+    ],
+    "temperature_rule": "pi_T = pi^T / sum(pi^T) per input, preserving the physical/random ordering across centers",
+    "candidate_selection": "separate three-seed mean original-validation standardized MSE per arm; ties select lower grid index",
+    "reused_v43_candidates": {
+      "physical": 2,
+      "rank_matched_random": 2,
+      "physical_projector_constant_pi": 0
+    },
+    "training": {
+      "epochs": 400,
+      "patience": 400,
+      "batch_size": 256,
+      "geometry_batch_size": 64,
+      "adapter_scale": 0.1,
+      "lambda_rho": 0.01,
+      "lambda_pi": 0.0001,
+      "learning_rate": 0.001,
+      "weight_decay": 1e-05
+    },
+    "holdout_seed": 2026111048,
+    "holdout_count": 1000,
+    "holdout_state_sampler": "z ~ Uniform(-0.3,0.3)^63; q = parameter_from_state(z)",
+    "holdout_max_physical_residual": 1e-08,
+    "all_candidates_and_seeds_must_be_reported": true,
+    "test_or_holdout_used_for_selection": false,
+    "submitted_appendix_j_certified": false,
+    "scope": "Post-V43/V47 train-time rank-1 allocation calibration. Physical and random receive symmetric temperature search and real input-aligned targets; same-projector constant controls receive an equal three-candidate validation search. All arms share capacity, initialization, labels, optimizer and training budget. No negative predecessor is removed."
+  },
+  "reused_v43_checkpoints": [
+    {
+      "arm": "physical",
+      "index": 2,
+      "seed": 0,
+      "checkpoint_sha256": "205e7b715519073217ccddb776fbe101cd3520fc3698afa0c68f14c6cbe3cbed",
+      "best_validation_mse": 0.014827059581875801
+    },
+    {
+      "arm": "rank_matched_random",
+      "index": 2,
+      "seed": 0,
+      "checkpoint_sha256": "91e1e0b347efd95109b11eb726e90fa43bb59467d491d5247fe6d191b5287051",
+      "best_validation_mse": 0.016757668927311897
+    },
+    {
+      "arm": "physical_projector_constant_pi",
+      "index": 0,
+      "seed": 0,
+      "checkpoint_sha256": "240a6d3ef49ae074eb0a64df059f641f2303a37388d863090c9afe05a41d2e01",
+      "best_validation_mse": 0.014803841477259994
+    },
+    {
+      "arm": "physical",
+      "index": 2,
+      "seed": 1,
+      "checkpoint_sha256": "74502c94c97bd931518bf1b114f82676064edb43321fef4348cbd6e12b84d21b",
+      "best_validation_mse": 0.01395222288556397
+    },
+    {
+      "arm": "rank_matched_random",
+      "index": 2,
+      "seed": 1,
+      "checkpoint_sha256": "31fc2414b177f9863feba07cffe8454f094491e0bf833af44433f44c1c32a1b6",
+      "best_validation_mse": 0.016483443789184093
+    },
+    {
+      "arm": "physical_projector_constant_pi",
+      "index": 0,
+      "seed": 1,
+      "checkpoint_sha256": "63d4c893b7bae7eb13481703309dadd5b79269021c916005759ff9e26e6f0404",
+      "best_validation_mse": 0.01397960796020925
+    },
+    {
+      "arm": "physical",
+      "index": 2,
+      "seed": 2,
+      "checkpoint_sha256": "4b7bdf6d37b173161047ad8221203447f0dd81ee4f5c93f81c0e17f411871c17",
+      "best_validation_mse": 0.015865988796576858
+    },
+    {
+      "arm": "rank_matched_random",
+      "index": 2,
+      "seed": 2,
+      "checkpoint_sha256": "1002cdb628d6ff02388476b3c7a7e7f5ee733b78444adbf4df86f2a9663c4459",
+      "best_validation_mse": 0.01678269891999662
+    },
+    {
+      "arm": "physical_projector_constant_pi",
+      "index": 0,
+      "seed": 2,
+      "checkpoint_sha256": "378bb92da3de6443ff24daa03111db560069b0a788c7e9395bd1d0b21d40d57b",
+      "best_validation_mse": 0.01585233095102012
+    }
+  ],
+  "source_hashes": {
+    "config": "b637035fe165a904a0e1be512c30c3cc2377ac0bdf09fb737dc6e23e7545c541",
+    "v43_config": "ccfeb99ca7e973c68baee56fe1f10d8f38a18db479e1c4d17018a4ce8b34669e",
+    "v43_lock": "fa66e441f8c7cdbe8af0a13ff80b5cf26c876e68d5d9ac7a4ec78604175c162f",
+    "v43_replay": "7a57ad3d3830e7c33cf10553a637fd5c9ed8a4f899686b2328db20d768b84811",
+    "v47_replay": "6b0276b399703003b697a81e3db32fe4c1c7074eb4f3c1bc14feef9ca4e7d0dc",
+    "targets": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "runner": "4e7cc164cf40bf0f5ad1ab1e45ed6cb6bfeac9be4bf1334dd8f9900e2cf04a8b",
+    "model_wrapper": "9278d9a7d40af18ca26bc89522a8cb04f08455887831819e4676302f8c9cc238"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

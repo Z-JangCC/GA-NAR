@@ -1,0 +1,37 @@
+{
+  "status": "PASS_GYPJ_V64_HEAT_ALL_ARM_REPLAY",
+  "jobs": 9,
+  "physical_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 1
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    }
+  },
+  "max_replay_error": 2.6645352591003757e-15,
+  "means": {
+    "original": {
+      "mse": 4.0736487773197436e-06,
+      "residual": 6.957511257248215e-05
+    },
+    "physical": {
+      "mse": 4.073648732052084e-06,
+      "residual": 6.957511263459861e-05
+    },
+    "rank_matched_random": {
+      "mse": 4.073648828424454e-06,
+      "residual": 6.957511264363316e-05
+    }
+  },
+  "source_hashes": {
+    "config": "2f9928bfcb8236209cb5b2d5cd559a122a03c4b487e128b779ef895b286c5443",
+    "training_lock": "78efc6d7b1dd6155df23f297dd2a5ddffa65b68f5a76b3ae42ed9f173e5be8ba",
+    "holdout": "08c15118b4d914fa500e600f5f946f5031ebc9cb9830b359807a578f1369f62a",
+    "evaluation": "f60099dec6e91311605c8b979abc1a1eb0d0b87bd9a7ea236b548a56ad665333",
+    "verifier": "fa4ff1527ad5c5eedf8436f228c009f9c470c782bb534ff061b2a4db57b9c6e0"
+  },
+  "submitted_final_method_certified": false
+}

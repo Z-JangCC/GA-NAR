@@ -1,0 +1,17 @@
+{
+  "status": "PRESPECIFIED_ALIGNED_RANDOM_GEOMETRY_CONTROL",
+  "system": "ieee118_acpf",
+  "seeds": [0, 1, 2],
+  "center_count": 1024,
+  "directions_per_center": 8,
+  "hutchinson_probes_per_center": 1024,
+  "rank": 5,
+  "scale": 0.02,
+  "workers": 16,
+  "chunk_size": 16,
+  "new_holdout_seed": 2026110973,
+  "target_rule": "same response_scores_v2, direction namespace, physical centers, Hutchinson matrix and rho/pi formula as V14 physical targets; random projector is rank matched per seed",
+  "model_rule": "same width410 rank192 DeepONet, center-included 2000 labels, 2000 epochs, identical adapter initialization, aux weights and validation rule as V3 physical cohort",
+  "holdout_used_for_selection": false,
+  "scope": "Prospective valid-random-geometry attribution control; no shuffled descriptor labels. All seeds and negative outcomes must be reported."
+}

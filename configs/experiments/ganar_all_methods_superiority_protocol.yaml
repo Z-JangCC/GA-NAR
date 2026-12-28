@@ -1,0 +1,12 @@
+protocol: ganar-all-methods-superiority-v1
+parent_protocol: ganar-optimization-protocol-v1
+primary_system: ieee118_acpf
+seeds: [0, 1, 2]
+comparators: [pm_relu, pm_swiglu, ganr_pred, ganr_int, ganr_alloc, ganar_randproj]
+candidate_set: [O03, O04, O05, O07, O08, O09]
+selection_metric: worst_case_validation_regret
+test_access_during_selection: false
+success: GA-NAR_test_MSE_less_than_every_comparator_for_every_seed
+failure_semantics:
+  any_comparator_win: unsupported
+  geometry_or_evaluation_failure: unresolved

@@ -1,0 +1,101 @@
+% Independent evidence for the NRGD-to-GANR geometry interface.
+
+\section{Independent Evidence for GANR Geometry Conditioning}
+\label{app:ganr-interface}
+\label{app:nrgd-auxiliary}
+
+Appendix~\ref{app:nrgd-additional} asks whether the physical response geometry extracted by NRGD is stable, resolvable, and faithfully represented under finite geometry budgets. This appendix asks the complementary model-side question: is that response structure informative enough to justify geometry-conditioned nonlinear computation in GANR? The evidence is organized around two requirements. First, finite-response structure should distinguish operating regimes in a way that is relevant to predictive difficulty. Second, a response-aware nonlinear representation should be able to exploit that signal under controlled model interfaces. The independent experiments below address these requirements without redefining the current NRGD descriptors or the final GANR adapter.
+
+\subsection{Geometry Interface and Evidence Boundary}
+\label{app:ganr-interface-boundary}
+\label{app:nrgd-auxiliary-notation}
+
+All notation follows the main manuscript. The physical parameter and state are $q$ and $z$, their train-standardized coordinates are $x\in\mathbb R^d$ and $y\in\mathbb R^m$, and the standardized parameter-to-solution map is $G:x\mapsto y$. For a unit direction $n$ and finite scale $h$, the physical nonlinear response is described by the centered Jacobian variation $\Delta_G^h(x,n)$ and squared response magnitude $r_G^h(x,n)$ from Equation~\ref{eq:problem_response}. Current NRGD supplies the Dominant Nonlinear-Response Subspace projector $P_R$, local nonlinear-response intensity $\rho_G^\star(x)$, and dominant/complement allocation $\boldsymbol\pi_G^\star(x)$. In GANR, $P_R$ defines the dual-subspace decomposition, while $\rho_G^\star$ and $\boldsymbol\pi_G^\star$ supervise the corresponding controller outputs; the learned depth allocation remains task-driven. At the level of the training interface, the information flow is therefore
+\begin{equation}
+\bigl(P_R,\rho_G^\star(x),\boldsymbol\pi_G^\star(x)\bigr)
+\;\xRightarrow[\text{geometry supervision}]{\text{GANR}}\;
+\bigl(\rho_\phi(x),\boldsymbol\pi_\phi(x),\boldsymbol\beta_\phi(x)\bigr)
+\;\longrightarrow\;
+\widetilde a_\phi^{(\ell)}(x),
+\label{eq:app-ganr-interface}
+\end{equation}
+with the detailed controller and modulation definitions given in Section~\ref{sec:method} and Appendix~\ref{app:ganrarch}.
+
+This independent study uses an earlier scalar finite-response proxy for stratification and an earlier response-aware GANR formulation. To keep the evidence boundary explicit, the scalar proxy is not identified with $\rho_G^\star(x)$, and the auxiliary GANR formulation is not identified with the final dual-subspace, layer-wise adapter. These experiments test the representation relevance of finite-scale response information: whether response regimes are associated with different predictive behavior and whether conditioning nonlinear computation on response information is useful under matched interfaces. Claims about the exact controller targets, layer-wise modulation, and complete GA-NAR construction rely on the experiments defined in the main manuscript.
+
+\subsection{Controlled GANR Experimental Settings}
+\label{app:ganr-interface-protocol}
+
+The evidence uses two complementary settings. The first contains five systems---Controlled, Duffing, IEEE-118, Allen--Cahn, and shallow-water---and compares fixed-activation models with an auxiliary response-aware GANR formulation. Controlled and Duffing use 50,000/5,000/10,000 train/validation/test samples; IEEE-118, Allen--Cahn, and shallow-water use 10,000/1,000/2,000. Geometry diagnostics use 1,024 held-out probe centers and 16 directions per center, and means and sample standard deviations use seeds 11, 29, and 47.
+
+Some comparisons include a common equation-derived local linearization, referred to below as the shared-physics condition. This object is fixed across compared models and is distinct from the governing-equation residual used by the final GA-NAR evaluation. The second setting places the candidate nonlinear modules in a common residual-MLP interface under its own fixed data and training protocol. Numerical values are interpreted within each setting rather than ranked across settings.
+
+\begin{revision}These experiments connect measured physical response structure with predictive behavior and assess response-aware nonlinear representation under matched auxiliary-physics conditions and a common residual-backbone interface.\end{revision}
+
+\subsection{Response-Conditioned Predictive Difficulty}
+\label{app:ganr-response-stratified}
+
+A prerequisite for geometry-conditioned nonlinear representation is that physical response regime carries information relevant to the learning problem. The scalar finite-response proxy provides an independent way to test this premise. Test points are partitioned into five equal-frequency groups from Q1 (lowest response) to Q5 (highest response). The scalar is an earlier aggregate of finite-response information and is used only for stratification; it is not identified with the final bounded NRGD intensity target $\rho_G^\star(x)$.
+
+Figure~\ref{fig:nrgd-aux-response-quintiles} shows that prediction error changes across finite-response strata in a system- and model-dependent manner. The evidence does not assert a universal monotonic relation between response magnitude and error. Rather, it shows that aggregate value error can hide operating-regime dependence. This is precisely the type of heterogeneity for which a uniform nonlinear treatment provides no explicit mechanism, motivating GANR to condition nonlinear computation on system-derived response structure.
+
+\begin{figure}[!ht]
+\centering
+\resizebox{0.99\linewidth}{!}{%
+\setlength{\unitlength}{1bp}%
+\begin{picture}(461.782727,140.789375)
+\put(0,38.789375){\pdfliteral direct {/Span << /ActualText <> >> BDC}\includegraphics[trim=0 38.789375bp 0 0,clip]{figures/response_quintiles_verified.pdf}\pdfliteral direct {EMC}}
+\put(0,0){\pdfliteral direct {/Span << /ActualText <> >> BDC}\includegraphics[trim=0 0 0 120bp,clip]{figures/response_quintiles_verified.pdf}\pdfliteral direct {EMC}}
+\put(230.082,28.55){\makebox(0,0){\sffamily\fontsize{7.2bp}{8.64bp}\selectfont Finite-response proxy quintile}}
+\end{picture}}
+\caption{Auxiliary response-stratified prediction error. Panels show the five systems (Controlled, Duffing, IEEE-118, Allen--Cahn, and shallow-water) and the four compared models (SiLU, SwiGLU, GANR, and Fourier). Q1--Q5 are equal-frequency quintiles of the solver-derived finite-response proxy, and the vertical axis is NRMSE. Each point is the arithmetic mean over seeds 11, 29, and 47 under the shared-physics condition. Panels use system-specific vertical scales for readability.}
+\label{fig:nrgd-aux-response-quintiles}
+\end{figure}
+
+\FloatBarrier
+
+\subsection{Response-Aware Nonlinear Representation Under Controlled Settings}
+\label{app:ganr-response-aware}
+
+The main paper reports the matched No physics/Shared physics factorial once, in Table~\ref{tab:ganr_factorial}. In both conditions GANR is lowest on Controlled, Duffing, IEEE-118, and shallow-water, while Allen--Cahn remains the exception. Because the equation-derived linearization is absent from every model in one condition and shared identically by every model in the other, this comparison shows that the GANR advantage is not explained by unequal auxiliary-physics access. We do not duplicate those numerical rows here.
+
+The additional test below changes the model interface while keeping the auxiliary information common. Its purpose is to test whether the same system-dependent pattern persists when the candidate nonlinearities are inserted into a shared residual-MLP backbone.
+
+\subsection{Strict Plug-In Test of Response-Aware Nonlinearity}
+\label{app:ganr-plugin}
+
+A stricter plug-in setting places the compared nonlinearities in the same residual-MLP interface. The backbone construction, initialization protocol, fixed physics linearization, and geometry-loss type are held common, while model parameters are trained jointly rather than frozen. All reported rows use seeds 11, 29, and 47, and every method receives the same physics linearization. For the ordinary systems the split is 30,000/3,000/6,000; the three larger systems use 10,000/1,000/2,000 train/validation/test points, 768 held-out probe centers, and 16 directions per center.
+
+The GANR row has lower NRMSE than the listed fixed-activation alternatives on Controlled, Duffing, IEEE-118, and shallow-water, whereas SwiGLU is lower on Allen--Cahn. Reproducing the same system-dependent pattern under a common plug-in interface strengthens the interpretation that response-aware nonlinear representation can provide useful model-side conditioning, while also showing that the benefit is not universal across all physical systems.
+
+\begin{table}[!htb]
+\centering
+\caption{Auxiliary strict plug-in benchmark under a common residual-MLP interface. All methods use the shared residual MLP, common physics linearization, and geometry loss; values are means $\pm$ sample standard deviations over seeds 11, 29, and 47, with lower NRMSE better.}
+\label{tab:nrgd-aux-modular}
+\small
+\begin{center}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+System & GANR & GELU & ReLU & SiLU & SwiGLU\\
+\midrule
+Controlled & $\best{0.007194\pm0.000044}$ & $0.009604\pm0.000133$ & $0.016843\pm0.000090$ & $0.012629\pm0.000140$ & $\second{0.008630\pm0.000055}$\\
+Duffing & $\best{0.006111\pm0.000061}$ & $0.009993\pm0.000165$ & $0.013587\pm0.000156$ & $0.010998\pm0.000138$ & $\second{0.007166\pm0.000148}$\\
+IEEE-118 & $\best{0.000558\pm0.000054}$ & $0.000668\pm0.000044$ & $\second{0.000576\pm0.000046}$ & $0.000665\pm0.000038$ & $0.000845\pm0.000076$\\
+Allen--Cahn & $\second{0.012621\pm0.000016}$ & $0.013601\pm0.000110$ & $0.014450\pm0.000134$ & $0.013716\pm0.000107$ & $\best{0.011660\pm0.000024}$\\
+Shallow-water & $\best{0.008026\pm0.000047}$ & $0.008403\pm0.000040$ & $0.010504\pm0.000035$ & $\second{0.008074\pm0.000052}$ & $0.014502\pm0.000018$\\
+\bottomrule
+\end{tabular}}
+\end{center}
+\end{table}
+
+\FloatBarrier
+
+\subsection{What the Independent Evidence Supports About GANR}
+\label{app:ganr-interface-scope}
+
+\begin{revision}The NRGD and GANR studies provide complementary evidence for geometry-adaptive nonlinear computation.\end{revision} Appendix~\ref{app:nrgd-additional} addresses measurement validity: whether finite-scale response geometry can be resolved stably and summarized faithfully by NRGD. The present appendix addresses representation relevance: whether response regimes coincide with heterogeneous predictive behavior and whether a response-aware nonlinear representation can exploit that information under controlled auxiliary settings. Main-paper Table~\ref{tab:ganr_factorial} provides the primary controlled comparison by showing the same model comparison with the auxiliary physics factor absent for all models and shared identically by all models.
+
+These independent experiments do not provide an alternative definition of NRGD and do not constitute an isolated ablation of every component of the final GANR adapter. In particular, the scalar response proxy is not $\rho_G^\star(x)$, the auxiliary GANR row in Table~\ref{tab:ganr_factorial} is not the final dual-subspace, layer-wise adapter, and the shared-physics factor is not the physical-equation residual used in the primary GA-NAR evaluation. Their role is narrower but directly relevant: they independently support the two premises on which GANR is built---that nonlinear-response structure varies across operating regimes in a prediction-relevant way, and that explicitly response-aware nonlinear computation can convert such structure into predictive gains under controlled interfaces.
+
+Taken together, the evidence chain is separated by function: NRGD establishes measurable system-side response structure, the GANR studies test whether that structure is useful for nonlinear representation, and the GA-NAR evaluation measures the end-to-end predictive effect of the proposed method.

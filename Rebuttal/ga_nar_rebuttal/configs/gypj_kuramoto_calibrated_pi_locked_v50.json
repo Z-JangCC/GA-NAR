@@ -1,0 +1,84 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_CALIBRATED_PI_V50",
+  "config": {
+    "status": "LOCKED_GYPJ_KURAMOTO_CALIBRATED_PI_V50_BEFORE_MODEL_OUTCOMES",
+    "system": "kuramoto64",
+    "backbone": "frozen_validation_selected_V1_joint_original_PairedDeepONet_width284_rank96_relu",
+    "geometry": "independently_passed_revised_rank1_V50_V53",
+    "modes": [
+      "original",
+      "physical",
+      "rank_matched_random",
+      "physical_projector_uniform_pi"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 400,
+    "patience": 400,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "adapter_scale": 0.1,
+    "lambda_rho": 0.01,
+    "lambda_pi": 0.0001,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "validation_selection": "minimum original validation standardized MSE including identity epoch zero",
+    "primary_endpoint": "standardized MSE on fresh state-first physical holdout",
+    "secondary_endpoint": "mean raw physical equation residual on the same holdout",
+    "holdout_seed": 2026111050,
+    "holdout_count": 1000,
+    "holdout_state_sampler": "z ~ Uniform(-0.3,0.3)^63; q = parameter_from_state(z)",
+    "holdout_max_physical_residual": 1e-08,
+    "source_targets": "rebuttal_runs/LRKZ_KURAMOTO_REVISED_TARGETS_V53/targets.npz",
+    "source_target_audit": "audits/lrkz_kuramoto_revised_targets_v53_verification.json",
+    "source_gate": "rebuttal_runs/LRKZ_OTHER_SYSTEMS_GATE_V50/kuramoto64/summary.json",
+    "source_parent": "configs/gypj_e06_joint_operator_locked_v1.json",
+    "source_original": "rebuttal_runs/E06_GYPJ_JOINT_OPERATOR_V1/kuramoto64/original",
+    "development_history": "V29 early stopped at epoch 3-5 with 7.95e-8 to 5.78e-7 relative output modulation; V31 froze a nonempty trained DeepONet but used archived rank-2/3 targets and weak 0.01 modulation. Revised rank-1 and stronger common training are separately locked here after those observations.",
+    "test_or_holdout_used_for_training_or_selection": false,
+    "all_modes_and_seeds_must_be_reported": true,
+    "submitted_appendix_j_certified": false,
+    "source_v49_mechanism": "audits/gypj_kuramoto_pi_conflict_v49.json",
+    "pi_mapping": "per-layer sigmoid(gain*logit(pi_head)+bias), initialized at gain=1 and bias=0",
+    "scope": "Post-V49 GypJ test of a trainable physical-response-to-neural-allocation map. Physical, rank-matched random and same-projector uniform arms receive identical two-parameter-per-layer maps, initialization, training labels, optimization and validation rules. A new holdout follows checkpoint freeze. V40/V43/V47/V48 adverse uniform outcomes remain reported; submitted final GA-NAR is not certified."
+  },
+  "records": [
+    {
+      "seed": 0,
+      "original_checkpoint_sha256": "26dcea1e835f472f362a2f1eaeb341972f2283fc323287a1232f411e8aa48668",
+      "frozen_backbone_sha256": "15d37eaf50bee9264649d40d4a7cad408ecd517e34ca04b95a9a9301427ecf26",
+      "original_parameters": 239660,
+      "adapter_parameters": 45851
+    },
+    {
+      "seed": 1,
+      "original_checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+      "frozen_backbone_sha256": "c31a5fffa2b3b3c0b77878259c769997afb50cbce62d8f1b68b722a95cb0af9e",
+      "original_parameters": 239660,
+      "adapter_parameters": 45851
+    },
+    {
+      "seed": 2,
+      "original_checkpoint_sha256": "179385dc7d18f5dc9217ddbe982f0969f2b9064cdc09a530e22eaa92055d7fb7",
+      "frozen_backbone_sha256": "66b2c7edac0727b507eb8845eef1569404f2b9ccf584ee92690558357209db2d",
+      "original_parameters": 239660,
+      "adapter_parameters": 45851
+    }
+  ],
+  "source_hashes": {
+    "config": "ae1c91d08a476a033a14bc041adb4805c17aa95c15b31dcac706a9a80aedddb8",
+    "parent": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+    "targets": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "target_audit": "ff8377ab14633bc6f22de3bfa48a8c5bf1f8ceceb365cb4b255dc795ac3ab402",
+    "gate": "ae0595b0439455738f49add832bcf1cf3c50204eac93acdbe341ccc3f0a31ba3",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "runner": "2a683c53b3db41bdda0f667bf6daccb53101abaf77d297fd3284331c9e610e3f",
+    "mechanism": "da685b9035be7834510492e7e13253d92789b8f770e69ab5e1f703fa6e1ca5be",
+    "wrapper": "4e7553bef4781d9c16b0970e4a08d7db98e1138f3d2a0541f027fbb957c40685"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

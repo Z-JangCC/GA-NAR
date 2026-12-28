@@ -1,0 +1,45 @@
+{
+  "status": "LOCKED_REAL_SOLVER_HOLDOUT_UNEVALUATED",
+  "source_hashes": {
+    "config": "295a43e9fb5ce6bf0a8955041602dea284e2cbefe638d0b8f6d303f55f5365db",
+    "operator_manifest": "cc5d63a1f0c47c79a8ba307ebaf2c610a3cd4614e07473d9c8e5f7b158816fd4",
+    "generator": "9a8d86b5ba80af56cfcfd6887dff2ebf43333d4f3a589d049acdd9d7d54c96d4",
+    "solver_code": "12bfe416fd10c4432afc988d254bc12a30991a4efdfaf5206c0ec44f474f20d7",
+    "ieee118_acpf:dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "ieee118_acpf:pool:0": "253c27b1e0d1c03cc9e55dbe9944eafad0c4cead2ded508d606cfa7613f72520",
+    "ieee118_acpf:pool:1": "daee8cdf040aa9656ba9f2f50e4f7d5ddf0e082125c7fdcba6fbc0dcf926ffcc",
+    "ieee118_acpf:pool:2": "34a5ce078d9639cd7db78495c3342740fe668f5c836e17b548e33032059e52e3",
+    "ieee118_acpf:pool:3": "e980fa427e07610e9fb2795ddd74261db1ae51f69f52302d430b9c36078a774d",
+    "ieee118_acpf:pool:4": "9c2d2f73751561d71ea53d8fdceedd04061dac185c08ff49043ca624567e75ef",
+    "nonlinear_heat_fem:dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "nonlinear_heat_fem:pool:0": "2ef727364b0fd48df791c2970c93da362951bbeec35e222b292ebd17246161bb",
+    "nonlinear_heat_fem:pool:1": "5f4ce460df9d59f0cfc494fdd55dab380c15b2bb5255e08af46777b709cafb85"
+  },
+  "datasets": {
+    "ieee118_acpf": {
+      "seed": 2026110808,
+      "count": 2000,
+      "parameter_sampling": "scale~U(0.85,1.15); eps~U(-0.05,0.05); q=scale*(1+eps)",
+      "prior_pools": [
+        "rebuttal_runs/G1_REVISED_HOLDOUT_V10/labels.npz",
+        "rebuttal_runs/E06_GYPJ_V11_MODULATION_HOLDOUT_V1/labels.npz",
+        "rebuttal_runs/E06_GYPJ_V15_V14_OPERATOR_HOLDOUT_V1/labels.npz",
+        "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/ieee118_acpf/labels.npz",
+        "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz"
+      ]
+    },
+    "nonlinear_heat_fem": {
+      "seed": 2026110809,
+      "count": 1000,
+      "parameter_sampling": "q~U(-1,1)^16",
+      "prior_pools": [
+        "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/nonlinear_heat_fem/labels.npz",
+        "rebuttal_runs/E05_LABEL_PILOT/nonlinear_heat_fem/labels.npz"
+      ]
+    }
+  },
+  "workers": 8,
+  "physical_label_residual_max": 1e-08,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false
+}

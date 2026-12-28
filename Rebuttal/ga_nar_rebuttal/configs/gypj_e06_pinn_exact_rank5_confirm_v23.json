@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_AFTER_V22_OUTCOME_BEFORE_PINN_CONFIRMATION",
+  "seed": 2026111017,
+  "count": 1000,
+  "sampler": "scale~U(0.85,1.15), eps~U(-0.05,0.05), q=scale*(1+eps)",
+  "physical_label_residual_max": 1e-8,
+  "workers": 8,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Second independent real-solver holdout for V22 frozen original/physical/random PINN checkpoints; no retraining or reselection."
+}

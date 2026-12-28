@@ -1,0 +1,67 @@
+{
+  "protocol": "CENTERED_ORIGINAL_ORACLE_VALIDATION_V1",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "seed": 0,
+  "n": 64,
+  "rho_prediction_rmse": 0.0004688567758633221,
+  "pi_prediction_rmse": 0.00012316051245060073,
+  "rho_oracle_sd": 0.0021654618171418555,
+  "pi_oracle_sd": 0.0012868197738648802,
+  "interventions": {
+    "mean": {
+      "mse": 2.462398235706558e-06,
+      "residual_mean": 4.3093411373010406e-05,
+      "cross_mse": 0.0,
+      "quadratic_mse": 0.0,
+      "beneficial_fraction": 0.0
+    },
+    "predicted": {
+      "mse": 1.9074902800681263e-06,
+      "residual_mean": 3.7703432604336496e-05,
+      "cross_mse": -1.1053208330769408e-06,
+      "quadratic_mse": 5.504128774385097e-07,
+      "beneficial_fraction": 0.9375
+    },
+    "oracle": {
+      "mse": 1.933644885465264e-06,
+      "residual_mean": 3.8085204605280064e-05,
+      "cross_mse": -1.097791392655605e-06,
+      "quadratic_mse": 5.690380424143114e-07,
+      "beneficial_fraction": 0.875
+    },
+    "oracle_rho_mean_pi": {
+      "mse": 1.933644885465264e-06,
+      "residual_mean": 3.8085204605280064e-05,
+      "cross_mse": -1.097791392655605e-06,
+      "quadratic_mse": 5.690380424143114e-07,
+      "beneficial_fraction": 0.875
+    },
+    "mean_rho_oracle_pi": {
+      "mse": 2.462398235706558e-06,
+      "residual_mean": 4.3093411373010406e-05,
+      "cross_mse": 0.0,
+      "quadratic_mse": 0.0,
+      "beneficial_fraction": 0.0
+    },
+    "oracle_rho_predicted_pi": {
+      "mse": 1.933644885465264e-06,
+      "residual_mean": 3.8085204605280064e-05,
+      "cross_mse": -1.097791392655605e-06,
+      "quadratic_mse": 5.690380424143114e-07,
+      "beneficial_fraction": 0.875
+    },
+    "predicted_rho_oracle_pi": {
+      "mse": 1.9074902800681263e-06,
+      "residual_mean": 3.7703432604336496e-05,
+      "cross_mse": -1.1053208330769408e-06,
+      "quadratic_mse": 5.504128774385097e-07,
+      "beneficial_fraction": 0.9375
+    }
+  },
+  "sources": {
+    "checkpoint": "32807fa3528d21d50e94d27bf622b2af37389f622de661f9b68ab95bde779ec6",
+    "oracle": "9f09f2b3d7270d7da973c38d69abcddfe58327c9128fcb409922d9202bce38a0",
+    "vectors": "6082db3385f18edac15f11c198aebabec8b6b7102ff0b4c8de67f8d9a7b0fea6"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_EQUAL_STEPS_V1",
+  "system": "kuramoto64",
+  "seeds": [0, 1, 2],
+  "source_geometry_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "source_extra_labels": "rebuttal_runs/ABOK_Q3_KURAMOTO_EQUAL_WALL_V1/labels.npz",
+  "label_variant": "capacity_warm_nplus",
+  "label_batch_size": 1280,
+  "label_full_pool_epochs": 1,
+  "label_training_pool_size": 3660000,
+  "expected_label_optimizer_steps": 2860,
+  "geometry_optimizer_steps_mean": 2867,
+  "selection_rule": "same original validation MSE; the full additional label pool is traversed once",
+  "test_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

@@ -1,0 +1,19 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_PI_CALIBRATION_V47_BEFORE_VALIDATION_SCAN",
+  "source_training_config": "configs/gypj_kuramoto_rank1_deeponet_v43.json",
+  "source_training_lock": "configs/gypj_kuramoto_rank1_deeponet_locked_v43.json",
+  "source_training_replay": "audits/gypj_kuramoto_rank1_deeponet_v43_replay.json",
+  "modes": ["physical", "rank_matched_random", "physical_projector_uniform_pi"],
+  "seeds": [0, 1, 2],
+  "pi_blend_grid": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "pi_rule": "pi_used = alpha * learned_pi + (1-alpha) * [0.5,0.5]",
+  "selection_rule": "separately for each arm, minimize three-seed mean standardized MSE on original validation split; tie selects smaller alpha",
+  "holdout_seed": 2026111047,
+  "holdout_count": 1000,
+  "holdout_sampler": "z ~ Uniform(-0.3,0.3)^63; q = parameter_from_state(z)",
+  "holdout_max_physical_residual": 1e-8,
+  "model_retraining_or_checkpoint_reselection": false,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "scope": "Equal-budget validation-only pi-strength calibration of the frozen V43 rank-1 Kuramoto DeepONet physical, random and uniform arms. Source V43/V45 negative uniform outcomes remain reported. New holdout is generated after the scan lock and is never used for selection."
+}

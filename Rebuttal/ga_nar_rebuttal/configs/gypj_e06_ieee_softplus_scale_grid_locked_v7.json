@@ -1,0 +1,81 @@
+{
+  "status": "LOCKED_E06_IEEE_SOFTPLUS_SCALE_GRID_V7_BEFORE_TRAINING",
+  "config_sha256": "1652bcb72dc822754b0aaea8f7ebc980c4486b352332246a9e6b718235a4091f",
+  "parent_v5_manifest_sha256": "bfb845092100220a6d65d86fb5abe39c7ec8339b0033e0d902186fbee17f1519",
+  "runner_sha256": "fbc06a639a16cf2704378c1b473aa6a2c505c88e4022b27a350a554ee32dd014",
+  "entries": [
+    {
+      "scale": 0.001,
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p001_physics_locked.json",
+      "sha256": "98ca328054d8814dbed86cba239bfd0cdea2866856728331838ad36d283b06bc"
+    },
+    {
+      "scale": 0.001,
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p001_noaux_locked.json",
+      "sha256": "630766b6ce1e96692acd1b19a7650295cf396ed964df5dc646c52ae453330c31"
+    },
+    {
+      "scale": 0.003,
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p003_physics_locked.json",
+      "sha256": "72b4542f9db4386572427b6221208911470f38f959ac21fe4d9dc0c263c3a954"
+    },
+    {
+      "scale": 0.003,
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p003_noaux_locked.json",
+      "sha256": "63c6c15c62bcf571517b8ab45a22a7925861f14292a4e09064e9fcc82cf918ea"
+    },
+    {
+      "scale": 0.005,
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p005_physics_locked.json",
+      "sha256": "57216511a965a9d9794af0feb84012034aa1e44fb3a5879bd237021290a90029"
+    },
+    {
+      "scale": 0.005,
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p005_noaux_locked.json",
+      "sha256": "1c6bf155672faf6789baaacd22b0cf02eeb9c945f2483f08c6b7c3e7cbac85d5"
+    },
+    {
+      "scale": 0.01,
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p01_physics_locked.json",
+      "sha256": "782f554eeb13b07aea4e4340cdda27116bf8219f9da49b587fb5725515654e25"
+    },
+    {
+      "scale": 0.01,
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p01_noaux_locked.json",
+      "sha256": "71241c71ec2ae4f9d5d0dd95a8b659ad7f688a158403b73b1269ee4d742763c2"
+    },
+    {
+      "scale": 0.03,
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p03_physics_locked.json",
+      "sha256": "843c9b69ee2ef8a026d2e92c6c0fa9eb987cafa8658204a2fb1763e11dbb2781"
+    },
+    {
+      "scale": 0.03,
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p03_noaux_locked.json",
+      "sha256": "0e5d8dc257a9c5f50e6331efd8a1d37918512618fbd9687ba443b6768898852b"
+    },
+    {
+      "scale": 0.1,
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p1_physics_locked.json",
+      "sha256": "560b7078e0e77f9943e9d1da79b5af8c65289373bfc1ba4e40c70257a2e09bc6"
+    },
+    {
+      "scale": 0.1,
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_softplus_grid_v7_0p1_noaux_locked.json",
+      "sha256": "edf1cbc35a429ff97041654a0bdbe94b3022cc2214cc6892abb1ea6867c419db"
+    }
+  ],
+  "test_or_holdout_used_for_selection": false
+}

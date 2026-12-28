@@ -1,0 +1,17 @@
+{
+  "protocol_id": "G1_IEEE_REVISED_PHYSICS_HOLDOUT_V10",
+  "system": "ieee118_acpf",
+  "output": "rebuttal_runs/G1_REVISED_HOLDOUT_V10",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "other_label_pools": [
+    "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/ieee118_acpf/labels.npz",
+    "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz"
+  ],
+  "sampler_seed": 20261120,
+  "count": 2000,
+  "solver_workers": 8,
+  "parameter_sampler": "scale~U(0.85,1.15); eps~U(-0.05,0.05); q=scale*(1+eps)",
+  "physical_residual_max": 1e-8,
+  "test_used_for_training_or_hyperparameters": false,
+  "role": "Prospectively fixed independent real-solver holdout for revised-method evaluation after validation-only model selection"
+}

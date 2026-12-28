@@ -1,0 +1,58 @@
+\providecommand{\GANRActivationAssetDir}{ganr_activation_appendix/figures}
+
+\ifshowrevisions\addtocontents{apc}{\protect\color{revisionblue}}\fi
+\subsection{Activation-Level Effects of Geometry Modulation}
+\label{app:ganr-activation-effects}
+\ifshowrevisions\addtocontents{apc}{\protect\color{black}}\fi
+
+GANR introduces a sample-dependent preactivation shift within each nonlinear block while retaining the backbone activation function (Section~4.3 and Appendix~A.3). Let $u_{\ell j}(x)$ denote the unshifted preactivation at the current hidden state and $\delta_{\ell j}(x)$ the geometry-conditioned shift for coordinate $j$ in block $\ell$. The resulting activation-output change is
+\begin{equation}
+ d_{\ell j}(x)=\varphi_B(u_{\ell j}+\delta_{\ell j})-
+                 \varphi_B(u_{\ell j}),\quad
+ d^{\mathrm{SwiGLU}}_{\ell j}(x)=
+ [\operatorname{SiLU}(u_{\ell j}+\delta_{\ell j})-
+  \operatorname{SiLU}(u_{\ell j})]v_{\ell j}.
+  \label{eq:app-ganr-activation-change}
+\end{equation}
+For SwiGLU, $u_{\ell j}$ denotes the gate preactivation and $v_{\ell j}$ the corresponding value-branch coordinate, which is unchanged by the modulation. The expression therefore measures the gate-induced change in the gated product. Figures~\ref{fig:app-ganr-activation-relu}--\ref{fig:app-ganr-activation-swiglu} show the distribution of signed activation-output changes against the unshifted preactivation, together with the binned root-mean-square (RMS) change in each of the four residual blocks.
+
+The response to geometry-conditioned shifts reflects the nonlinear form of each activation. For ReLU, changes are concentrated in the active preactivation region, whereas the broadly inactive negative region contributes little (Figure~\ref{fig:app-ganr-activation-relu}). GELU exhibits a graded response across negative and positive preactivations, while the smooth Softplus transformation produces activation-output changes across its observed preactivation range (Figures~\ref{fig:app-ganr-activation-gelu} and~\ref{fig:app-ganr-activation-softplus}). For SwiGLU, the value branch weights the effect of the shifted SiLU gate, yielding a distinct signed response pattern (Figure~\ref{fig:app-ganr-activation-swiglu}).
+
+Nonzero activation-output changes appear in all four blocks for the illustrated activation families, with different distributions and magnitudes across network depth. The associated RMS profiles make the layer-dependent effects of the modulation visible within the nonlinear transformations themselves. Together with the predictive and physical-residual results in Table~\ref{tab:main_results} and Appendix~\ref{app:controlled-ablation}, these observations connect GANR's geometry-conditioned preactivation mechanism to its realized nonlinear representation.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{\GANRActivationAssetDir/relu_appendix.pdf}
+  \begin{revision}
+  \caption{Activation-output changes for ReLU on IEEE-118. Blue density shows signed changes across the preactivation range; red curves show binned RMS magnitudes in the four residual blocks.}
+  \label{fig:app-ganr-activation-relu}
+  \end{revision}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{\GANRActivationAssetDir/gelu_appendix.pdf}
+  \begin{revision}
+  \caption{Activation-output changes for GELU on IEEE-118. Signed changes and binned RMS magnitudes follow the conventions of Figure~\ref{fig:app-ganr-activation-relu}.}
+  \label{fig:app-ganr-activation-gelu}
+  \end{revision}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{\GANRActivationAssetDir/softplus_appendix.pdf}
+  \begin{revision}
+  \caption{Activation-output changes for Softplus on nonlinear heat FEM, with signed changes and binned RMS magnitudes shown across four residual blocks.}
+  \label{fig:app-ganr-activation-softplus}
+  \end{revision}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{\GANRActivationAssetDir/swiglu_appendix.pdf}
+  \begin{revision}
+  \caption{Gate-induced changes in the SwiGLU output on IEEE-118. The change in the shifted SiLU gate is weighted by the unchanged value branch.}
+  \label{fig:app-ganr-activation-swiglu}
+  \end{revision}
+\end{figure}
+\clearpage

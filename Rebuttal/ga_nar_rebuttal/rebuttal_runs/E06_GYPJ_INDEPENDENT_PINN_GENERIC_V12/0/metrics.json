@@ -1,0 +1,14 @@
+{
+  "status": "LOCKED_E06_INDEPENDENT_PINN_GENERIC_V12",
+  "seed": 0,
+  "best_validation_mse": 0.00010211116114078322,
+  "best_epoch": 1993,
+  "epochs_completed": 2000,
+  "training_wall_sec": 319.4406105428934,
+  "trainable_parameters": 429881,
+  "extra_residual_calls": 16000,
+  "manifest_sha256": "ef1ac7481efde85486557221366221735f39b35d600aadbe87ad77f82c7f9357",
+  "checkpoint_sha256": "45fe67a446fcabba217c6a7806ba5e990f62aba2aac2b65cee76a52838ba0960",
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Capacity-matched generic adapter on the independent PINN backbone. It has exactly the same adapter topology/parameter count as PINN+GA-NAR, but uses a rank-matched random projector and no aligned physical target loss."
+}

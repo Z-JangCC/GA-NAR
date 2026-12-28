@@ -1,0 +1,15 @@
+{
+  "status": "LOCKED_GYPJ_PINN_CAPACITY_CONTROL_V34",
+  "mode": "capacity_matched_no_geometry",
+  "seed": 0,
+  "best_validation_mse": 9.121199400397018e-05,
+  "best_epoch": 1983,
+  "epochs_completed": 2000,
+  "training_wall_sec": 338.3599366284907,
+  "trainable_parameters": 429881,
+  "extra_residual_calls": 16000,
+  "manifest_sha256": "076d84b2e36ee7f8c658f4c0e587f9c3896be11fd9537d2a070b7edb4a0b1c93",
+  "checkpoint_sha256": "10d444e0e65157d596bb00704ad0c0af59cb98ce8534ee4f0749866cc36712d5",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

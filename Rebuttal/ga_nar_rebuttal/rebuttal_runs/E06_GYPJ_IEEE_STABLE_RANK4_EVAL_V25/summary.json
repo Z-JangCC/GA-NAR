@@ -1,0 +1,149 @@
+{
+  "status": "GYPJ_STABLE_RANK4_V25_HOLDOUT_EVALUATED_EXPLORATORY",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 1.1927870387361053e-05,
+      "physical_residual_mean": 0.005027805657315975,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.20058108307421,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "vectors_sha256": "0117c34c9f074cd8b1df0b82ef5cb32b3086c751f1d73d0eac12a19e2d7ed1fd"
+    },
+    {
+      "mode": "physical_exact4",
+      "seed": 0,
+      "standardized_mse": 1.1851811970281687e-05,
+      "physical_residual_mean": 0.005005826290965077,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 250.15853697620332,
+      "checkpoint_sha256": "d5dbb25145d49ee2426a3e70f3b76b75f9756f81522ebf22e8514a10c5bddd62",
+      "vectors_sha256": "dc034535e85ea5b6e27d2eea27753350c777de8d08c18913bc5b70463a0eb25d"
+    },
+    {
+      "mode": "random_exact4",
+      "seed": 0,
+      "standardized_mse": 1.1925113875517204e-05,
+      "physical_residual_mean": 0.005024238982310425,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 243.10540107637644,
+      "checkpoint_sha256": "9be1ac7ac9d2660472632454ae3e00034925c650bffe4b45e4e1753d303d342b",
+      "vectors_sha256": "bcf4182fd9becc59cf3cc6fbed8ece0b1db2b06230385f7252c72478b199f182"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 1.1964143072010852e-05,
+      "physical_residual_mean": 0.005258983214522408,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.22667359933257,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "vectors_sha256": "659a532b419debf7321aa5416335324954ece13aa999cbf5c88fbb16f65d74f1"
+    },
+    {
+      "mode": "physical_exact4",
+      "seed": 1,
+      "standardized_mse": 1.1848750325675e-05,
+      "physical_residual_mean": 0.005243731754039185,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 234.69261690415442,
+      "checkpoint_sha256": "aa46f2f2b97f59f546eac76a84ffdc425905ad1466e0c1cebaffad105a2e2379",
+      "vectors_sha256": "ff11070ea6ec2c8ccded209446a09c447321542ed7455307df21d824d6e7171e"
+    },
+    {
+      "mode": "random_exact4",
+      "seed": 1,
+      "standardized_mse": 1.1945530680356284e-05,
+      "physical_residual_mean": 0.005261157052408319,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 240.5375093407929,
+      "checkpoint_sha256": "82968971a9d1e5568d35d700ced94c388ad0908e47d26e5ecb43d62ac36d6e46",
+      "vectors_sha256": "340d05868a05637ab8979ef6b35719ce644ccda2577351ec47daa4aeee0cc152"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 1.2296299933993222e-05,
+      "physical_residual_mean": 0.005025494082323217,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 46.773749105632305,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "vectors_sha256": "1b579a7d1d495b3d895938d488d55df1f00ff6458e66305d8e0768fa46412271"
+    },
+    {
+      "mode": "physical_exact4",
+      "seed": 2,
+      "standardized_mse": 1.2282258747905887e-05,
+      "physical_residual_mean": 0.005031876488546275,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 233.8343087732792,
+      "checkpoint_sha256": "32340ac885334bf90018fe0962f40f20d7dc1c6563fd91a819f76ab11878564d",
+      "vectors_sha256": "d0f26680c3a4bc57d8c4caf509f930acf26e98e2a41b1b55343c05d295a645bb"
+    },
+    {
+      "mode": "random_exact4",
+      "seed": 2,
+      "standardized_mse": 1.2296305083111574e-05,
+      "physical_residual_mean": 0.005026597227394912,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 250.9478953462094,
+      "checkpoint_sha256": "aa6c9b6e39a584bc85e954c00a704723b7d93890d2e58aeb2d280e2447e534d2",
+      "vectors_sha256": "46e6d41f21ed7744e3b3f9cdf40b24773f6c217bc994709c38ca59e9a7842ae5"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 1.206277113112171e-05,
+      "mse_sample_sd": 2.0305344922181823e-07,
+      "residual_mean": 0.005104094318053866,
+      "residual_sample_sd": 0.0001341426983911858,
+      "trainable_parameters": 340982
+    },
+    "physical_exact4": {
+      "mse_mean": 1.1994273681287525e-05,
+      "mse_sample_sd": 2.4940708162221723e-07,
+      "residual_mean": 0.005093811511183512,
+      "residual_sample_sd": 0.00013048644608515,
+      "trainable_parameters": 406917
+    },
+    "random_exact4": {
+      "mse_mean": 1.2055649879661687e-05,
+      "mse_sample_sd": 2.086633812881144e-07,
+      "residual_mean": 0.005103997754037885,
+      "residual_sample_sd": 0.0001361090523373991,
+      "trainable_parameters": 406917
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physical_minus_original_mse": -7.605841707936639e-08,
+      "physical_minus_random_mse": -7.330190523551775e-08,
+      "physical_minus_random_residual": -1.8412691345347926e-05
+    },
+    {
+      "seed": 1,
+      "physical_minus_original_mse": -1.1539274633585146e-07,
+      "physical_minus_random_mse": -9.678035468128317e-08,
+      "physical_minus_random_residual": -1.742529836913382e-05
+    },
+    {
+      "seed": 2,
+      "physical_minus_original_mse": -1.4041186087335343e-08,
+      "physical_minus_random_mse": -1.404633520568696e-08,
+      "physical_minus_random_residual": 5.279261151363082e-06
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "manifest": "e5755e0d99cd65ebbcb55d62b49768f73b818ae84103f61525397b5ba81dbbff",
+    "holdout": "d8db0cd661b028bb820d302fd4e07676654a491941f4cfc4e7d6bbe4cf33e19d",
+    "labels": "624a77e1fc5b765c43e0ba65f2b9ecc9e4449b1dbebf224659994d96480d7d12",
+    "validation": "523e5d0fb646e9e99d837139e70f97fe07f2886dc77b0d9fcd3be29d8c6092cb",
+    "target_audit": "e7d9f6c8e429beeb8d4ae222b1bef5c8acf9fc10eb8bd75817af931251d66961",
+    "evaluator": "3917dfa3a1daa753a99202d6e5ac1324b1a105248a5b8cf07d7d85f9ccfa8c6d"
+  }
+}

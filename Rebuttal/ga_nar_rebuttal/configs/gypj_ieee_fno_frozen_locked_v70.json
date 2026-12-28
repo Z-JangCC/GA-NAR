@@ -1,0 +1,90 @@
+{
+  "status": "LOCKED_GYPJ_IEEE_FNO_FROZEN_V70_BEFORE_TRAINING",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_IEEE_FNO_FROZEN_V70_BEFORE_TRAINING",
+    "hypothesis": "The jointly trained IEEE index-FNO physical/random ordering may reflect backbone optimization and high-gain modulation. Test the incremental response-conditioned effect on the same validation-strengthened frozen original FNO using the bounded centered-allocation modulator and a common smaller scale. Retain the earlier adverse random comparison.",
+    "system": "ieee118_acpf",
+    "family": "fno1d",
+    "original_source": "E06_GYPJ_BASELINE_STRENGTH_V66",
+    "geometry_source": "E06_GYPJ_IEEE_STABLE_RANK4_TARGETS_V25",
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "train_count": 10000,
+    "epochs": 300,
+    "patience": 80,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-05,
+    "adapter_scale": 0.01,
+    "rho_loss_weight": 0.001,
+    "pi_loss_weight": 1e-05,
+    "pi_sqrt_probability_floor": 1e-06,
+    "checkpoint_rule": "minimum standardized validation MSE including epoch-zero exact original",
+    "holdout_seed": 2026112570,
+    "holdout_count": 1000,
+    "all_arms_and_seeds_required_before_holdout": true,
+    "holdout_generated_after_checkpoint_freeze": true,
+    "previous_adverse_result_retained": true,
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_geometry_gate_certified": false
+  },
+  "records": [
+    {
+      "seed": 0,
+      "original_checkpoint_sha256": "13fe0280519b33b4371130db8a697cec714d002b2d9e13e093b3ac3ec2472f13",
+      "original_validation_mse": 1.2294639759602433e-05,
+      "frozen_backbone_state_sha256": "2816f9a135badafab36f6c9e512528349d610edc2577ba23439ca961514d6fdc",
+      "original_parameters": 138657,
+      "adapted_parameters": 18191,
+      "adapter_trainable_parameters": 18191
+    },
+    {
+      "seed": 1,
+      "original_checkpoint_sha256": "21811d523737934b53fda24b3785a5809698f1819abe49a31a73025cc0b4707c",
+      "original_validation_mse": 7.1480421297565044e-06,
+      "frozen_backbone_state_sha256": "2026dd61d4ab8df74c1ff7a36f47b7d576d4f340169356fc6bf2e3dffb2ef4ae",
+      "original_parameters": 138657,
+      "adapted_parameters": 18191,
+      "adapter_trainable_parameters": 18191
+    },
+    {
+      "seed": 2,
+      "original_checkpoint_sha256": "813071ec28ee8468491c3f65081368d73eb175777a26f81cec7bee806f395812",
+      "original_validation_mse": 1.3437000006888411e-05,
+      "frozen_backbone_state_sha256": "92a5afb5a1aa42650153421c87ec1127f46a54f875a15072c20b7506d0705c88",
+      "original_parameters": 138657,
+      "adapted_parameters": 18191,
+      "adapter_trainable_parameters": 18191
+    }
+  ],
+  "source_hashes": {
+    "config": "8e9c83667bf0bc74e98c3db4318424f16f90e9a750b0465476a334d644513281",
+    "runner": "139c7e5789540f5f185a9b1896107f3fb9bedd372203fda7d0bea2c60cb97055",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "model": "9684d1ab13e9551134eea20670d755b037a033debd306edb893a3033edc38c3b",
+    "modulator": "a128de84f473ecc8a9b7a88ce942a926a238161ecf94224ea3b48539970f8e01",
+    "v58_trainer": "1415f0790c2e9ccb9ac357b4878f277625ad4287172dab91d5d17ea632ad7abd",
+    "v66_trainer": "b07ad56c424e58f774bd4b0db55b117c09a9ce6b2bd9d84939c911cc77912951",
+    "v66_train_lock": "f0af8ac8cd72e6ac2ea40c0dc2c52b4e964c1a5bb6bb26432d0f3a8efc51478a",
+    "targets:physical": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+    "targets:0": "00976c257d9fff62c500bab09c4220cb21fd6f46f4ab3a23a122a7241b319e32",
+    "targets:1": "49a388188e29394bfbcbdcc25eb88dd2d21ba43d0071965d06f63f1a1c8d0070",
+    "targets:2": "05117186499d359dd7bc5851fd8679a94d826df7cb2109dfd1f0ed401ea1466f",
+    "original_checkpoint:0": "13fe0280519b33b4371130db8a697cec714d002b2d9e13e093b3ac3ec2472f13",
+    "original_metrics:0": "b737b7b40fe657469728cd498c23e4c57c45130e189dec4e156e2cb6c4682a5c",
+    "original_checkpoint:1": "21811d523737934b53fda24b3785a5809698f1819abe49a31a73025cc0b4707c",
+    "original_metrics:1": "e21a62544bd65ac42025f2c9b872491248b4283d5edd2db140c0fbc6a03e2461",
+    "original_checkpoint:2": "813071ec28ee8468491c3f65081368d73eb175777a26f81cec7bee806f395812",
+    "original_metrics:2": "0b6a747e9abb828d1db9056c38c5f3251b8ccbd256cf3f4db039f807e5e80718"
+  },
+  "holdout_used_for_selection": false
+}

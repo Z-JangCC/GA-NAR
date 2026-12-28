@@ -1,0 +1,393 @@
+{
+  "status": "LRKZ_V99_63_EXACT_TRACE_TRAININGS_COMPLETE",
+  "expected_jobs": 63,
+  "finished_jobs": 63,
+  "passed_jobs": 63,
+  "failed_jobs": 0,
+  "wall_sec": 4536.53402431123,
+  "source_hashes": {
+    "config": "6438c588a15c4bb829b627a4f8e4536b93b50a850e1a5fb05936a4dbf8239b1c",
+    "target_gate": "5f720887403993c0c5e1bf5c210c764ada1f6a3ee8e0a862d5a52bededaf836c",
+    "runner": "74eb9ca3e29f2420d076ca5a20d21dba39a715793bd39cfa69ec02d60e05bc1c"
+  },
+  "rows": [
+    {
+      "label": "ieee118_acpf_relu_physics_true_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_physics_true_0.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_projector_random_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_projector_random_1.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_physics_true_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_physics_true_1.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_physics_true_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_physics_true_2.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_projector_random_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_projector_random_0.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_projector_random_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_projector_random_2.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_allocation_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_allocation_uniform_exact_0.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_projector_random_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_projector_random_0.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_allocation_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_allocation_uniform_exact_1.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_physics_true_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_physics_true_0.log"
+    },
+    {
+      "label": "ieee118_acpf_relu_allocation_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_relu_allocation_uniform_exact_2.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_physics_true_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_physics_true_1.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_projector_random_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_projector_random_1.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_physics_true_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_physics_true_2.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_physics_true_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_physics_true_0.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_allocation_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_allocation_uniform_exact_0.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_projector_random_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_projector_random_2.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_allocation_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_allocation_uniform_exact_1.log"
+    },
+    {
+      "label": "ieee118_acpf_gelu_allocation_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_gelu_allocation_uniform_exact_2.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_physics_true_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_physics_true_1.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_physics_true_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_physics_true_2.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_allocation_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_allocation_uniform_exact_2.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_projector_random_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_projector_random_0.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_projector_random_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_projector_random_1.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_projector_random_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_projector_random_2.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_allocation_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_allocation_uniform_exact_0.log"
+    },
+    {
+      "label": "kuramoto64_relu_physics_true_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_physics_true_0.log"
+    },
+    {
+      "label": "kuramoto64_relu_projector_random_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_projector_random_2.log"
+    },
+    {
+      "label": "ieee118_acpf_swiglu_allocation_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/ieee118_acpf_swiglu_allocation_uniform_exact_1.log"
+    },
+    {
+      "label": "kuramoto64_relu_physics_true_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_physics_true_1.log"
+    },
+    {
+      "label": "kuramoto64_relu_physics_true_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_physics_true_2.log"
+    },
+    {
+      "label": "kuramoto64_relu_projector_random_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_projector_random_0.log"
+    },
+    {
+      "label": "kuramoto64_relu_projector_random_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_projector_random_1.log"
+    },
+    {
+      "label": "kuramoto64_relu_allocation_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_allocation_uniform_exact_0.log"
+    },
+    {
+      "label": "kuramoto64_gelu_projector_random_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_projector_random_0.log"
+    },
+    {
+      "label": "kuramoto64_relu_allocation_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_allocation_uniform_exact_1.log"
+    },
+    {
+      "label": "kuramoto64_gelu_physics_true_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_physics_true_2.log"
+    },
+    {
+      "label": "kuramoto64_relu_allocation_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_relu_allocation_uniform_exact_2.log"
+    },
+    {
+      "label": "kuramoto64_gelu_physics_true_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_physics_true_0.log"
+    },
+    {
+      "label": "kuramoto64_gelu_physics_true_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_physics_true_1.log"
+    },
+    {
+      "label": "kuramoto64_gelu_projector_random_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_projector_random_1.log"
+    },
+    {
+      "label": "kuramoto64_gelu_allocation_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_allocation_uniform_exact_1.log"
+    },
+    {
+      "label": "kuramoto64_gelu_allocation_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_allocation_uniform_exact_0.log"
+    },
+    {
+      "label": "kuramoto64_gelu_projector_random_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_projector_random_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_physics_true_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_physics_true_1.log"
+    },
+    {
+      "label": "kuramoto64_gelu_allocation_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/kuramoto64_gelu_allocation_uniform_exact_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_physics_true_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_physics_true_0.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_physics_true_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_physics_true_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_projector_random_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_projector_random_0.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_projector_random_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_projector_random_1.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_projector_random_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_projector_random_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_allocation_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_allocation_uniform_exact_0.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_allocation_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_allocation_uniform_exact_1.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_relu_allocation_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_relu_allocation_uniform_exact_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_physics_true_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_physics_true_0.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_physics_true_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_physics_true_1.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_physics_true_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_physics_true_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_projector_random_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_projector_random_0.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_projector_random_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_projector_random_1.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_projector_random_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_projector_random_2.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_allocation_uniform_exact_0",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_allocation_uniform_exact_0.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_allocation_uniform_exact_1",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_allocation_uniform_exact_1.log"
+    },
+    {
+      "label": "nonlinear_heat_fem_softplus_allocation_uniform_exact_2",
+      "exit_code": 0,
+      "status": "PROCESS_PASS",
+      "log": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_EXACT_TRACE_TRAIN_V99/logs/nonlinear_heat_fem_softplus_allocation_uniform_exact_2.log"
+    }
+  ]
+}

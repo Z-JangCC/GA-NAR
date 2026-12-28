@@ -1,0 +1,15 @@
+{
+  "status": "GYPJ_KURAMOTO_FNO_ADAPTER_V72_VALIDATION_SELECTED",
+  "variant": "physical",
+  "seed": 0,
+  "best_validation_mse": 0.007192731718532741,
+  "best_epoch": 118,
+  "epochs_completed": 199,
+  "adapter_trainable_parameters": 14735,
+  "training_wall_sec": 129.60525700449944,
+  "source_hashes": {
+    "lock": "094e2a5607133ffafa6cced2a2d147913e308e3ff94f5fd89de61c17df723fdf",
+    "checkpoint": "5fd6fdc2ce9e920644c5fb5e3f7fe6dff9f2d11077c36e1dc0609d42d506ab3a"
+  },
+  "test_or_holdout_used_for_selection": false
+}

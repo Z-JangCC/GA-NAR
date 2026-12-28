@@ -1,0 +1,26 @@
+{
+  "protocol_id": "GYPJ_V11_FROZEN_LAYER_MODULATION_REAL_IEEE_HOLDOUT",
+  "system": "ieee118_acpf",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "geometry_targets": "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz",
+  "reference_validation_audit": "audits/gypj_v10_validation_modulation_v1.json",
+  "reference_training_audit": "audits/g1_physics_training_v10_verification.json",
+  "checkpoint_root": "rebuttal_runs/G1_PHYSICS_REGULARIZED_V10",
+  "previous_holdout": "rebuttal_runs/G1_REVISED_HOLDOUT_V10/labels.npz",
+  "other_label_pools": [
+    "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/ieee118_acpf/labels.npz",
+    "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz"
+  ],
+  "output": "rebuttal_runs/E06_GYPJ_V11_MODULATION_HOLDOUT_V1",
+  "sampler_seed": 2026110801,
+  "count": 2000,
+  "solver_workers": 8,
+  "seeds": [0, 1, 2],
+  "adapter_scales": [0.0, 0.01],
+  "physical_label_residual_max": 1e-8,
+  "input_distribution": "scale~U(0.85,1.15); eps~U(-0.05,0.05); q=scale*(1+eps)",
+  "checkpoint_selection": "already frozen on original validation MSE",
+  "test_used_for_training_or_selection": false,
+  "geometry_gate_certified": false,
+  "claim_boundary": "Fixed-weight alpha intervention only. The revised rank-5 geometry targets remain uncertified; this does not compare independently retrained models or establish a final Full GA-NAR advantage."
+}

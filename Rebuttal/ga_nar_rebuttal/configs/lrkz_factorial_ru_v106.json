@@ -1,0 +1,47 @@
+{
+  "protocol_id": "LRKZ_H7_RANDOM_PROJECTOR_EXACT_UNIFORM_FACTORIAL_V106",
+  "status": "LOCKED_BEFORE_V106_TRAINING_AND_V107_HOLDOUT",
+  "development_history": "V100 outcomes and the V103 paired exact-U audit were observed. V106 adds only the missing random-projector/exact-uniform arm using the same frozen V97 targets and V99 two-stage schedule. All four frozen arms must be evaluated together on a new V107 holdout generated only after V106 checkpoints and audits complete.",
+  "source_training_protocol": "configs/lrkz_exact_trace_training_v99.json",
+  "source_target_verification": "audits/lrkz_exact_response_trace_v97_verification.json",
+  "source_v99_training_verification": "audits/lrkz_exact_trace_training_v99_verification.json",
+  "variant": "random_uniform_exact",
+  "reference_variants": ["physics_true", "projector_random", "allocation_uniform_exact"],
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "seeds": [0, 1, 2],
+  "rank_by_system": {"ieee118_acpf": 4, "kuramoto64": 1, "nonlinear_heat_fem": 3},
+  "random_projector_rule": "Use the same rank-matched QR projector as V99 projector_random for the same system and seed, fixed independently of physical responses.",
+  "intensity_target_rule": "Use the same V97 physical rho target as P/R/U.",
+  "allocation_target_and_inference_rule": "Exact uniform (0.5,0.5), zero allocation-head weight, same architecture; effective input-dependent allocation is removed by intervention.",
+  "geometry_center_train_fraction": 0.8,
+  "geometry_split_seed": 2026119101,
+  "stage_a": {
+    "epochs": 300,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "loss": "rho and pi mean-square errors divided by their train-center target variance, floored at 1e-8",
+    "selection": "minimum normalized descriptor loss on disjoint train-center geometry validation"
+  },
+  "stage_b": {
+    "epochs": 400,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "adapter_scale": 0.1,
+    "allocation_temperature": 1.0,
+    "selection": "minimum supervised validation standardized prediction MSE"
+  },
+  "same_total_and_stage_b_trainable_parameters_as_v99_within_setting": true,
+  "uniform_realized_allocation_tolerance": 1e-7,
+  "train_centers_only_for_geometry": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "new_holdout_after_all_checkpoints_freeze": true,
+  "all_seven_settings_three_seeds_reported": true
+}

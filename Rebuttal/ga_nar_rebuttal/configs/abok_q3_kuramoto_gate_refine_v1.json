@@ -1,0 +1,12 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_GATE_REFINE_V1",
+  "system": "kuramoto64",
+  "candidate_gamma_init": [-3.0, -2.0, -1.0],
+  "physics_weight": 1.0,
+  "train_seeds": [0, 1, 2],
+  "checkpoint_selection": "validation MSE plus mean squared exact equation residual",
+  "gate_selection": "lowest mean validation physical residual across three seeds",
+  "new_holdout_required_for_final_claim": true,
+  "test_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

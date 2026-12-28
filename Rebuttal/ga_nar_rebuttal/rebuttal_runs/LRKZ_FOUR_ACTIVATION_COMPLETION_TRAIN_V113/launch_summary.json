@@ -1,0 +1,238 @@
+{
+  "status": "LRKZ_V113_FOUR_ACTIVATION_COMPLETION_TRAINING_DONE",
+  "models": 45,
+  "passed": 45,
+  "wall_sec": 3092.33478259854,
+  "source_hashes": {
+    "config": "37b636a16a072b1a4c1b9bf5e456f2fecb92ae4d4e230cf27c625ec2b91773bb",
+    "original_config": "6438c588a15c4bb829b627a4f8e4536b93b50a850e1a5fb05936a4dbf8239b1c",
+    "trainer": "74eb9ca3e29f2420d076ca5a20d21dba39a715793bd39cfa69ec02d60e05bc1c"
+  },
+  "rows": [
+    {
+      "label": "ieee118_acpf_softplus_physics_true_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_projector_random_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_physics_true_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_projector_random_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_physics_true_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_allocation_uniform_exact_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_projector_random_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_physics_true_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_physics_true_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_allocation_uniform_exact_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_physics_true_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "ieee118_acpf_softplus_allocation_uniform_exact_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_projector_random_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_projector_random_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_projector_random_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_physics_true_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_allocation_uniform_exact_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_allocation_uniform_exact_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_softplus_allocation_uniform_exact_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_physics_true_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_projector_random_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_physics_true_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_projector_random_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_projector_random_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_allocation_uniform_exact_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_allocation_uniform_exact_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "kuramoto64_swiglu_allocation_uniform_exact_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_physics_true_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_physics_true_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_physics_true_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_projector_random_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_projector_random_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_allocation_uniform_exact_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_projector_random_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_physics_true_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_allocation_uniform_exact_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_gelu_allocation_uniform_exact_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_physics_true_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_physics_true_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_projector_random_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_projector_random_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_projector_random_2",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_allocation_uniform_exact_1",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_allocation_uniform_exact_0",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "label": "nonlinear_heat_fem_swiglu_allocation_uniform_exact_2",
+      "status": "PASS",
+      "exit_code": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "LOCKED_E06_IEEE_SOFTPLUS_RESIDUAL_CONTROL_V9",
+  "seed": 2,
+  "best_validation_mse": 3.914785168035451e-06,
+  "best_epoch": 1998,
+  "epochs_completed": 2000,
+  "training_wall_sec": 190.26913771033287,
+  "trainable_parameters": 340982,
+  "extra_residual_calls": 16000,
+  "manifest_sha256": "49f566c3c373c4bb4e229120ad37759cba6a89b3393f5f9f2bc045a986227916",
+  "checkpoint_sha256": "3f7ded31ca0eb196aa2b50cc5eb04f2e7df22482343d936013309ecec5ccc1ed",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "Prospective exploratory data-efficiency test of a common strong DeepONet architecture. Physical geometry targets use additional train-only solver information and their offline cost must be disclosed."
+}

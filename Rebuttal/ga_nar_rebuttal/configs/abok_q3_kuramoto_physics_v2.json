@@ -1,0 +1,17 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_PHYSICS_V2",
+  "system": "kuramoto64",
+  "variant": "legacy_n",
+  "source_geometry_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "label_comparator_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "train_seeds": [0, 1, 2],
+  "epoch_cap": 200,
+  "physics_weight": 10.0,
+  "training_loss": "standardized supervised MSE plus ten times mean squared exact Kuramoto equation residual",
+  "selection_rule": "minimum original-validation split MSE plus ten times mean squared equation residual; no test selection",
+  "geometry_centers": 512,
+  "geometry_construction_sec_source": "audits/abok_q3_complete_ledger.json",
+  "test_used_for_selection": false,
+  "new_protocol_not_historical_table3": true,
+  "development_note": "V1 weight 1.0 was fully retained and did not reverse Kuramoto residual ranking; V2 tests stronger physics regularization and must be reported separately."
+}

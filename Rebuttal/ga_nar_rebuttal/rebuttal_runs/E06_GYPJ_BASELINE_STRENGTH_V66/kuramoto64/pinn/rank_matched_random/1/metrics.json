@@ -1,0 +1,17 @@
+{
+  "status": "GYPJ_V66_VALIDATION_SELECTED_CHECKPOINT",
+  "system": "kuramoto64",
+  "kind": "pinn",
+  "variant": "rank_matched_random",
+  "seed": 1,
+  "best_validation_mse": 0.0018702830420807004,
+  "best_epoch": 265,
+  "epochs_completed": 300,
+  "pinn_residual_sample_calls": 379200,
+  "training_wall_sec": 289.03486372344196,
+  "source_hashes": {
+    "lock": "f0af8ac8cd72e6ac2ea40c0dc2c52b4e964c1a5bb6bb26432d0f3a8efc51478a",
+    "checkpoint": "af4e26a7939d0b1345bcacaabfc4a124a4c0e8b9ddf4efa763ad2fab4b08d8fa"
+  },
+  "test_or_holdout_used_for_selection": false
+}

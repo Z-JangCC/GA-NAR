@@ -1,0 +1,17 @@
+{
+  "protocol_id": "LRKZ_Q4_TRAINED_PI_UNIFORM_V1_EXPLORATORY",
+  "status": "LOCKED_BEFORE_TRAINED_PI_UNIFORM_OUTCOMES",
+  "source_cohort": "E03_LOCKED_DEVELOPMENT/E03_LOCKED_DEVELOPMENT",
+  "settings": [["ieee118_acpf", "relu"], ["kuramoto64", "relu"], ["nonlinear_heat_fem", "softplus"]],
+  "seeds": [0, 1, 2],
+  "epochs": 200,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "adapter_scales": {"ieee118_acpf": 0.01, "kuramoto64": 0.1, "nonlinear_heat_fem": 0.1},
+  "uniform_pi": [0.5, 0.5],
+  "uniform_applied_at": ["training", "validation", "test"],
+  "rho_pi_supervision_used": false,
+  "test_used_for_selection": false,
+  "appendix_j_certified": false,
+  "paper_faithful_claim_allowed": false
+}

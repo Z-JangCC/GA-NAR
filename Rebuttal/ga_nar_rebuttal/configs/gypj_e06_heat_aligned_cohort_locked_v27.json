@@ -1,0 +1,33 @@
+{
+  "status": "LOCKED_GYPJ_HEAT_FNO_ALIGNED_ALL_BANKS_V27",
+  "config_sha256": "62b975677f05445ac4eed59457ecd603c6673967765deba90d5550a5f4c5cd50",
+  "parent_sha256": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+  "target_summary_sha256": "5d11dc2c18433f43658a5c8543bb3b20a246253dd48de2d966d221c38b4b878f",
+  "target_audit_sha256": "0fb488b9692d06e3a2b0b8a83e254c7f9ee0ca2b7e1598bad0948d8a6f50e328",
+  "runner_sha256": "6b2b9f3cf648c0a6860864566eba20a7c54efe0b88a3cf94ba589e35a61f32d4",
+  "bank_records": [
+    {
+      "bank": 101,
+      "rank": 6,
+      "manifest_sha256": "fcf437a748dcdfcc4672b682ef33274c7e19fd20a7f66b0c7d98cbca8998b135",
+      "target_physical_sha256": "4267a5771d78708eb9c71af27715c249c335cf9c8ebbf0322ad356cbf1b523d8",
+      "target_random_sha256": "041eb1089e0ce1c71bbfca30fc43f8ef8d8599654cc33cc348cf51cb404c8418"
+    },
+    {
+      "bank": 202,
+      "rank": 4,
+      "manifest_sha256": "d883ac7363387a7152661f28aadf32968ad2579e876ba7fb990ffc2bc38b34bc",
+      "target_physical_sha256": "384d173bd62828a6d38a5893fcf94310b3c7e43e64e80878fa98e7d1f6063d31",
+      "target_random_sha256": "48df5a67c5cfe4c013a883042f22d37e613d2dd7a384b2127dcf9469a1d47552"
+    },
+    {
+      "bank": 303,
+      "rank": 4,
+      "manifest_sha256": "427fa5d09499e16d4e9012de112263bede95910cd2365b4296ae23c10134d22c",
+      "target_physical_sha256": "c3b8016acfe7384a3bb48ac90be3cfe807667a8d5ca82935cb4d0495612d9dd2",
+      "target_random_sha256": "eb9c93d5b8c42df9c5ecb9e2934a6345d141e88098edf391f0904167ad7e5fe5"
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

@@ -1,0 +1,67 @@
+{
+  "status": "LOCKED_E06_IEEE_ACTIVATION_SWEEP_V5_BEFORE_TRAINING",
+  "config_sha256": "ba4a2f5143fc194d00b2219375e9894c82f7ac4cd7001648a6cb753b1e9f820a",
+  "parent_v3_manifest_sha256": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+  "runner_sha256": "ac8d9421601d71770f4554beafa7c548e1e29c4bec8347ddc79e9d86afd409b0",
+  "entries": [
+    {
+      "activation": "relu",
+      "mode": "original",
+      "path": "configs/gypj_e06_ieee_activation_v5_relu_original_locked.json",
+      "sha256": "d88e5f55561f45c066d3c20f7d4ce3fe8ae9eedfdacad5dba5fcb54235688f69"
+    },
+    {
+      "activation": "relu",
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_activation_v5_relu_physics_locked.json",
+      "sha256": "9243ae733bc941c4b41fed2e3a5c13616e096e09a0af5a2d77fc942e53c2550f"
+    },
+    {
+      "activation": "relu",
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_activation_v5_relu_noaux_locked.json",
+      "sha256": "98ef23d8e1feda257a820cd1a66739b847743846fcaf549a2013457e829cd3de"
+    },
+    {
+      "activation": "silu",
+      "mode": "original",
+      "path": "configs/gypj_e06_ieee_activation_v5_silu_original_locked.json",
+      "sha256": "f7b080de44a08720b47fd43d3c755a6fb6078dea702bd45e6f8255db2dec0ec1"
+    },
+    {
+      "activation": "silu",
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_activation_v5_silu_physics_locked.json",
+      "sha256": "d88b6e64d1dfbd2c3f18f7592b4ed0bce8e20ef0a6a38b6399f3bc7bc23e8a11"
+    },
+    {
+      "activation": "silu",
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_activation_v5_silu_noaux_locked.json",
+      "sha256": "12be825d312b21e1119b278ea556b5e506bc7d3f743fc40032139211df6dfbd9"
+    },
+    {
+      "activation": "softplus",
+      "mode": "original",
+      "path": "configs/gypj_e06_ieee_activation_v5_softplus_original_locked.json",
+      "sha256": "f41db5bbc508c11b4b1e96c0c50b66d0ff23ffab76b296bf61cd2492bd29e4d2"
+    },
+    {
+      "activation": "softplus",
+      "mode": "physics",
+      "path": "configs/gypj_e06_ieee_activation_v5_softplus_physics_locked.json",
+      "sha256": "bfb845092100220a6d65d86fb5abe39c7ec8339b0033e0d902186fbee17f1519"
+    },
+    {
+      "activation": "softplus",
+      "mode": "noaux",
+      "path": "configs/gypj_e06_ieee_activation_v5_softplus_noaux_locked.json",
+      "sha256": "a2cbb5700b910a6d4b80de4c6aef5c18dd204a931d071af503b99b893a5260a6"
+    }
+  ],
+  "reused_gelu": {
+    "v3_manifest_sha256": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "v4_manifest_sha256": "3cf97b74549bd5f4ff90308af4027352d67e8bca6c7eaad0229059264284e87f"
+  },
+  "test_or_holdout_used_for_selection": false
+}

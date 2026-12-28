@@ -1,0 +1,18 @@
+{
+  "status": "JOINT_OPERATOR_REAL_PHYSICAL_LABELS_VERIFIED_UNEVALUATED",
+  "system": "ieee118_acpf",
+  "count": 1000,
+  "seed": 2026110920,
+  "max_physical_label_residual": 9.907508022154759e-13,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "previous_iid": 0,
+    "previous_stress": 0
+  },
+  "labels_sha256": "c712358cedaa709cbd29d846eeb9f196bd59fe698252e7abc7ed2a23950edd39",
+  "manifest_sha256": "30c9e0ca0f74b26d4bd32cab8c974b9e266213a69b22e3f2ad59eda433a69788",
+  "model_evaluation_started": false,
+  "scope": "Fresh split-disjoint real-physics holdout for all nine paired joint-training operator matrices; no model result may change the sampling or inclusion rule."
+}

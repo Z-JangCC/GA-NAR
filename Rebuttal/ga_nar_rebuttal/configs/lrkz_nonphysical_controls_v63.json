@@ -1,0 +1,34 @@
+{
+  "protocol_id": "LRKZ_H7_ADDITIONAL_NO_PHYSICS_CONTROLS_V63",
+  "status": "LOCKED_BEFORE_V63_MODEL_AND_V64_HOLDOUT_OUTCOMES",
+  "scope": "Additional nonphysical controls, not substitutes for reviewer-specified recomputed-random and fixed-DRS uniform controls",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "seeds": [0, 1, 2],
+  "variants": ["random_input_conditioning", "random_uniform_no_physics"],
+  "random_projector_source": "same fixed rank-matched random projectors as V23 for paired seeds",
+  "center_source": "same train-only center inputs as V23 for matched auxiliary batches; no physical target values are loaded",
+  "pseudo_target_rule": "fixed Gaussian affine map of standardized train-center x; rho=sigmoid(0.4*x@a/sqrt(d)); pi=softmax(0.4*x@B/sqrt(d)); a,B seeded by 2026116300+seed, independent of physics",
+  "uniform_target_rule": "rho=0.5 and pi=(0.5,0.5) on every train center",
+  "training_protocol_reference": "configs/lrkz_h7_revised_400e_v23.json",
+  "training": {
+    "epochs": 400,
+    "batch_size": 256,
+    "auxiliary_center_batch_size": 64,
+    "patience": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "adapter_scale": 0.01,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "checkpoint_selection": "minimum validation prediction MSE only"
+  },
+  "new_holdout_after_all_checkpoints_freeze": true,
+  "test_used_for_training_or_selection": false,
+  "original_appendix_j_certified": false,
+  "reviewer_specified_control": false
+}

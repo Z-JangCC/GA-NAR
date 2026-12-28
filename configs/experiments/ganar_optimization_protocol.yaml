@@ -1,0 +1,25 @@
+protocol: ganar-optimization-protocol-v1
+parent_protocol: ganar-main-protocol
+purpose: validation-only optimization of GA-NAR multi-task training
+systems:
+  search: [ieee118_acpf]
+  confirmation: [kuramoto64, nonlinear_heat_fem]
+seeds: [0, 1, 2]
+candidate_ids: [O01, O02, O03, O04, O05, O06]
+selection_metric: validation_prediction_mse_mean_over_seeds
+test_access_during_selection: false
+max_epochs: 400
+patience: 50
+batch_size: 256
+optimizer: AdamW
+lr_max: 0.001
+lr_min: 0.00001
+weight_decay: 0.00001
+final_success:
+  criterion: GA-NAR_test_mse_less_than_PM-SwiGLU_for_all_three_seeds
+  effect_size_threshold: none
+  significance_test: none
+failure_semantics:
+  geometry_gate_failure: unresolved_geometry_claim
+  primary_endpoint_failure: unsupported
+  numerical_failure: retain_run_no_replacement

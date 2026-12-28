@@ -1,0 +1,20 @@
+{
+  "protocol_id": "ABOK_Q3_MAIN_AUXILIARY_V4",
+  "source_model_protocol": "ABOK_Q3_ACTIVE_MODULATION_V3",
+  "source_model_summary_sha256": "79644e1220c38104847f2ffdf54583b922a2539de190961778e3d6e4d1b5861e",
+  "source_model_config_sha256": "0278ff8824955665f69350520ebd01e0f4ab1a77d713aed0c3aa3299581ac07a",
+  "systems": ["shallow_water_2d", "nonlinear_resistor_4x4", "allen_cahn_2d", "reaction_transport_5x5", "hydraulic_pipe_8x8"],
+  "geometry_centers": 24,
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "geometry_variant": "geometry",
+  "labels_variant_reused": "labels",
+  "rho_loss_weight": 0.5,
+  "pi_loss_weight": 0.5,
+  "auxiliary_weight_source": "Table 3 main release launcher",
+  "adapter_scale": 0.1,
+  "learnable_layer_scale": false,
+  "training_device": "cpu",
+  "selection_rule": "same validation prediction MSE, 100-epoch cap and paired PM starts; all 45 geometry jobs retained",
+  "test_used_for_selection": false
+}

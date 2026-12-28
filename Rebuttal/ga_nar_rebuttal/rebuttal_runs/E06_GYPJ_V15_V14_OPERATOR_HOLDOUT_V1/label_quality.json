@@ -1,0 +1,23 @@
+{
+  "status": "GYPJ_V15_LABELS_FROZEN_NOT_EVALUATED",
+  "count": 2000,
+  "unique_inputs": 2000,
+  "overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "previous_0": 0,
+    "previous_1": 0,
+    "pool_0": 0,
+    "pool_1": 0
+  },
+  "label_wall_sec": 11.996484717354178,
+  "max_physical_label_residual": 9.939864935475797e-13,
+  "model_evaluation_started": false,
+  "test_used_for_training_or_selection": false,
+  "source_hashes": {
+    "manifest": "b7ce626aa2e2ed1f63646c03290dfb4af134ce1aec3021f24e77a5af1646ae7b",
+    "labels": "34a5ce078d9639cd7db78495c3342740fe668f5c836e17b548e33032059e52e3",
+    "code": "3dbaed5b300c14b41bc3efbb884c5d97a8eecbd0c946add5b412b0a219ce1cfc"
+  }
+}

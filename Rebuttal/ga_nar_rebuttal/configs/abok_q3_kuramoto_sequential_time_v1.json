@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_SEQUENTIAL_TIME_V1",
+  "system": "kuramoto64",
+  "gamma_init": -1.0,
+  "physics_weight": 1.0,
+  "learning_rate": 0.001,
+  "epoch_cap": 200,
+  "train_seeds": [0, 1, 2],
+  "device_rule": "same device, one run at a time",
+  "source_selection_audit": "audits/abok_q3_kuramoto_gate_refine_v1.json",
+  "source_holdout_audit": "audits/abok_q3_kuramoto_fresh_holdout_v1.json",
+  "cost_rule": "geometry construction time plus measured sequential incremental training; shared PM pretraining excluded",
+  "test_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

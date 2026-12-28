@@ -1,0 +1,149 @@
+{
+  "status": "GYPJ_IEEE_EXACT_RANK10_V21_HOLDOUT_EVALUATED_DIAGNOSTIC",
+  "holdout_count": 1000,
+  "rows": [
+    {
+      "mode": "original",
+      "seed": 0,
+      "standardized_mse": 1.1205101103988522e-05,
+      "physical_residual_mean": 0.004947645017338373,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.20058108307421,
+      "checkpoint_sha256": "7bb8ca69f332a5a96b2e307783dca6703d176bbde5fccea96e7977f350e4fabc",
+      "vectors_sha256": "9b117beb6edc093844bd5f433f7b72830b1dd3d1612e4e41b639b69f3fa197cd"
+    },
+    {
+      "mode": "physical_exact10",
+      "seed": 0,
+      "standardized_mse": 1.1290482095159627e-05,
+      "physical_residual_mean": 0.004960552321896234,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 241.00950602814555,
+      "checkpoint_sha256": "42d2450b217d40fe2f5acbe86baf1758f34b2da802bc6daf371bc328680f331b",
+      "vectors_sha256": "9b9a9ee439f4fd60bbfcb04f9e3c3b9d5509f4cc0b1269b6930ef9a50f9d2d1b"
+    },
+    {
+      "mode": "random_exact10",
+      "seed": 0,
+      "standardized_mse": 1.119049214730192e-05,
+      "physical_residual_mean": 0.004944421833640798,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 235.69150139205158,
+      "checkpoint_sha256": "8c334ebd2f5c3425ae6718ec81d2aded757286d3fa5bca45fb4b17c38e73ce91",
+      "vectors_sha256": "cb71eaa4ca4944010c8cbbad3e7ee9c2ce003e5b7ec0ae221f0bf84958fff695"
+    },
+    {
+      "mode": "original",
+      "seed": 1,
+      "standardized_mse": 1.1293745407620663e-05,
+      "physical_residual_mean": 0.005172485566494955,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 51.22667359933257,
+      "checkpoint_sha256": "6bccb17f945bd15e1f0c9641707224a407f482458f53d71f0179c3255d2e5f50",
+      "vectors_sha256": "4b6189dcf448bc07295c7f659b7fb565a52da385287a38e84ede941b58ba3b93"
+    },
+    {
+      "mode": "physical_exact10",
+      "seed": 1,
+      "standardized_mse": 1.121693116709876e-05,
+      "physical_residual_mean": 0.005166085365849027,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 249.75424042902887,
+      "checkpoint_sha256": "9ed197b57ac5bdbc6e2d7a27bf6aaa5c872ec1a190a5ac208168cdbb0fdb26e5",
+      "vectors_sha256": "89f11358371f55fcfe86930545b7290cc20d3f2ac96c0802e7627f95c2f2d00b"
+    },
+    {
+      "mode": "random_exact10",
+      "seed": 1,
+      "standardized_mse": 1.1243392884733155e-05,
+      "physical_residual_mean": 0.005169474582157211,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 235.5604169499129,
+      "checkpoint_sha256": "89ef98b7112853e929aa8b2b629269cc33883fe541018784d31b8089d9298c1c",
+      "vectors_sha256": "7ba2ad088ccc87bacef37b4363151417eef9c5c2207d440721d8a878e7c40488"
+    },
+    {
+      "mode": "original",
+      "seed": 2,
+      "standardized_mse": 1.1751387469838637e-05,
+      "physical_residual_mean": 0.0049664815349776265,
+      "trainable_parameters": 340982,
+      "training_wall_sec": 46.773749105632305,
+      "checkpoint_sha256": "aead255deaead747fffbf5d78ce2b42b8fb1c617e0bf49ea314dd29de6c56420",
+      "vectors_sha256": "8117ddfe3dff4b4573362b93f8221fe79b195aa8ee854016f7a31b5b24420bb5"
+    },
+    {
+      "mode": "physical_exact10",
+      "seed": 2,
+      "standardized_mse": 1.17979286894266e-05,
+      "physical_residual_mean": 0.0049761866475101476,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 234.59023193642497,
+      "checkpoint_sha256": "78363c1f495a269218057c001f599ae53179918b5a8c024375f85ee070a643bd",
+      "vectors_sha256": "6603978608c8e271d70464cf0ede3b0decfe275d6c6dda107ebcc6af3f390785"
+    },
+    {
+      "mode": "random_exact10",
+      "seed": 2,
+      "standardized_mse": 1.1731147492297631e-05,
+      "physical_residual_mean": 0.004966455707564497,
+      "trainable_parameters": 406917,
+      "training_wall_sec": 238.5660677868873,
+      "checkpoint_sha256": "15414eba20d6f11352e9c71c1e7394833245c259fa420b16b7024761775c83a3",
+      "vectors_sha256": "00d881d8c4bb47aee13b6499e6c90a99eb782769adcfdc693965ba9c93837041"
+    }
+  ],
+  "summaries": {
+    "original": {
+      "mse_mean": 1.1416744660482608e-05,
+      "mse_sample_sd": 2.931788030057405e-07,
+      "residual_mean": 0.005028870706270318,
+      "residual_sample_sd": 0.00012473020747677776,
+      "trainable_parameters": 340982
+    },
+    "physical_exact10": {
+      "mse_mean": 1.1435113983894995e-05,
+      "mse_sample_sd": 3.1635157288551994e-07,
+      "residual_mean": 0.0050342747784184695,
+      "residual_sample_sd": 0.0001144186665428417,
+      "trainable_parameters": 406917
+    },
+    "random_exact10": {
+      "mse_mean": 1.1388344174777569e-05,
+      "mse_sample_sd": 2.9805235761903097e-07,
+      "residual_mean": 0.005026784041120835,
+      "residual_sample_sd": 0.00012406375689927144,
+      "trainable_parameters": 406917
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physical_minus_original_mse": 8.538099117110514e-08,
+      "physical_minus_random_mse": 9.998994785770721e-08,
+      "physical_minus_random_residual": 1.61304882554357e-05
+    },
+    {
+      "seed": 1,
+      "physical_minus_original_mse": -7.681424052190426e-08,
+      "physical_minus_random_mse": -2.6461717634395935e-08,
+      "physical_minus_random_residual": -3.389216308183514e-06
+    },
+    {
+      "seed": 2,
+      "physical_minus_original_mse": 4.654121958796286e-08,
+      "physical_minus_random_mse": 6.678119712896862e-08,
+      "physical_minus_random_residual": 9.730939945650288e-06
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "0718e412cb6f67596707b665434c2447365a06841e2bcbd71c45533e0e39349b",
+    "holdout": "de416520abd660db6262890c8468e33aece544c2a7a5b11febce07e97507c4fb",
+    "labels": "8d2247d6fd251c0393a907635d118053e0ef0bb365cd77370dd2218f4a3ee97d",
+    "validation": "d8fdecb4881194f2dee9e7cfe2feca5a5a32ca330b77e31258d776d2ce70e431",
+    "targets": "9dc42205ff735344db4b5c76e993eeee1208df39fc10a8619842426b337e9851",
+    "evaluator": "02ff2c08eb3ff0aec8457570c71999dbe57da3e248e323ccd892653efda2a26f"
+  }
+}

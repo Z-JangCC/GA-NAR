@@ -1,0 +1,20 @@
+{
+  "protocol_id": "LRKZ_Q4_IEEE_RANDOM_PROJECTOR_EXACT_TARGETS_V14",
+  "status": "LOCKED_BEFORE_RANDOM_TARGET_CONSTRUCTION",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "physical_targets": "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz",
+  "physical_response_bank": "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/response_bank.npz",
+  "physical_target_verification": "audits/e04j_exact_targets_v8_verification.json",
+  "model_seeds": [0, 1, 2],
+  "random_projector_seeds": [202611080, 202611081, 202611082],
+  "rank": 5,
+  "centers": 1024,
+  "scale": 0.02,
+  "directions_per_center": 99,
+  "exact_parameter_trace_probes": 99,
+  "rho_target": "identical_frozen_v8_physical_rho",
+  "pi_target": "recomputed_under_each_rank_matched_random_projector",
+  "workers": 32,
+  "test_data_used": false,
+  "appendix_j_certified": false
+}

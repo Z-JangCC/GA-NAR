@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_PHYSICAL_CONSISTENCY_V1",
+  "systems": ["shallow_water_2d", "nonlinear_resistor_4x4", "allen_cahn_2d", "reaction_transport_5x5", "hydraulic_pipe_8x8"],
+  "model_protocols": ["original_96_center"],
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "jvp_test_inputs": 24,
+  "jvp_directions_per_input": 4,
+  "newton_correction_test_inputs": 128,
+  "test_index_seed": 20271112,
+  "direction_seed": 20271113,
+  "metrics": ["relative_implicit_jvp_rmse", "mean_jvp_cosine", "newton_correction_standardized_rms", "physical_residual_rms_mean"],
+  "selection_rule": "none; all locked checkpoints, systems, banks and seeds are reported",
+  "test_used_for_selection": false
+}

@@ -1,0 +1,14 @@
+{
+  "protocol_id": "ABOK_Q3_KURAMOTO_GATE_PHYSICS_V1",
+  "system": "kuramoto64",
+  "gamma_init": -2.0,
+  "candidate_physics_weights": [0.0, 1.0, 10.0],
+  "train_seeds": [0, 1, 2],
+  "source_geometry": "../../GA_NAR_LW_LATEST_REPRO_RELEASE/data_store/geometry/kuramoto64/geometry.json",
+  "source_labels_protocol": "ABOK_Q3_THREE_SYSTEM_ALL_LABELS_V2",
+  "epoch_cap": 200,
+  "checkpoint_selection": "validation MSE plus the registered physics weight times squared equation residual",
+  "weight_selection": "lowest mean validation physical residual over three train seeds",
+  "test_used_for_selection": false,
+  "eligible_for_original_q3_table": false
+}

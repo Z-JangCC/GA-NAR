@@ -1,0 +1,21 @@
+{
+  "protocol_id": "LRKZ_HEAT_RANK3_REVISED_GATE_REAL_SOLVER_HOLDOUT_V52",
+  "status": "LOCKED_BEFORE_V51_MODEL_COMPLETION_AND_V52_LABELS",
+  "system": "nonlinear_heat_fem",
+  "count": 1000,
+  "sampler_seed": 2026115291,
+  "sampler": "q~U(-1,1)^16",
+  "solver_workers": 8,
+  "physical_residual_max": 1e-8,
+  "model_source": "rebuttal_runs/LRKZ_HEAT_REVISED_TRAIN_V51",
+  "training_protocol": "configs/lrkz_heat_revised_gate_targets_v51.json",
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "activations": ["relu", "gelu", "silu", "mish", "softplus", "swiglu"],
+  "seeds": [0, 1, 2],
+  "models_frozen_before_holdout_generation": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "all_six_activations_and_three_seeds_reported": true,
+  "revised_source_numeric_gate_pass": true,
+  "original_appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

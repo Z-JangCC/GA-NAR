@@ -1,0 +1,21 @@
+{
+  "status": "GYPJ_V17_PARAMETER_MATCHED_OPERATOR_EXPLORATORY_TRAINED",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "seed": 1,
+  "mse_std": 4.398247331211914e-06,
+  "physical_residual_mean": 0.011396305692839354,
+  "best_val": 1.0871649010368856e-05,
+  "best_epoch": -1,
+  "training_wall_sec": 20.410069704055786,
+  "trainable_parameters": 362165,
+  "reference_trainable_parameters": 362136,
+  "relative_parameter_gap": 8.008041177900016e-05,
+  "test_used_for_selection": false,
+  "paper_faithful_result": false,
+  "geometry_gate_certified": false,
+  "manifest_sha256": "aa2a307f689c23d2aeeae7e5ba1a27007b69a723ffe067741149d632b7949665",
+  "checkpoint_sha256": "08fbf2a5a63a1d4802d459b547e64a3aef44c2aa8ae936c1a0def7bb9641defa",
+  "vectors_sha256": "f9fb485490d2ad0ba764e05b135e7c46da6351da7a1fb973842f453ea1b4a7b6",
+  "claim_boundary": "Parameter-matched paired-anchor DeepONet control for V16 exploratory layer-wise candidates; legacy PM anchor is frozen and disclosed. This is not a final Full GA-NAR claim."
+}

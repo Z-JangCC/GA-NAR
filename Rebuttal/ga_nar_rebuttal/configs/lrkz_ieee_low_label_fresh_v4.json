@@ -1,0 +1,21 @@
+{
+  "protocol": "LRKZ_LOW_LABEL_FRESH_V4",
+  "status": "LOCKED_BEFORE_FRESH_INPUT_GENERATION",
+  "activation": "relu",
+  "fresh_test_count": 1000,
+  "systems": {
+    "ieee118_acpf": {
+      "seed": 3012001,
+      "model_root": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_ieee118_acpf_256_GAIN_NORM_VALIDATION_V4",
+      "model_seeds": [0, 1, 2],
+      "adapter": "full",
+      "learnable_layer_gain": true,
+      "solution_label_count": 256,
+      "selection": "physical MSE wins all three validation seeds and improves held-out descriptor recovery"
+    }
+  },
+  "shared_anchor_solution_label_count": 20000,
+  "physical_auxiliary_geometry_centers": 768,
+  "primary_endpoint": "paired standardized prediction MSE on fresh original-distribution IEEE inputs",
+  "old_test_metrics_used_for_selection": false
+}

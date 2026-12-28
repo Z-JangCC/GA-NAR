@@ -1,0 +1,16 @@
+{
+  "status": "GYPJ_V59_FROZEN_TRAINING",
+  "system": "kuramoto64",
+  "variant": "original",
+  "seed": 0,
+  "best_validation_mse": 0.0077358364360406995,
+  "best_epoch": 105,
+  "epochs_completed": 200,
+  "trainable_real_parameters": 159969,
+  "training_wall_sec": 606.9240332152694,
+  "source_hashes": {
+    "lock": "22f5d6e95dd44e3b903ac54a5052f2a3667665801eee36438b9a92f6570d8a64",
+    "checkpoint": "9fc155d90dc26afb60362cc2d9f9d50304e383e5cef98c62afed37b34e0a6078"
+  },
+  "test_or_holdout_used_for_selection": false
+}

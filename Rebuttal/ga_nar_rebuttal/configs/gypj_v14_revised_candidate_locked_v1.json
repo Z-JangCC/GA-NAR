@@ -1,0 +1,33 @@
+{
+  "status": "GYPJ_V14_PRELOCKED_REVISED_LAYERWISE_TRAINING",
+  "protocol_id": "GYPJ_V14_REVISED_LAYERWISE_CANDIDATE",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "source_hashes": {
+    "config": "a07d6db8524d7ac92888b979552de78462951272d0658dec22c19952abb43f7d",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "targets": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "gate": "7d6ee4b144e6cf4dab43d49972e21cf85fdd43192327e280598bc680ccc842f0",
+    "model_code": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+    "physics_code": "3a7987ede2df97ddd054c9ef004e4bfc115ea7d99e8214fa3667655d1a2cae8d",
+    "runner": "1bb06bdfb02ed76c2ea78e9c5ab4bbaaf37a8642f3f70ef01730190ee1d99087"
+  },
+  "adapter_scale": 0.01,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.0001,
+  "physics_weight": 0.05,
+  "epochs": 200,
+  "patience": 50,
+  "batch_size": 256,
+  "geometry_batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "checkpoint_selection": "original_validation_standardized_mse_only",
+  "test_used_for_training_or_selection": false,
+  "holdout_used_for_training_or_selection": false,
+  "geometry_gate_certified": false,
+  "claim_boundary": "Revised rank-5/high-probe train-only target protocol with numeric exploratory gate pass; not submitted Appendix J certification."
+}

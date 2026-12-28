@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "ieee118_acpf",
+  "activation": "swiglu",
+  "method": "Generic Geometry Control",
+  "model": "generic_geometry_swiglu",
+  "seed": 1,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/ieee118_acpf/generic_geometry_swiglu/1/checkpoint.pt",
+  "checkpoint_sha256": "37ffa04d273740c17f1393c026ca3b310eb854a1cf521461aade78c0049cbceb",
+  "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+  "prediction_sha256": "58e125caeac95824a6141f7cc21cf19ff0e109a1e74fd859169a1f1aae48b7bd",
+  "residual_sha256": "4e2d8f464a00b7fe732be371a50fa2e0435c7eee70cf802135219f1e4f5b2bb7",
+  "replayed_mse_std": 1.5064518417051054e-06,
+  "archived_mse_std": 1.5064518417051037e-06,
+  "replayed_residual_norm_mean": 0.006987389383987028,
+  "archived_residual_norm_mean": 0.006987389383987039,
+  "replayed_residual_rms": 0.0073043423923819404,
+  "archived_residual_rms": 0.0073043423923819595,
+  "mse_relative_error": 1.124540358748636e-15,
+  "residual_relative_error": 1.6137218028366517e-15
+}

@@ -1,0 +1,117 @@
+{
+  "status": "LOCKED_SAME_BACKBONE_OPERATOR_ADAPTER_EXPLORATORY",
+  "systems": {
+    "ieee118_acpf": "deeponet",
+    "nonlinear_heat_fem": "fno"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "physics",
+    "generic"
+  ],
+  "jobs": [
+    {
+      "system": "ieee118_acpf",
+      "seed": 0,
+      "adapter_parameters": 65935,
+      "backbone_parameters": 340982,
+      "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+      "targets_sha256": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+      "geometry_meta_sha256": null,
+      "backbone_checkpoint_sha256": "84d123088cbb003142bb699ca60ba614eb481d44df53d8dae5b87e64309b2f83",
+      "physical_projector_sha256": "77740d702fea9901d36b6c9635658c0ab7781f15a320c10f89c1b1f5e95e4185",
+      "generic_projector_sha256": "d9ea50c222d1485d1752a0cc2b52b0dfeb270ec379ec85e3f8d40300f057681b",
+      "target_permutation_sha256": "f9626274e8019490daf6e8427322d8fc191b3d67d303ee272919f517d8be0514"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 1,
+      "adapter_parameters": 65935,
+      "backbone_parameters": 340982,
+      "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+      "targets_sha256": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+      "geometry_meta_sha256": null,
+      "backbone_checkpoint_sha256": "9e1e5ec4f5d8d1a839a2da4c6fd3dfcd0b58a418040a164339c15acce28659e5",
+      "physical_projector_sha256": "77740d702fea9901d36b6c9635658c0ab7781f15a320c10f89c1b1f5e95e4185",
+      "generic_projector_sha256": "61a277764ea13e28f67cd6ea9824363c4aea461dac89ffaa0bc98e6c2ede10ff",
+      "target_permutation_sha256": "fb944a792c338ea65f2372fdc3a50715488e1b7e0bf60fa2ef7ad22068e8adda"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "adapter_parameters": 65935,
+      "backbone_parameters": 340982,
+      "dataset_sha256": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+      "targets_sha256": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+      "geometry_meta_sha256": null,
+      "backbone_checkpoint_sha256": "e572aba41ae5ae2a8524986042f65d574b9b30ff157cecfce2809df48de48ec1",
+      "physical_projector_sha256": "77740d702fea9901d36b6c9635658c0ab7781f15a320c10f89c1b1f5e95e4185",
+      "generic_projector_sha256": "8df2502252e7243888d1c919ea68d38b8f176316e6ee3691f82b88ea4ad8dd7e",
+      "target_permutation_sha256": "b84009cdf56775bf7a98f6e7500ee082bb982a3c69dcc24562db1da996d4ba3a"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 0,
+      "adapter_parameters": 7841,
+      "backbone_parameters": 748786,
+      "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+      "targets_sha256": "e2260272273dc421046d1bd33ff98e21700fb53b591b0f13f62b8d21c27c7806",
+      "geometry_meta_sha256": "ad9caabd437b89fab3d2b358a591b6f479479cdfa60a002360bc04abf84e1250",
+      "backbone_checkpoint_sha256": "7bbdb50f6d1d213a62d4c691fcb283fc8c3aeda628f365998315e94826948165",
+      "physical_projector_sha256": "9b95247d9aae8f0d91263e9196fe3d873dc563beda9145092e80201b033d558a",
+      "generic_projector_sha256": "9eb9a675bb191318f4f6a329bc13d322ae06c095f0b1eb141c529612fb997223",
+      "target_permutation_sha256": "b56bb7a1fe68d842f6059b8c710bbc44d1adb00e8f399697678ca884827b77b8"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 1,
+      "adapter_parameters": 7841,
+      "backbone_parameters": 748786,
+      "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+      "targets_sha256": "e2260272273dc421046d1bd33ff98e21700fb53b591b0f13f62b8d21c27c7806",
+      "geometry_meta_sha256": "ad9caabd437b89fab3d2b358a591b6f479479cdfa60a002360bc04abf84e1250",
+      "backbone_checkpoint_sha256": "319699d97b5bd772b630f6acf0471c9fb0d8fbe8039376ec837889790c873bbb",
+      "physical_projector_sha256": "9b95247d9aae8f0d91263e9196fe3d873dc563beda9145092e80201b033d558a",
+      "generic_projector_sha256": "e6eb888293c5356756c4d05e4bf947f350c401661161aba76bd100c75d8e5dba",
+      "target_permutation_sha256": "90f65ba157423927edb2cfc1427553779fb2fe214b621cf97562011f8ad7a899"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 2,
+      "adapter_parameters": 7841,
+      "backbone_parameters": 748786,
+      "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+      "targets_sha256": "e2260272273dc421046d1bd33ff98e21700fb53b591b0f13f62b8d21c27c7806",
+      "geometry_meta_sha256": "ad9caabd437b89fab3d2b358a591b6f479479cdfa60a002360bc04abf84e1250",
+      "backbone_checkpoint_sha256": "b0890d99968c8bf7ccb619d21d38dc339bdc0348c7e08395fd2af5d1eb6dedb6",
+      "physical_projector_sha256": "9b95247d9aae8f0d91263e9196fe3d873dc563beda9145092e80201b033d558a",
+      "generic_projector_sha256": "2d622304559b2097ab92f577a7892820db7f00a4b5723dc4a3ab7ec4e30d5eee",
+      "target_permutation_sha256": "2525c7ace66070e6ad2fdb8e0014961d439c7e0f7c2036e263a54777e20af0d1"
+    }
+  ],
+  "epochs": {
+    "ieee118_acpf": 200,
+    "nonlinear_heat_fem": 400
+  },
+  "batch_size": 256,
+  "geometry_batch_size": 64,
+  "patience": 50,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "lambda_rho": 0.01,
+  "lambda_pi": 0.0001,
+  "optimizer": "AdamW",
+  "physics_loss_weight": 0.0,
+  "validation_selection": "standardized MSE including original epoch-0 function",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "source_code_sha256": {
+    "runner": "9d8725a23502dca54833988f360be4431b5c435b5dce29170bf3a63cc3740792",
+    "wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "claim_boundary": "Matched-backbone, matched-adapter plug-in study. IEEE geometry uses the revised rank-5 exploratory target bank; Heat uses an unresolved archived bank. No submitted Appendix J or final Full GA-NAR certification."
+}

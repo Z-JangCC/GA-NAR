@@ -1,0 +1,20 @@
+{
+  "status": "LOCKED_INDEPENDENT_PINN_PAIRED_HOLDOUT_UNEVALUATED",
+  "source_hashes": {
+    "config": "1eed863eb43a80f168249775fe532a87710786dbb26d41d6f58f7009e9350fc7",
+    "training_lock": "6fe894d49c9dde62faa3197a6d4f65aec5695c8228520a1e13856163a103a405",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "generator": "d40fcdd00d142cad2eba74a5234369758ae0bef97cca1cb5dde6b3049503fdf9",
+    "prior_0": "b1c1c793df4345b1958ca96ae2adeefc88435f2e42f01255cd835bae0485acbb",
+    "prior_1": "a86501726d235202becc085293393cc2a8c6402082db6616efa30f54332c584d",
+    "prior_2": "c712358cedaa709cbd29d846eeb9f196bd59fe698252e7abc7ed2a23950edd39",
+    "prior_3": "7310affe7904075eea4d180be8433008e03ba64c1917457df7130017f37d815b",
+    "prior_4": "e11e9bb6301c516d488a180f878fba13e6e2f42f42dd1d9eb6298c13dfce2003",
+    "prior_5": "1ff6a1b1cffb14c7ab30c96cf96a9090f70d386427451c3f159c9df167741d91"
+  },
+  "seed": 2026110972,
+  "count": 1000,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "wrapper_sha256": "2c96db8cca97bd10aefd3b1a50ac45987f5a04d6d84c867af50463752033945e"
+}

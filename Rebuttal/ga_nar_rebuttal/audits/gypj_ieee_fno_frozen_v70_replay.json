@@ -1,0 +1,38 @@
+{
+  "status": "PASS_GYPJ_IEEE_FNO_FROZEN_V70_ALL_ARM_REPLAY",
+  "jobs": 9,
+  "max_replay_error": 4.440892098500626e-15,
+  "means": {
+    "original": {
+      "mse": 1.0539461115438124e-05,
+      "residual": 0.010767402270653564
+    },
+    "physical": {
+      "mse": 9.005099091841231e-06,
+      "residual": 0.010609434092700199
+    },
+    "rank_matched_random": {
+      "mse": 9.023166672245676e-06,
+      "residual": 0.010610908106668857
+    }
+  },
+  "physical_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 3,
+      "residual": 2
+    }
+  },
+  "submitted_final_geometry_gate_certified": false,
+  "source_hashes": {
+    "config": "8e9c83667bf0bc74e98c3db4318424f16f90e9a750b0465476a334d644513281",
+    "train_lock": "22a5d16e9f2960d2abf5c4762473b42ff01dee04552613fe89f7de8e930bcd75",
+    "model_lock": "86c81db3430e317ca8983aba59b0f0cb8dc1a55f416f9c387de15287aa603bcf",
+    "labels": "a1df9b4c01076d8133c2e4fc8a32f42901225a97d50a91167db66488b153b8dc",
+    "evaluation": "2eeb0ae80d1e19f0dc5846ed2baaf04b3b24272cdec964aedeede67632505dde",
+    "verifier": "4a638fed862539641f8cfd53fec4da09a8a8d60ad2c60eb090a9c6700643d941"
+  }
+}

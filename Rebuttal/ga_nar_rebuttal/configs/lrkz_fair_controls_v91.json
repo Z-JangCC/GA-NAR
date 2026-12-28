@@ -1,0 +1,33 @@
+{
+  "protocol_id": "LRKZ_H7_TWO_STAGE_FAIR_PROJECTOR_ALLOCATION_CONTROLS_V91",
+  "status": "FROZEN_BEFORE_V91_TRAINING_AND_V92_TEST_LABELS",
+  "development_history": "V70/V85/V89 outcomes and the V70 train-center descriptor audit were observed. V91 changes the common training schedule to prevent prediction gradients from repurposing the allocation head. V92 must be a fresh holdout after all checkpoints freeze.",
+  "source_training_data_protocol": "configs/lrkz_equal_search_v65.json",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform_exact"],
+  "seeds": [0, 1, 2],
+  "projector_rule": {
+    "physics_true": "train-derived physical DRS projector, physical rho/pi targets",
+    "projector_random": "seed-specific Haar/QR rank-matched projector independent of physics; same physical rho and pi recomputed for that projector from train-only physical responses, matched latent directions and probe budget",
+    "allocation_uniform_exact": "physical DRS projector and physical rho; pi target and realized inference allocation both exactly (0.5,0.5) via zero-logit pi head retained in the same architecture"
+  },
+  "rank_by_system": {"ieee118_acpf": 4, "kuramoto64": 1, "nonlinear_heat_fem": 3},
+  "response_scale": 0.02,
+  "geometry_center_train_fraction": 0.8,
+  "geometry_split_seed": 2026119101,
+  "stage_a": {"epochs": 200, "batch_size": 64, "learning_rate": 0.001, "weight_decay": 0.00001, "gradient_clip_norm": 1.0, "selection": "minimum held-out train-center rho-MSE plus pi-Hellinger loss"},
+  "stage_b": {"epochs": 400, "batch_size": 256, "learning_rate": 0.001, "weight_decay": 0.00001, "gradient_clip_norm": 1.0, "adapter_scale": 0.1, "allocation_temperature": 1.0, "selection": "minimum supervised validation standardized prediction MSE"},
+  "descriptor_path_frozen_during_stage_b": ["dominant_encoder", "complement_encoder", "controller", "rho_head", "pi_head", "log_allocation_temperature"],
+  "beta_head_trainable_during_stage_b": true,
+  "same_total_architecture_and_stage_b_trainable_capacity_all_arms": true,
+  "uniform_realized_allocation_tolerance": 1e-7,
+  "train_centers_only_for_geometry": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "new_holdout_after_all_checkpoints_freeze": true,
+  "all_seven_settings_three_arms_three_seeds_reported": true,
+  "submitted_architecture_unchanged": false
+}

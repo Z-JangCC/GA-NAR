@@ -1,0 +1,320 @@
+{
+  "status": "LRKZ_Q2_NRGD_INTERFACE_SUMMARY_VERIFIED",
+  "systems": 5,
+  "seed_rows": 90,
+  "pdf_cells_verified": 90,
+  "summaries": [
+    {
+      "system": "allen_cahn_2d",
+      "input_class": "Deployable input",
+      "method": "Intensity-only control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.007740394677966833,
+      "capacity_mse_mean": 0.0011352566846956809,
+      "fraction_nmse_mean": 398.8573303222656
+    },
+    {
+      "system": "allen_cahn_2d",
+      "input_class": "Deployable input",
+      "method": "Mean-target control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0014975419035181403,
+      "capacity_mse_mean": 0.015007405541837215,
+      "fraction_nmse_mean": 1.0015537738800049
+    },
+    {
+      "system": "allen_cahn_2d",
+      "input_class": "Deployable input",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 7.922131286856408e-05,
+      "capacity_mse_mean": 0.0007758767460472882,
+      "fraction_nmse_mean": 1.074358065923055
+    },
+    {
+      "system": "allen_cahn_2d",
+      "input_class": "Deployable input",
+      "method": "Random-projector control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00011523541373511155,
+      "capacity_mse_mean": 0.001109287259168923,
+      "fraction_nmse_mean": 1.2403930028279622
+    },
+    {
+      "system": "allen_cahn_2d",
+      "input_class": "Deployable input",
+      "method": "Raw-input control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00010941379393140475,
+      "capacity_mse_mean": 0.001056344675210615,
+      "fraction_nmse_mean": 1.7999895016352336
+    },
+    {
+      "system": "allen_cahn_2d",
+      "input_class": "Privileged geometry sketch",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 3.255029150750488e-05,
+      "capacity_mse_mean": 0.00015000207349658012,
+      "fraction_nmse_mean": 0.9925369421641032
+    },
+    {
+      "system": "coupled_duffing",
+      "input_class": "Deployable input",
+      "method": "Intensity-only control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0007200709466512004,
+      "capacity_mse_mean": 0.0018389067069316904,
+      "fraction_nmse_mean": 4.89247449239095
+    },
+    {
+      "system": "coupled_duffing",
+      "input_class": "Deployable input",
+      "method": "Mean-target control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00026578453253023326,
+      "capacity_mse_mean": 0.0017758514732122421,
+      "fraction_nmse_mean": 1.0040771961212158
+    },
+    {
+      "system": "coupled_duffing",
+      "input_class": "Deployable input",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00024782549977923435,
+      "capacity_mse_mean": 0.001543693826533854,
+      "fraction_nmse_mean": 1.0075265169143677
+    },
+    {
+      "system": "coupled_duffing",
+      "input_class": "Deployable input",
+      "method": "Random-projector control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00026447599520906806,
+      "capacity_mse_mean": 0.001623862306587398,
+      "fraction_nmse_mean": 1.086700439453125
+    },
+    {
+      "system": "coupled_duffing",
+      "input_class": "Deployable input",
+      "method": "Raw-input control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00026683424948714674,
+      "capacity_mse_mean": 0.0015970963286235929,
+      "fraction_nmse_mean": 1.1160518725713093
+    },
+    {
+      "system": "coupled_duffing",
+      "input_class": "Privileged geometry sketch",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0001324378875627493,
+      "capacity_mse_mean": 0.0002809367627681543,
+      "fraction_nmse_mean": 0.8548740744590759
+    },
+    {
+      "system": "ieee118_rich",
+      "input_class": "Deployable input",
+      "method": "Intensity-only control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.014913673823078474,
+      "capacity_mse_mean": 0.003800279228016734,
+      "fraction_nmse_mean": 155.3118896484375
+    },
+    {
+      "system": "ieee118_rich",
+      "input_class": "Deployable input",
+      "method": "Mean-target control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0021574331913143396,
+      "capacity_mse_mean": 0.010577473789453506,
+      "fraction_nmse_mean": 1.00760817527771
+    },
+    {
+      "system": "ieee118_rich",
+      "input_class": "Deployable input",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0006691622547805309,
+      "capacity_mse_mean": 0.0033550328419854245,
+      "fraction_nmse_mean": 1.0684817632039387
+    },
+    {
+      "system": "ieee118_rich",
+      "input_class": "Deployable input",
+      "method": "Random-projector control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0008800368523225188,
+      "capacity_mse_mean": 0.004357524837056796,
+      "fraction_nmse_mean": 1.2535589536031086
+    },
+    {
+      "system": "ieee118_rich",
+      "input_class": "Deployable input",
+      "method": "Raw-input control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0009080085049693783,
+      "capacity_mse_mean": 0.004043725940088431,
+      "fraction_nmse_mean": 2.218393643697103
+    },
+    {
+      "system": "ieee118_rich",
+      "input_class": "Privileged geometry sketch",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00016803243973602852,
+      "capacity_mse_mean": 0.00048650382086634636,
+      "fraction_nmse_mean": 0.9524418115615845
+    },
+    {
+      "system": "shallow_water_2d",
+      "input_class": "Deployable input",
+      "method": "Intensity-only control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00677439384162426,
+      "capacity_mse_mean": 0.0003324541709541033,
+      "fraction_nmse_mean": 503.3266194661458
+    },
+    {
+      "system": "shallow_water_2d",
+      "input_class": "Deployable input",
+      "method": "Mean-target control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00044666032772511244,
+      "capacity_mse_mean": 0.0052330270409584045,
+      "fraction_nmse_mean": 1.0023915767669678
+    },
+    {
+      "system": "shallow_water_2d",
+      "input_class": "Deployable input",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 3.0121059050240245e-05,
+      "capacity_mse_mean": 0.00027758835737283033,
+      "fraction_nmse_mean": 1.0797454913457234
+    },
+    {
+      "system": "shallow_water_2d",
+      "input_class": "Deployable input",
+      "method": "Random-projector control",
+      "seeds": 3,
+      "allocation_mse_mean": 3.83744312178654e-05,
+      "capacity_mse_mean": 0.0003309156357621153,
+      "fraction_nmse_mean": 1.309280554453532
+    },
+    {
+      "system": "shallow_water_2d",
+      "input_class": "Deployable input",
+      "method": "Raw-input control",
+      "seeds": 3,
+      "allocation_mse_mean": 4.225541367001521e-05,
+      "capacity_mse_mean": 0.0003282288768483947,
+      "fraction_nmse_mean": 1.7536226511001587
+    },
+    {
+      "system": "shallow_water_2d",
+      "input_class": "Privileged geometry sketch",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 2.1385482493011903e-05,
+      "capacity_mse_mean": 0.00011040207755286247,
+      "fraction_nmse_mean": 0.926707406838735
+    },
+    {
+      "system": "synthetic",
+      "input_class": "Deployable input",
+      "method": "Intensity-only control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.02299525464574496,
+      "capacity_mse_mean": 0.018515096977353096,
+      "fraction_nmse_mean": 319.28139241536456
+    },
+    {
+      "system": "synthetic",
+      "input_class": "Deployable input",
+      "method": "Mean-target control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.004722802434116602,
+      "capacity_mse_mean": 0.019054096192121506,
+      "fraction_nmse_mean": 1.0056991577148438
+    },
+    {
+      "system": "synthetic",
+      "input_class": "Deployable input",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 0.0019008244465415676,
+      "capacity_mse_mean": 0.0077069213924308615,
+      "fraction_nmse_mean": 0.8899897138277689
+    },
+    {
+      "system": "synthetic",
+      "input_class": "Deployable input",
+      "method": "Random-projector control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.004781369275103013,
+      "capacity_mse_mean": 0.018645175422231357,
+      "fraction_nmse_mean": 2.7197202841440835
+    },
+    {
+      "system": "synthetic",
+      "input_class": "Deployable input",
+      "method": "Raw-input control",
+      "seeds": 3,
+      "allocation_mse_mean": 0.004848080532004436,
+      "capacity_mse_mean": 0.01973511278629303,
+      "fraction_nmse_mean": 2.5071054299672446
+    },
+    {
+      "system": "synthetic",
+      "input_class": "Privileged geometry sketch",
+      "method": "NRGD",
+      "seeds": 3,
+      "allocation_mse_mean": 0.00024130049375041077,
+      "capacity_mse_mean": 0.0007362926650481919,
+      "fraction_nmse_mean": 1.0002046823501587
+    }
+  ],
+  "by_system": {
+    "allen_cahn_2d": {
+      "nrgd_vs_raw_allocation_ratio": 0.7240523340067216,
+      "nrgd_vs_raw_capacity_ratio": 0.7344920311096311,
+      "nrgd_vs_raw_fraction_ratio": 0.5968690733735028,
+      "nrgd_beats_random_allocation": true,
+      "nrgd_beats_intensity_allocation": true
+    },
+    "coupled_duffing": {
+      "nrgd_vs_raw_allocation_ratio": 0.9287619571158985,
+      "nrgd_vs_raw_capacity_ratio": 0.9665627544609272,
+      "nrgd_vs_raw_fraction_ratio": 0.902759577467572,
+      "nrgd_beats_random_allocation": true,
+      "nrgd_beats_intensity_allocation": true
+    },
+    "ieee118_rich": {
+      "nrgd_vs_raw_allocation_ratio": 0.7369559328115519,
+      "nrgd_vs_raw_capacity_ratio": 0.8296884832684912,
+      "nrgd_vs_raw_fraction_ratio": 0.48164660327066283,
+      "nrgd_beats_random_allocation": true,
+      "nrgd_beats_intensity_allocation": true
+    },
+    "shallow_water_2d": {
+      "nrgd_vs_raw_allocation_ratio": 0.7128331362571513,
+      "nrgd_vs_raw_capacity_ratio": 0.8457158310938173,
+      "nrgd_vs_raw_fraction_ratio": 0.6157228242166755,
+      "nrgd_beats_random_allocation": true,
+      "nrgd_beats_intensity_allocation": true
+    },
+    "synthetic": {
+      "nrgd_vs_raw_allocation_ratio": 0.3920777375691969,
+      "nrgd_vs_raw_capacity_ratio": 0.3905182339663994,
+      "nrgd_vs_raw_fraction_ratio": 0.35498695156166477,
+      "nrgd_beats_random_allocation": true,
+      "nrgd_beats_intensity_allocation": true
+    }
+  },
+  "source_hashes": {
+    "seed_lineage": "f0fc1425a2ba2405acc4c976c66fee35b7e57438187dc03460f2f4c3a43f7352",
+    "verification": "1c4e0ba02cfa036213f86278b6b26e324bc740e487c69b8ce9985abe25393025"
+  },
+  "claim_boundary": "This is an independent five-system NRGD interface benchmark. It supports descriptor recoverability under deployable input and privileged geometry settings, but does not certify submitted end-to-end rho/pi supervision or Appendix J."
+}

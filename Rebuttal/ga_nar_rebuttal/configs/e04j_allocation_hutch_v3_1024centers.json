@@ -1,0 +1,18 @@
+{
+  "protocol_id": "E04J_IEEE_V3_ALLOCATION_HUTCH_1024CENTERS_DIAGNOSTIC",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "state_source": "rebuttal_runs/E04J_IEEE_RANK_HOLDOUT_V4/response_bank.npz",
+  "geometry_meta": "data_store/geometry/ieee118_acpf_v2/geometry.json",
+  "center_count": 1024,
+  "rank": 5,
+  "directions_per_center": 8,
+  "hutchinson_probes_per_center": 1024,
+  "nested_budgets": [64, 128, 256, 512, 1024],
+  "direction_namespace": "GYPJ_E04J_V3_ALLOCATION_LATENT_1024",
+  "hutch_seed": 2026110803,
+  "scale": 0.02,
+  "workers": 32,
+  "chunk_size": 8,
+  "test_data_used": false,
+  "claim_boundary": "Train-only allocation signal diagnostic across all 1024 centers. It does not alter Appendix J thresholds or certify the full geometry gate."
+}

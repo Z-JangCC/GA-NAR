@@ -1,0 +1,21 @@
+{
+  "protocol": "LRKZ_KURAMOTO_SMOOTH_FRESH_V4",
+  "status": "LOCKED_BEFORE_FRESH_INPUT_GENERATION",
+  "activation": "silu",
+  "fresh_test_count": 1000,
+  "systems": {
+    "kuramoto64": {
+      "seed": 3012002,
+      "activation": "silu",
+      "modulation_scale": 0.02,
+      "model_root": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_KURAMOTO_SILU_SCALE002_VALIDATION_V4",
+      "model_seeds": [0, 1, 2],
+      "adapter": "full",
+      "learnable_layer_gain": false,
+      "solution_label_count": 10000,
+      "selection": "physical wins all three validation seeds with small gate scale; frozen oracle intervention is reported separately"
+    }
+  },
+  "primary_endpoint": "paired standardized prediction MSE on fresh original-distribution Kuramoto inputs",
+  "old_test_metrics_used_for_selection": false
+}

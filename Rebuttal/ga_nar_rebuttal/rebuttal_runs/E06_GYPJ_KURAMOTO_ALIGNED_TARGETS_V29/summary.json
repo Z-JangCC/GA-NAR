@@ -1,0 +1,63 @@
+{
+  "status": "PASS_GYPJ_KURAMOTO_ALIGNED_RANDOM_TARGETS_READY",
+  "banks": 3,
+  "rows": [
+    {
+      "status": "GYPJ_KURAMOTO_ALIGNED_RANDOM_BANK_READY",
+      "bank": 101,
+      "rank": 2,
+      "centers": 512,
+      "direction_responses": 4096,
+      "hutchinson_probe_responses": 32768,
+      "random_allocation_wall_sec": 36.17516427114606,
+      "test_or_holdout_used_for_selection": false,
+      "submitted_appendix_j_certified": false,
+      "source_hashes": {
+        "lock": "f218f07a0729b0f73955c0125cb3eb06f0a4c31268c8a3c3e932658c087edccf",
+        "targets": "5e63e905d117622d1e888c85862991cd0cd9a3a4b5735e31c044d4c03045f82b",
+        "physical_targets": "7e82044ec3f27e8c09bef7b66cc163d3a6a290cc07eabe447a2da1744c9e31ea",
+        "builder": "43aebae2e6f48831002aeb16dbf2c062cbcc82e338c3c3d57e8ae8f10924a997"
+      }
+    },
+    {
+      "status": "GYPJ_KURAMOTO_ALIGNED_RANDOM_BANK_READY",
+      "bank": 202,
+      "rank": 3,
+      "centers": 512,
+      "direction_responses": 4096,
+      "hutchinson_probe_responses": 32768,
+      "random_allocation_wall_sec": 36.17038090899587,
+      "test_or_holdout_used_for_selection": false,
+      "submitted_appendix_j_certified": false,
+      "source_hashes": {
+        "lock": "f218f07a0729b0f73955c0125cb3eb06f0a4c31268c8a3c3e932658c087edccf",
+        "targets": "d3a571fc60b18b335c181ba5e15cad529a6fc4d136c551db6e6dab44d9d8ff48",
+        "physical_targets": "ea66743c1c882333edc55df11ddd4915f36d4e2f515063023c04597ea81b88aa",
+        "builder": "43aebae2e6f48831002aeb16dbf2c062cbcc82e338c3c3d57e8ae8f10924a997"
+      }
+    },
+    {
+      "status": "GYPJ_KURAMOTO_ALIGNED_RANDOM_BANK_READY",
+      "bank": 303,
+      "rank": 3,
+      "centers": 512,
+      "direction_responses": 4096,
+      "hutchinson_probe_responses": 32768,
+      "random_allocation_wall_sec": 36.18135004490614,
+      "test_or_holdout_used_for_selection": false,
+      "submitted_appendix_j_certified": false,
+      "source_hashes": {
+        "lock": "f218f07a0729b0f73955c0125cb3eb06f0a4c31268c8a3c3e932658c087edccf",
+        "targets": "dbb518880c6107d4f3e0fcb22854283018e04e62ec29f16e1c3d8373ea3ba59f",
+        "physical_targets": "b72c7d43dbb3e9ff94ecc19ee2af55e6dc3a9373b53b779cc1e060a381db4c26",
+        "builder": "43aebae2e6f48831002aeb16dbf2c062cbcc82e338c3c3d57e8ae8f10924a997"
+      }
+    }
+  ],
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "f218f07a0729b0f73955c0125cb3eb06f0a4c31268c8a3c3e932658c087edccf",
+    "builder": "43aebae2e6f48831002aeb16dbf2c062cbcc82e338c3c3d57e8ae8f10924a997"
+  }
+}

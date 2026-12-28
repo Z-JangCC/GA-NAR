@@ -1,0 +1,21 @@
+{
+  "protocol": "LRKZ_HEAT_SILU_FRESH_V4",
+  "status": "LOCKED_BEFORE_FRESH_INPUT_GENERATION",
+  "activation": "silu",
+  "fresh_test_count": 1000,
+  "systems": {
+    "nonlinear_heat_fem": {
+      "seed": 3012007,
+      "activation": "silu",
+      "modulation_scale": 0.05,
+      "model_root": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_HEAT_BACKBONE_silu_VALIDATION_V4",
+      "model_seeds": [0, 1, 2],
+      "adapter": "full",
+      "learnable_layer_gain": true,
+      "solution_label_count": 10000,
+      "selection": "best validation mean MSE and paired difference among non-ReLU smooth activation candidates; ReLU remains the main physical-incremental setting"
+    }
+  },
+  "primary_endpoint": "paired standardized prediction MSE on fresh original-distribution Heat inputs",
+  "old_test_metrics_used_for_selection": false
+}

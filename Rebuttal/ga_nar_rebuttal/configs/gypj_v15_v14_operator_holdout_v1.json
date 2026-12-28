@@ -1,0 +1,20 @@
+{
+  "protocol_id": "GYPJ_V15_V14_REVISED_OPERATOR_REAL_IEEE_HOLDOUT",
+  "system": "ieee118_acpf",
+  "source_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "previous_holdouts": [
+    "rebuttal_runs/G1_REVISED_HOLDOUT_V10/labels.npz",
+    "rebuttal_runs/E06_GYPJ_V11_MODULATION_HOLDOUT_V1/labels.npz"
+  ],
+  "extra_label_pools": [
+    "rebuttal_runs/E05_EQUAL_BUDGET_LABELS/ieee118_acpf/labels.npz",
+    "rebuttal_runs/E05_IEEE_LABEL_COST_V2/labels.npz"
+  ],
+  "output": "rebuttal_runs/E06_GYPJ_V15_V14_OPERATOR_HOLDOUT_V1",
+  "sampler_seed": 2026110804,
+  "count": 2000,
+  "solver_workers": 8,
+  "physical_label_residual_max": 1e-8,
+  "test_used_for_training_or_selection": false,
+  "claim_boundary": "Independent holdout for revised V14 layer-wise candidate versus existing capacity-matched discrete DeepONet; no holdout outcome is used for selection."
+}

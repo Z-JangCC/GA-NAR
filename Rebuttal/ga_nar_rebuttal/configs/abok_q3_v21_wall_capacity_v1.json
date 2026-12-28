@@ -1,0 +1,18 @@
+{
+  "protocol_id": "ABOK_Q3_V21_WALL_CAPACITY_V1",
+  "system": "ieee118_acpf",
+  "seeds": [0, 1, 2],
+  "geometry_variant": "legacy_n",
+  "label_variant": "capacity_warm_nplus",
+  "epochs": 200,
+  "selection_metric": "original validation standardized MSE",
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "v21_gate": "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/summary.json",
+  "v21_global_bank": "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/global_bank.npz",
+  "labels": "rebuttal_runs/ABOK_Q3_IEEE_V21_WALL_LABELS_V1/labels.npz",
+  "label_quality": "rebuttal_runs/ABOK_Q3_IEEE_V21_WALL_LABELS_V1/summary.json",
+  "test_used_for_selection": false,
+  "post_prior_outcome": true,
+  "paper_faithful_result": false,
+  "scope": "Exploratory V21 response-stage-wall versus real extra-label comparison. Same PM warm anchors, train/val/test and 200-epoch validation selection; no-geometry control matches legacy trainable parameter count within 0.1%. Revised descriptor cost includes local probes even though this legacy predictor consumes only the projector."
+}

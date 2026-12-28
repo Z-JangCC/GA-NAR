@@ -1,0 +1,25 @@
+{
+  "protocol": "controlled-exact-local-stress-v1",
+  "seed": 0,
+  "labels": 128,
+  "variant": "physical",
+  "scale": 0.3,
+  "epochs": 80,
+  "val_mse": 0.0018302379176020622,
+  "rho_rmse_heldout": 0.16257336943680842,
+  "pi_rmse_heldout": 0.0462571174096034,
+  "rho_constant_rmse_heldout": 0.16258688554164016,
+  "pi_constant_rmse_heldout": 0.04552415795898735,
+  "modulation_gate_rms_ratio": [
+    0.04681855067610741,
+    0.06465709954500198,
+    0.0993504747748375,
+    0.08554404973983765
+  ],
+  "anchor_val_mse": 0.0018103916372638196,
+  "prediction_loss_scale": 55.23666699606362,
+  "target_permutation_sha256": null,
+  "geometry_train_count": 1536,
+  "geometry_heldout_count": 512,
+  "trainable_parameters": 70855
+}

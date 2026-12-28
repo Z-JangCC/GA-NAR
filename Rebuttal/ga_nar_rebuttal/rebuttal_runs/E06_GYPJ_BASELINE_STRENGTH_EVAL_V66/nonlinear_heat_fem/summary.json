@@ -1,0 +1,128 @@
+{
+  "status": "GYPJ_V66_STRONGER_BASELINE_ALL_ARMS_EVALUATED",
+  "system": "nonlinear_heat_fem",
+  "family": "pinn",
+  "rows": [
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "original",
+      "seed": 0,
+      "mse": 0.00018234723568101338,
+      "residual": 3.368835548778014e-05,
+      "checkpoint_sha256": "4d5ca9b100f441a79a959348216c84c416fe52281fcb153d4e1bbf04a42f710c",
+      "vector_sha256": "08814403360a7b555970547c90e9553b6fcf93f762c45b301e3886802c24e513"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "physical",
+      "seed": 0,
+      "mse": 0.00012229739901387015,
+      "residual": 3.4482034340024035e-05,
+      "checkpoint_sha256": "45b6b717e8ab5c754da0b913067889b67fbf55f5ceff1c5edfb91fe1cf3cde9f",
+      "vector_sha256": "3ce7a0c1ce5f7a26b0ce68b27eaceaf8ea00cc5e1fa13ea19c65c610d3f8567f"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 0,
+      "mse": 0.00015482093952771215,
+      "residual": 3.300221997327875e-05,
+      "checkpoint_sha256": "3a86460b9872a6151700806d397c9d939b5ada861c3b283e0a21f335798a97fc",
+      "vector_sha256": "6dd1ca103bf6bc6f9c45251fc122eb0d2d27e8f01b9c1d024797ea547c879cdc"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "original",
+      "seed": 1,
+      "mse": 0.00018572843062556103,
+      "residual": 3.550838624389672e-05,
+      "checkpoint_sha256": "405d026616f265e56b04be867391901e7b6962581ad6bb074b9f7c5c83dfc89d",
+      "vector_sha256": "49930e506c612073ec84490b205d4aaa2d8b073388d29cbbfcdbf30ddf537080"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "physical",
+      "seed": 1,
+      "mse": 0.0001414966553917878,
+      "residual": 3.274918133926345e-05,
+      "checkpoint_sha256": "20d03a670f3783a2ef40a4108d3ae03b06ef200b92b6bbf2d74b3683579784a4",
+      "vector_sha256": "9ef1923007fb2f338f979ed96b9ee09b353298e2a30fc06aaa7a00a5372443a2"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 1,
+      "mse": 0.00014474843508756327,
+      "residual": 3.356001040603864e-05,
+      "checkpoint_sha256": "6ada55608cc6faca62c9c11d7c35997e1e99b0520f0797a3675e1cf9f7596c91",
+      "vector_sha256": "f3135faace24b728344a9310c4a2299d6644be265d32ad16dede11485a01387f"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "original",
+      "seed": 2,
+      "mse": 0.00019147965996032759,
+      "residual": 3.544829754976049e-05,
+      "checkpoint_sha256": "e181dbdf02cdbe6d9d5c87747628b1c8d4ed835658744eaad824e14f864608cb",
+      "vector_sha256": "c86e850b8fab6c4bccb5905a3c8f9319d9c5679012ce70a17300ad124099b12b"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "physical",
+      "seed": 2,
+      "mse": 0.00013100415739538643,
+      "residual": 3.333731773331168e-05,
+      "checkpoint_sha256": "7a62cedf871a084455cb29e7c84c2857a28003efc76f3365e3782b56130921e3",
+      "vector_sha256": "897a14da9bbdd71f2ebf467c160d5d76e225a0ecfe2ecea25700376e97c81c89"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "family": "pinn",
+      "variant": "rank_matched_random",
+      "seed": 2,
+      "mse": 0.00012676890195624147,
+      "residual": 3.7356398871801676e-05,
+      "checkpoint_sha256": "1154a805647d4df2f46c465d83103d5487b76ec3a843b15628eeefdb79db665f",
+      "vector_sha256": "652394222db71aa063bc4e55cf3a2e38fb064399583d3a700e69ea928d028597"
+    }
+  ],
+  "means": {
+    "original": {
+      "mse": 0.00018651844208896734,
+      "residual": 3.488167976047912e-05
+    },
+    "physical": {
+      "mse": 0.00013159940393368146,
+      "residual": 3.352284447086639e-05
+    },
+    "rank_matched_random": {
+      "mse": 0.0001421127588571723,
+      "residual": 3.4639543083706354e-05
+    }
+  },
+  "physical_wins": {
+    "original": {
+      "mse": 3,
+      "residual": 2
+    },
+    "rank_matched_random": {
+      "mse": 2,
+      "residual": 2
+    }
+  },
+  "holdout_count": 1000,
+  "test_or_holdout_used_for_selection": false,
+  "source_hashes": {
+    "model_lock": "fc8caf1daaf432e3373a149622697154e304074b03db7b5cf2b1c7c1860b20bc",
+    "labels": "fc18034ebba1f81b34029906a6852d6a973a5b097acc1218126863530df06822",
+    "evaluator": "76dd34c679922ad2cbd424be62b43b74f037ccb18bf0271a406697e4b6298024"
+  }
+}

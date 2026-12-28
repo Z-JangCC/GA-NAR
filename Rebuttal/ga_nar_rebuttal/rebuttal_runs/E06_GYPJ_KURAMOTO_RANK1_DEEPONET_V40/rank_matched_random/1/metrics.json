@@ -1,0 +1,17 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_RANK1_DEEPONET_V40",
+  "variant": "rank_matched_random",
+  "seed": 1,
+  "best_validation_mse": 0.016577153466641903,
+  "best_epoch": 20,
+  "epochs_completed": 400,
+  "training_wall_sec": 223.28571060486138,
+  "trainable_parameters": 45847,
+  "total_parameters": 566018,
+  "frozen_backbone_sha256": "c31a5fffa2b3b3c0b77878259c769997afb50cbce62d8f1b68b722a95cb0af9e",
+  "original_checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+  "manifest_sha256": "8da22878d40325cc02be8bb738eec8bfbc24b93d23f07d3e387e1f8564b75acc",
+  "checkpoint_sha256": "80287ac7544601a95e747b0014ccee14ef003673a6a9fa81de0055aba8586fcf",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

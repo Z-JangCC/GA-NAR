@@ -1,0 +1,38 @@
+{
+  "protocol_id": "LRKZ_H7_CALIBRATED_GANR_THREE_ARM_FULL_V70",
+  "status": "FROZEN_BEFORE_V70_TRAINING_AND_FUTURE_HOLDOUT",
+  "development_history": "V65/V66 frozen mixed comparison, V67 post hoc mechanism audit, V68 branch-balanced development pilot, V69 calibrated development pilot. V70 architecture and budget are selected from training/validation development only; future holdout labels must be generated after all 63 model checkpoints freeze.",
+  "source_protocol": "configs/lrkz_equal_search_v65.json",
+  "source_pilot": "rebuttal_runs/LRKZ_CALIBRATED_PILOT_V69/launch_summary.json",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0, 1, 2],
+  "initial_temperature_by_system": {
+    "ieee118_acpf": 2.0,
+    "kuramoto64": 1.0,
+    "nonlinear_heat_fem": 1.0
+  },
+  "epochs": 400,
+  "batch_size": 256,
+  "auxiliary_center_batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "adapter_scale": 0.1,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.0001,
+  "checkpoint_selection": "minimum validation standardized prediction MSE over 400 epochs, independently within each arm and seed",
+  "primary_endpoint": "mean raw governing-equation residual per system on a new physical holdout",
+  "secondary_endpoint": "standardized prediction MSE on the same holdout",
+  "train_centers_only": true,
+  "same_architecture_capacity_and_training_budget_all_arms": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "new_holdout_after_all_checkpoints_freeze": true,
+  "full_seven_settings_three_arms_three_seeds_reported": true,
+  "original_appendix_j_certified": false,
+  "submitted_architecture_unchanged": false
+}

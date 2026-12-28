@@ -1,0 +1,89 @@
+{
+  "status": "LRKZ_V99_EXISTING_VALIDATION_PHYSICAL_DIAGNOSTIC",
+  "system": "ieee118_acpf",
+  "activation": "gelu",
+  "rows": [
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 0,
+      "validation_residual": 0.006681241991440348,
+      "validation_mse": 2.8150847958013257e-06,
+      "descriptor_val_pi_fit_ratio": 0.007598003110002777
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 1,
+      "validation_residual": 0.007819364043566576,
+      "validation_mse": 3.89498682923401e-06,
+      "descriptor_val_pi_fit_ratio": 0.006260721940605208
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "physics_true",
+      "seed": 2,
+      "validation_residual": 0.006873667327668486,
+      "validation_mse": 3.91079648326906e-06,
+      "descriptor_val_pi_fit_ratio": 0.006516708178736473
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 0,
+      "validation_residual": 0.006693015829450944,
+      "validation_mse": 2.848856179042214e-06,
+      "descriptor_val_pi_fit_ratio": 0.024967594498263596
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 1,
+      "validation_residual": 0.007389542187743748,
+      "validation_mse": 3.5876766748652224e-06,
+      "descriptor_val_pi_fit_ratio": 0.010365919393513454
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "projector_random",
+      "seed": 2,
+      "validation_residual": 0.008059804363424064,
+      "validation_mse": 4.7521078429597e-06,
+      "descriptor_val_pi_fit_ratio": 0.12743867745867815
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "allocation_uniform_exact",
+      "seed": 0,
+      "validation_residual": 0.00671007594052027,
+      "validation_mse": 3.703695455793449e-06,
+      "descriptor_val_pi_fit_ratio": 0.0
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "allocation_uniform_exact",
+      "seed": 1,
+      "validation_residual": 0.006591131078405158,
+      "validation_mse": 3.387418996581877e-06,
+      "descriptor_val_pi_fit_ratio": 0.0
+    },
+    {
+      "system": "ieee118_acpf",
+      "activation": "gelu",
+      "variant": "allocation_uniform_exact",
+      "seed": 2,
+      "validation_residual": 0.007189714077352245,
+      "validation_mse": 3.840382498817187e-06,
+      "descriptor_val_pi_fit_ratio": 0.0
+    }
+  ],
+  "test_or_new_holdout_used": false
+}

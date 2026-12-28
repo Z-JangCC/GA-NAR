@@ -1,0 +1,16 @@
+{
+  "protocol_id": "E04J_IEEE_V2_TRAIN_ALLOCATION_HUTCH_PILOT_V1",
+  "dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "geometry": "data_store/geometry/ieee118_acpf_v2/geometry.npz",
+  "geometry_meta": "data_store/geometry/ieee118_acpf_v2/geometry.json",
+  "score_bank": "data_store/geometry/ieee118_acpf_v3_4096/score_bank.npz",
+  "hutch_pilot_bank": "rebuttal_runs/E04J_IEEE_HUTCH_BUDGET_PILOT_V1/response_bank.npz",
+  "center_count": 256,
+  "allocation_directions_per_center": 8,
+  "nested_hutchinson_budgets": [8, 16, 32, 64],
+  "scale": 0.02,
+  "workers": 8,
+  "chunk_size": 16,
+  "test_data_used": false,
+  "claim_boundary": "Train-only allocation signal diagnostic with independent A/B probes; no full Appendix J certification."
+}

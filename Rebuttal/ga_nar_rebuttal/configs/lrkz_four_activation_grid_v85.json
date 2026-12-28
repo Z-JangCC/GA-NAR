@@ -1,0 +1,43 @@
+{
+  "protocol_id": "LRKZ_TEN_SYSTEM_FOUR_ACTIVATION_GRID_V85",
+  "status": "LOCKED_BEFORE_V84_COMPLETION_AND_V85_TEST_LABELS",
+  "purpose": "Evaluate common ReLU/GELU/Softplus/SwiGLU P/R/U controls across ten systems",
+  "source_v80_protocol": "configs/lrkz_ten_system_common_grid_v80.json",
+  "source_v84_protocol": "configs/lrkz_relu_swiglu_completion_v84.json",
+  "source_v84_training_audit": "audits/lrkz_relu_swiglu_v84_training_verification.json",
+  "source_v70_training_audit": "audits/lrkz_calibrated_full_v70_training_verification.json",
+  "source_v79_training_audit": "audits/lrkz_common_activation_v79_training_verification.json",
+  "source_v74_training_audit": "audits/lrkz_cross_system_v74_training_verification.json",
+  "source_v76_training_audit": "audits/lrkz_new_domains_v76_training_verification.json",
+  "activations": ["relu", "gelu", "softplus", "swiglu"],
+  "variants": ["physics_true", "projector_random", "allocation_uniform"],
+  "seeds": [0, 1, 2],
+  "systems": [
+    "ieee118_acpf", "kuramoto64", "nonlinear_heat_fem",
+    "coupled_duffing", "allen_cahn_2d", "shallow_water_2d",
+    "nonlinear_resistor_4x4", "reaction_network_8",
+    "elastic_membrane_5x5", "poisson_boltzmann_6x6"
+  ],
+  "test_count_per_system": 512,
+  "test_seed_by_system": {
+    "ieee118_acpf": 2026118501,
+    "kuramoto64": 2026118502,
+    "nonlinear_heat_fem": 2026118503,
+    "coupled_duffing": 2026118504,
+    "allen_cahn_2d": 2026118505,
+    "shallow_water_2d": 2026118506,
+    "nonlinear_resistor_4x4": 2026118507,
+    "reaction_network_8": 2026118508,
+    "elastic_membrane_5x5": 2026118509,
+    "poisson_boltzmann_6x6": 2026118510
+  },
+  "model_count": 360,
+  "system_summary": "arithmetic mean of four activation setting means, each over three paired seeds",
+  "physical_gain_pct": "100*(min(R,U)-P)/min(R,U) from per-system metric means; negative values retained",
+  "primary_endpoint": "mean raw governing-equation residual divided by sqrt(state dimension)",
+  "secondary_endpoint": "standardized prediction MSE",
+  "all_systems_activations_arms_and_seeds_reported": true,
+  "new_holdout_after_all_models_freeze": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "submitted_architecture_unchanged": false
+}

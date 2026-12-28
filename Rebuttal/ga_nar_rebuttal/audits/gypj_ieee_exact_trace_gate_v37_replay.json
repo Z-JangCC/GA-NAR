@@ -1,0 +1,45 @@
+{
+  "status": "PASS_GYPJ_IEEE_EXACT_TRACE_GATE_V37_REPLAY",
+  "source_hashes": {
+    "config": "2f8c6f6b210b78fe3928a1a0e45fd57a1a55a45031b0fab9fb4105ec2b52c58e",
+    "summary": "97e8c5e6a98fcecfe84a808793eb092efcabdd7c6677ea88104eecf789933b0f",
+    "global_bank": "81baaf43b1d7cc21af6a1c42ed69a1377481c7bdeff9f96b800be4b358259d8a",
+    "allocation_bank": "a1fd6a567c18fb3a0ad19ed3e36b60d3a7ec3d65116f5cdec76eaa21383583f7",
+    "source_projector": "20acf04ec4b40a657104c59b80fcb2560049c1636ed1e002bea81aaef18999b0",
+    "audit_code": "3437e0d5fb1dbc311321f4dd94291bd1022c3ecdbd240dafe3996314b15ce190"
+  },
+  "values": {
+    "E_proj": 0.116218293755864,
+    "Q_sub": 0.9884444030323671,
+    "Q_int": 0.9999999999304777,
+    "Q_alloc": 1.0,
+    "S_rho": 178059.87828697235,
+    "S_pi": 62492.9340081653,
+    "f_moment": 1.0,
+    "f_alloc": 1.0,
+    "g_R": 0.12676400777807487,
+    "E_sym": 0.0,
+    "E_idem": 4.0694229760304614e-15,
+    "E_trace": 4.440892098500626e-15,
+    "source_projector_overlap": 0.9943230714187303,
+    "free_mass_selected_rank": 4
+  },
+  "passes": {
+    "E_proj": true,
+    "Q_sub": true,
+    "Q_int": true,
+    "Q_alloc": true,
+    "S_rho": true,
+    "S_pi": true,
+    "f_moment": true,
+    "f_alloc": true,
+    "g_R": true,
+    "E_sym": true,
+    "E_idem": true,
+    "E_trace": true
+  },
+  "train_only": true,
+  "test_used_for_selection": false,
+  "original_appendix_j_certified": false,
+  "claim_scope": "Independent replay of the revised complete-orthonormal exact-trace R4 geometry gate; no submitted rank-10 or Appendix J certification."
+}

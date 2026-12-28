@@ -1,0 +1,45 @@
+{
+  "status": "PRESPECIFIED_POST_V58_GYPJ_V59_BEFORE_NEW_HOLDOUT",
+  "scope": "Validation-motivated follow-up after V58: frozen pretrained Heat DeepONet with full-train equal-budget adapters, and a new 8x8 Kuramoto FNO-2D original/physical/random comparison. V58 outcomes remain reported.",
+  "cells": ["nonlinear_heat_fem/deeponet", "kuramoto64/fno2d"],
+  "variants": ["original", "physical", "rank_matched_random"],
+  "seeds": [0, 1, 2],
+  "heat": {
+    "train_count": 10000,
+    "adapter_epochs": 400,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "adapter_scale": 0.5,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "original_rule": "reuse frozen validation-selected Heat DeepONet; train physical/random adapters equally on the same frozen backbone",
+    "checkpoint_rule": "minimum original validation standardized MSE including epoch-zero identity"
+  },
+  "kuramoto": {
+    "train_count": 10000,
+    "epochs": 200,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "fno_grid": [8, 8],
+    "spectral_modes": [3, 3],
+    "channels": 32,
+    "adapter_scale": 0.1,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.01,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "checkpoint_rule": "minimum original validation standardized MSE including epoch zero; same train budget for all arms"
+  },
+  "holdout": {
+    "heat_seed": 2026111459,
+    "kuramoto_seed": 2026111559,
+    "count": 1000,
+    "generated_after_all_checkpoints_frozen": true,
+    "all_arms_and_seeds_required": true
+  },
+  "kuramoto_2d_embedding_boundary": "The Watts-Strogatz graph has no canonical Euclidean 8x8 grid. Archived node order is mapped row-major to 8x8 with the reference phase at the last cell; this is a transparent 2D spectral architecture stress test, not a geometry-faithful mesh discretization.",
+  "test_or_holdout_used_for_training_or_selection": false,
+  "submitted_final_method_certified": false
+}

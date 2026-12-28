@@ -1,0 +1,27 @@
+{
+  "protocol_id": "LRKZ_V117_MATCHED_PHYSICS_CONTINUATION_PILOT",
+  "status": "EXPLORATORY_LOCKED_AFTER_V114_AND_V116_BEFORE_V117_TRAINING",
+  "source_full_grid": "configs/lrkz_four_activation_holdout_v114.json",
+  "systems": {
+    "ieee118_acpf": ["swiglu"],
+    "nonlinear_heat_fem": ["relu"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform_exact"],
+  "seeds": [0, 1, 2],
+  "epochs": 80,
+  "batch_size": 128,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "physics_loss_weight_by_system": {
+    "ieee118_acpf": 0.01,
+    "nonlinear_heat_fem": 1000.0
+  },
+  "validation_interval_epochs": 10,
+  "validation_physics_count": 128,
+  "validation_mse_tolerance_vs_source": 1.05,
+  "selection": "minimum validation physical residual among checkpoints with full-validation MSE at most 1.05 times the source; source epoch zero eligible",
+  "same_weights_and_budget_within_system_all_arms": true,
+  "test_inputs_or_labels_used_for_selection": false,
+  "no_test_generation_in_pilot": true
+}

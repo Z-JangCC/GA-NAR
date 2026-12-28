@@ -1,0 +1,110 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_FNO_ADAPTER_V72_BEFORE_TRAINING",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_KURAMOTO_FNO_STRENGTH_V72_BEFORE_TRAINING",
+    "hypothesis": "The current Kuramoto index-FNO original is limited by a 2048-label, 100-epoch schedule. Train the same architecture with 10000 labels and 300 epochs, then test equal physical/random nonlinear adapters on that validation-strengthened frozen backbone.",
+    "system": "kuramoto64",
+    "family": "fno1d",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "original_training": {
+      "train_count": 10000,
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "weight_decay": 1e-05,
+      "checkpoint_rule": "minimum standardized validation MSE including epoch-zero model"
+    },
+    "adapter_training": {
+      "variants": [
+        "physical",
+        "rank_matched_random"
+      ],
+      "train_count": 10000,
+      "epochs": 300,
+      "patience": 80,
+      "batch_size": 256,
+      "geometry_batch_size": 64,
+      "learning_rate": 0.0003,
+      "weight_decay": 1e-05,
+      "adapter_scale": 0.01,
+      "rho_loss_weight": 0.001,
+      "pi_loss_weight": 1e-05,
+      "pi_sqrt_probability_floor": 1e-06,
+      "checkpoint_rule": "minimum standardized validation MSE including epoch-zero exact original"
+    },
+    "holdout_count": 1000,
+    "holdout_seed": 2026112672,
+    "holdout_generated_after_all_checkpoints_frozen": true,
+    "old_short_budget_result_retained": true,
+    "test_or_holdout_used_for_selection": false,
+    "submitted_final_geometry_gate_certified": false,
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "train_count": 10000,
+    "epochs": 300,
+    "patience": 80,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-05,
+    "adapter_scale": 0.01,
+    "rho_loss_weight": 0.001,
+    "pi_loss_weight": 1e-05,
+    "pi_sqrt_probability_floor": 1e-06,
+    "checkpoint_rule": "minimum standardized validation MSE including epoch-zero exact original"
+  },
+  "records": [
+    {
+      "seed": 0,
+      "original_checkpoint_sha256": "e2fa69ece37fab92056f3acb7517de51008c58049ff799c6c09b0b8809d7baac",
+      "original_validation_mse": 0.0073043606244027615,
+      "frozen_backbone_state_sha256": "2b7251c47ff1efd370dd7f30d63f85fe74855bdfc2bfd009aa1727aca969b9e8",
+      "original_parameters": 110721,
+      "adapted_parameters": 14735,
+      "adapter_trainable_parameters": 14735
+    },
+    {
+      "seed": 1,
+      "original_checkpoint_sha256": "302218a8d7266bcc88dd0d3cc56afdc9faf3ab0aa4553e07719f0ce5d59f030d",
+      "original_validation_mse": 0.007479754742234945,
+      "frozen_backbone_state_sha256": "a01720f776041688e65f20cf915cd49bb1964eb37c7b8a02e56e1a7408d81bef",
+      "original_parameters": 110721,
+      "adapted_parameters": 14735,
+      "adapter_trainable_parameters": 14735
+    },
+    {
+      "seed": 2,
+      "original_checkpoint_sha256": "3352002ff5b784fe9c135bc2c173ecff816a401b1769edfe1a7a70bee5f046ea",
+      "original_validation_mse": 0.006986660067923367,
+      "frozen_backbone_state_sha256": "8876ff65b7e81f0f500004fed4d1c7a45210748f24f7599b37a781f1976727b8",
+      "original_parameters": 110721,
+      "adapted_parameters": 14735,
+      "adapter_trainable_parameters": 14735
+    }
+  ],
+  "source_hashes": {
+    "config": "4a1ccc75604cbbb917be7a4a6b41877680b4b9f649b95207775aab77f4d4dc2a",
+    "runner": "d274f4574fb40bcb26c5d5cc62a813acf95587219ba0ac1749102817411be5b4",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "model": "9684d1ab13e9551134eea20670d755b037a033debd306edb893a3033edc38c3b",
+    "modulator": "a128de84f473ecc8a9b7a88ce942a926a238161ecf94224ea3b48539970f8e01",
+    "v58_trainer": "1415f0790c2e9ccb9ac357b4878f277625ad4287172dab91d5d17ea632ad7abd",
+    "original_trainer": "d8aea74b7537e4ed3345838d270c51231392034b7aa6fc0515c68fb69ad92227",
+    "original_lock": "3aeb1134fe32b6c94091cda4348cbc657fe371f1897c67e39d6501cf8223bf01",
+    "targets": "0f7bb4936cce7797c1b6971c073caf1b251d1325cd914bf694dba6e7e124b3a5",
+    "original_checkpoint:0": "e2fa69ece37fab92056f3acb7517de51008c58049ff799c6c09b0b8809d7baac",
+    "original_metrics:0": "0169c18e156dcdaddc9dd8b009003f9b29eefe780219a4b5263d2a3e4c735abd",
+    "original_checkpoint:1": "302218a8d7266bcc88dd0d3cc56afdc9faf3ab0aa4553e07719f0ce5d59f030d",
+    "original_metrics:1": "31cd2b70e995a510c7005746a5c6aee5745bc28210ae03a73eba36f82e7c9577",
+    "original_checkpoint:2": "3352002ff5b784fe9c135bc2c173ecff816a401b1769edfe1a7a70bee5f046ea",
+    "original_metrics:2": "597ad0fe583e2b2819e30291a95869f981cb52b1ef16bd0450c4ca4a3d51b59a"
+  },
+  "holdout_used_for_selection": false
+}

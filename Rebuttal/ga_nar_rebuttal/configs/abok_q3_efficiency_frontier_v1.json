@@ -1,0 +1,33 @@
+{
+  "protocol_id": "ABOK_Q3_EFFICIENCY_FRONTIER_V1",
+  "systems": {
+    "shallow_water_2d": {
+      "base_protocol": "ABOK_SHALLOW_WATER_EXTENSION_V1",
+      "base_config_sha256": "3b050bbc8568f383599d1b9686eeecce3c80697822163828293e6d466da7b0e1"
+    },
+    "nonlinear_resistor_4x4": {
+      "base_protocol": "ABOK_NONLINEAR_RESISTOR_EXTENSION_V1",
+      "base_config_sha256": "849bff8e7714eee69797228b4b39e26cd94ca13d6e975bcd8657f1df04ed7945"
+    },
+    "allen_cahn_2d": {
+      "base_protocol": "ABOK_ALLEN_CAHN_EXTENSION_V1",
+      "base_config_sha256": "847edb520a06f47bb4153435611748f4171aaa9f0a1a1692f924f950672477d9"
+    },
+    "reaction_transport_5x5": {
+      "base_protocol": "ABOK_REACTION_TRANSPORT_EXTENSION_V1",
+      "base_config_sha256": "d4ef9642c030de60774573eddc9e085051af6505960db203f1aad73ebdf1be92"
+    },
+    "hydraulic_pipe_8x8": {
+      "base_protocol": "ABOK_HYDRAULIC_PIPE_EXTENSION_V1",
+      "base_config_sha256": "e3ba3abe34910f6ae0c91200b2081528bf2bdecbf2f6c82417526b311ed7a3a1"
+    }
+  },
+  "geometry_center_budgets": [24, 48],
+  "geometry_batch_fraction_of_centers": 0.5,
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "extra_label_count_rule": "median three-bank geometry construction seconds divided by same-system 1000-label pilot seconds, rounded, cap 50000",
+  "training_rule": "same seed-matched PM and 12 optimizer updates per epoch; 100-epoch cap; validation-only selection",
+  "test_used_for_selection": false,
+  "all_rows_reported": true
+}

@@ -1,0 +1,76 @@
+{
+  "status": "LRKZ_V97_EXACT_DOUBLE_TRACE_TRAIN_TARGETS_BUILT",
+  "system": "ieee118_acpf",
+  "center_count": 1024,
+  "dimension": 99,
+  "rank": 4,
+  "response_scale": 0.02,
+  "basis_count": 2,
+  "exact_hutchinson_probes": 99,
+  "projector_rows": [
+    {
+      "projector_index": 0,
+      "basis_split_correlation": 1.0,
+      "basis_split_rmse": 3.2686607012324635e-09,
+      "basis_split_rmse_over_target_sd": 3.4121706294515527e-07,
+      "pi_mean": 0.827845103669401,
+      "pi_between_center_sd": 0.009579417491668182
+    },
+    {
+      "projector_index": 1,
+      "basis_split_correlation": 1.0,
+      "basis_split_rmse": 5.057947472939067e-11,
+      "basis_split_rmse_over_target_sd": 6.799333900433058e-08,
+      "pi_mean": 0.05104871252608621,
+      "pi_between_center_sd": 0.0007438886730679487
+    },
+    {
+      "projector_index": 2,
+      "basis_split_correlation": 1.0,
+      "basis_split_rmse": 1.6025248929981322e-11,
+      "basis_split_rmse_over_target_sd": 2.5566439496061897e-08,
+      "pi_mean": 0.023337309753165995,
+      "pi_between_center_sd": 0.0006268080047849352
+    },
+    {
+      "projector_index": 3,
+      "basis_split_correlation": 0.9999999999999957,
+      "basis_split_rmse": 1.9898045100722868e-11,
+      "basis_split_rmse_over_target_sd": 5.348151600328053e-07,
+      "pi_mean": 0.02771374946474999,
+      "pi_between_center_sd": 3.720546197587655e-05
+    }
+  ],
+  "target_reliability_gate_pass": true,
+  "all_direction_responses_valid": true,
+  "test_or_supervised_validation_targets_used": false,
+  "wall_times": [
+    [
+      121.1202347241342,
+      113.81506493128836
+    ],
+    [
+      110.7195414211601,
+      109.26943250745535
+    ],
+    [
+      107.83043783344328,
+      108.23542857915163
+    ],
+    [
+      108.57066804729402,
+      108.34491052478552
+    ]
+  ],
+  "total_wall_sec": 889.8035859763622,
+  "source_hashes": {
+    "config": "c3c5cbd0204efdd6116757cdc3859023a4702ebb002a7209ca7fb0a4016d4fe2",
+    "training_config": "22139255198edd814dd33c3adaa21961b6db9c5d30c4f1e5ece23f46c16b4a70",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "old_target_bank": "61b27bb8abde5d20f13abb1feb6717c84622e5e3e45fe9bfcacbe8de75d0bd97",
+    "old_target_verification": "1d80bf1dd6564b006e30271c92a83361e150ffd626154161d341983326bd514f",
+    "complete_ieee_states": "36bab2e36abb8f60795093397ad2a127b885b18ff640c94ee25c552d5dbb88e0",
+    "targets": "44902b6200faff35c94b21f039d0972635b9bff952b030cdaa9a5ed62146401a",
+    "builder": "27faf8987ce41cd8238656d91749945606c6c534b60d627727335718dcbbbf79"
+  }
+}

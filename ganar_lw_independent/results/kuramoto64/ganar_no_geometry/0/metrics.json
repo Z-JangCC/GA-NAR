@@ -1,0 +1,53 @@
+{
+  "protocol": "ganar-lw-independent-v1",
+  "protocol_hash": "a0a4925b5867ead73d1672cb539dcece74c05f327673a7fb6f40d00f6cc133be",
+  "system": "kuramoto64",
+  "model": "ganar_no_geometry",
+  "seed": 0,
+  "mse_std": 0.021265376452661553,
+  "best_val": 0.02169790817424655,
+  "best_epoch": 31,
+  "epochs_completed": 82,
+  "wall_time": 22.468097686767578,
+  "parameter_count": 1172491,
+  "status": "completed",
+  "data_manifest": {
+    "system": "kuramoto64",
+    "dataset_sha256": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "geometry_sha256": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+    "geometry_meta_sha256": "23fa220155c71124a6cee8bd5790cca797fed49664962fc72b47c609f2d72bc1",
+    "sizes": {
+      "train": 10000,
+      "validation_outer": 1000,
+      "test": 1000,
+      "geometry": 512
+    }
+  },
+  "train_order_namespace": "formal_common",
+  "diagnostics": {
+    "rho_mean": 0.5,
+    "pi_mean": [
+      0.5,
+      0.5
+    ],
+    "beta_mean": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "gamma_mean": 0.03084192751166438,
+    "alpha": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "modulation_rms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

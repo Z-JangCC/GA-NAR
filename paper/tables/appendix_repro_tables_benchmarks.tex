@@ -1,0 +1,40 @@
+\subsection{Formal five-system NRGD benchmark specifications}
+\label{app:nrgd-benchmark-specs}
+The formal NRGD interface study uses five solver-defined systems. The dimensions below are physical dimensions before standardization. For the grid-based systems, $L$ denotes the five-point nearest-neighbour Laplacian. Physical solvers are used only for offline geometry construction; the learned descriptor interface itself does not invoke a solver at inference time.
+
+\paragraph{Synthetic $50\!\to\!50$.}
+The parameter and state are $q,z\in\mathbb R^{50}$ and satisfy
+\begin{equation}
+F(z,q)=z+0.8C^{\mathsf T}\tanh(Cz)-q=0,
+\end{equation}
+where $C\in\mathbb R^{5\times50}$ has orthonormal rows generated with seed 2025. Parameters follow $q\sim\mathcal N(0,I_{50})$. States are obtained by a monotone Newton solve with tolerance $10^{-12}$; geometry uses the analytic full Jacobian and 12 normalized-Gaussian directions per center.
+
+\paragraph{Coupled Duffing.}
+Here $q,z\in\mathbb R^{16}$ are defined on a $4\times4$ grid and satisfy
+\begin{equation}
+F(z,q)=(I+0.35L)z+c\odot z^{\odot3}-q=0,
+\qquad
+c_j=0.85\!\left[1+0.35\sin\!\left(2\pi\,\mathrm{col}(j)/4\right)\right].
+\end{equation}
+We sample $q\sim0.9\,\mathcal N(0,I_{16})$. Newton iteration uses the analytic $F_z$, tolerance $10^{-10}$, and at most 60 iterations; 16 normalized-Gaussian directions are used per center.
+
+\paragraph{2D Allen--Cahn.}
+The parameter and state have dimension 64 on an $8\times8$ grid, with steady reaction--diffusion equilibrium
+\begin{equation}
+F(z,q)=(0.16L+0.9I)z+0.55z^{\odot3}-q=0.
+\end{equation}
+The parameter population uniformly selects one of four normalized spatial patterns, scales it by $\mathcal U(0.35,1.25)$, and adds i.i.d. $\mathcal N(0,0.04^2)$ pixel noise. Newton iteration uses analytic $F_z$, tolerance $10^{-10}$, at most 60 iterations, and 12 normalized-Gaussian directions per center.
+
+\paragraph{2D shallow-water.}
+The parameter is $q\in\mathbb R^{64}$ on an $8\times8$ grid and the state $z\in\mathbb R^{64}$ is the free-surface anomaly. With reference depth $H_0=1$, the implicit map is
+\begin{equation}
+F(z,q)=(0.10L+0.65I)z+0.72z^{\odot2}+0.50z^{\odot3}-q=0.
+\end{equation}
+The parameter population uniformly selects one of four normalized spatial patterns, scales it by $\mathcal U(0.30,1.10)$, and adds i.i.d. $\mathcal N(0,0.04^2)$ pixel noise. Newton iteration uses analytic $F_z$, tolerance $10^{-10}$, at most 60 iterations, and 16 normalized-Gaussian directions per center.
+
+\paragraph{IEEE-118 rich.}
+The parameter $q\in\mathbb R^{36}$ contains 12 regional-load multipliers, 8 generator-redispatch controls, 8 voltage shifts, and 8 shunt controls. The state $z\in\mathbb R^{180}$ contains non-reference voltage angles and PQ-bus voltage magnitudes. The reduced AC power-flow residual is
+\begin{equation}
+F(z,q)=\bigl[P_{\rm calc}-P_{\rm spec},\,Q_{\rm calc}-Q_{\rm spec}\bigr]=0,
+\end{equation}
+with ZIP loads, redispatch, voltage setpoints, and shunts on the fixed case118 topology. Regional-load multipliers follow $\mathcal U(0.55,1.45)$; redispatch and shunt controls follow $0.45\mathcal N(0,I_8)$; voltage shifts follow $0.10\mathcal N(0,I_8)$. An analytic Newton solve uses tolerance $10^{-10}$, at most 50 iterations, base-branch continuation, a dense reduced Jacobian, and 12 normalized-Gaussian directions per center.

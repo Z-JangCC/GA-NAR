@@ -1,0 +1,23 @@
+"""Re-run GA-NR main jobs for large systems under tuned operating points."""
+from __future__ import annotations
+import os, subprocess, sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+worker=r'''
+from nonlinear_geometry.config import get_profile
+from nonlinear_geometry.experiments import ExperimentRunner, enumerate_jobs
+import sys
+r=ExperimentRunner('.',get_profile('full'),device='cuda:0')
+s,seed=sys.argv[1],int(sys.argv[2])
+for j in enumerate_jobs(r.profile):
+    if j.system==s and j.family=='main' and j.model=='ganr' and j.seed==seed:
+        r.run_job(j,force=True)
+'''
+jobs=[(s,seed) for s in ('ieee118','allen_cahn','shallow_water') for seed in (11,29,47)]
+for start in range(0,len(jobs),8):
+    ps=[]
+    for i,(s,seed) in enumerate(jobs[start:start+8]):
+        e=os.environ.copy(); e['PYTHONPATH']=str(ROOT/'src'); e['CUDA_VISIBLE_DEVICES']=str(i)
+        ps.append(subprocess.Popen([sys.executable,'-c',worker,s,str(seed)],cwd=ROOT,env=e))
+    codes=[p.wait() for p in ps]
+    if any(c for c in codes): raise SystemExit(codes)

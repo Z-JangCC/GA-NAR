@@ -1,0 +1,45 @@
+\ifshowrevisions\addtocontents{apc}{\protect\color{revisionblue}}\fi
+\subsection{Physical-Geometry Controls for the Final GANR Architecture}
+\label{app:lrkz-physical-origin-controls}
+\ifshowrevisions\addtocontents{apc}{\protect\color{black}}\fi
+
+This additional experiment tests whether physical response geometry contributes beyond the modulation structure of the final GANR architecture. It covers the seven system--activation settings of Appendix~\ref{app:controlled-ablation}: IEEE-118 with ReLU, GELU, and SwiGLU; Kuramoto-64 with ReLU and GELU; and Heat FEM with ReLU and Softplus.
+
+\paragraph{Matched controls.}
+P denotes the final GANR architecture using the training-derived physical DRS projector, response intensity, and dominant/complement allocation. R uses the same architecture with an independently seeded rank-matched random orthogonal projector; allocation targets are recomputed from the same training-side physical responses for that projector. U retains the physical DRS projector and response intensity but fixes allocation supervision and inference to $(0.5,0.5)$. All three configurations have the same GANR graph and parameter count within each setting, and use paired seeds $\{0,1,2\}$, the same optimizer and validation rule, and the same training budget. Geometry targets use only training centers. A new physical test set of $1{,}000$ inputs per system was generated after all compared checkpoints were frozen.
+
+\paragraph{Endpoints and complete results.}
+For each configuration, standardized-state MSE and mean raw governing-equation residual norm divided by the square root of the state dimension are evaluated on the same test inputs; lower is better. For either endpoint $E$ and control $C\in\{R,U\}$, the table reports the percentage reduction in the three-seed mean,
+\begin{equation}
+  \operatorname{Gain}_{P\mid C}(E)
+  =100\frac{\overline E_C-\overline E_P}{\overline E_C}.
+  \label{eq:lrkz-physical-origin-gain}
+\end{equation}
+Positive entries favor P. The residual is computed from the raw governing equations with the same definition for P, R, and U within each physical system.
+
+\begin{table}[!htbp]
+  \vspace{10pt}
+  \centering
+  \ifshowrevisions\color{revisionblue}\fi
+  \small
+  \setlength{\tabcolsep}{5pt}
+  \caption{Physical-geometry controls for the final GANR architecture on the seven Appendix H settings. Entries are percentage reductions in three-seed mean MSE or physical residual for P relative to R and U; positive values favor P. All settings and both endpoints are shown.}
+  \label{tab:lrkz-physical-origin-controls}
+  \begin{tabular}{lrrrr}
+    \toprule
+    System / activation & MSE vs R & MSE vs U & Residual vs R & Residual vs U \\
+    \midrule
+    IEEE-118 / ReLU & $+13.92$ & $+0.16$ & $+1.40$ & $+11.85$ \\
+    IEEE-118 / GELU & $+5.18$ & $+3.50$ & $+1.88$ & $-4.48$ \\
+    IEEE-118 / SwiGLU & $+2.11$ & $+1.47$ & $-9.69$ & $-15.77$ \\
+    Kuramoto-64 / ReLU & $+53.89$ & $+43.95$ & $+62.25$ & $+37.53$ \\
+    Kuramoto-64 / GELU & $+32.39$ & $+4.22$ & $+24.07$ & $+0.98$ \\
+    Heat FEM / ReLU & $-5.85$ & $+4.23$ & $-13.72$ & $-8.42$ \\
+    Heat FEM / Softplus & $+10.17$ & $+4.02$ & $+3.28$ & $+0.81$ \\
+    \bottomrule
+  \end{tabular}
+  \vspace{-20pt}
+\end{table}
+\FloatBarrier
+
+P lowers mean MSE in six of seven settings relative to R and in all seven relative to U. Its physical residual is lower in five of seven settings relative to R and four of seven relative to U. The Kuramoto-64/ReLU residual reductions of $62.25\%$ versus R and $37.53\%$ versus U show the contribution of the physically aligned projector and state-dependent allocation in that setting. The complete table also shows settings in which a control has lower residual, so the contribution depends on system and activation. Comparing P with R tests physical projector orientation together with allocation targets recomputed for that projector; comparing P with U tests allocation information while holding the physical projector and intensity fixed.

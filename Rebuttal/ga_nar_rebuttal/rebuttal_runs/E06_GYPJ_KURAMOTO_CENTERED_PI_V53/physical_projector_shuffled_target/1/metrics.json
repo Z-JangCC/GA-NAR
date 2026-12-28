@@ -1,0 +1,17 @@
+{
+  "status": "LOCKED_GYPJ_KURAMOTO_CENTERED_PI_V53",
+  "variant": "physical_projector_shuffled_target",
+  "seed": 1,
+  "best_validation_mse": 0.014710133196786046,
+  "best_epoch": 399,
+  "epochs_completed": 400,
+  "training_wall_sec": 275.2433408666402,
+  "trainable_parameters": 45851,
+  "total_parameters": 566022,
+  "frozen_backbone_sha256": "c31a5fffa2b3b3c0b77878259c769997afb50cbce62d8f1b68b722a95cb0af9e",
+  "original_checkpoint_sha256": "98c87eddaa2af98af873353f06b374c130453a06c1c91fa47b10ddf617efc20c",
+  "manifest_sha256": "50db77b9508123baf7fa6bd722acc473fcca278e11d5b31de91a86053e0024cf",
+  "checkpoint_sha256": "905e398e32fed968f299f3ca885c7bc72c9007ea909f0a2c311062a404972640",
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false
+}

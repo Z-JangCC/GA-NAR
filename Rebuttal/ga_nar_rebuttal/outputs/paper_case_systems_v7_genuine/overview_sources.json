@@ -1,0 +1,44 @@
+[
+  {
+    "case": "duffing",
+    "raw_output": "z_6",
+    "values_exactly_from_case_grid": true,
+    "equation_coefficients_unchanged": true,
+    "output_transform": "none"
+  },
+  {
+    "case": "allen_cahn",
+    "raw_output": "z_28",
+    "values_exactly_from_case_grid": true,
+    "equation_coefficients_unchanged": true,
+    "output_transform": "none"
+  },
+  {
+    "case": "shallow_water",
+    "raw_output": "eta_28",
+    "values_exactly_from_case_grid": true,
+    "equation_coefficients_unchanged": true,
+    "output_transform": "none"
+  },
+  {
+    "case": "ieee118",
+    "raw_output": "voltage magnitude at bus 68",
+    "values_exactly_from_case_grid": true,
+    "equation_coefficients_unchanged": true,
+    "output_transform": "none"
+  },
+  {
+    "case": "kuramoto",
+    "raw_output": "phase theta_1 (radians)",
+    "values_exactly_from_case_grid": true,
+    "equation_coefficients_unchanged": true,
+    "output_transform": "none"
+  },
+  {
+    "case": "heat",
+    "raw_output": "temperature T(0.5,0.5)",
+    "values_exactly_from_case_grid": true,
+    "equation_coefficients_unchanged": true,
+    "output_transform": "none"
+  }
+]

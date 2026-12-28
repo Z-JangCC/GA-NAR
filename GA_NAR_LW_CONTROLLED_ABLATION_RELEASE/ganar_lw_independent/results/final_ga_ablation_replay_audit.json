@@ -1,0 +1,6 @@
+{
+  "physics_rows": 84,
+  "checkpoint_replays": 84,
+  "max_relative_mse_error": 7.867275821912567e-15,
+  "tolerance": 1e-10
+}

@@ -1,0 +1,12 @@
+{
+  "protocol_id": "LRKZ_V116_EQUAL_ARM_VALIDATION_TEMPERATURE_CALIBRATION",
+  "status": "EXPLORATORY_LOCKED_AFTER_V114_BEFORE_V116_VALIDATION_SWEEP",
+  "source_full_grid": "configs/lrkz_four_activation_holdout_v114.json",
+  "temperature_candidates": [0.25, 0.5, 1.0, 2.0, 4.0, 16.0],
+  "validation_physics_count": 128,
+  "validation_mse_tolerance_vs_temperature_1": 1.05,
+  "selection": "lowest validation physical residual among candidates whose full validation MSE is within 5% of temperature 1; lower temperature wins exact ties",
+  "same_candidates_all_arms_and_seeds": true,
+  "test_inputs_or_labels_used_for_selection": false,
+  "new_physical_test_after_calibration_freeze": true
+}

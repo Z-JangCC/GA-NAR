@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_Q3_ACTIVE_MODULATION_V3_METRICS",
+  "model_protocol": "ABOK_Q3_ACTIVE_MODULATION_V3",
+  "source_geometry_protocol": "ABOK_Q3_EFFICIENCY_FRONTIER_V1",
+  "source_probe_protocol": "ABOK_PHYSICAL_CONSISTENCY_V1",
+  "systems": ["shallow_water_2d", "nonlinear_resistor_4x4", "allen_cahn_2d", "reaction_transport_5x5", "hydraulic_pipe_8x8"],
+  "bank_seeds": [101, 202, 303],
+  "train_seeds": [0, 1, 2],
+  "subspace_branches": ["physical_P_R", "physical_P_C"],
+  "test_inputs_per_system": 24,
+  "directions_per_input_per_branch": 4,
+  "outcomes": ["dominant_relative_ift_jvp_rmse", "complement_relative_ift_jvp_rmse", "layerwise_modulation_base_rms_ratio"],
+  "selection_rule": "all five systems, three center banks, three seeds and both arms retained; no test-based selection",
+  "test_used_for_selection": false
+}

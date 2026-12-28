@@ -1,0 +1,17 @@
+{
+  "protocol_id": "LRKZ_IEEE_REVISED_GATE_REAL_SOLVER_HOLDOUT_V35",
+  "status": "LOCKED_BEFORE_V35_LABEL_GENERATION",
+  "system": "ieee118_acpf",
+  "count": 1000,
+  "sampler_seed": 2026113591,
+  "sampler": "scale~U(0.85,1.15); eps~U(-0.05,0.05); q=scale*(1+eps)",
+  "physical_residual_max": 1e-8,
+  "solver_workers": 8,
+  "model_source": "rebuttal_runs/LRKZ_IEEE_REVISED_TRAIN_V34",
+  "training_protocol": "configs/lrkz_ieee_revised_gate_v34.json",
+  "models_frozen_before_holdout_generation": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "all_six_activations_and_three_seeds_reported": true,
+  "original_appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

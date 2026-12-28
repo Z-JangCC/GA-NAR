@@ -1,0 +1,53 @@
+{
+  "protocol": "ganar-lw-independent-v1",
+  "protocol_hash": "bffdf1db689ace306e1e037ebe6a6e86f6fea1ae505030b95268248b942b562a",
+  "system": "ieee118_acpf",
+  "model": "ganar_lw",
+  "seed": 8,
+  "mse_std": 8.848473072400492e-07,
+  "best_val": 8.601836611887848e-07,
+  "best_epoch": 399,
+  "epochs_completed": 400,
+  "wall_time": 558.6102106571198,
+  "parameter_count": 1550966,
+  "status": "completed",
+  "data_manifest": {
+    "system": "ieee118_acpf",
+    "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+    "geometry_sha256": "4361713d2b55b467b5cf70296cb626344533dee8747c6ee847c98fc3db0825e2",
+    "geometry_meta_sha256": "91dba64db6ca36c6860f9c27c2002a6e94dcd46704c2d76c3038390345fdde79",
+    "sizes": {
+      "train": 20000,
+      "validation_outer": 2000,
+      "test": 2000,
+      "geometry": 1024
+    }
+  },
+  "train_order_namespace": "formal_common",
+  "diagnostics": {
+    "rho_mean": 0.48693956819533724,
+    "pi_mean": [
+      0.7198141257228315,
+      0.28018587427716846
+    ],
+    "beta_mean": [
+      0.5458424109870785,
+      0.4350671214015084,
+      0.016536406693422233,
+      0.0025540609179907827
+    ],
+    "gamma_mean": 0.016490559772962883,
+    "alpha": [
+      0.7742856151329005,
+      -0.30626163347789004,
+      0.5183743153767512,
+      0.4966819655792064
+    ],
+    "modulation_rms": [
+      0.16946508326536322,
+      0.10940626687435545,
+      0.03785184620227498,
+      0.011815152968285761
+    ]
+  }
+}

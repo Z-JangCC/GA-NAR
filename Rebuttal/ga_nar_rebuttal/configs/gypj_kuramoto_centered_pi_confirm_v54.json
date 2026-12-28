@@ -1,0 +1,13 @@
+{
+  "status": "LOCKED_GYPJ_CENTERED_PI_V54_CONFIRMATION_BEFORE_V53_OUTCOMES",
+  "source_v53_config": "configs/gypj_kuramoto_centered_pi_v53.json",
+  "source_v53_lock": "configs/gypj_kuramoto_centered_pi_locked_v53.json",
+  "seed": 2026111054,
+  "count": 1000,
+  "sampler": "z ~ Uniform(-0.3,0.3)^63; q=parameter_from_state(z)",
+  "physical_label_residual_max": 1e-8,
+  "all_arms_and_seeds_required": true,
+  "model_retraining_or_reselection": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Second independent state-first Kuramoto physical holdout using exactly the frozen V53 original and four matched adapter arms. Its seed and sampler were fixed before the V53 first-holdout outcomes."
+}

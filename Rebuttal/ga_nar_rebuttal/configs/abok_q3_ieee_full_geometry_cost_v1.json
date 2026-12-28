@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ABOK_Q3_IEEE_FULL_GEOMETRY_COST_V1",
+  "dataset": "Rebuttal/ga_nar_rebuttal/data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "reference_geometry": "Rebuttal/ga_nar_rebuttal/data_store/geometry/ieee118_acpf_v2",
+  "output_workspace": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/ABOK_Q3_IEEE_FULL_GEOMETRY_V1",
+  "system": "ieee118_acpf_v2",
+  "centers": 1024,
+  "score_workers": 8,
+  "score_chunk_size": 8,
+  "allocation_workers": 8,
+  "allocation_chunk_size": 16,
+  "cost_scope": "fresh process startups, center selection, score bank, projector, allocation, serialization and gate recomputation",
+  "test_used_for_selection": false,
+  "paper_faithful_result": false
+}

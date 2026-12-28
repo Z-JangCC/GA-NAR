@@ -1,0 +1,25 @@
+{
+  "protocol": "LRKZ_KURAMOTO_RANK3_STATE_FRESH_V4",
+  "status": "LOCKED_BEFORE_FRESH_INPUT_GENERATION",
+  "activation": "silu",
+  "fresh_test_count": 1000,
+  "systems": {
+    "kuramoto64": {
+      "seed": 3012004,
+      "activation": "silu",
+      "modulation_scale": 0.02,
+      "descriptor_input": "anchor_state",
+      "target_bank": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_GEOMETRY_EXPANSION_V26/kuramoto64/targets.npz",
+      "model_root": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_KURAMOTO_SILU_STATE_RANK3_VALIDATION_V4",
+      "model_seeds": [0, 1, 2],
+      "variants": ["physical", "prediction_only", "shuffled"],
+      "adapter": "full",
+      "learnable_layer_gain": false,
+      "solution_label_count": 10000,
+      "selection": "improved held-out rho/pi recovery and lower mean paired validation MSE; only two of three validation seeds favor physical"
+    }
+  },
+  "primary_endpoint": "paired standardized prediction MSE on fresh original-distribution Kuramoto inputs",
+  "secondary_endpoint": "physical versus jointly shuffled training targets",
+  "old_test_metrics_used_for_selection": false
+}

@@ -1,0 +1,18 @@
+{
+  "protocol_id": "LRKZ_IEEE_MODULATION_SCALE_REAL_SOLVER_HOLDOUT_V37",
+  "status": "LOCKED_BEFORE_V37_LABEL_GENERATION",
+  "system": "ieee118_acpf",
+  "count": 1000,
+  "sampler_seed": 2026113791,
+  "sampler": "scale~U(0.85,1.15); eps~U(-0.05,0.05); q=scale*(1+eps)",
+  "physical_residual_max": 1e-8,
+  "solver_workers": 8,
+  "model_source": "rebuttal_runs/LRKZ_IEEE_MODULATION_TRAIN_V36",
+  "training_protocol": "configs/lrkz_ieee_modulation_scale_v36.json",
+  "models_frozen_before_holdout_generation": true,
+  "heldout_outcomes_not_used_for_selection": true,
+  "all_six_activations_and_three_seeds_reported": true,
+  "revised_source_gate_pass": true,
+  "original_appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

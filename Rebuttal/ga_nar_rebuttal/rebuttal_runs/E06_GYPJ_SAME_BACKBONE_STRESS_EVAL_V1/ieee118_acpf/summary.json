@@ -1,0 +1,140 @@
+{
+  "status": "E06_SAME_BACKBONE_RESPONSE_STRESS_EVALUATED_EXPLORATORY",
+  "system": "ieee118_acpf",
+  "sample_count": 500,
+  "rows": [
+    {
+      "system": "ieee118_acpf",
+      "seed": 0,
+      "variant": "original",
+      "standardized_mse": 0.0019478180545496131,
+      "physical_residual_mean": 0.026490413176648964,
+      "checkpoint_sha256": "84d123088cbb003142bb699ca60ba614eb481d44df53d8dae5b87e64309b2f83",
+      "vectors_sha256": "cd5e5d3936fada345cf05a5816ebeae4439a279d6a01a8d39b0b94a9887425d8"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 0,
+      "variant": "physics",
+      "standardized_mse": 0.0019065033867832874,
+      "physical_residual_mean": 0.026427075316842158,
+      "checkpoint_sha256": "3a587227fc9e0118cc3a70367b53851b78f891aac39bb14db22ad23163763255",
+      "vectors_sha256": "9b37bd89b75fb800ad16aeb4f6fe3294c643364d056e6918563848079f4d2a25"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 0,
+      "variant": "generic",
+      "standardized_mse": 0.0018504780284172612,
+      "physical_residual_mean": 0.026399668097649702,
+      "checkpoint_sha256": "8a7999b02bfdc60cdcd4c5e9fd94c86d5b7196d1fc3992c4ea012d3818450dfa",
+      "vectors_sha256": "fea20fcf8b1841dd0cc35d2ee5d4fd080bd73af5754a9d70ba1b4d7e953e0f55"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 1,
+      "variant": "original",
+      "standardized_mse": 0.0019203996518199562,
+      "physical_residual_mean": 0.005925642261845989,
+      "checkpoint_sha256": "9e1e5ec4f5d8d1a839a2da4c6fd3dfcd0b58a418040a164339c15acce28659e5",
+      "vectors_sha256": "78ab72260ba0dc02568d3a5e716da4502f16d4333f0335eeb727d8418384f947"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 1,
+      "variant": "physics",
+      "standardized_mse": 0.0018007964944057777,
+      "physical_residual_mean": 0.005731880875112735,
+      "checkpoint_sha256": "fe2492ac5eeda53d4076b1cc407d07b649cee0e070448851ce3913876c4f05e3",
+      "vectors_sha256": "4a63898d9d09af54518d6efb7014e3f66d1956e501d0beb462f925f61c5a4f11"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 1,
+      "variant": "generic",
+      "standardized_mse": 0.0018016255724795408,
+      "physical_residual_mean": 0.005718563783947366,
+      "checkpoint_sha256": "71bbf63241879cbd36f724165fea3750d99e403f2586a4bd53c65c5325b57c17",
+      "vectors_sha256": "8e58f93eb87c93705a9f263bc28866782dd4acc0e69cb3e92c573c9470073a02"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "variant": "original",
+      "standardized_mse": 0.0018463528634947934,
+      "physical_residual_mean": 0.01240225477471961,
+      "checkpoint_sha256": "e572aba41ae5ae2a8524986042f65d574b9b30ff157cecfce2809df48de48ec1",
+      "vectors_sha256": "7d3a966fe8b26d9e1073ae36c2d8a1b5e9945b1b4387696967a96ba88b01351a"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "variant": "physics",
+      "standardized_mse": 0.0019024778299223575,
+      "physical_residual_mean": 0.012353595516883899,
+      "checkpoint_sha256": "69066ac02251677bba4a9e905a7052b70366fa7af98108b8147a4d3651de7259",
+      "vectors_sha256": "78643524f4785732b0d8bbdfd4b30dee7dbfb0a9755e74b81bb0cdc283ab1109"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "variant": "generic",
+      "standardized_mse": 0.0019016530569924382,
+      "physical_residual_mean": 0.012367602686585506,
+      "checkpoint_sha256": "cec8b574bab927482060fd9bb5a5c5b8af95ef723c4be1ce0d984dd4ed0095bb",
+      "vectors_sha256": "28e005c8c3bdf0b76a4eaf506e66ffa0c3b20b0181425684e775d05f39dffe02"
+    }
+  ],
+  "summary": {
+    "original": {
+      "mse_mean": 0.0019048568566214542,
+      "mse_sample_sd": 5.248790442458817e-05,
+      "residual_mean": 0.014939436737738187,
+      "residual_sample_sd": 0.010514533747612478
+    },
+    "physics": {
+      "mse_mean": 0.0018699259037038075,
+      "mse_sample_sd": 5.990165022293662e-05,
+      "residual_mean": 0.014837517236279598,
+      "residual_sample_sd": 0.01056883004765955
+    },
+    "generic": {
+      "mse_mean": 0.0018512522192964133,
+      "mse_sample_sd": 5.0018236105769506e-05,
+      "residual_mean": 0.014828611522727525,
+      "residual_sample_sd": 0.010557908991710252
+    }
+  },
+  "paired": [
+    {
+      "seed": 0,
+      "physics_minus_generic_mse": 5.602535836602622e-05,
+      "physics_minus_original_mse": -4.131466776632572e-05,
+      "physics_minus_generic_residual": 2.7407219192455978e-05
+    },
+    {
+      "seed": 1,
+      "physics_minus_generic_mse": -8.290780737631002e-07,
+      "physics_minus_original_mse": -0.00011960315741417851,
+      "physics_minus_generic_residual": 1.3317091165369194e-05
+    },
+    {
+      "seed": 2,
+      "physics_minus_generic_mse": 8.247729299192506e-07,
+      "physics_minus_original_mse": 5.612496642756412e-05,
+      "physics_minus_generic_residual": -1.4007169701606842e-05
+    }
+  ],
+  "physics_mse_wins_vs_generic": 1,
+  "physics_mse_wins_vs_original": 2,
+  "model_or_hyperparameter_selection_from_stress": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "source_hashes": {
+    "stress_manifest": "2a111c7ca0704908f76f1d795c1d64ed4fbea61729f008a09b45f863c805808b",
+    "label_quality": "fd8992dc662ba469dd6964826fcefd87cf6bcd1871295990ece91378e941513a",
+    "labels": "a86501726d235202becc085293393cc2a8c6402082db6616efa30f54332c584d",
+    "code": "d6d5b603163ec4e985fc81b33f724e6c0baafa715cfd2adae1d915eb75e48249"
+  },
+  "scope": "Post-primary exploratory response-stress test on the same frozen operator checkpoints; all systems, seeds and variants must be reported regardless of outcome."
+}

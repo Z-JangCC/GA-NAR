@@ -1,0 +1,22 @@
+{
+  "protocol_id": "GYPJ_V16_CROSS_SYSTEM_LAYERWISE_EXPLORATORY",
+  "source_root": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE",
+  "systems": {
+    "kuramoto64": {"activation": "relu", "geometry_centers": 512, "epochs": 400},
+    "nonlinear_heat_fem": {"activation": "softplus", "geometry_centers": 512, "epochs": 400}
+  },
+  "seeds": [0, 1, 2],
+  "batch_size": 256,
+  "geometry_batch_size": 64,
+  "patience": 50,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "rho_loss_weight": 0.01,
+  "pi_loss_weight": 0.0001,
+  "physics_weight": 0.05,
+  "adapter_scale": 0.01,
+  "test_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "claim_boundary": "Cross-system exploratory layer-wise candidate using archived train-only geometry targets whose Appendix J gates are unresolved; direct comparison is descriptive and not a final Full GA-NAR claim."
+}

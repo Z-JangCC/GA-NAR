@@ -1,0 +1,169 @@
+{
+  "status": "LOCKED_GYPJ_HEAT_FNO_ALIGNED_RANDOM_BANK_V27",
+  "systems": [
+    "ieee118_acpf",
+    "kuramoto64",
+    "nonlinear_heat_fem"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "modes": [
+    "original",
+    "physics",
+    "generic"
+  ],
+  "jobs": [
+    {
+      "system": "ieee118_acpf",
+      "seed": 0,
+      "initial_backbone_state_sha256": "d469eff7cb091bb10b8921b7aa1f309dae58679ed9bd605bd329609c6f51c198",
+      "baseline_trainable_parameters": 340982,
+      "adapter_trainable_parameters": 65935,
+      "generic_projector_sha256": "d9ea50c222d1485d1752a0cc2b52b0dfeb270ec379ec85e3f8d40300f057681b",
+      "target_permutation_sha256": "f9626274e8019490daf6e8427322d8fc191b3d67d303ee272919f517d8be0514"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 1,
+      "initial_backbone_state_sha256": "3a24d9b6f63af8e20deb4e2427b044f5c9c84e0a96b83bed5be60ff1f21b4e98",
+      "baseline_trainable_parameters": 340982,
+      "adapter_trainable_parameters": 65935,
+      "generic_projector_sha256": "61a277764ea13e28f67cd6ea9824363c4aea461dac89ffaa0bc98e6c2ede10ff",
+      "target_permutation_sha256": "fb944a792c338ea65f2372fdc3a50715488e1b7e0bf60fa2ef7ad22068e8adda"
+    },
+    {
+      "system": "ieee118_acpf",
+      "seed": 2,
+      "initial_backbone_state_sha256": "b510cf39067094fc94732edc681f1b1bbbbf5be5d6057603f5ee9448c7d4e8ae",
+      "baseline_trainable_parameters": 340982,
+      "adapter_trainable_parameters": 65935,
+      "generic_projector_sha256": "8df2502252e7243888d1c919ea68d38b8f176316e6ee3691f82b88ea4ad8dd7e",
+      "target_permutation_sha256": "b84009cdf56775bf7a98f6e7500ee082bb982a3c69dcc24562db1da996d4ba3a"
+    },
+    {
+      "system": "kuramoto64",
+      "seed": 0,
+      "initial_backbone_state_sha256": "c3e3a6120084a504748fcc349e1ff2000b2fdcaff1ee64ff5ffefb45a24e0390",
+      "baseline_trainable_parameters": 239660,
+      "adapter_trainable_parameters": 45847,
+      "generic_projector_sha256": "d1b75a17727febb4ddbd48d17639866fe5bc3b12aca2b1840b436fbb831b7db6",
+      "target_permutation_sha256": "8af8ec4862e2697a8cc3874d434cc9d75a973b1c4ccc673ccf815c4fbfd7645f"
+    },
+    {
+      "system": "kuramoto64",
+      "seed": 1,
+      "initial_backbone_state_sha256": "6c1490a7a62f63b9261013a61a3a3cdf3daf05b8337ae0a464a7a7a3699ca12f",
+      "baseline_trainable_parameters": 239660,
+      "adapter_trainable_parameters": 45847,
+      "generic_projector_sha256": "5a81e07b40e71b2cda6e4a9713e7958ca9d3bf4d2342d54054a9233a05ffae3f",
+      "target_permutation_sha256": "a902ffb899ba826c04915d11d204b63cb5f64ece495c6b8a8db01aed839e82f8"
+    },
+    {
+      "system": "kuramoto64",
+      "seed": 2,
+      "initial_backbone_state_sha256": "27ca1830a9c0ef9f41c7f0991f81a03a64ecdf760f9c1cd2cb8d74e45cc6bc3c",
+      "baseline_trainable_parameters": 239660,
+      "adapter_trainable_parameters": 45847,
+      "generic_projector_sha256": "ca0c0daea6e362293bb67035bbd9b74030cbc7994dec80506bff676ce0c19d2b",
+      "target_permutation_sha256": "745c956873a23c51e7a48f4d11097c7503eb280a3439cd38a6e578e426b77812"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 0,
+      "initial_backbone_state_sha256": "ad058dafff7ddcc4ebe305c6668044e815c5575b4bfac3573f34b8ac7a8c226b",
+      "baseline_trainable_parameters": 414177,
+      "adapter_trainable_parameters": 7841,
+      "generic_projector_sha256": "9eb9a675bb191318f4f6a329bc13d322ae06c095f0b1eb141c529612fb997223",
+      "target_permutation_sha256": "b56bb7a1fe68d842f6059b8c710bbc44d1adb00e8f399697678ca884827b77b8"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 1,
+      "initial_backbone_state_sha256": "4faebffba69e54f0cbe5cef922ae18d8fbe0707eebe81aeb7785ceacba8df58d",
+      "baseline_trainable_parameters": 414177,
+      "adapter_trainable_parameters": 7841,
+      "generic_projector_sha256": "e6eb888293c5356756c4d05e4bf947f350c401661161aba76bd100c75d8e5dba",
+      "target_permutation_sha256": "90f65ba157423927edb2cfc1427553779fb2fe214b621cf97562011f8ad7a899"
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "seed": 2,
+      "initial_backbone_state_sha256": "33d09696873bac246f23721e52bc8ec5207093c604db471bb367c7a96ff7a55f",
+      "baseline_trainable_parameters": 414177,
+      "adapter_trainable_parameters": 7841,
+      "generic_projector_sha256": "2d622304559b2097ab92f577a7892820db7f00a4b5723dc4a3ab7ec4e30d5eee",
+      "target_permutation_sha256": "2525c7ace66070e6ad2fdb8e0014961d439c7e0f7c2036e263a54777e20af0d1"
+    }
+  ],
+  "epochs": {
+    "ieee118_acpf": 200,
+    "kuramoto64": 400,
+    "nonlinear_heat_fem": 400
+  },
+  "batch_size": 256,
+  "geometry_batch_size": 64,
+  "patience": 50,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "lr_min": 1e-05,
+  "lambda_rho": 0.01,
+  "lambda_pi": 0.0001,
+  "physics_loss_weight": 0.0,
+  "validation_selection": "standardized MSE including epoch-0 model",
+  "source_hashes": {
+    "runner": "c2d827fd7cd1f8011712948bde75168a3e508d1f40b4ce08a02aae7401373219",
+    "deeponet_wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c",
+    "kuramoto_wrapper": "9278d9a7d40af18ca26bc89522a8cb04f08455887831819e4676302f8c9cc238",
+    "ieee118_acpf:dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "ieee118_acpf:geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "kuramoto64:dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "kuramoto64:geometry": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+    "kuramoto64:geometry_meta": "23fa220155c71124a6cee8bd5790cca797fed49664962fc72b47c609f2d72bc1",
+    "kuramoto64:warm:0": "1a09caba05b19689ec902647ac06b213d35b9b2a3e8558ba5f2233c952eb660e",
+    "kuramoto64:warm:1": "5f006c7385e47b907292ad40436821e535bc3d74b19eceab43d743990d8a24e1",
+    "kuramoto64:warm:2": "55349e35d3fd5cf8c66757790778046f60637e70958046f5a26da6f6a8c96dcd",
+    "nonlinear_heat_fem:dataset": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "nonlinear_heat_fem:geometry": "5d11dc2c18433f43658a5c8543bb3b20a246253dd48de2d966d221c38b4b878f",
+    "nonlinear_heat_fem:geometry_meta": "ad9caabd437b89fab3d2b358a591b6f479479cdfa60a002360bc04abf84e1250",
+    "nonlinear_heat_fem:warm:0": "9ae2825a6d36e477b4e1a93f936bc42715fb899d5007b021a4c4d0d13cef2588",
+    "nonlinear_heat_fem:warm:1": "51626d924f933ff95b01e3d1896971c2141840d153f25f927b253103d88ac7af",
+    "nonlinear_heat_fem:warm:2": "1da81719467c6b0b22515690311d8085e943026a2f5671da4cf3a214cf23b106"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "GypJ second-system same-backbone FNO test across all three pre-existing Heat geometry banks. Physical/random adapters have equal capacity and initial weights; all three original checkpoints are reused. Geometry resolution remains exploratory. No bank or seed selection after outcomes. Bank=101.",
+  "v27_config_sha256": "62b975677f05445ac4eed59457ecd603c6673967765deba90d5550a5f4c5cd50",
+  "v27_parent_sha256": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+  "v27_target_summary_sha256": "5d11dc2c18433f43658a5c8543bb3b20a246253dd48de2d966d221c38b4b878f",
+  "v27_target_audit_sha256": "0fb488b9692d06e3a2b0b8a83e254c7f9ee0ca2b7e1598bad0948d8a6f50e328",
+  "v27_wrapper_sha256": "6b2b9f3cf648c0a6860864566eba20a7c54efe0b88a3cf94ba589e35a61f32d4",
+  "v27_bank": 101,
+  "v27_targets_sha256": {
+    "physics": "4267a5771d78708eb9c71af27715c249c335cf9c8ebbf0322ad356cbf1b523d8",
+    "generic": "041eb1089e0ce1c71bbfca30fc43f8ef8d8599654cc33cc348cf51cb404c8418"
+  },
+  "v27_jobs": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "ad058dafff7ddcc4ebe305c6668044e815c5575b4bfac3573f34b8ac7a8c226b",
+      "adapter_parameters": 7841,
+      "original_checkpoint_sha256": "8d45d926cc4dc203719adcc09ebeded9c4bbd4b862a87318e261704f6f29bae4"
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "4faebffba69e54f0cbe5cef922ae18d8fbe0707eebe81aeb7785ceacba8df58d",
+      "adapter_parameters": 7841,
+      "original_checkpoint_sha256": "951f94b0417025689564824c2f4d3e5deb42d25c7590025640bdd850b1ef2ff1"
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "33d09696873bac246f23721e52bc8ec5207093c604db471bb367c7a96ff7a55f",
+      "adapter_parameters": 7841,
+      "original_checkpoint_sha256": "09094c7d0788a594321dc2cac96093529dc6e62f283367ef4f25011609f83f33"
+    }
+  ]
+}

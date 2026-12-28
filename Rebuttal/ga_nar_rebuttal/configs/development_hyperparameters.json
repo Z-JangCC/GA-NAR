@@ -1,0 +1,78 @@
+{
+  "status": "LOCKED_DEVELOPMENT_HYPERPARAMETERS_VALIDATION_ONLY",
+  "selection_metric": "best validation prediction MSE",
+  "test_used_for_selection": false,
+  "systems": [
+    {
+      "system": "ieee118_acpf",
+      "selected": {
+        "adapter_scale": 0.01,
+        "best_val": 1.4789899069000967e-05,
+        "metrics_sha256": "7cbb847048509b51bd97952f888c7704b8dbe400bfcce490c3146b91711c875a",
+        "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p01/ieee118_acpf/candidate_n/0/metrics.json"
+      },
+      "candidates": [
+        {
+          "adapter_scale": 0.01,
+          "best_val": 1.4789899069000967e-05,
+          "metrics_sha256": "7cbb847048509b51bd97952f888c7704b8dbe400bfcce490c3146b91711c875a",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p01/ieee118_acpf/candidate_n/0/metrics.json"
+        },
+        {
+          "adapter_scale": 0.03,
+          "best_val": 1.633136889722664e-05,
+          "metrics_sha256": "14e4b46403452f806dd4525f3a44948da70bf50a8b88db78253c0b40d441270f",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p03/ieee118_acpf/candidate_n/0/metrics.json"
+        },
+        {
+          "adapter_scale": 0.1,
+          "best_val": 1.8944721887237392e-05,
+          "metrics_sha256": "daba6bfad8daa0f48c7c267597f018e675402d592b4df91b69066e3b5c920ebe",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p1/ieee118_acpf/candidate_n/0/metrics.json"
+        },
+        {
+          "adapter_scale": 0.3,
+          "best_val": 2.391279849689454e-05,
+          "metrics_sha256": "099695faf18fcd415ae306458f685b1e20767992f8e9670417273de40913c778",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p3/ieee118_acpf/candidate_n/0/metrics.json"
+        }
+      ]
+    },
+    {
+      "system": "nonlinear_heat_fem",
+      "selected": {
+        "adapter_scale": 0.1,
+        "best_val": 1.797297409211751e-05,
+        "metrics_sha256": "f2e586fcfc322c547818985ff60541af0c8ed4cc787e45534979f62c32b984bd",
+        "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p1/nonlinear_heat_fem/candidate_n/0/metrics.json"
+      },
+      "candidates": [
+        {
+          "adapter_scale": 0.01,
+          "best_val": 2.280828084622044e-05,
+          "metrics_sha256": "722030a078ab8d8d4ecbb20f4ca0c3e7ce4dda6e51d9545470a35b9b6c9ed091",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p01/nonlinear_heat_fem/candidate_n/0/metrics.json"
+        },
+        {
+          "adapter_scale": 0.03,
+          "best_val": 1.998718835238833e-05,
+          "metrics_sha256": "7071dbfac8a711889a684aea0c10f5c65326e19b72f6e018c4bdd639ab4c4212",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p03/nonlinear_heat_fem/candidate_n/0/metrics.json"
+        },
+        {
+          "adapter_scale": 0.1,
+          "best_val": 1.797297409211751e-05,
+          "metrics_sha256": "f2e586fcfc322c547818985ff60541af0c8ed4cc787e45534979f62c32b984bd",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p1/nonlinear_heat_fem/candidate_n/0/metrics.json"
+        },
+        {
+          "adapter_scale": 0.3,
+          "best_val": 2.7160320314578712e-05,
+          "metrics_sha256": "bea5b8ecddfbab0e4536ae5f00572be62f2db71c04eecbe7b4c46f368de4e48d",
+          "path": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/E05_HYPERPARAM_SWEEP_V2/scale_0p3/nonlinear_heat_fem/candidate_n/0/metrics.json"
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Development lock only; this does not certify G1/G2 or paper-faithful geometry supervision."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS_LRKZ_V100_63_EXACT_TRACE_VECTOR_AND_UNIFORM_REPLAY",
+  "models": 63,
+  "settings": 7,
+  "uniform_inference_exact": true,
+  "source_hashes": {
+    "evaluation": "087494eb53bee7774713a6e0770d2a57939d8af36a844732023e86600505c08e",
+    "label_summary": "09c0029fdf6e7fb8e889a7c22e9da3c04aea7b9c612ce6c71e9ca3525f654948",
+    "verifier": "7e7f6194f3d246caaa58d55d6cb179ee4302ea06a1dd537aac5963ce79b47211"
+  }
+}

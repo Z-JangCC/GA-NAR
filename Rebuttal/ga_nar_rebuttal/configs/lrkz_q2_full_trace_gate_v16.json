@@ -1,0 +1,15 @@
+{
+  "protocol_id": "LRKZ_Q2_FULL_PARAMETER_TRACE_GATE_V16",
+  "status": "LOCKED_BEFORE_THREE_SYSTEM_FULL_TRACE",
+  "systems": ["ieee118_acpf", "kuramoto64", "nonlinear_heat_fem"],
+  "center_counts": {"ieee118_acpf": 1024, "kuramoto64": 512, "nonlinear_heat_fem": 512},
+  "rank_mass_rule": 0.8,
+  "scale": 0.02,
+  "trace_directions": "all_standardized_parameter_basis",
+  "hutchinson_probes": "sqrt_dimension_identity",
+  "split_rule": "first_half_vs_second_half_of_frozen_center_order",
+  "test_data_used": false,
+  "model_training_started": false,
+  "appendix_j_certified": false,
+  "thresholds": {"E_proj": 0.25, "Q_sub": 0.90, "Q_int": 0.90, "S_rho": 2.0, "S_pi": 2.0}
+}

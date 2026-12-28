@@ -1,0 +1,31 @@
+{
+  "status": "LRKZ_H7_V21_REAL_EXACT_TRACE_TARGETS_EXPLORATORY",
+  "system": "kuramoto64",
+  "centers": 512,
+  "dimension": 63,
+  "rank": 3,
+  "scale": 0.02,
+  "rho_sd": 0.22778220163116947,
+  "physical_pi_dominant_sd": 0.11872313460921255,
+  "random_pi_dominant_sd": [
+    0.011661885497998653,
+    0.008334067092374497,
+    0.007561474250092904
+  ],
+  "max_total_trace_relative_gap": 0.0016525969415212079,
+  "max_center_residual": 0.0,
+  "wall_sec": 566.8248502761126,
+  "train_centers_only": true,
+  "test_data_used": false,
+  "appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false,
+  "source_hashes": {
+    "config": "9bd25bfc983fd93d2c09cc6b31df284cb2994f31483de0d947ad7d308a743825",
+    "dataset": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+    "geometry": "72a21036052d38b937f15e850437ac30ef7116a288aee44ad3ef172b872c41d4",
+    "geometry_metadata": "23fa220155c71124a6cee8bd5790cca797fed49664962fc72b47c609f2d72bc1",
+    "targets": "943637ef8f12bab0fe293f39305bab8379152ad65cd05a262d2d09e3ca7430ed",
+    "code": "8a7a469295f453ee3cc9b7d57d482b7ba4898c290044cf87c61d51a8393b1bd4"
+  },
+  "claim_boundary": "Revised exact-trace target bank with physical and seed-matched random projectors on the archived train-center set. Original Appendix J remains failed; target construction does not imply model benefit."
+}

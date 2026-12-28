@@ -1,0 +1,40 @@
+{
+  "protocol_id": "GYPJ_IEEE_SUBMITTED_RANK10_COMPLETE_TRACE_CONFIRMATION_V38",
+  "status": "LOCKED_BEFORE_V38_PHYSICAL_RESPONSE_RESULTS",
+  "system": "ieee118_acpf",
+  "center_count": 1024,
+  "rank_mass_rule": 0.9,
+  "rank": 10,
+  "global_directions_per_center": 198,
+  "exact_parameter_trace_probes": 99,
+  "allocation_directions_per_subspace": 99,
+  "complete_orthonormal_bases": 2,
+  "scale": 0.02,
+  "workers": 32,
+  "center_seed": 2026111038,
+  "global_direction_seed": 2026112038,
+  "allocation_direction_seed": 2026113038,
+  "source_projector": "data_store/geometry/ieee118_acpf_v2/geometry.json",
+  "excluded_geometry_banks": [
+    "data_store/geometry/ieee118_acpf_v2/geometry.npz",
+    "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/global_bank.npz",
+    "rebuttal_runs/ABOK_V21_IEEE_INDEPENDENT_GATE/allocation_bank.npz",
+    "rebuttal_runs/E04J_IEEE_EXACT_TARGETS_V8/geometry_targets.npz",
+    "rebuttal_runs/E06_GYPJ_IEEE_STABLE_RANK4_TARGETS_V25/physical/targets.npz",
+    "rebuttal_runs/E06_GYPJ_IEEE_EXACT_TRACE_GATE_V37/global_exact_bank.npz"
+  ],
+  "thresholds": {
+    "E_proj_max": 0.25,
+    "Q_sub_min": 0.9,
+    "Q_int_min": 0.9,
+    "Q_alloc_min": 0.9,
+    "S_rho_min": 2.0,
+    "S_pi_min": 2.0,
+    "coverage_min": 1.0,
+    "projector_error_max": 1e-8
+  },
+  "test_used_for_selection": false,
+  "gate_result_used_to_select_scale_or_rank": false,
+  "original_appendix_j_certified": false,
+  "scope": "Independent complete-orthonormal exact-trace confirmation of the fixed submitted 90%-mass rank-10 projector. This does not alter the submitted stochastic Appendix J definition; a pass would only certify this exact-trace diagnostic."
+}

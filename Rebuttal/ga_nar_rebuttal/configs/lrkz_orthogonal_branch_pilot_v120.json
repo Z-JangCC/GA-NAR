@@ -1,0 +1,20 @@
+{
+  "protocol_id": "LRKZ_V120_SHARED_BACKBONE_ORTHOGONAL_BRANCH_PILOT",
+  "status": "EXPLORATORY_LOCKED_AFTER_V119_VALIDATION",
+  "source_shared_backbone_protocol": "configs/lrkz_shared_backbone_pilot_v119.json",
+  "source_shared_backbone_root": "rebuttal_runs/LRKZ_SHARED_BACKBONE_PILOT_V119",
+  "systems": {"ieee118_acpf": ["swiglu"], "nonlinear_heat_fem": ["relu"]},
+  "variants": ["physics_true", "projector_random", "allocation_uniform_exact"],
+  "seeds": [0, 1, 2],
+  "adapter_epochs": 220,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "adapter_scale": 0.1,
+  "validation_physics_count": 128,
+  "selection": "minimum original full-validation standardized MSE; report original first-128 validation physical residual separately",
+  "same_architecture_capacity_initialization_and_training_within_setting": true,
+  "test_inputs_or_labels_used_for_training_or_selection": false,
+  "no_test_generation_in_pilot": true
+}

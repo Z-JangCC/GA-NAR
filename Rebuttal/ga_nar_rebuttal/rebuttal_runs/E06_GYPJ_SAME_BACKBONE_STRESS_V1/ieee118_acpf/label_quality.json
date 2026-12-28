@@ -1,0 +1,17 @@
+{
+  "status": "PHYSICAL_STRESS_LABELS_VERIFIED_MODEL_UNEVALUATED",
+  "system": "ieee118_acpf",
+  "count": 500,
+  "seed": 2026110901,
+  "max_physical_label_residual": 1.572065080437406e-14,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "same_backbone_iid_holdout": 0
+  },
+  "labels_sha256": "a86501726d235202becc085293393cc2a8c6402082db6616efa30f54332c584d",
+  "manifest_sha256": "2a111c7ca0704908f76f1d795c1d64ed4fbea61729f008a09b45f863c805808b",
+  "model_evaluation_started": false,
+  "scope": "Post-primary exploratory response-stress test on the same frozen operator checkpoints; all systems, seeds and variants must be reported regardless of outcome."
+}

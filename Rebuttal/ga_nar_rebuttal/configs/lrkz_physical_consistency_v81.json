@@ -1,0 +1,27 @@
+{
+  "protocol_id": "LRKZ_TEN_SYSTEM_PHYSICAL_CONSISTENCY_METRICS_V81",
+  "status": "LOCKED_BEFORE_V80_TEST_LABELS_AND_V81_OUTCOMES",
+  "source_protocol": "configs/lrkz_ten_system_common_grid_v80.json",
+  "source_evaluation": "rebuttal_runs/LRKZ_TEN_SYSTEM_EVAL_V80/summary.json",
+  "source_evaluation_verification": "audits/lrkz_common_grid_v80_holdout_verification.json",
+  "metrics": [
+    "mean_raw_physical_residual",
+    "residual_p95",
+    "residual_worst_decile_mean",
+    "relative_tangent_consistency_defect"
+  ],
+  "residual_p95_quantile": 0.95,
+  "worst_decile_fraction": 0.10,
+  "tangent_test_inputs_per_system": 32,
+  "tangent_test_index_seed": 2026118100,
+  "tangent_directions_per_input": 1,
+  "tangent_direction_seed": 2026118110,
+  "tangent_finite_difference_step_standardized_input": 0.005,
+  "residual_directional_derivative_step": 0.0001,
+  "derivative_estimator": "centered residual directional differences for Fy*dy and Fx*dx on every system",
+  "tangent_defect": "norm(F_y(yhat,x)*dyhat/dt + F_x(yhat,x)*dx/dt)/(norm(F_y*dyhat/dt)+norm(F_x*dx/dt)+1e-12), with dx/dt=q_scale*v and v a frozen unit vector in standardized input coordinates",
+  "same_samples_directions_thresholds_for_all_arms": true,
+  "all_ten_systems_two_activations_three_arms_three_seeds_reported": true,
+  "test_labels_not_used_for_model_selection": true,
+  "submitted_architecture_unchanged": false
+}

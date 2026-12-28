@@ -1,0 +1,21 @@
+{
+  "status": "E06_SAME_BACKBONE_EXPLORATORY_TRAINED_HOLDOUT_UNREAD",
+  "system": "nonlinear_heat_fem",
+  "variant": "physics",
+  "seed": 0,
+  "best_validation_mse": 3.4691545351961395e-06,
+  "best_epoch": 399,
+  "epochs_completed": 400,
+  "training_wall_sec": 371.4136837851256,
+  "adapter_parameters": 7841,
+  "backbone_checkpoint_sha256": "7bbdb50f6d1d213a62d4c691fcb283fc8c3aeda628f365998315e94826948165",
+  "dataset_sha256": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+  "targets_sha256": "e2260272273dc421046d1bd33ff98e21700fb53b591b0f13f62b8d21c27c7806",
+  "target_permutation_sha256": "b56bb7a1fe68d842f6059b8c710bbc44d1adb00e8f399697678ca884827b77b8",
+  "manifest_sha256": "cc5d63a1f0c47c79a8ba307ebaf2c610a3cd4614e07473d9c8e5f7b158816fd4",
+  "checkpoint_sha256": "00ea45e7c8bff8589c5962be2e73d800e3b28d0a8903c07685412db6b8e29578",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_result": false,
+  "claim_boundary": "Matched-backbone, matched-adapter plug-in study. IEEE geometry uses the revised rank-5 exploratory target bank; Heat uses an unresolved archived bank. No submitted Appendix J or final Full GA-NAR certification."
+}

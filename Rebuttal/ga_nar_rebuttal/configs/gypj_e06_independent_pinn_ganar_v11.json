@@ -1,0 +1,14 @@
+{
+  "status": "PRESPECIFIED_INDEPENDENT_PINN_GANAR_PAIR",
+  "system": "ieee118_acpf",
+  "backbone": "independent_Tanh_PINN_MLP_width293_layers4",
+  "adapter_scale": 0.005,
+  "physics_loss_weight": 0.0001,
+  "seeds": [0, 1, 2],
+  "supervised_train_count": 2000,
+  "epochs": 2000,
+  "batch_size": 256,
+  "validation_selection": "prediction MSE only",
+  "holdout_used_for_selection": false,
+  "scope": "Paired independent PINN MLP and PINN+GA-NAR; same Tanh MLP backbone, labels, residual-loss budget and validation rule."
+}

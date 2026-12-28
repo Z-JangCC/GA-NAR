@@ -1,0 +1,39 @@
+{
+  "protocol": "LRKZ_MATCHED_LOCAL_SUPERVISION_FRESH_V3",
+  "status": "LOCKED_BEFORE_FRESH_INPUT_GENERATION",
+  "activation": "relu",
+  "fresh_test_count": 1000,
+  "systems": {
+    "ieee118_acpf": {
+      "seed": 3011001,
+      "model_root": "ganar_lw_exact_local_attribution",
+      "model_seeds": [0, 1, 2],
+      "adapter": "full",
+      "learnable_layer_gain": false,
+      "solution_label_count": 20000,
+      "selection": "existing raw-loss matched experiment; physical wins 3/3 validation seeds"
+    },
+    "kuramoto64": {
+      "seed": 3011002,
+      "model_root": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_MATCHED_LOCAL_SUPERVISION_V1",
+      "model_seeds": [0, 1, 2, 3, 4, 5],
+      "adapter": "full",
+      "learnable_layer_gain": false,
+      "solution_label_count": 10000,
+      "selection": "original matched protocol retained after validation candidates failed"
+    },
+    "nonlinear_heat_fem": {
+      "seed": 3011003,
+      "model_root": "Rebuttal/ga_nar_rebuttal/rebuttal_runs/LRKZ_HEAT_GAIN_NORM_VALIDATION_V2",
+      "model_seeds": [0, 1, 2],
+      "adapter": "full",
+      "learnable_layer_gain": true,
+      "solution_label_count": 10000,
+      "selection": "variance-normalized physical loss and shared gain; physical wins 3/3 validation seeds"
+    }
+  },
+  "primary_endpoint": "paired standardized prediction MSE on fresh original-distribution inputs",
+  "secondary_endpoint": "independent equation-residual RMS",
+  "old_test_metrics_used_for_current_candidate_selection": false,
+  "old_test_metrics_previously_inspected": true
+}

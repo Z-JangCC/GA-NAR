@@ -1,0 +1,49 @@
+{
+  "protocol_id": "LRKZ_H7_FIVE_ARM_EQUAL_VALIDATION_SEARCH_V65",
+  "status": "LOCKED_BEFORE_V65_TRAINING_AND_V66_HOLDOUT_OUTCOMES",
+  "development_history": "V24, V33, V52, V54, V56, V58, V60, and V64 holdout outcomes were already observed. V65 is a new prospective equal-search protocol. No previous holdout labels may select a V65 candidate or checkpoint. V66 must be generated after all V65 models freeze.",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "seeds": [0, 1, 2],
+  "variants": ["physics_true", "projector_random", "allocation_uniform", "random_input_conditioning", "random_uniform_no_physics"],
+  "candidate_selection_seed": 0,
+  "candidate_selection_metric": "minimum supervised validation standardized prediction MSE; tie chooses candidate A",
+  "candidate_selection_scope": "each system/activation/variant independently receives the same A/B search grid; neither physical residual nor any held-out outcome selects a candidate",
+  "final_confirmation_seeds": [1, 2],
+  "candidate_grid": {
+    "A": {"epochs": 400, "batch_size": 256, "auxiliary_center_batch_size": 64, "patience": 400, "learning_rate": 0.001, "weight_decay": 0.00001, "gradient_clip_norm": 1.0, "adapter_scale": 0.01, "rho_loss_weight": 0.01, "pi_loss_weight": 0.0001, "checkpoint_selection": "minimum supervised validation prediction MSE across all 400 epochs"},
+    "B": {"epochs": 400, "batch_size": 256, "auxiliary_center_batch_size": 64, "patience": 400, "learning_rate": 0.001, "weight_decay": 0.00001, "gradient_clip_norm": 1.0, "adapter_scale": 0.1, "rho_loss_weight": 0.01, "pi_loss_weight": 0.01, "checkpoint_selection": "minimum supervised validation prediction MSE across all 400 epochs"}
+  },
+  "source_release": "GA_NAR_LW_LATEST_REPRO_RELEASE",
+  "ieee_dataset": "data_store/processed/ieee118_acpf_v2/dataset.npz",
+  "target_banks": {
+    "ieee118_acpf": "rebuttal_runs/LRKZ_IEEE_REVISED_TARGETS_V34/targets.npz",
+    "kuramoto64": "rebuttal_runs/LRKZ_KURAMOTO_REVISED_TARGETS_V53/targets.npz",
+    "nonlinear_heat_fem": "rebuttal_runs/LRKZ_HEAT_REVISED_TARGETS_V51/targets.npz"
+  },
+  "target_verifications": {
+    "ieee118_acpf": "audits/lrkz_ieee_revised_targets_v34_verification.json",
+    "kuramoto64": "audits/lrkz_kuramoto_revised_targets_v53_verification.json",
+    "nonlinear_heat_fem": "audits/lrkz_heat_revised_targets_v51_verification.json"
+  },
+  "rank_by_system": {"ieee118_acpf": 4, "kuramoto64": 1, "nonlinear_heat_fem": 3},
+  "scale": 0.02,
+  "target_rules": {
+    "physics_true": "physical projector, physical rho and physical pi",
+    "projector_random": "seed-specific rank-matched random projector, physical rho and allocation recomputed for random projector",
+    "allocation_uniform": "physical projector, physical rho and fixed pi=(0.5,0.5)",
+    "random_input_conditioning": "seed-specific rank-matched random projector, fixed input-only pseudo rho/pi from V63 target rule",
+    "random_uniform_no_physics": "seed-specific rank-matched random projector, fixed rho=0.5 and pi=(0.5,0.5)"
+  },
+  "primary_endpoint": "mean raw governing-equation residual divided by sqrt(residual dimension) on V66 fresh physical holdout",
+  "secondary_endpoint": "standardized prediction MSE on the same V66 holdout",
+  "new_holdout_after_all_checkpoints_freeze": true,
+  "all_7_settings_5_arms_3_seeds_reported": true,
+  "train_centers_only": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "original_appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

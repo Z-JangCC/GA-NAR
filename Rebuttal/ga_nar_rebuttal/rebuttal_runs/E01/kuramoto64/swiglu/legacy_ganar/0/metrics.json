@@ -1,0 +1,21 @@
+{
+  "experiment_id": "E01",
+  "protocol_id": "LEGACY_MAIN_RIDGE",
+  "system": "kuramoto64",
+  "activation": "swiglu",
+  "variant": "legacy_ganar",
+  "seed": 0,
+  "checkpoint_path": "GA_NAR_LW_LATEST_REPRO_RELEASE/ganar_lw_independent/results/kuramoto64/ganar_swiglu/0/checkpoint.pt",
+  "checkpoint_sha256": "2219e6cc37841289cafa8d2cee1b79792921806df474ce362f1b28352ab526f0",
+  "dataset_sha256": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+  "prediction_sha256": "26d7b4a53e0cbcb6dee3a78341fe99aabfbeecf201171b0d39a5a015abe5445f",
+  "residual_sha256": "65711e5d7b5166440e394ac5e394af67825332935f15610de79ae6a2259f0198",
+  "replayed_mse_std": 0.004623614575319847,
+  "historical_mse_std": 0.004623614575319847,
+  "replayed_residual_norm_mean": 0.0562175063039037,
+  "replayed_residual_rms": 0.05707062335556378,
+  "historical_residual_norm_mean": 0.06346581463725388,
+  "historical_residual_rms": 0.0643511641395368,
+  "residual_relative_error": 0.11420807209012784,
+  "status": "REPLAYED_MSE_AND_RESIDUAL"
+}

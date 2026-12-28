@@ -1,0 +1,441 @@
+{
+  "name": "Synthetic",
+  "equation": "(77)",
+  "physical_input_dimension": 50,
+  "physical_state_dimension": 50,
+  "section": "q=8.0u*b1+8.0v*b2; original C-mode forcing restricted to q_4=0; raw z_4",
+  "mode_indices_zero_based": [
+    0,
+    3
+  ],
+  "scalar_output": "z_4",
+  "output_index": 3,
+  "input_domain_u_v": [
+    -1,
+    1
+  ],
+  "source_files": [
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\synthetic\\model.py"
+  ],
+  "input_matrix": [
+    [
+      1.0421049236474442,
+      -1.9823579643933262
+    ],
+    [
+      0.2818746316030956,
+      -0.2101078151577536
+    ],
+    [
+      1.217901981058755,
+      -0.7935049065127907
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -0.9066645991317537,
+      -1.592171672961603
+    ],
+    [
+      -0.5437969221761352,
+      -0.029440443567477152
+    ],
+    [
+      -0.4372862370852986,
+      1.1887118808494004
+    ],
+    [
+      0.010492059345163495,
+      1.1535860294804994
+    ],
+    [
+      -0.6800879470897045,
+      0.8541569675728773
+    ],
+    [
+      -2.6085722897953683,
+      -0.0745623338211045
+    ],
+    [
+      0.6021187200379059,
+      -0.33193463920798927
+    ],
+    [
+      -0.7755046817749476,
+      0.20627017185817365
+    ],
+    [
+      -2.021922822275465,
+      -0.1936253948720152
+    ],
+    [
+      -1.5459864278152133,
+      -1.5835353984188376
+    ],
+    [
+      -1.194135865545211,
+      1.8780857461636424
+    ],
+    [
+      -1.4921779415985712,
+      0.5760733252931817
+    ],
+    [
+      -0.4352554780982423,
+      -0.9640363164314565
+    ],
+    [
+      1.1560853894653749,
+      0.8299683337970798
+    ],
+    [
+      0.558595418406782,
+      -0.9763991014118638
+    ],
+    [
+      -0.5511610559738361,
+      0.32400059137596815
+    ],
+    [
+      1.8457599238464857,
+      0.7082285541076485
+    ],
+    [
+      -0.6525581814839359,
+      0.22232605569040775
+    ],
+    [
+      -0.4098848890526507,
+      -0.06103069743078592
+    ],
+    [
+      -1.0004628921050696,
+      0.3230814071545004
+    ],
+    [
+      -0.4748034476002381,
+      -1.6440072712630422
+    ],
+    [
+      0.7468046705113631,
+      0.42530550299261116
+    ],
+    [
+      -1.8144498694375304,
+      -1.2455466006678497
+    ],
+    [
+      -0.8699685967784175,
+      -1.148282812117512
+    ],
+    [
+      2.4667218183805795,
+      0.15011214056950276
+    ],
+    [
+      -1.1748951613570247,
+      -1.3658594704894464
+    ],
+    [
+      0.4448194517744176,
+      -1.816974020926608
+    ],
+    [
+      -0.22023691498775472,
+      -0.6631974107896428
+    ],
+    [
+      0.03768935964134674,
+      -0.8974119864531931
+    ],
+    [
+      -0.2970065439272274,
+      1.7038417446585632
+    ],
+    [
+      -0.886287149412562,
+      -0.6632705463696865
+    ],
+    [
+      0.155813650150268,
+      -1.1111120478932712
+    ],
+    [
+      0.2765757256756909,
+      -1.8849559685360273
+    ],
+    [
+      1.1224769487234674,
+      0.39244377855179985
+    ],
+    [
+      2.8728604357895007,
+      -0.15410401012300468
+    ],
+    [
+      -0.45051126279744214,
+      -1.1510303513923832
+    ],
+    [
+      1.7295925477950955,
+      0.611404707194156
+    ],
+    [
+      1.7843665453447213,
+      -0.6974070179714497
+    ],
+    [
+      0.25998243370945345,
+      2.78565635374993
+    ],
+    [
+      -1.1179577095205118,
+      -0.45110772472668664
+    ],
+    [
+      0.04023535182143506,
+      1.5462161753463444
+    ],
+    [
+      -1.6186781962307495,
+      1.8130739061891987
+    ],
+    [
+      -0.22043783396691494,
+      0.31363196203322574
+    ],
+    [
+      -0.7405291329986259,
+      0.68034572568642
+    ],
+    [
+      0.7489440316303012,
+      -0.10299182359178616
+    ],
+    [
+      0.16892545128865108,
+      2.5679061527135727
+    ]
+  ],
+  "reference_parameter": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "population_note": "Extended affine forcing-mode section of original Gaussian support; not the original population or a full-dimensional experiment.",
+  "output_transform": "none",
+  "equation_coefficients_changed": false,
+  "display_z_label": "$z_{4}$",
+  "evaluations": 40658,
+  "maximum_equation_residual": 5.551115123125783e-16,
+  "seconds": 0.3459954261779785,
+  "section_implementation_sha256": "6a4cbcb4878ebdd022475c640408cf60df1fef3a9d471b0db92681b0aa09547e",
+  "case": "synthetic",
+  "function": "Original full-dimensional implicit equation restricted to declared two-input section; scalar output is the named state coordinate.",
+  "scope": "2D scalar mechanism section of the paper system; not the original full-dimensional NRGD spectrum or benchmark replication.",
+  "paper_pdf": ".\\materials\\submission.pdf",
+  "paper_pages": [
+    31,
+    32,
+    33
+  ],
+  "h": 0.35,
+  "h_note": "Illustrative two-input section uses frozen-template h=0.35; paper Table 8 full-dimensional benchmark uses 0.02.",
+  "geometry_centres": 256,
+  "angular_directions": 16,
+  "angular_rule": "uniform 2D spherical quadrature; antipodal response identity used exactly",
+  "display_domain": [
+    -0.8,
+    0.8
+  ],
+  "physical_section_coordinate_domain": [
+    -1,
+    1
+  ],
+  "geometry_population": "uniform over this declared two-dimensional section; not the paper full-dimensional training population",
+  "rank_used": 1,
+  "eigenvalues": [
+    0.9396788965339533,
+    0.060321103466046744
+  ],
+  "comparison_labels": [
+    "A",
+    "B",
+    "E"
+  ],
+  "comparison_ids": [
+    0,
+    1,
+    4
+  ],
+  "comparison_notes": [
+    "Reference",
+    "Higher intensity",
+    "State E"
+  ],
+  "pair_names": [
+    "A-B",
+    "A-E",
+    "E-B"
+  ],
+  "display": {
+    "t_label": "$u$",
+    "s_label": "$v$",
+    "z_label": "$z_{4}$",
+    "t_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "s_ticks": [
+      -0.8,
+      0,
+      0.8
+    ],
+    "z_ticks": [
+      -0.352,
+      5.55e-17,
+      0.352
+    ],
+    "response_ticks": [
+      -3.0,
+      0,
+      3.0
+    ],
+    "auto_probe_labels": true
+  },
+  "rho_range": [
+    0.0,
+    0.7401268442282716
+  ],
+  "pi_R_range": [
+    0.00216431459327716,
+    0.9999996055858279
+  ],
+  "allocation_undefined_at_zero_response": true,
+  "allocation_undefined_grid_count": 1,
+  "allocation_undefined_display": "masked grey, never assigned an invented fraction",
+  "locations": {
+    "A": {
+      "u_v": [
+        -0.44000000000000006,
+        0.07999999999999996
+      ],
+      "value": 0.32309770157850326,
+      "rho": 0.3058055979969746,
+      "pi_R": 0.9686354533935019
+    },
+    "B": {
+      "u_v": [
+        0.19999999999999996,
+        0.19999999999999996
+      ],
+      "value": -0.20064474189003853,
+      "rho": 0.7326850413389281,
+      "pi_R": 0.9734720138758864
+    },
+    "C": {
+      "u_v": [
+        -0.44000000000000006,
+        0.48
+      ],
+      "value": 0.3520309955185369,
+      "rho": 0.34386567436472454,
+      "pi_R": 0.9939818209039082
+    },
+    "D": {
+      "u_v": [
+        -0.48000000000000004,
+        -0.4
+      ],
+      "value": 0.2663113487795939,
+      "rho": 0.12928181846358106,
+      "pi_R": 0.9382645568950143
+    },
+    "E": {
+      "u_v": [
+        0.07999999999999996,
+        -0.52
+      ],
+      "value": -0.12643291815069976,
+      "rho": 0.31190648062153936,
+      "pi_R": 0.9978552561233431
+    },
+    "F": {
+      "u_v": [
+        -0.24,
+        -0.16000000000000003
+      ],
+      "value": 0.23275301985694175,
+      "rho": 0.7383150897434367,
+      "pi_R": 0.9766261137362423
+    }
+  },
+  "point_selection": "Data-selected A/B/E separated by >0.55 section units, remaining locations spread by >0.31; maps/operator unchanged.",
+  "independent_solver_or_original_residual_max_value_error": 4.1522341120980855e-14,
+  "independent_gradient_max_error": 1.7780915628762273e-14,
+  "gradient_finite_difference_max_error": 9.33878641085073e-10,
+  "npz_sha256": "6da4d9f589ca5be04dfd4456ba6ae291f6597144fce340fcd0420bba11cf10ab",
+  "generator_sha256": "4b96996b793445684fbfabdf0b08c67e54403372106ebba1ce5ee6e5772a1d98",
+  "adapter_sha256": "576989963e10fd7278f4df520c8f7c0cf7f4c561229ae9a2a4a046c0797f9305",
+  "original_source_hashes": {
+    "ganar_reproducibility\\src\\implicit_surrogate\\systems\\synthetic\\model.py": "8406e6fa185ae60f487560671bdb34eeeece5fc6ef9f2c07b60acd3488946f23"
+  },
+  "point_spreading_previous_npz_sha256": "3b23ddcce0d598a81b663c4b6d771457426daf6efe3af7f1e13f70b69e917516",
+  "point_spreading_script_sha256": "134e02752b0d01fc84d9e7bb0514ee911d17980eb1fdb4b4a42d802a62fb0374",
+  "point_spreading_independent_max_error": 4.2743586448068527e-14,
+  "previous_npz_sha256": "8feb51446dfaa76ea03ab73060695956d97ab0f789b8024c46301598e6e70e67",
+  "displayed_location_direction_count": 96,
+  "profile_refinement": "96 actual solver-evaluated local directions; global and heatmap quadrature remains unchanged",
+  "profile_refinement_script_sha256": "2a7be482456d6ee9fa8707f61a822c0d6b9182478d49a14a69188592ec02da9b",
+  "profile_refinement_source_residual": 4.440892098500626e-16
+}

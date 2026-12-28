@@ -1,0 +1,46 @@
+{
+  "protocol_id": "LRKZ_H7_EXACT_TRACE_NORMALIZED_DESCRIPTORS_V99",
+  "status": "LOCKED_BEFORE_V99_MODEL_AND_FUTURE_TEST_OUTCOMES",
+  "development_history": "V92 end-to-end results, V95 target noise and V97 Heat target/predictability results were observed. V99 uses exact V97 train-only response traces and the V98 train-center-only normalized descriptor objective. Same graph, epochs, initialization rule and selection rule apply to P/R/U. Future holdout labels must be generated only after every checkpoint freezes.",
+  "source_training_data_protocol": "configs/lrkz_equal_search_v65.json",
+  "target_root": "rebuttal_runs/LRKZ_EXACT_TRACE_TARGETS_V97",
+  "target_verification": "audits/lrkz_exact_response_trace_v97_verification.json",
+  "systems": {
+    "ieee118_acpf": ["relu", "gelu", "swiglu"],
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "variants": ["physics_true", "projector_random", "allocation_uniform_exact"],
+  "seeds": [0, 1, 2],
+  "rank_by_system": {"ieee118_acpf": 4, "kuramoto64": 1, "nonlinear_heat_fem": 3},
+  "geometry_center_train_fraction": 0.8,
+  "geometry_split_seed": 2026119101,
+  "stage_a": {
+    "epochs": 300,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "loss": "rho and pi mean-square errors divided by their respective training-center target variance, floored at 1e-8; U pi target is exactly uniform",
+    "pi_head_initialization": "zero weights, bias equal to log train-center allocation mean for every arm",
+    "selection": "minimum normalized descriptor loss on disjoint train-center geometry validation"
+  },
+  "stage_b": {
+    "epochs": 400,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.00001,
+    "gradient_clip_norm": 1.0,
+    "adapter_scale": 0.1,
+    "allocation_temperature": 1.0,
+    "selection": "minimum supervised validation standardized prediction MSE"
+  },
+  "descriptor_path_frozen_during_stage_b": ["dominant_encoder", "complement_encoder", "controller", "rho_head", "pi_head", "log_allocation_temperature"],
+  "same_graph_total_and_stage_b_trainable_parameters_within_setting": true,
+  "uniform_realized_allocation_tolerance": 1e-7,
+  "train_centers_only_for_geometry": true,
+  "test_or_holdout_used_for_training_or_selection": false,
+  "new_holdout_after_all_checkpoints_freeze": true,
+  "all_seven_settings_three_arms_three_seeds_reported": true,
+  "submitted_architecture_unchanged": false
+}

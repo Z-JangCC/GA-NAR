@@ -1,0 +1,452 @@
+\begin{thebibliography}{57}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Apicella et~al.(2021)Apicella, Donnarumma, Isgr\`o, and
+  Prevete]{apicella2021activation}
+Andrea Apicella, Francesco Donnarumma, Francesco Isgr\`o, and Roberto Prevete.
+\newblock A survey on modern trainable activation functions.
+\newblock \emph{Neural Networks}, 138:\penalty0 14--32, 2021.
+\newblock \doi{10.1016/j.neunet.2021.01.026}.
+
+\bibitem[Armijo(1966)]{armijo1966minimization}
+Larry Armijo.
+\newblock Minimization of functions having lipschitz continuous first partial
+  derivatives.
+\newblock \emph{Pacific Journal of Mathematics}, 16\penalty0 (1):\penalty0
+  1--3, 1966.
+\newblock \doi{10.2140/pjm.1966.16.1}.
+
+\bibitem[Behroozi et~al.(2025)Behroozi, Shen, and Kifer]{behroozi2025scfno}
+Abdolmehdi Behroozi, Chaopeng Shen, and Daniel Kifer.
+\newblock Sensitivity-constrained {Fourier Neural Operators} for forward and
+  inverse problems in parametric differential equations.
+\newblock In \emph{International Conference on Learning Representations}, 2025.
+
+\bibitem[Brenner \& Scott(2008)Brenner and Scott]{brenner2008fem}
+Susanne~C. Brenner and L.~Ridgway Scott.
+\newblock \emph{The Mathematical Theory of Finite Element Methods}, volume~15
+  of \emph{Texts in Applied Mathematics}.
+\newblock Springer, 3 edition, 2008.
+\newblock \doi{10.1007/978-0-387-75934-0}.
+
+\bibitem[Cao et~al.(2024)Cao, Goswami, and Karniadakis]{cao2024laplace}
+Qianying Cao, Somdatta Goswami, and George~Em Karniadakis.
+\newblock {Laplace Neural Operator} for solving differential equations.
+\newblock \emph{Nature Machine Intelligence}, 6:\penalty0 631--640, 2024.
+\newblock \doi{10.1038/s42256-024-00844-4}.
+
+\bibitem[Chen \& Ghattas(2019)Chen and Ghattas]{chen2019hessian}
+Peng Chen and Omar Ghattas.
+\newblock {Hessian}-based sampling for high-dimensional model reduction.
+\newblock \emph{International Journal for Uncertainty Quantification},
+  9\penalty0 (2):\penalty0 103--121, 2019.
+\newblock \doi{10.1615/Int.J.UncertaintyQuantification.2019028753}.
+
+\bibitem[Cheng et~al.(2024)Cheng, Hao, Wang, Huang, Wu, Liu, Zhao, Liu, and
+  Su]{cheng2024reference}
+Ze~Cheng, Zhongkai Hao, Xiaoqiang Wang, Jianing Huang, Youjia Wu, Xudan Liu,
+  Yiru Zhao, Songming Liu, and Hang Su.
+\newblock Reference neural operators: Learning the smooth dependence of
+  solutions of {PDEs} on geometric deformations.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  8060--8076, 2024.
+
+\bibitem[Cheng et~al.(2025)Cheng, Li, Wang, Huang, Zhang, Hao, and
+  Su]{cheng2025derivative}
+Ze~Cheng, Zhuoyu Li, Xiaoqiang Wang, Jianing Huang, Zhizhou Zhang, Zhongkai
+  Hao, and Hang Su.
+\newblock Accelerating {PDE}-constrained optimization by the derivative of
+  neural operators.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine
+  Learning}, volume 267 of \emph{Proceedings of Machine Learning Research},
+  pp.\  10090--10105, 2025.
+
+\bibitem[Cho et~al.(2025)Cho, Ryu, and Hwang]{cho2025sobolev}
+Namkyeong Cho, Junseung Ryu, and Hyung~Ju Hwang.
+\newblock {Sobolev} training for operator learning.
+\newblock \emph{Journal of Computational Physics}, 543:\penalty0 114408, 2025.
+\newblock \doi{10.1016/j.jcp.2025.114408}.
+
+\bibitem[Cho et~al.(2024)Cho, Jo, Lim, Lee, Lee, Hong, and
+  Park]{cho2024parameterized}
+Woojin Cho, Minju Jo, Haksoo Lim, Kookjin Lee, Dongeun Lee, Sanghyun Hong, and
+  Noseong Park.
+\newblock Parameterized physics-informed neural networks for parameterized
+  {PDEs}.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  8510--8533, 2024.
+
+\bibitem[Constantine(2015)]{constantine2015active}
+Paul~G. Constantine.
+\newblock \emph{Active Subspaces: Emerging Ideas for Dimension Reduction in
+  Parameter Studies}.
+\newblock SIAM, 2015.
+\newblock \doi{10.1137/1.9781611973860}.
+
+\bibitem[Czarnecki et~al.(2017)Czarnecki, Osindero, Jaderberg, Swirszcz, and
+  Pascanu]{czarnecki2017sobolev}
+Wojciech~M. Czarnecki, Simon Osindero, Max Jaderberg, Grzegorz Swirszcz, and
+  Razvan Pascanu.
+\newblock {Sobolev} training for neural networks.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~30, pp.\  4278--4287, 2017.
+
+\bibitem[Duchi et~al.(2008)Duchi, Shalev-Shwartz, Singer, and
+  Chandra]{duchi2008projection}
+John Duchi, Shai Shalev-Shwartz, Yoram Singer, and Tushar Chandra.
+\newblock Efficient projections onto the $\ell_1$-ball for learning in high
+  dimensions.
+\newblock In \emph{Proceedings of the 25th International Conference on Machine
+  Learning}, pp.\  272--279, 2008.
+\newblock \doi{10.1145/1390156.1390191}.
+
+\bibitem[Eiras et~al.(2024)Eiras, Bibi, Bunel, Dvijotham, Torr, and
+  Kumar]{eiras2024certification}
+Francisco Eiras, Adel Bibi, Rudy~R. Bunel, Krishnamurthy~Dj Dvijotham, Philip
+  Torr, and M.~Pawan Kumar.
+\newblock Efficient error certification for physics-informed neural networks.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  12318--12347, 2024.
+
+\bibitem[Gonzalez-Sieiro et~al.(2026)Gonzalez-Sieiro, Pardo, and
+  Calo]{gonzalez2026derivative}
+J.~Gonzalez-Sieiro, D.~Pardo, and V.~M. Calo.
+\newblock Efficient operator learning with derivative-enhanced parameter
+  sensitivity information and hybrid optimization.
+\newblock \emph{Engineering with Computers}, 42:\penalty0 109, 2026.
+\newblock \doi{10.1007/s00366-026-02327-z}.
+
+\bibitem[Hao et~al.(2024{\natexlab{a}})Hao, Su, Liu, Berner, Ying, Su,
+  Anandkumar, Song, and Zhu]{hao2024dpot}
+Zhongkai Hao, Chang Su, Songming Liu, Julius Berner, Chengyang Ying, Hang Su,
+  Anima Anandkumar, Jian Song, and Jun Zhu.
+\newblock {DPOT}: Auto-regressive denoising operator transformer for
+  large-scale {PDE} pre-training.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  17616--17635, 2024{\natexlab{a}}.
+
+\bibitem[Hao et~al.(2024{\natexlab{b}})Hao, Yao, Su, Su, Wang, Lu, Xia, Zhang,
+  Liu, Lu, and Zhu]{hao2024pinnacle}
+Zhongkai Hao, Jiachen Yao, Chang Su, Hang Su, Ziao Wang, Fanzhi Lu, Zeyu Xia,
+  Yichi Zhang, Songming Liu, Lu~Lu, and Jun Zhu.
+\newblock {PINNacle}: A comprehensive benchmark of physics-informed neural
+  networks for solving {PDEs}.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~37, 2024{\natexlab{b}}.
+\newblock \doi{10.52202/079017-2442}.
+
+\bibitem[He et~al.(2016)He, Zhang, Ren, and Sun]{he2016resnet}
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+\newblock Deep residual learning for image recognition.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and
+  Pattern Recognition}, pp.\  770--778, 2016.
+
+\bibitem[Hendrycks \& Gimpel(2016)Hendrycks and Gimpel]{hendrycks2016gelu}
+Dan Hendrycks and Kevin Gimpel.
+\newblock Gaussian error linear units ({GELUs}).
+\newblock \emph{arXiv preprint arXiv:1606.08415}, 2016.
+
+\bibitem[Houlsby et~al.(2019)Houlsby, Giurgiu, Jastrzebski, Morrone,
+  de~Laroussilhe, Gesmundo, Attariyan, and Gelly]{houlsby2019adapter}
+Neil Houlsby, Andrei Giurgiu, Stanislaw Jastrzebski, Bruna Morrone, Quentin
+  de~Laroussilhe, Andrea Gesmundo, Mona Attariyan, and Sylvain Gelly.
+\newblock Parameter-efficient transfer learning for {NLP}.
+\newblock In \emph{Proceedings of the 36th International Conference on Machine
+  Learning}, volume~97 of \emph{Proceedings of Machine Learning Research}, pp.\
+   2790--2799, 2019.
+
+\bibitem[Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu2022lora}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In \emph{International Conference on Learning Representations}, 2022.
+
+\bibitem[Hutchinson(1990)]{hutchinson1990trace}
+Michael~F. Hutchinson.
+\newblock A stochastic estimator of the trace of the influence matrix for
+  {Laplacian} smoothing splines.
+\newblock \emph{Communications in Statistics - Simulation and Computation},
+  19\penalty0 (2):\penalty0 433--450, 1990.
+\newblock \doi{10.1080/03610919008812866}.
+
+\bibitem[Jagtap et~al.(2020{\natexlab{a}})Jagtap, Kawaguchi, and
+  Karniadakis]{jagtap2020adaptive}
+Ameya~D. Jagtap, Kenji Kawaguchi, and George~Em Karniadakis.
+\newblock Adaptive activation functions accelerate convergence in deep and
+  physics-informed neural networks.
+\newblock \emph{Journal of Computational Physics}, 404:\penalty0 109136,
+  2020{\natexlab{a}}.
+\newblock \doi{10.1016/j.jcp.2019.109136}.
+
+\bibitem[Jagtap et~al.(2020{\natexlab{b}})Jagtap, Kawaguchi, and
+  Karniadakis]{jagtap2020local}
+Ameya~D. Jagtap, Kenji Kawaguchi, and George~Em Karniadakis.
+\newblock Locally adaptive activation functions with slope recovery for deep
+  and physics-informed neural networks.
+\newblock \emph{Proceedings of the Royal Society A: Mathematical, Physical and
+  Engineering Sciences}, 476\penalty0 (2239):\penalty0 20200334,
+  2020{\natexlab{b}}.
+\newblock \doi{10.1098/rspa.2020.0334}.
+
+\bibitem[Kontolati et~al.(2024)Kontolati, Goswami, Karniadakis, and
+  Shields]{kontolati2024latent}
+Katiana Kontolati, Somdatta Goswami, George~Em Karniadakis, and Michael~D.
+  Shields.
+\newblock Learning nonlinear operators in latent spaces for real-time
+  predictions of complex dynamics in physical systems.
+\newblock \emph{Nature Communications}, 15:\penalty0 5101, 2024.
+\newblock \doi{10.1038/s41467-024-49411-w}.
+
+\bibitem[Kovachki et~al.(2023)Kovachki, Li, Liu, Azizzadenesheli, Bhattacharya,
+  Stuart, and Anandkumar]{kovachki2023neuraloperator}
+Nikola Kovachki, Zongyi Li, Burigede Liu, Kamyar Azizzadenesheli, Kaushik
+  Bhattacharya, Andrew Stuart, and Anima Anandkumar.
+\newblock Neural operator: Learning maps between function spaces with
+  applications to {PDEs}.
+\newblock \emph{Journal of Machine Learning Research}, 24\penalty0
+  (89):\penalty0 1--97, 2023.
+
+\bibitem[Krishnapriyan et~al.(2021)Krishnapriyan, Gholami, Zhe, Kirby, and
+  Mahoney]{krishnapriyan2021failure}
+Aditi Krishnapriyan, Amir Gholami, Shandian Zhe, Robert Kirby, and Michael~W.
+  Mahoney.
+\newblock Characterizing possible failure modes in physics-informed neural
+  networks.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~34, pp.\  26548--26560, 2021.
+
+\bibitem[Kuramoto(1984)]{kuramoto1984chemical}
+Yoshiki Kuramoto.
+\newblock \emph{Chemical Oscillations, Waves, and Turbulence}, volume~19 of
+  \emph{Springer Series in Synergetics}.
+\newblock Springer, 1984.
+\newblock \doi{10.1007/978-3-642-69689-3}.
+
+\bibitem[Li et~al.(2023{\natexlab{a}})Li, Meidani, and Farimani]{li2023oformer}
+Zijie Li, Kazem Meidani, and Amir~Barati Farimani.
+\newblock Transformer for partial differential equations' operator learning.
+\newblock \emph{Transactions on Machine Learning Research}, 2023{\natexlab{a}}.
+
+\bibitem[Li et~al.(2020)Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya,
+  Stuart, and Anandkumar]{li2020mgno}
+Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, Burigede Liu, Kaushik
+  Bhattacharya, Andrew Stuart, and Anima Anandkumar.
+\newblock Multipole graph neural operator for parametric partial differential
+  equations.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~33, 2020.
+
+\bibitem[Li et~al.(2021)Li, Kovachki, Azizzadenesheli, Liu, Bhattacharya,
+  Stuart, and Anandkumar]{li2021fno}
+Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, Burigede Liu, Kaushik
+  Bhattacharya, Andrew Stuart, and Anima Anandkumar.
+\newblock {Fourier Neural Operator} for parametric partial differential
+  equations.
+\newblock In \emph{International Conference on Learning Representations}, 2021.
+
+\bibitem[Li et~al.(2023{\natexlab{b}})Li, Huang, Liu, and
+  Anandkumar]{li2023geofno}
+Zongyi Li, Daniel~Zhengyu Huang, Burigede Liu, and Anima Anandkumar.
+\newblock {Fourier Neural Operator} with learned deformations for {PDEs} on
+  general geometries.
+\newblock \emph{Journal of Machine Learning Research}, 24\penalty0
+  (388):\penalty0 1--26, 2023{\natexlab{b}}.
+
+\bibitem[Lingsch et~al.(2024)Lingsch, Michelis, De~Bezenac, Perera,
+  Katzschmann, and Mishra]{lingsch2024beyond}
+Levi~E. Lingsch, Mike~Yan Michelis, Emmanuel De~Bezenac, Sirani~M. Perera,
+  Robert~K. Katzschmann, and Siddhartha Mishra.
+\newblock Beyond regular grids: {Fourier}-based neural operators on arbitrary
+  domains.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  30610--30629, 2024.
+
+\bibitem[Liu et~al.(2024)Liu, Fan, Zeng, Kl{\"o}wer, Zhang, and
+  Yu]{liu2024clawno}
+Ning Liu, Yiming Fan, Xianyi Zeng, Milan Kl{\"o}wer, Lu~Zhang, and Yue Yu.
+\newblock Harnessing the power of neural operators with automatically encoded
+  conservation laws.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  30965--30997, 2024.
+
+\bibitem[Liu et~al.(2026)Liu, Yang, and Chen]{liu2026riesz}
+Shouyi Liu, Xiaokang Yang, and Yuntian Chen.
+\newblock {Riesz Neural Operator} for solving partial differential equations.
+\newblock In \emph{International Conference on Learning Representations}, 2026.
+
+\bibitem[Liu-Schiaffini et~al.(2024)Liu-Schiaffini, Berner, Bonev, Kurth,
+  Azizzadenesheli, and Anandkumar]{liuschiaffini2024localized}
+Miguel Liu-Schiaffini, Julius Berner, Boris Bonev, Thorsten Kurth, Kamyar
+  Azizzadenesheli, and Anima Anandkumar.
+\newblock Neural operators with localized integral and differential kernels.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  32576--32594, 2024.
+
+\bibitem[Loshchilov \& Hutter(2019)Loshchilov and Hutter]{loshchilov2019adamw}
+Ilya Loshchilov and Frank Hutter.
+\newblock Decoupled weight decay regularization.
+\newblock In \emph{International Conference on Learning Representations}, 2019.
+
+\bibitem[Lu et~al.(2021)Lu, Jin, Pang, Zhang, and Karniadakis]{lu2021deeponet}
+Lu~Lu, Pengzhan Jin, Guofei Pang, Zhongqiang Zhang, and George~Em Karniadakis.
+\newblock Learning nonlinear operators via {DeepONet} based on the universal
+  approximation theorem of operators.
+\newblock \emph{Nature Machine Intelligence}, 3:\penalty0 218--229, 2021.
+\newblock \doi{10.1038/s42256-021-00302-5}.
+
+\bibitem[Luo et~al.(2026)Luo, O'Leary-Roseberry, Chen, and
+  Ghattas]{luo2026dimension}
+Dingcheng Luo, Thomas O'Leary-Roseberry, Peng Chen, and Omar Ghattas.
+\newblock Dimension reduction for derivative-informed operator learning: An
+  analysis of approximation errors.
+\newblock \emph{Journal of Machine Learning Research}, 27\penalty0
+  (182):\penalty0 1--94, 2026.
+
+\bibitem[Magnani et~al.(2025)Magnani, Pf{\"o}rtner, Weber, and
+  Hennig]{magnani2025luno}
+Emilia Magnani, Marvin Pf{\"o}rtner, Tobias Weber, and Philipp Hennig.
+\newblock Linearization turns neural operators into function-valued {Gaussian}
+  processes.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine
+  Learning}, volume 267 of \emph{Proceedings of Machine Learning Research},
+  pp.\  42421--42452, 2025.
+
+\bibitem[Misra(2020)]{misra2020mish}
+Diganta Misra.
+\newblock {Mish}: A self regularized non-monotonic neural activation function.
+\newblock In \emph{British Machine Vision Conference}, 2020.
+
+\bibitem[O'Leary-Roseberry et~al.(2022)O'Leary-Roseberry, Villa, Chen, and
+  Ghattas]{oleary2022dipnet}
+Thomas O'Leary-Roseberry, Umberto Villa, Peng Chen, and Omar Ghattas.
+\newblock Derivative-informed projected neural networks for high-dimensional
+  parametric maps governed by {PDEs}.
+\newblock \emph{Computer Methods in Applied Mechanics and Engineering},
+  388:\penalty0 114199, 2022.
+\newblock \doi{10.1016/j.cma.2021.114199}.
+
+\bibitem[O'Leary-Roseberry et~al.(2024)O'Leary-Roseberry, Chen, Villa, and
+  Ghattas]{oleary2024dino}
+Thomas O'Leary-Roseberry, Peng Chen, Umberto Villa, and Omar Ghattas.
+\newblock {Derivative-Informed Neural Operator}: An efficient framework for
+  high-dimensional parametric derivative learning.
+\newblock \emph{Journal of Computational Physics}, 496:\penalty0 112555, 2024.
+\newblock \doi{10.1016/j.jcp.2023.112555}.
+
+\bibitem[Perez et~al.(2018)Perez, Strub, de~Vries, Dumoulin, and
+  Courville]{perez2018film}
+Ethan Perez, Florian Strub, Harm de~Vries, Vincent Dumoulin, and Aaron
+  Courville.
+\newblock {FiLM}: Visual reasoning with a general conditioning layer.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial
+  Intelligence}, volume~32, pp.\  3942--3951, 2018.
+\newblock \doi{10.1609/aaai.v32i1.11671}.
+
+\bibitem[Qiu et~al.(2024)Qiu, Bridges, and Chen]{qiu2024dedeep}
+Yuan Qiu, Nolan Bridges, and Peng Chen.
+\newblock Derivative-enhanced {Deep Operator Network}.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~37, 2024.
+\newblock \doi{10.52202/079017-0660}.
+
+\bibitem[Raissi et~al.(2019)Raissi, Perdikaris, and
+  Karniadakis]{raissi2019pinn}
+Maziar Raissi, Paris Perdikaris, and George~Em Karniadakis.
+\newblock Physics-informed neural networks: A deep learning framework for
+  solving forward and inverse problems involving nonlinear partial differential
+  equations.
+\newblock \emph{Journal of Computational Physics}, 378:\penalty0 686--707,
+  2019.
+\newblock \doi{10.1016/j.jcp.2018.10.045}.
+
+\bibitem[Ramachandran et~al.(2018)Ramachandran, Zoph, and
+  Le]{ramachandran2018swish}
+Prajit Ramachandran, Barret Zoph, and Quoc~V. Le.
+\newblock Searching for activation functions.
+\newblock In \emph{6th International Conference on Learning Representations
+  ({ICLR} 2018), Workshop Track Proceedings}, 2018.
+
+\bibitem[Shazeer(2020)]{shazeer2020glu}
+Noam Shazeer.
+\newblock {GLU} variants improve transformer.
+\newblock \emph{arXiv preprint arXiv:2002.05202}, 2020.
+
+\bibitem[Shumaylov et~al.(2025)Shumaylov, Zaika, Rowbottom, Sherry, Weber, and
+  Sch{\"o}nlieb]{shumaylov2025lielac}
+Zakhar Shumaylov, Peter Zaika, James Rowbottom, Ferdia Sherry, Melanie Weber,
+  and Carola-Bibiane Sch{\"o}nlieb.
+\newblock {Lie Algebra Canonicalization}: Equivariant neural operators under
+  arbitrary {Lie Groups}.
+\newblock In \emph{International Conference on Learning Representations}, 2025.
+
+\bibitem[Strogatz(2000)]{strogatz2000kuramoto}
+Steven~H. Strogatz.
+\newblock From {Kuramoto} to {Crawford}: Exploring the onset of synchronization
+  in populations of coupled oscillators.
+\newblock \emph{Physica D: Nonlinear Phenomena}, 143\penalty0 (1--4):\penalty0
+  1--20, 2000.
+\newblock \doi{10.1016/S0167-2789(00)00094-4}.
+
+\bibitem[Takamoto et~al.(2022)Takamoto, Praditia, Leiteritz, MacKinlay,
+  Alesiani, Pfl{\"u}ger, and Niepert]{takamoto2022pdebench}
+Makoto Takamoto, Timothy Praditia, Raphael Leiteritz, Daniel MacKinlay,
+  Francesco Alesiani, Dirk Pfl{\"u}ger, and Mathias Niepert.
+\newblock {PDEBench}: An extensive benchmark for scientific machine learning.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~35, 2022.
+
+\bibitem[Wang et~al.(2024)Wang, Yu, and Li]{wang2024loraga}
+Shaowen Wang, Linxi Yu, and Jian Li.
+\newblock {LoRA-GA}: Low-rank adaptation with gradient approximation.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~37, 2024.
+\newblock \doi{10.52202/079017-1741}.
+
+\bibitem[Wang et~al.(2022)Wang, Yu, and Perdikaris]{wang2022ntk}
+Sifan Wang, Xinling Yu, and Paris Perdikaris.
+\newblock When and why {PINNs} fail to train: A neural tangent kernel
+  perspective.
+\newblock \emph{Journal of Computational Physics}, 449:\penalty0 110768, 2022.
+\newblock \doi{10.1016/j.jcp.2021.110768}.
+
+\bibitem[Watts \& Strogatz(1998)Watts and Strogatz]{watts1998smallworld}
+Duncan~J. Watts and Steven~H. Strogatz.
+\newblock Collective dynamics of `small-world' networks.
+\newblock \emph{Nature}, 393:\penalty0 440--442, 1998.
+\newblock \doi{10.1038/30918}.
+
+\bibitem[Zhang \& Sennrich(2019)Zhang and Sennrich]{zhang2019rmsnorm}
+Biao Zhang and Rico Sennrich.
+\newblock {Root Mean Square Layer Normalization}.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~32, 2019.
+
+\bibitem[Zhang et~al.(2023)Zhang, Chen, Bukharin, He, Cheng, Chen, and
+  Zhao]{zhang2023adalora}
+Qingru Zhang, Minshuo Chen, Alexander Bukharin, Pengcheng He, Yu~Cheng, Weizhu
+  Chen, and Tuo Zhao.
+\newblock Adaptive budget allocation for parameter-efficient fine-tuning.
+\newblock In \emph{International Conference on Learning Representations}, 2023.
+
+\bibitem[Zimmerman et~al.(2011)Zimmerman, Murillo-Sanchez, and
+  Thomas]{zimmerman2011matpower}
+Ray~D. Zimmerman, Carlos~E. Murillo-Sanchez, and Robert~J. Thomas.
+\newblock {MATPOWER}: Steady-state operations, planning, and analysis tools for
+  power systems research and education.
+\newblock \emph{IEEE Transactions on Power Systems}, 26\penalty0 (1):\penalty0
+  12--19, 2011.
+\newblock \doi{10.1109/TPWRS.2010.2051168}.
+
+\end{thebibliography}

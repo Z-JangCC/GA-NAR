@@ -1,0 +1,9 @@
+{
+  "dataset_sha256": "c08c644b604c1de580ac1054d7fa143922b2ee0a30ab23223c70c7b39133be3c",
+  "checkpoint_sha256": "b88ad6eb0f22c389c8b8a3c92f334ba750f628ffb497fb595eb13e226e6c20ff",
+  "replay_code_sha256": "ed4f25631450d0798aa041215f3893e9d8dd12bcbddf4cfd03fdec2ecd2a0061",
+  "physics_code_sha256": "b76be5dde154927eafe03d030da9c126d62e361a49ad984af3dcb2abdd4c74c9",
+  "vectors_sha256": "132e348d43b3cc008fc323f3b3adc1aec56eda4d4b0ee6906ac86d7bc54d2262",
+  "prediction_sha256": "fe556876c6bd6ae8a9a78352ee08dcbaf308b1160706de41350f2c7a7be90b13",
+  "residual_sha256": "656096f7e03b885340376527fc57c6dd8a6bc253abd3a04866e010a32787bf0c"
+}

@@ -1,0 +1,111 @@
+{
+  "protocol": "ganar-lw-independent-v1-final",
+  "systems": {
+    "ieee118_acpf": {
+      "ganar_lw": {
+        "n": 3,
+        "mse_mean": 7.149789013788972e-07,
+        "mse_sd": 5.136728396070756e-08,
+        "mse_by_seed": [
+          6.936837632848123e-07,
+          7.735689951995198e-07,
+          6.776839456523593e-07
+        ],
+        "parameter_count": 1550967,
+        "protocol_hash": "35685728268592271f6433136913b5bad73d0d6edac72ad66e2d2e9c3774d67a"
+      },
+      "ganar_uniform_beta": {
+        "n": 3,
+        "mse_mean": 1.0343870209486692e-06,
+        "mse_sd": 2.6303644495302083e-09,
+        "mse_by_seed": [
+          1.0374201437168735e-06,
+          1.0327328301995959e-06,
+          1.033008088929538e-06
+        ],
+        "parameter_count": 1550966,
+        "protocol_hash": "72a8234c111da2edd6173ff04cade1df100e285379fbf1a91f0dd93403944f84"
+      },
+      "ganar_no_geometry": {
+        "n": 3,
+        "mse_mean": 6.27641387766921e-07,
+        "mse_sd": 1.9785759061376982e-08,
+        "mse_by_seed": [
+          6.070075095380979e-07,
+          6.464529465646048e-07,
+          6.294637071980603e-07
+        ],
+        "parameter_count": 1550966,
+        "protocol_hash": "bffdf1db689ace306e1e037ebe6a6e86f6fea1ae505030b95268248b942b562a"
+      },
+      "ganar_prebackbone": {
+        "n": 3,
+        "mse_mean": 8.036213075595297e-07,
+        "mse_sd": 3.246016238676966e-08,
+        "mse_by_seed": [
+          7.737087945399079e-07,
+          8.381375568048626e-07,
+          7.990175713338184e-07
+        ],
+        "parameter_count": 1550966,
+        "protocol_hash": "72a8234c111da2edd6173ff04cade1df100e285379fbf1a91f0dd93403944f84"
+      },
+      "ganar_shuffled_geometry": {
+        "n": 3,
+        "mse_mean": 9.220186703996912e-07,
+        "mse_sd": 3.6095815763413754e-08,
+        "mse_by_seed": [
+          9.620465246528895e-07,
+          9.120663573851444e-07,
+          8.919431291610399e-07
+        ],
+        "parameter_count": 1550966,
+        "protocol_hash": "72a8234c111da2edd6173ff04cade1df100e285379fbf1a91f0dd93403944f84"
+      },
+      "pm_swiglu": {
+        "n": 3,
+        "mse_mean": 1.903459900061351e-06,
+        "mse_sd": 1.1578649196369507e-07,
+        "mse_by_seed": [
+          1.8988783870560992e-06,
+          2.0214691469844616e-06,
+          1.7900321661434918e-06
+        ],
+        "parameter_count": 432437,
+        "protocol_hash": "35685728268592271f6433136913b5bad73d0d6edac72ad66e2d2e9c3774d67a"
+      },
+      "pm_relu": {
+        "n": 3,
+        "mse_mean": 2.4640817780646972e-06,
+        "mse_sd": 5.199906461674909e-08,
+        "mse_by_seed": [
+          2.4049121901370724e-06,
+          2.484827871933293e-06,
+          2.5025052721237255e-06
+        ],
+        "parameter_count": 300341,
+        "protocol_hash": "bffdf1db689ace306e1e037ebe6a6e86f6fea1ae505030b95268248b942b562a"
+      }
+    }
+  },
+  "parameter_counts": {},
+  "primary_endpoint": {
+    "comparison": "ganar_lw_vs_pm_swiglu",
+    "delta_ga_minus_pm": [
+      -1.205194623771287e-06,
+      -1.2479001517849418e-06,
+      -1.1123482204911325e-06
+    ],
+    "relative_improvement": 0.6244744744172185,
+    "all_seeds_win": true,
+    "paired_bootstrap": {
+      "mean": -1.1884809986824538e-06,
+      "ci95": [
+        -1.2479001517849418e-06,
+        -1.1123482204911325e-06
+      ],
+      "wins": 3,
+      "n": 3
+    }
+  }
+}

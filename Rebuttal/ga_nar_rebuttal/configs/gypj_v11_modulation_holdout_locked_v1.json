@@ -1,0 +1,38 @@
+{
+  "status": "GYPJ_V11_PRELOCKED_FROZEN_MODELS_AND_ALPHA_INTERVENTION",
+  "protocol_id": "GYPJ_V11_FROZEN_LAYER_MODULATION_REAL_IEEE_HOLDOUT",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "adapter_scales": [
+    0.0,
+    0.01
+  ],
+  "sampler_seed": 2026110801,
+  "count": 2000,
+  "code_sha256": "cdc11a1aa5786460e7b92cdc35d313ccf4105a2ae2d2f66ed7985c2b640b94dc",
+  "source_hashes": {
+    "config": "67d983614fbd735cd46fb2501da787530aac7ecca402045707805d8d1af5601d",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+    "validation_audit": "15713bf616481ed05a481dabb1ebc479d085f15c2785c20f6abc85ffddb77d51",
+    "training_audit": "04e73080b7eebea179cb0d78f083a267de5ca1a97c6a663793feea0b11693748",
+    "previous_holdout": "253c27b1e0d1c03cc9e55dbe9944eafad0c4cead2ded508d606cfa7613f72520",
+    "model_code": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+    "solver_code": "12bfe416fd10c4432afc988d254bc12a30991a4efdfaf5206c0ec44f474f20d7",
+    "other_pool_0": "e980fa427e07610e9fb2795ddd74261db1ae51f69f52302d430b9c36078a774d",
+    "other_pool_1": "9c2d2f73751561d71ea53d8fdceedd04061dac185c08ff49043ca624567e75ef",
+    "checkpoint_0": "802a656913b2b2abf8498ab7bbea9a842cb1b0188922fe4d7b48f6097ce9cfa2",
+    "training_metrics_0": "fceae5372dbe38b2eaa45fd40e9441dce7471d2bc2c8041930ce562d812bd540",
+    "checkpoint_1": "d490656712a05dc1cf1746c76a74ecc16cf4d66eff431eaba2d3ad1c9c6a1ef0",
+    "training_metrics_1": "cacde78868d7d064e3b4a9a4da93f2a1adc975e2f42987417299f65a810edd81",
+    "checkpoint_2": "0673cc47834686ee898cd187d7cd41d6d5c4ae835e9cae47ea00f710ddf1e5d9",
+    "training_metrics_2": "fa66e513fc4317fac85d82e2ae6ecfe18a328c0df4f4adc237c8127d4a4bb625"
+  },
+  "model_selection": "completed on original validation before this holdout",
+  "test_used_for_training_or_selection": false,
+  "geometry_gate_certified": false,
+  "claim_boundary": "Fixed-weight alpha intervention only. The revised rank-5 geometry targets remain uncertified; this does not compare independently retrained models or establish a final Full GA-NAR advantage."
+}

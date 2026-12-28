@@ -1,0 +1,32 @@
+{
+  "protocol_id": "LRKZ_V28_EXPANDED_GEOMETRY_END_TO_END_PHYSICS_PILOT",
+  "status": "LOCKED_BEFORE_V28_TRAINING",
+  "systems": {
+    "kuramoto64": ["relu", "gelu"],
+    "nonlinear_heat_fem": ["relu", "softplus"]
+  },
+  "seeds": [0, 1, 2],
+  "variant": "physics_true_only_development",
+  "old_geometry_centers": 512,
+  "expanded_geometry_train_centers": 1792,
+  "geometry_validation_centers_excluded_from_end_to_end_aux_loss": 256,
+  "controller_initialization": "frozen V26 validation-selected physical rho/pi controller weights; same-seed backbone freshly initialized",
+  "epoch_max": 400,
+  "patience": 50,
+  "batch_size": 256,
+  "auxiliary_center_batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.00001,
+  "gradient_clip_norm": 1.0,
+  "adapter_scale": 0.01,
+  "lambda_rho": 0.5,
+  "lambda_pi": 0.5,
+  "loss_weight_rationale": "same intended auxiliary weights as frozen primary release reproduction script, fixed before V28 training",
+  "checkpoint_selection": "minimum original supervised validation prediction MSE only",
+  "development_context": "V25 target generalization failed outside IEEE; V26/V27 controller-only repair succeeded; V28 tests end-to-end transfer",
+  "must_use_fresh_holdout_after_model_freeze": true,
+  "test_used_for_selection_or_training": false,
+  "appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false,
+  "causal_attribution_claim_allowed": false
+}

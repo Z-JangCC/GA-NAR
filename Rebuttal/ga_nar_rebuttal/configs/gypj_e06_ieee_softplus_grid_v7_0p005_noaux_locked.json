@@ -1,0 +1,79 @@
+{
+  "status": "LOCKED_E06_IEEE_SOFTPLUS_SCALE_GRID_V7",
+  "config": {
+    "status": "LOCKED_LOW_LABEL_OPERATOR_COMPARISON_BEFORE_TRAINING",
+    "system": "ieee118_acpf",
+    "backbone": "discrete_node_DeepONet_width410_rank192",
+    "supervised_train_count": 2000,
+    "supervised_subset_seed": 2026110961,
+    "geometry_centers": 1024,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "noaux"
+    ],
+    "epochs": 2000,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "patience": 200,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "lr_min": 1e-05,
+    "lambda_rho": 0.0,
+    "lambda_pi": 0.0,
+    "physics_loss_weight": 0.0,
+    "validation_selection": "original 2000-sample validation MSE, including epoch-0 function",
+    "test_or_holdout_used_for_selection": false,
+    "geometry_gate_certified": false,
+    "scope": "Same-DeepONet Softplus scale grid with equal-capacity no-auxiliary controls. Existing 0.01/0.1 jobs are reused by hash; new scales are trained under the same V3 data and optimizer budget."
+  },
+  "jobs": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "d469eff7cb091bb10b8921b7aa1f309dae58679ed9bd605bd329609c6f51c198",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "3a24d9b6f63af8e20deb4e2427b044f5c9c84e0a96b83bed5be60ff1f21b4e98",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "b510cf39067094fc94732edc681f1b1bbbbf5be5d6057603f5ee9448c7d4e8ae",
+      "original_trainable_parameters": 340982,
+      "adapter_parameters": 65935
+    }
+  ],
+  "source_hashes": {
+    "config": "6eafb35ab8abaee996da15a5b845ca8f1f954989d50f8879ce0c5199481d8a6d",
+    "indices": "284708fe364a0e777dd930987a838b8f236d88c1c34bdb6aabe556f13695375c",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "geometry": "4b63cc438dbffca53ed63978edf099c5f1b6dcc21d5b48f6701c6cebdcf06fb0",
+    "runner": "1061e09b311b0c9219225abb5cad1e23e9b72b0c263c94525e98663d8737bb38",
+    "joint_model_factory": "c2d827fd7cd1f8011712948bde75168a3e508d1f40b4ce08a02aae7401373219",
+    "wrapper": "a15c5f17d01fe95073e0fc2c4a929923d240e65de8932085f9effa006d61794c"
+  },
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "scope": "Prospective exploratory data-efficiency test of a common strong DeepONet architecture. Physical geometry targets use additional train-only solver information and their offline cost must be disclosed.",
+  "parent_manifest_sha256": "80b266462564f92daae8a01c1a90f838aee984120fa0b85ae9af5e467cd24fdd",
+  "holdout_manifest_sha256": "fced1ecb18f437a4a8ebc8a858435589a6ffbb5c23ca178ab0fbe33fcba547c9",
+  "v3_lock_script_sha256": "9371af00b13a76118d4bbd0a842a1b28c7422219a4c53b3a5833e7f22e4d64c1",
+  "all_geometry_centers_supervised": true,
+  "additional_noncenter_train_labels": 976,
+  "activation": "softplus",
+  "mode": "noaux",
+  "parent_v3_manifest_sha256": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+  "v5_config_sha256": "ba4a2f5143fc194d00b2219375e9894c82f7ac4cd7001648a6cb753b1e9f820a",
+  "v5_runner_sha256": "ac8d9421601d71770f4554beafa7c548e1e29c4bec8347ddc79e9d86afd409b0",
+  "adapter_scale": 0.005,
+  "parent_v5_manifest_sha256": "bfb845092100220a6d65d86fb5abe39c7ec8339b0033e0d902186fbee17f1519",
+  "v7_config_sha256": "1652bcb72dc822754b0aaea8f7ebc980c4486b352332246a9e6b718235a4091f",
+  "v7_runner_sha256": "fbc06a639a16cf2704378c1b473aa6a2c505c88e4022b27a350a554ee32dd014"
+}

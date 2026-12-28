@@ -1,0 +1,13 @@
+{
+  "status": "LOCKED_GYPJ_HEAT_RANK3_FNO_V44_CONFIRMATION_BEFORE_EVALUATION",
+  "source_training_config": "configs/gypj_heat_rank3_fno_v42.json",
+  "source_training_lock": "configs/gypj_heat_rank3_fno_locked_v42.json",
+  "source_first_holdout_replay": "audits/gypj_heat_rank3_fno_v42_replay.json",
+  "seed": 2026111044,
+  "count": 1000,
+  "sampler": "q ~ Uniform(-1,1)^16",
+  "physical_label_residual_max": 1e-8,
+  "model_retraining_or_reselection": false,
+  "test_or_holdout_used_for_selection": false,
+  "scope": "Second independent real-solver Heat holdout for the same frozen V42 scale-0.1 FNO checkpoints; all original/physical/random/uniform arms and seeds are retained."
+}

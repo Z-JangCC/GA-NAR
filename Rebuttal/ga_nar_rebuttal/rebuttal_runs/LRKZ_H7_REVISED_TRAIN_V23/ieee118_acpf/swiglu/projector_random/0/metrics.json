@@ -1,0 +1,37 @@
+{
+  "status": "V23_REVISED_ACTIVE_GANR_400E_EXPLORATORY_GATE_UNCERTIFIED",
+  "protocol_id": "LRKZ_H7_REVISED_EXACT_TRACE_V23_400E",
+  "system": "ieee118_acpf",
+  "activation": "swiglu",
+  "variant": "projector_random",
+  "seed": 0,
+  "train_count": 20000,
+  "val_count": 2000,
+  "test_count": 2000,
+  "geometry_center_count": 1024,
+  "best_epoch": 337,
+  "best_val": 1.6771571154095e-06,
+  "mse_std": 1.6662445583364475e-06,
+  "residual_mean": 0.00440214667593454,
+  "first_gradient_norms": {
+    "rho": 3.078478039242327e-05,
+    "pi": 7.002510756137781e-06,
+    "beta": 9.810789379116613e-06
+  },
+  "total_parameters": 473115,
+  "trainable_parameters": 473115,
+  "training_wall_sec": 361.58834851160645,
+  "test_used_for_selection": false,
+  "appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false,
+  "source_hashes": {
+    "protocol": "af7e10220df22655dd99cc7f9c59ae8301b231277bc9d1865df0a51e6e816ef6",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "model_code": "2c4eea06036136f16347ffc588d61068c395454526a159394c06f1566030dce5",
+    "training_code": "c993a5c69d505d30f8715b1e225cae562f5dd1c54d96a66878bb65667af9c399",
+    "checkpoint": "e87bd69d44652bd60570082c39505864cf7ac3d6a2af3cf0d741736ed64e4750",
+    "vectors": "5c8076728d6d501eaae4cd54bbf907a6b6c5cf3f7a026819da74e040962cc7ec",
+    "physical_targets": "8eedee770d7f253cccad0f49e45339600eccbcb69f7730a1e2ae0e1e3b24d349",
+    "random_targets": "74bc70ca0bdd9ea4ae30688a008c7eb3bd7cd5e80385266bd055215d61a98565"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "protocol_id": "LRKZ_V27_NEW_EXTERNAL_DESCRIPTOR_CONFIRMATION",
+  "status": "LOCKED_AFTER_V26_CONTROLLER_VALIDATION_BEFORE_V27_LABELS",
+  "systems": ["kuramoto64", "nonlinear_heat_fem"],
+  "count_per_system": 512,
+  "sampler_seed_by_system": {
+    "kuramoto64": 2026110931,
+    "nonlinear_heat_fem": 2026110932
+  },
+  "scale": 0.02,
+  "projector_and_normalizer": "same frozen physical V21/V26 geometry definitions",
+  "target_estimator": "full standardized parameter Frobenius trace",
+  "model_source": "rebuttal_runs/LRKZ_V26_CONTROLLER_PILOT",
+  "comparison_model_source": "rebuttal_runs/LRKZ_H7_REVISED_TRAIN_V23",
+  "models_frozen_before_label_generation": true,
+  "selection_from_external_results": false,
+  "physical_residual_max": 1e-8,
+  "solver_workers": 8,
+  "trace_workers": 32,
+  "appendix_j_certified": false,
+  "paper_faithful_submitted_claim": false
+}

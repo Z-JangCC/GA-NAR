@@ -1,0 +1,93 @@
+{
+  "status": "PASS_GYPJ_IEEE_STABLE_RANK4_V25_TARGETS_READY",
+  "rows": [
+    {
+      "status": "GYPJ_IEEE_STABLE_RANK4_V25_TARGET_BANK_READY",
+      "slot": "physical",
+      "centers": 1024,
+      "rank": 4,
+      "response_calls": 101376,
+      "max_center_residual": 9.978682551674955e-13,
+      "max_relative_total_trace_error": 6.494662286087217e-08,
+      "rho_mean": 0.49857210502980986,
+      "pi_dominant_mean": 0.8275417004651661,
+      "pi_dominant_sample_sd": 0.009327028842641884,
+      "wall_sec": 157.71552898176014,
+      "test_data_used": false,
+      "submitted_appendix_j_certified": false,
+      "source_hashes": {
+        "lock": "6cfb1b8d103105839dc8eb8c6be3c0b555706f4926f5d2080b5cdaea46d64b59",
+        "targets": "f27d08eb32b76fbeddb6b44ef102d10eacc47f2bddce26e928462b4a2c870320",
+        "builder": "71a721ccdb01bc1a8a618edfae77d087e02deebb926e127052fe9defad578ca1"
+      }
+    },
+    {
+      "status": "GYPJ_IEEE_STABLE_RANK4_V25_TARGET_BANK_READY",
+      "slot": "0",
+      "centers": 1024,
+      "rank": 4,
+      "response_calls": 101376,
+      "max_center_residual": 9.978682551674955e-13,
+      "max_relative_total_trace_error": 7.66860949960071e-08,
+      "rho_mean": 0.49857210502980986,
+      "pi_dominant_mean": 0.04450977590423634,
+      "pi_dominant_sample_sd": 0.0010012028214903372,
+      "wall_sec": 158.48372781462967,
+      "test_data_used": false,
+      "submitted_appendix_j_certified": false,
+      "source_hashes": {
+        "lock": "6cfb1b8d103105839dc8eb8c6be3c0b555706f4926f5d2080b5cdaea46d64b59",
+        "targets": "00976c257d9fff62c500bab09c4220cb21fd6f46f4ab3a23a122a7241b319e32",
+        "builder": "71a721ccdb01bc1a8a618edfae77d087e02deebb926e127052fe9defad578ca1"
+      }
+    },
+    {
+      "status": "GYPJ_IEEE_STABLE_RANK4_V25_TARGET_BANK_READY",
+      "slot": "1",
+      "centers": 1024,
+      "rank": 4,
+      "response_calls": 101376,
+      "max_center_residual": 9.978682551674955e-13,
+      "max_relative_total_trace_error": 7.937821361236569e-08,
+      "rho_mean": 0.49857210502980986,
+      "pi_dominant_mean": 0.030782501249678483,
+      "pi_dominant_sample_sd": 0.0005039719924603837,
+      "wall_sec": 156.53897363319993,
+      "test_data_used": false,
+      "submitted_appendix_j_certified": false,
+      "source_hashes": {
+        "lock": "6cfb1b8d103105839dc8eb8c6be3c0b555706f4926f5d2080b5cdaea46d64b59",
+        "targets": "49a388188e29394bfbcbdcc25eb88dd2d21ba43d0071965d06f63f1a1c8d0070",
+        "builder": "71a721ccdb01bc1a8a618edfae77d087e02deebb926e127052fe9defad578ca1"
+      }
+    },
+    {
+      "status": "GYPJ_IEEE_STABLE_RANK4_V25_TARGET_BANK_READY",
+      "slot": "2",
+      "centers": 1024,
+      "rank": 4,
+      "response_calls": 101376,
+      "max_center_residual": 9.978682551674955e-13,
+      "max_relative_total_trace_error": 7.960776101187199e-08,
+      "rho_mean": 0.49857210502980986,
+      "pi_dominant_mean": 0.04059110293462123,
+      "pi_dominant_sample_sd": 0.0004940921637898965,
+      "wall_sec": 157.8111742231995,
+      "test_data_used": false,
+      "submitted_appendix_j_certified": false,
+      "source_hashes": {
+        "lock": "6cfb1b8d103105839dc8eb8c6be3c0b555706f4926f5d2080b5cdaea46d64b59",
+        "targets": "05117186499d359dd7bc5851fd8679a94d826df7cb2109dfd1f0ed401ea1466f",
+        "builder": "71a721ccdb01bc1a8a618edfae77d087e02deebb926e127052fe9defad578ca1"
+      }
+    }
+  ],
+  "banks": 4,
+  "response_calls_per_bank": 101376,
+  "test_or_holdout_used_for_selection": false,
+  "submitted_appendix_j_certified": false,
+  "source_hashes": {
+    "lock": "6cfb1b8d103105839dc8eb8c6be3c0b555706f4926f5d2080b5cdaea46d64b59",
+    "builder": "71a721ccdb01bc1a8a618edfae77d087e02deebb926e127052fe9defad578ca1"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "status": "LOCKED_GYPJ_V64_READOUT_REPAIR_BEFORE_TRAINING",
+  "config": {
+    "status": "PRESPECIFIED_GYPJ_V64_VALIDATION_LR_FIX_BEFORE_NEW_HOLDOUT",
+    "diagnostic": "audits/gypj_heat_readout_v63_validation_diagnostic.json",
+    "hypothesis": "V63 train/validation-only scan shows learning rate 1e-5 improves the Heat DeepONet readout in all three seeds, whereas V60 learning rate 5e-4 selects epoch-zero identity in all. Apply the lower rate symmetrically to original, physical and random arms, with equal train data, readout path and checkpoint rule.",
+    "system": "nonlinear_heat_fem",
+    "backbone": "same seed-matched pretrained width395 rank96 Heat DeepONet",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "variants": [
+      "original",
+      "physical",
+      "rank_matched_random"
+    ],
+    "train_count": 10000,
+    "epochs": 100,
+    "patience": 40,
+    "batch_size": 256,
+    "geometry_batch_size": 64,
+    "learning_rate": 1e-05,
+    "weight_decay": 1e-05,
+    "adapter_scale": 0.25,
+    "rho_loss_weight": 0.01,
+    "pi_loss_weight": 0.0001,
+    "readout_rule": "train branch[-1] and input_skip for all variants, plus equal-capacity GA-NAR modulators only in physical/random; freeze all other backbone and common anchor parameters",
+    "checkpoint_rule": "minimum original validation standardized MSE including common epoch-zero function",
+    "holdout_seed": 2026111964,
+    "holdout_count": 1000,
+    "holdout_generated_after_all_checkpoints_frozen": true,
+    "all_arms_seeds_required": true,
+    "v58_v59_v60_identity_results_retained": true,
+    "test_or_holdout_used_for_training_or_selection": false,
+    "submitted_final_method_certified": false
+  },
+  "records": [
+    {
+      "seed": 0,
+      "initial_backbone_sha256": "47565ee8b147b14186859aaf0485e261aed39803de4e54abfb267e1391d70ea6",
+      "original_trainable": 47009,
+      "physical_trainable": 102996,
+      "random_trainable": 102996
+    },
+    {
+      "seed": 1,
+      "initial_backbone_sha256": "137218f8b8c1267fd11e311e93ff2e9c2b0f69e784cf46755a49983c4ca4ccf2",
+      "original_trainable": 47009,
+      "physical_trainable": 102996,
+      "random_trainable": 102996
+    },
+    {
+      "seed": 2,
+      "initial_backbone_sha256": "d49524d2bca1a036995cee95b7eeb3e6bae6d8d9e95019c1ea9e8df9cc794562",
+      "original_trainable": 47009,
+      "physical_trainable": 102996,
+      "random_trainable": 102996
+    }
+  ],
+  "source_hashes": {
+    "config": "2f9928bfcb8236209cb5b2d5cd559a122a03c4b487e128b779ef895b286c5443",
+    "runner": "fdfb8bd7c9926bcd1866cd00ec379f4f6479624c2801b106ae6ab3b289006789",
+    "validation_diagnostic": "df9a8c057b49e21dbab5cc85f642976a1623129052781c9ffbd82a444560a193",
+    "v59_model_loader": "ff7212e53433c9470801153036c1e67cb6d8da3e695750635bcead575d7b28ed",
+    "wrapper": "9278d9a7d40af18ca26bc89522a8cb04f08455887831819e4676302f8c9cc238",
+    "data": "0031cce5c4867e3ea45387d63059c9a1eecbbb445e1010f7d36d823f8732104c",
+    "targets": "6ca3c001acd74c9c055e7ad74a4f31ff6a1055d1ef4f7485b1bd704a4f65290a",
+    "original_0": "2ab57fb97ca4c652a13c05505d03db5af1fb113ed72ed10ea77acc46191fb433",
+    "original_1": "bfdf8bc33fb59abb7b25f8d38dc1d20b08a336842dd9c9f5ae90bb09c946af45",
+    "original_2": "15ae7d963061e25bf42c38ac358685efcb90e355eac4377871da0f4394f8b142"
+  },
+  "holdout_used_for_selection": false
+}

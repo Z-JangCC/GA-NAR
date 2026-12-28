@@ -1,0 +1,4 @@
+factor,family,system,model,low_level,high_level,low_n,high_n,nrmse_low,nrmse_high,nrmse_change_pct,mean_error_decreased,q5_q1_low,q5_q1_high,high_nonlinearity_penalty_persists,evidence_tier,status
+width,scale_width,,,,,,,,,,,,,,不可用,missing_family
+depth,scale_depth,,,,,,,,,,,,,,不可用,missing_family
+samples,scale_samples,,,,,,,,,,,,,,不可用,missing_family

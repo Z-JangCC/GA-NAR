@@ -1,0 +1,18 @@
+{
+  "status": "REAL_SOLVER_LABELS_VERIFIED_MODEL_UNEVALUATED",
+  "system": "nonlinear_heat_fem",
+  "count": 1000,
+  "sampler_seed": 2026110809,
+  "exact_input_overlaps": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "prior_pool_0": 0,
+    "prior_pool_1": 0
+  },
+  "max_physical_label_residual": 1.6654257738673503e-16,
+  "solver_wall_seconds": 19.09011984616518,
+  "manifest_sha256": "4915b902713b6917500c221bfc231e44a84ae7cc9418b0be6e38e0cdbb6bc995",
+  "labels_sha256": "dab75d60339b45d1ed4aa0c410683fd1c24d2e731da0d264f05e373cfc406beb",
+  "model_evaluation_started": false
+}

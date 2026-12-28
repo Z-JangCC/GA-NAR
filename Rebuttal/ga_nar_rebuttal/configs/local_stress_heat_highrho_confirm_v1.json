@@ -1,0 +1,23 @@
+{
+  "protocol": "LOCAL_STRESS_HEAT_HIGH_RHO_CONFIRM_V1",
+  "status": "LOCKED_BEFORE_FRESH_TEST_INPUTS_AND_LABELS",
+  "system": "nonlinear_heat_fem",
+  "activation": "softplus",
+  "model_root": "rebuttal_runs/KERNEL_LOCAL_STRESS_VALIDATION_V1",
+  "geometry_target_root": "rebuttal_runs/LOCAL_PHYSICAL_STRESS_TARGETS_V1",
+  "variants": ["physical", "physical_mean"],
+  "seeds": [0, 1, 2],
+  "scale": 0.15,
+  "rho_gain": 8.0,
+  "pi_gain": 0.0,
+  "primary_stratum": "exact physical rho >= train-center 75th percentile",
+  "primary_threshold": 0.508386894846351,
+  "fresh_test_count": 512,
+  "fresh_test_seed": 2026111924,
+  "minimum_primary_count": 40,
+  "primary_endpoint": "standardized-state MSE, paired physical versus physical_mean, all three seeds",
+  "secondary_endpoints": ["full-test MSE", "independent FEM residual", "frozen-weight mean and sample-shuffle interventions"],
+  "validation_search_disclosure": "two gate scales, rho gains 8/16/32, pi gains 0/1; all attempted pairs retained",
+  "no_test_access_for_selection": true,
+  "original_heat_distribution_claim": false
+}

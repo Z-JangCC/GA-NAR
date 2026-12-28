@@ -1,0 +1,19 @@
+{
+  "status": "E06_JOINT_OPERATOR_TRAINED_HOLDOUT_UNREAD_EXPLORATORY",
+  "system": "kuramoto64",
+  "mode": "generic",
+  "seed": 2,
+  "best_validation_mse": 0.016816747840493917,
+  "best_epoch": 3,
+  "epochs_completed": 54,
+  "training_wall_sec": 36.5884691234678,
+  "initial_backbone_state_sha256": "27ca1830a9c0ef9f41c7f0991f81a03a64ecdf760f9c1cd2cb8d74e45cc6bc3c",
+  "trainable_parameters": 285507,
+  "adapter_trainable_parameters": 45847,
+  "checkpoint_sha256": "d5c73411174c10524a6622736c9b912dd4dd7c3e88dd5769db24b6407ff38c73",
+  "manifest_sha256": "15073224a256e872091d1d4798f39b90a79d898ba5470da297d7109440a9708d",
+  "test_or_holdout_used_for_selection": false,
+  "geometry_gate_certified": false,
+  "paper_faithful_final_result": false,
+  "scope": "Joint training on same initial operator backbone and identical trainable adapter capacity. Submitted Appendix J gate remains unresolved; all variants, systems and seeds are retained."
+}

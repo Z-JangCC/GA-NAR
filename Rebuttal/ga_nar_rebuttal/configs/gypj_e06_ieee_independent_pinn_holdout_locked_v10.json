@@ -1,0 +1,18 @@
+{
+  "status": "LOCKED_INDEPENDENT_PINN_HOLDOUT_UNEVALUATED",
+  "source_hashes": {
+    "config": "38f7d93294ab33494187f3c86d9e56b914dfe6134fa06fbdfa91dfb6cf3b13f4",
+    "training_lock": "999579cc2c97e420e720ad26735a439187c7afe5cc2083ed97843e07479197a6",
+    "dataset": "196b2ba6e66fad7b1a2077508b9492d79ca345daf7cf07c755296e2b1a9b29ed",
+    "generator": "d40fcdd00d142cad2eba74a5234369758ae0bef97cca1cb5dde6b3049503fdf9",
+    "prior_0": "b1c1c793df4345b1958ca96ae2adeefc88435f2e42f01255cd835bae0485acbb",
+    "prior_1": "a86501726d235202becc085293393cc2a8c6402082db6616efa30f54332c584d",
+    "prior_2": "c712358cedaa709cbd29d846eeb9f196bd59fe698252e7abc7ed2a23950edd39",
+    "prior_3": "5cbf17e72166bae0784c56da89f8620d4fc5a34f1fdaa925dbeeb88968918696"
+  },
+  "seed": 2026110968,
+  "count": 1000,
+  "model_evaluation_started": false,
+  "test_or_holdout_used_for_selection": false,
+  "v10_wrapper_sha256": "8cade8b22847994755dba58da6f50e7861b4934325fb8965fb4f7c881359f710"
+}

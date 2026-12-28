@@ -1,0 +1,70 @@
+{
+  "status": "LOCKED_E06_IEEE_SCALE_SCAN_V17_BEFORE_VALIDATION",
+  "config": {
+    "status": "PROSPECTIVE_AFTER_V16_VALIDATION_ONLY_SCALE_SCAN",
+    "system": "ieee118_acpf",
+    "modes": [
+      "physical",
+      "aligned_random"
+    ],
+    "adapter_scales": [
+      0.0,
+      0.001,
+      0.003,
+      0.005,
+      0.01,
+      0.02,
+      0.03,
+      0.05
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": "lowest mean original-validation prediction MSE per mode across three paired seeds; equal eight-candidate budget",
+    "holdout_used_for_selection": false,
+    "scope": "Post-V16 fixed-checkpoint inference-scale sensitivity. Models are not retrained. Report all validation candidates; only validation-selected scales and original operator on a new physical holdout."
+  },
+  "jobs": [
+    {
+      "mode": "physical",
+      "seed": 0,
+      "checkpoint_sha256": "f2c9ca31d9ad84fdaf3419f44a92d212d80681ed62907e441cb1f9391841b598"
+    },
+    {
+      "mode": "physical",
+      "seed": 1,
+      "checkpoint_sha256": "06ed257a1f45054ea1591216b714ee487b16cb4867c79c1b6388fdf97ddde5fd"
+    },
+    {
+      "mode": "physical",
+      "seed": 2,
+      "checkpoint_sha256": "460207c2a78324681b46d272dd08d158497ae586b9c56419bc6b18ea556cc054"
+    },
+    {
+      "mode": "aligned_random",
+      "seed": 0,
+      "checkpoint_sha256": "8311f6c04aa1680183f81f8636fcbe58f4127693ff51dda62938c75cffe03cde"
+    },
+    {
+      "mode": "aligned_random",
+      "seed": 1,
+      "checkpoint_sha256": "e58a5e54d3cd7fd09a16ad058788ce37e6c38f097fafc5d5ae699be5e35ac34f"
+    },
+    {
+      "mode": "aligned_random",
+      "seed": 2,
+      "checkpoint_sha256": "5b5cbb9a4c6c326d7547324f683882d7fb4e318759aed46b51973ee559f97c73"
+    }
+  ],
+  "source_hashes": {
+    "config": "c39dacd06458a976be82b4858874f90d01778abe3bb1c931bbc8ce6a2d3fbc5c",
+    "v3": "754cc2dc189eb5adc90dbb80e3831e847ad1036457bf8542ae22e69b0be57c74",
+    "v14": "0a81989bf06f05308668757cfda5c104928f4af433ac0077eed472ca831ef78d",
+    "v3_validation": "11fe53820841c41f30b3b979614db96e01fcdad5d126a70a8c75eeb9b1677605",
+    "v14_validation": "07af3f02472005c6c621ae4a4e4cba681727d7c057d50d05d322753de30cc978",
+    "scanner": "cd162c4584a0e052018760856e14cc442d7376db6b4433b68779a84c14d9d6dc"
+  },
+  "holdout_used_for_selection": false
+}

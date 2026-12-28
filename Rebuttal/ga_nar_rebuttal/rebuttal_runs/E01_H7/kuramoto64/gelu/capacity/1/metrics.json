@@ -1,0 +1,22 @@
+{
+  "experiment_id": "E01_H7",
+  "protocol_id": "LEGACY_H7_ANCHOR",
+  "system": "kuramoto64",
+  "activation": "gelu",
+  "method": "Capacity Control",
+  "model": "capacity_gelu",
+  "seed": 1,
+  "checkpoint_path": "GA_NAR_LW_CONTROLLED_ABLATION_RELEASE/ganar_lw_independent/results/kuramoto64/capacity_gelu/1/checkpoint.pt",
+  "checkpoint_sha256": "8bc23df8a869b3c6414bdcdafc9798978962e9c05119a4b4c402c6f3b2c5c2be",
+  "dataset_sha256": "027196c865144a6decef8a527d238339ef7ca9dc2aa5e33d6a0057f7767e6401",
+  "prediction_sha256": "35bd8ef47db59a8150bf8da9f77e778cacc1bd6dc69445bdce609748f0ebcf03",
+  "residual_sha256": "b802bf9953d3e7310a7b382fb49a5d7c820887affed668e3df0cf4e4b29ed23d",
+  "replayed_mse_std": 0.00032174081927608165,
+  "archived_mse_std": 0.00032174081927608154,
+  "replayed_residual_norm_mean": 0.01204508439605725,
+  "archived_residual_norm_mean": 0.012045084396057247,
+  "replayed_residual_rms": 0.012221613342639142,
+  "archived_residual_rms": 0.012221613342639137,
+  "mse_relative_error": 3.3697998747096026e-16,
+  "residual_relative_error": 2.880384095182661e-16
+}
