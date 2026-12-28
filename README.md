@@ -135,6 +135,24 @@ d_\ell=\left[\mathrm{SiLU}(u_\ell+\delta_\ell)-\mathrm{SiLU}(u_\ell)\right]\odot
 
 [Paper, page 10](https://github.com/Z-JangCC/GA-NAR/blob/Full/paper/GA-NAR.pdf#page=10) · [Seed-level MSE](evidence/activations.csv) · [Reported and replayed residuals](evidence/residuals.csv)
 
+**Table 17. DeepONet, FNO and PINN comparisons on three physical systems.** Each entry reports mean standardized test MSE over three paired seeds. Matched random uses a random projector with the same adapter capacity. Gains measure the percentage reduction in mean MSE relative to each reference. **Bold** marks the lowest MSE in each row.
+
+| System | Backbone | Original | +GA-NAR | Matched random | Gain vs orig. | Gain vs rand. |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| IEEE-118 | DeepONet | 1.162093e-05 | **1.150771e-05** | 1.161483e-05 | +0.97% | +0.92% |
+| IEEE-118 | FNO-1D | 1.053946e-05 | **9.005099e-06** | 9.023167e-06 | +14.56% | +0.20% |
+| IEEE-118 | PINN | 9.877070e-05 | **9.669337e-05** | 9.875704e-05 | +2.10% | +2.09% |
+| Kuramoto-64 | DeepONet | 1.767051e-02 | **1.678558e-02** | 1.767168e-02 | +5.01% | +5.01% |
+| Kuramoto-64 | FNO-1D | 7.215122e-03 | 7.161206e-03 | **7.159552e-03** | +0.75% | -0.02% |
+| Kuramoto-64 | PINN | 1.737157e-03 | **1.088454e-03** | 1.089321e-03 | +37.34% | +0.08% |
+| Heat FEM | DeepONet | 4.300818e-06 | **4.298852e-06** | 4.299606e-06 | +0.05% | +0.02% |
+| Heat FEM | FNO-2D | 3.459924e-06 | **3.273480e-06** | 3.321364e-06 | +5.39% | +1.44% |
+| Heat FEM | PINN | 1.865184e-04 | **1.315994e-04** | 1.421128e-04 | +29.44% | +7.40% |
+
+GA-NAR reduced mean MSE relative to the original backbone in all nine comparisons and outperformed the matched random control in eight. On Kuramoto-64 with FNO-1D, the random control achieved a slightly lower MSE.
+
+[Paper, page 57](https://github.com/Z-JangCC/GA-NAR/blob/Full/paper/GA-NAR.pdf#page=57) · [Seed-level results](evidence/operators.csv)
+
 ## Quick start
 
 Use Python 3.10 or later. The CPU example builds the geometry of a coupled quadratic map, trains a four-block surrogate and reports held-out RMSE in the original state units. It generates its own data.
