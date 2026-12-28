@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ga-nar"
+version = "0.3.0"
+description = "Geometry-adaptive neural surrogates for implicit physical systems"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+ga-nar = "ga_nar.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
